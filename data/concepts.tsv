@@ -353,7 +353,6 @@ D000068	M0000097	Y	Accreditation
 D000068016	M000601524	Y	Eubacteriales
 D000068036	M000601534	Y	Graphic Novel
 D000068037	M000601546	Y	South Sudan
-D000068079	M000601627	Y	Motor Disorders
 D000068097	M0013117	Y	Maternal Health
 D000068098	M000601663	Y	Seed Bank
 D000068098	M000601664	N	Germplasm Bank
@@ -494,7 +493,6 @@ D000068538	M0398765	N	GI198745
 D000068538	M0477724	N	Avodart
 D000068543	M000603068	Y	Calceolariaceae
 D000068543	M000603069	N	Jovellana
-D000068543	M000603070	N	Porodittia
 D000068543	M0449070	N	Calceolaria
 D000068556	M000638383	N	Avonex Pen
 D000068556	M0129579	N	Rebif
@@ -585,12 +583,15 @@ D000068696	M0482137	Y	Rilpivirine
 D000068696	M0482138	N	R278474
 D000068696	M0493524	N	TMC 278
 D000068698	M000613540	N	Tenofovir Disoproxil
+D000068698	M000645357	N	Vemlidy
 D000068698	M0254881	Y	Tenofovir
 D000068698	M0327096	N	9-(2-Phosphonylmethoxypropyl)adenine, (+-)-isomer
 D000068698	M0327097	N	9-(2-Phosphonylmethoxypropyl)adenine, (S)-isomer
 D000068698	M0327098	N	9-(2-Phosphonylmethoxypropyl)adenine, (R)-isomer - T357098
 D000068698	M0407969	N	Tenofovir Disoproxil Fumarate
 D000068698	M0407970	N	Viread
+D000068698	M0408959	N	GS-7340
+D000068698	M0587794	N	tenofovir alafenamide
 D000068717	M000603606	Y	Glatiramer Acetate
 D000068717	M000603608	N	Glatiramer
 D000068717	M0397771	N	Copaxone
@@ -941,7 +942,6 @@ D000069450	M0472586	N	NN 2211
 D000069450	M0554462	N	Victoza
 D000069451	M000605744	Y	Long Term Adverse Effects
 D000069452	M000605751	Y	Pathogen-Associated Molecular Pattern Molecules
-D000069452	M000605752	N	Pathogen-Associated Molecular Patterns
 D000069453	M000605514	N	Low Intensity Pulsed Ultrasound
 D000069453	M000605515	N	Pulsed Ultrasound
 D000069453	M0557305	Y	Ultrasonic Waves
@@ -989,6 +989,7 @@ D000069466	M000605830	Y	Red Meat
 D000069466	M000605831	N	Beef
 D000069466	M000649394	N	Lamb Meat
 D000069466	M000649395	N	Veal
+D000069466	M000770000	N	Mammalian Meat
 D000069467	M000605834	Y	Fecal Microbiota Transplantation
 D000069468	M0230084	N	WY 45,233
 D000069468	M0230088	N	Desvenlafaxine
@@ -1175,6 +1176,7 @@ D000069981	M000608772	Y	Escherichia coli O104
 D000069981	M000609995	N	Escherichia coli O104-H4
 D000069982	M000608776	Y	Bifidobacterium animalis
 D000069982	M000609729	N	Bifidobacterium BB-12
+D000069982	M000769927	N	Bifidobacterium lactis
 D000069983	M000608778	Y	Saccharomyces boulardii
 D000069984	M000608780	Y	Bifidobacterium breve
 D000069985	M000608781	Y	Bifidobacterium bifidum
@@ -1834,6 +1836,7 @@ D000072181	M000618668	N	1,4,5-Triphosphate-1,2,4,5-Tetrakisphosphate 5-Phosphata
 D000072181	M0147255	Y	Inositol Polyphosphate 5-Phosphatases
 D000072182	M000616486	Y	Non-Medical Public and Private Facilities
 D000072183	M000616490	Y	Phosphatidylinositol-3,4,5-Trisphosphate 5-Phosphatases
+D000072183	M0252761	N	Phosphatidylinositol-3,4,5-Trisphosphate 5-Phosphatase
 D000072184	M000616491	Y	Nurse Specialists
 D000072196	M0199136	N	Fertilin alpha
 D000072196	M0199137	N	Fertilin beta
@@ -2349,10 +2352,6 @@ D000073842	M000624083	N	Mosaic Trisomy 18 Syndrome
 D000073842	M000641927	N	Complete Trisomy 18 Syndrome
 D000073842	M000642293	N	Trisomy E Syndrome
 D000073842	M0583946	N	Trisomy 18
-D000073843	M000624079	N	Non-Inferiority Trial
-D000073843	M000624746	Y	Equivalence Trial
-D000073843	M000625553	N	Equivalence Clinical Trial
-D000073843	M000625575	N	Superiority Trial
 D000073846	M000624093	Y	Tobacco, Waterpipe
 D000073846	M000624104	N	Dokha
 D000073846	M000626959	N	Hookah Tobacco
@@ -2390,6 +2389,7 @@ D000073887	M000624220	N	Immunization Coverage
 D000073888	M000624215	Y	Cell-Free Nucleic Acids
 D000073888	M000624216	N	Cell-Free DNA
 D000073888	M000624217	N	Cell-Free RNA
+D000073888	M000769225	N	Extracellular DNA
 D000073890	M000624219	Y	Liquid Biopsy
 D000073892	M000624225	Y	Health Information Interoperability
 D000073892	M000625742	N	Health Information System Interoperability
@@ -2474,7 +2474,7 @@ D000074082	M000625447	Y	Sodium-Hydrogen Exchanger 1
 D000074083	M000625448	Y	Sodium-Hydrogen Exchanger 3
 D000074084	M000625463	Y	THP-1 Cells
 D000074085	M000625467	Y	Mice, Knockout, ApoE
-D000074099	M000625576	Y	Equivalence Trials as Topic
+D000074099	M000625576	Y	Equivalence Trials
 D000074099	M000625577	N	Non-Inferiority Trials as Topic
 D000074099	M000625578	N	Superiority Trial as Topic
 D000074100	M000622817	Y	Funeral Homes
@@ -2762,7 +2762,7 @@ D000075442	M000630397	Y	Transplantation, Haploidentical
 D000075462	M000630561	Y	Serum Albumin, Human
 D000075482	M000630598	Y	Bedridden Persons
 D000075485	M000630602	Y	Population Health
-D000075522	M000630637	Y	Adaptive Clinical Trials as Topic
+D000075522	M000630637	Y	Adaptive Clinical Trials
 D000075522	M000768766	N	Platform Trials as Topic
 D000075523	M000630641	Y	Long-Acting Reversible Contraception
 D000075527	M000630646	Y	Prolotherapy
@@ -2910,8 +2910,6 @@ D000076282	M0448252	N	Compost
 D000076302	M000633097	Y	Citrullination
 D000076322	M000600549	Y	Multimorbidity
 D000076342	M000633135	Y	Protein-Arginine Deiminases
-D000076362	M000633177	Y	Adaptive Clinical Trial
-D000076362	M000768746	N	Platform Trial
 D000076363	M000633186	Y	Academic Success
 D000076385	M000625728	Y	Diverticular Diseases
 D000076385	M000634065	N	Diverticular Bleeding
@@ -3110,6 +3108,7 @@ D000077157	M0536239	N	BAY 545-9085
 D000077162	M000639521	Y	Neurolymphomatosis
 D000077162	M000639522	N	Primary Neurolymphomatosis
 D000077182	M000628893	N	Poly(DL-lactide-co-glycolic Acid)
+D000077182	M000655020	N	Poly D,L-Lactide-Co-Glycolic Acid
 D000077182	M0127823	N	LactoSorb
 D000077182	M0127831	Y	Polylactic Acid-Polyglycolic Acid Copolymer
 D000077182	M0407751	N	Poly (D,L-lactic-co-glycolic Acid)
@@ -3139,6 +3138,7 @@ D000077191	M0054588	Y	Wortmannin
 D000077192	M0532692	Y	Adenocarcinoma of Lung
 D000077194	M0100327	N	Chlorophyll A2
 D000077194	M0100328	Y	Chlorophyll A
+D000077194	M0227658	N	Chlorophyll A'
 D000077195	M000677163	N	Oral Squamous Cell Carcinoma
 D000077195	M000677164	N	Squamous Cell Carcinoma of the Larynx
 D000077195	M000677165	N	Squamous Cell Carcinoma of the Nasal Cavity
@@ -4064,7 +4064,6 @@ D000077845	M000642013	Y	Lipoabdominoplasty
 D000077862	M000642017	Y	Manuscript, Medical
 D000077863	M000642641	N	Synribo
 D000077863	M000642642	N	Homoharringtonine (3(R))-isomer
-D000077863	M0041843	N	Cephalotaxine
 D000077863	M0041919	Y	Homoharringtonine
 D000077863	M0496717	N	Ceflatonin
 D000077866	M0186928	Y	Clofarabine
@@ -4133,11 +4132,15 @@ D000078162	M000642339	N	TobraDex ST
 D000078162	M000642340	N	TobraDex
 D000078182	M000642377	Y	Systematic Review
 D000078182	M000761886	N	Umbrella Review
+D000078182	M000770491	N	Rapid Review
+D000078182	M000770492	N	Rapid Umbrella Reviews
 D000078183	M000642380	Y	Oxindoles
 D000078183	M000646537	N	Macroline Oxindoles
 D000078183	M000646538	N	Ajmalicine Oxindoles
 D000078202	M000642403	Y	Systematic Reviews as Topic
 D000078202	M000761887	N	Umbrella Reviews as Topic
+D000078202	M000770493	N	Rapid Reviews as Topic
+D000078202	M000770494	N	Rapid Umbrella Reviews as Topic
 D000078222	M000642431	N	2-Propenoic acid, 3-phenyl-
 D000078222	M0216743	Y	Tinzaparin
 D000078222	M0398363	N	Innohep
@@ -4329,7 +4332,6 @@ D000079323	M000644242	Y	Parthanatos
 D000079382	M000644323	Y	Internet-Based Intervention
 D000079402	M000644340	Y	National Program of Cancer Registries
 D000079403	M000644230	Y	Ferroptosis
-D000079403	M000644376	N	Oxytosis
 D000079404	M000644347	Y	Regulated Cell Death
 D000079404	M000644348	N	Programmed Cell Death
 D000079424	M000644420	Y	Tumor Necrosis Factor Inhibitors
@@ -5032,8 +5034,6 @@ D000083302	M000679022	Y	Hemorrhagic Stroke
 D000083302	M000679023	N	Intracerebral Hemorrhagic Stroke
 D000083302	M000679024	N	Subarachnoid Hemorrhagic Stroke
 D000083342	M000679078	Y	Health Belief Model
-D000083342	M000767969	N	Health Beliefs
-D000083342	M000767970	N	Patient Beliefs
 D000083362	M000679086	Y	Transtheoretical Model
 D000083382	M000679091	Y	Uncinate Fasciculus
 D000083402	M000679097	Y	Persistent Left Superior Vena Cava
@@ -5372,7 +5372,7 @@ D000087124	M000734190	N	COVID-19 Serodiagnosis
 D000087162	M000733505	Y	N95 Respirators
 D000087162	M000734311	N	N95 Filtering Facepiece Respirators
 D000087222	M000735685	Y	Pseudoscience
-D000087302	M000737056	Y	Bias, Implicit
+D000087302	M000737056	Y	Implicit Bias
 D000087342	M000737085	Y	Self-Compassion
 D000087342	M000742072	N	Self-Forgiveness
 D000087346	M000737089	Y	Sluggish Cognitive Tempo
@@ -5484,15 +5484,10 @@ D000088282	M000740525	Y	Corticobasal Degeneration
 D000088302	M000740625	N	HIV-1 Long-Term Nonprogressors
 D000088302	M000740645	Y	HIV Non-Progressors
 D000088323	M000740705	Y	Vascular Depression
-D000088342	M000740745	Y	Aerosolized Particles and Droplets
-D000088342	M000740746	N	Spray Aerosol
-D000088342	M000740747	N	Droplet Nuclei
-D000088342	M000740749	N	Aerosolized Droplets
-D000088342	M000740750	N	Aerosolized Particles
 D000088343	M000740751	Y	Respiratory Aerosols and Droplets
 D000088343	M000740752	N	Respiratory Aerosols
 D000088343	M000740753	N	Respiratory Droplets
-D000088343	M000740754	N	Expiratory Droplet Nuclei
+D000088343	M000740754	N	Droplet Nuclei
 D000088343	M000740755	N	Exhaled Bio-Aerosols
 D000088343	M000750157	N	Infectious Aerosols
 D000088362	M000740765	Y	Opsonization
@@ -6065,7 +6060,6 @@ D000092524	M000752303	N	Lateral Femoral Condyle Fractures
 D000092524	M000752304	N	Medial Femoral Condyle Fractures
 D000092525	M000752296	Y	Hoffa Fracture
 D000092525	M000752299	N	Bicondylar Hoffa Fractures
-D000092526	M000752305	Y	Proximal Femoral Fractures
 D000092542	M000752167	Y	Dust Mite Allergy
 D000092542	M000752329	N	Dermatophagoides farinae Allergy
 D000092542	M000752330	N	Dermatophagoides pteronyssinus Allergy
@@ -6105,7 +6099,6 @@ D000092843	M000752786	N	Tobacco Regulation
 D000092843	M000752787	N	Tobacco Program
 D000092862	M000752789	Y	Psychological Well-Being
 D000092862	M000752790	N	Psychological Wellness
-D000092862	M000752791	N	Psychological Ill-Being
 D000092863	M000752796	Y	Access to Primary Care
 D000092863	M000752797	N	Accessible Primary Care
 D000092864	M000752798	Y	Suicide Prevention
@@ -6307,6 +6300,7 @@ D000094504	M000756016	Y	Corneal Cross-Linking
 D000094504	M000756017	N	Epithelium-off CXL
 D000094504	M000756018	N	Epithelium-on CXL
 D000094504	M000756019	N	Transepithelial CXL
+D000094504	M000770678	N	Iontophoresis-Assisted CXL
 D000094505	M000756024	Y	Evidence Gaps
 D000094505	M000756201	N	Research Gaps
 D000094505	M000756562	N	Evidence Practice Gaps
@@ -6485,7 +6479,7 @@ D000095422	M000758279	Y	Psychological Safety
 D000095463	M000758307	Y	Photomechanical Print
 D000095482	M000758345	Y	RNA, Competitive Endogenous
 D000095483	M000758347	Y	Super Enhancers
-D000095485	M000758355	Y	Bulk Drugs
+D000095485	M000758355	Y	Active Pharmaceutical Ingredients
 D000095486	M000758361	Y	Cognitive Reflection
 D000095486	M000765145	N	Reflective Practice
 D000095488	M000758368	Y	Nicotine Replacement Therapy
@@ -6509,7 +6503,6 @@ D000095543	M000758629	N	Intrapericardial Adipose Tissue
 D000095562	M000758637	Y	Propionyl-Coenzyme A Carboxylase
 D000095582	M000758650	Y	Disaster Nursing
 D000095583	M000758651	Y	Continuous Glucose Monitoring
-D000095583	M000765162	N	Continuous Glucose Monitoring Device
 D000095602	M000758652	Y	Angucyclines and Angucyclinones
 D000095602	M000758653	N	Angucycline Antibiotics
 D000095602	M000758654	N	Angucyclinone Antibiotics
@@ -6582,7 +6575,6 @@ D000096063	M000759547	Y	Post-Exercise Recovery Techniques
 D000096064	M000759548	Y	Sterilizing Immunity
 D000096102	M000759665	Y	Public Health Infrastructure
 D000096103	M000633758	Y	Comic Books as Topic
-D000096104	M000759667	Y	Biocuration
 D000096106	M000759678	N	COVID-19 Vaccine Pfizer-BioNTech, Bivalent
 D000096106	M000759679	Y	BNT162b5
 D000096122	M0177629	N	alpha-MPP
@@ -6721,7 +6713,14 @@ D000096967	M000762805	N	Non-Immunized Persons
 D000096982	M000762825	Y	Urea Transporters
 D000096982	M000763758	N	Urea Transporter Protein A
 D000096982	M000763759	N	Urea Transporter Protein B
+D000096983	M000644451	N	GBE 761
 D000096983	M000762826	Y	Ginkgo Extract
+D000096983	M0174497	N	Tebofortran
+D000096983	M0174498	N	Tebokan
+D000096983	M0174499	N	Tebonin
+D000096983	M0174500	N	EGb 761
+D000096983	M0396573	N	Rokan
+D000096983	M0417289	N	Tanakan
 D000096985	M000762830	Y	Calponins
 D000097	M0000143	Y	Acetonitriles
 D000097002	M000762845	Y	Gap Junction beta-1 Protein
@@ -6741,6 +6740,7 @@ D000097062	M000763045	Y	Kir5.1 Channel
 D000097082	M000763085	Y	Bioenhancers
 D000097103	M000763147	Y	Digital Health
 D000097103	M000763149	N	Digital Health Technology
+D000097103	M000769969	N	Smart Healthcare
 D000097122	M000763247	Y	DNA Damage Tolerance
 D000097122	M000763279	N	Postreplicative Template Switching
 D000097122	M000763347	N	Replication Fork Reversal
@@ -7111,6 +7111,7 @@ D000098302	M000768077	N	Data Pooling
 D000098302	M000768078	N	Pooled Sample
 D000098303	M000766371	Y	Athletic Trainers
 D000098342	M000766425	Y	Large Language Models
+D000098342	M000769516	N	Pretrained Language Models
 D000098355	M000766474	Y	Street Food
 D000098363	M000766491	Y	Price Transparency
 D000098365	M000766497	Y	Human Challenge Trials as Topic
@@ -7240,7 +7241,9 @@ D000098565	M0013794	Y	Kiribati
 D000098566	M000766679	Y	Medical Debt
 D000098566	M000766981	N	Medical Financial Hardship
 D000098583	M000767015	Y	Scoping Review
+D000098583	M000770495	N	Rapid Scoping Review
 D000098584	M000767016	Y	Scoping Reviews as Topic
+D000098584	M000770496	N	Rapid Scoping Reviews as Topic
 D000098623	M000767039	Y	Gene Therapy Agents
 D000098624	M000767044	Y	Digital Media
 D000098625	M000767054	Y	Shotgun Sequencing
@@ -7417,7 +7420,7 @@ D000099103	M000768281	Y	Perilymphatic Fistula
 D000099105	M000768287	Y	Autoimmune Inner Ear Disease
 D000099105	M000768288	N	Autoimmune Hearing Loss
 D000099106	M000768291	Y	Cervical Dizziness
-D000099110	M000768301	Y	Immunoediting, Cancer
+D000099110	M000768301	Y	Cancer Immunoediting
 D000099111	M000768302	Y	Dual-Task Tests
 D000099112	M000768303	Y	Carbon Nanomaterials
 D000099113	M000768304	Y	Carbon Quantum Dots
@@ -7449,9 +7452,15 @@ D000099137	M000768490	Y	Bacilloscopy
 D000099138	M000768508	Y	Reverse Vaccinology
 D000099139	M000768510	Y	DNA Nanostructures
 D000099139	M000768511	N	DNA Origami
+D000099139	M000770598	N	DNA Tetrahedron
 D000099140	M000768516	Y	Plant-based Milk
+D000099140	M000769662	N	Almond Milk
+D000099140	M000769663	N	Coconut Milk
+D000099140	M000769664	N	Nut Milk
+D000099140	M000769665	N	Oat Milk
+D000099140	M000769666	N	Rice Milk
 D000099141	M000768557	Y	Thermal Comfort
-D000099142	M000768610	Y	Radioembolization, Therapeutic
+D000099142	M000768610	Y	Therapeutic Radioembolization
 D000099144	M000768708	Y	Canadian Longitudinal Study on Aging
 D000099146	M000768738	Y	Autoimmune-Inflammatory Syndrome Induced by Adjuvants
 D000099147	M000768739	Y	Vascular Health
@@ -7608,8 +7617,9 @@ D000099266	M000769073	Y	Engrailed 2 Protein
 D000099267	M000769075	Y	Pseudothrombocytopenia
 D000099268	M000769076	Y	Extrachromosomal DNA
 D000099268	M000769077	N	Extrachromosomal Circular DNA
-D000099268	M000769225	N	Extracellular DNA
 D000099270	M000769080	Y	Y-Family DNA Polymerases
+D000099270	M0290557	N	Rad30 Protein
+D000099270	M0383913	N	DNA Polymerase p.2018
 D000099271	M000769081	Y	Prostasin
 D000099272	M000769082	Y	Replisomes
 D000099273	M000769083	Y	Neurabins
@@ -7649,6 +7659,222 @@ D000099313	M000769287	N	Keratinocyte Carcinoma
 D000099314	M000769240	Y	Cutaneous Squamous Cell Carcinoma
 D000099316	M000769247	Y	Transcatheter Mitral Valve Replacement
 D000099317	M000769248	Y	Hippo Kinases
+D000099320	M000769289	Y	Virological Failure
+D000099320	M000769290	N	HIV Treatment Failure
+D000099321	M000769292	Y	Aneurysm Flow Diverters
+D000099322	M000769293	Y	Exon Skipping
+D000099322	M000769457	N	Antisense Oligonucleotide-Mediated Exon Skipping
+D000099323	M000769294	Y	Exon Skipping Therapy
+D000099323	M000769458	N	Antisense Oligonucleotide-Mediated Exon Skipping Therapy
+D000099326	M000769298	Y	Interferon-Induced Transmembrane Protein 1
+D000099327	M000769299	Y	Sodium-Hydrogen Exchanger Regulatory Factor
+D000099327	M0502225	N	Sodium-Hydrogen Exchanger Regulatory Factor 1
+D000099327	M0502226	N	Sodium-Hydrogen Exchanger Regulatory Factor 2
+D000099328	M000769302	Y	Nanozymes
+D000099332	M000769324	Y	Coronins
+D000099333	M000769325	Y	Genetic Code Expansion
+D000099333	M000769455	N	Codon Reassignment
+D000099334	M000769326	Y	Body Roundness Index
+D000099336	M000769329	Y	Drug Absorption
+D000099337	M000769330	Y	3beta-Hydroxysteroid Dehydrogenase Type 1
+D000099337	M000769331	N	3 beta-Hydroxy-delta-5-Steroid Dehydrogenase
+D000099337	M0076308	N	3 OHsteroid Dehydrogenase-Isomerase
+D000099337	M0076309	N	3 beta-Hydroxy-5-ene Steroid Dehydrogenase-delta 5-delta 4 Isomerase
+D000099337	M0076312	N	3 beta-Hydroxysteroid Dehydrogenase-Delta(5)-delta(4)-Isomerase
+D000099337	M0076313	N	3 beta-Hydroxysteroid Dehydrogenase-Isomerase
+D000099337	M0076314	N	3 beta-ol Dehydrogenase-delta(4)-delta(5) Isomerase
+D000099337	M0076315	N	3-beta-Hydroxysteroid Dehydrogenase-Delta(5-4)-Isomerase
+D000099337	M0076317	N	3 beta-Hydroxysteroid Oxidoreductase-delta(5) 3-Ketosteroid Isomerase
+D000099337	M0100050	N	delta(5)-3 beta-Hydroxysteroid Dehydrogenase
+D000099338	M000769334	Y	Lyn Protein-Tyrosine Kinase
+D000099339	M000646858	N	Phoenixin-20 Amide
+D000099339	M000769365	Y	Phoenixin
+D000099339	M000769370	N	Phoenixin-14
+D000099341	M000769387	Y	Respiratory Muscle Training
+D000099341	M000769510	N	Inspiratory Muscle Training
+D000099341	M000769511	N	Expiratory Muscle Training
+D000099341	M000769512	N	Combined Muscle Respiratory Training
+D000099341	M000769513	N	Respiratory Muscle Loading
+D000099341	M000769514	N	Respiratory Muscle Strength Training
+D000099341	M000769515	N	Respiratory Muscle Endurance Training
+D000099342	M000765162	Y	Continuous Glucose Monitoring Device
+D000099343	M000769395	Y	Digital Phenotyping
+D000099344	M000769399	Y	Hormone Receptor Positive Breast Cancer
+D000099344	M000769400	N	Triple Positive Breast Cancer
+D000099344	M000770515	N	Estrogen Receptor-Positive Breast Cancer
+D000099344	M000770516	N	Progesterone Receptor-Positive Breast Cancer
+D000099348	M000769505	N	Lateral Olfactory Tract
+D000099348	M0015258	Y	Olfactory Tract
+D000099351	M000769431	Y	Phyllanthaceae
+D000099353	M000769440	Y	Engrailed Transcription Factors
+D000099354	M000769441	Y	Sports Physiology
+D000099355	M000769442	Y	Digital Twins
+D000099355	M000769504	N	Digital Twin Model
+D000099357	M000769446	Y	Forkhead Box Protein P3
+D000099358	M000769447	Y	Thioesters
+D000099359	M000769449	Y	Unilateral Sensorineural Hearing Loss
+D000099361	M000769451	Y	Ferritinophagy
+D000099364	M000769454	Y	Nuclear Receptor Coactivator 4
+D000099365	M000769317	Y	Ankyrin Repeat Proteins
+D000099367	M000769465	Y	Sleep-Wake Cycle
+D000099367	M000769466	N	Sleep Cycle
+D000099368	M000769482	Y	Non-Carious Cervical Lesions
+D000099369	M000769492	Y	Clipping
+D000099370	M000769497	Y	Lipophilicity
+D000099371	M000769498	Y	CASK Kinase
+D000099372	M000677579	N	Red Meat Sensitization
+D000099372	M000769499	Y	alpha-Gal Syndrome
+D000099373	M000769501	Y	Mountainous Regions
+D000099373	M000770340	N	Mountain Ranges
+D000099374	M000769422	Y	Phenylpropanoids
+D000099375	M000769423	Y	Phenylethanoids
+D000099376	M000654687	N	rhumab 2C4
+D000099376	M000654688	N	RG-1273
+D000099376	M000769507	Y	Pertuzumab
+D000099376	M000770179	N	Poherdy
+D000099376	M0472658	N	Omnitarg
+D000099376	M0588226	N	Perjeta
+D000099377	M000769508	Y	Pulmonary Rehabilitation
+D000099378	M000769518	Y	Hematopoietic Progenitor Kinase 1
+D000099379	M000769519	Y	Combretastatins
+D000099379	M0119603	N	NSC 348103
+D000099379	M0119605	N	Combretastatin
+D000099383	M000769525	Y	Testosterone Replacement Therapy
+D000099385	M000769528	Y	Cupins
+D000099386	M000769529	Y	Mississippi River Valley
+D000099386	M000769554	N	Upper Mississippi River Valley
+D000099386	M000769555	N	Lower Mississippi River Valley
+D000099386	M000769593	N	Mississippi Delta
+D000099387	M000769530	Y	Pyrazolopyrimidines
+D000099388	M000769532	Y	STAT3 Inhibitors
+D000099389	M000605752	Y	Pathogen-Associated Molecular Patterns
+D000099391	M000769537	Y	Molecular Glues
+D000099391	M000770680	N	Molecular Glue Degraders
+D000099395	M000769550	Y	Metaverse
+D000099396	M000769551	Y	Wolframin
+D000099397	M000769552	Y	C1 Compounds
+D000099398	M000769557	Y	Autoimmune Sensorineural Hearing Loss
+D000099400	M000769559	Y	Cell Factories
+D000099400	M000769656	N	Algal Cell Factories
+D000099400	M000769657	N	Fungal Cell Factories
+D000099400	M000769658	N	Mammalian Cell Factories
+D000099400	M000769659	N	Microbial Cell Factories
+D000099400	M000769660	N	Plant Cell Factories
+D000099400	M000769661	N	Yeast Cell Factories
+D000099403	M000769596	Y	High Altitude Pulmonary Edema
+D000099403	M0530294	N	Pulmonary Edema of Mountaineers
+D000099403	M0552190	N	High Altitude Pulmonary Hypertension
+D000099404	M000769539	N	Tongue Microbiome
+D000099404	M000769597	Y	Oral Microbiome
+D000099405	M0006089	Y	Cleaning Products
+D000099405	M000769598	N	Hard-Surface Cleaners
+D000099405	M000770502	N	Carpet Shampoo
+D000099407	M000769600	Y	Digital Economy
+D000099407	M000769601	N	Gig Economy
+D000099407	M000770307	N	Platform Economy
+D000099407	M000770480	N	Gig Work
+D000099407	M000770481	N	Platform Work
+D000099409	M000769448	Y	Generally Recognized as Safe
+D000099409	M000769975	N	GRAS Additives
+D000099409	M000769976	N	GRAS Ingredients
+D000099410	M000769614	Y	Obstetric Violence
+D000099411	M000769618	Y	Phylodynamics
+D000099412	M000769622	Y	Pannexins
+D000099417	M000769630	Y	Complement C3a Receptors
+D000099418	M000769636	Y	Memory Engram
+D000099418	M000769637	N	Memory Trace
+D000099419	M000769638	Y	All-on-Four
+D000099420	M000769641	Y	Transdiagnostic Intervention
+D000099421	M000769643	Y	Medical Gas
+D000099422	M000769644	Y	Miasma Theory
+D000099424	M000769655	Y	Quantum Computing
+D000099426	M000769668	Y	Nutrition Counseling
+D000099429	M000769678	Y	Patagonia
+D000099431	M000769685	Y	Thromboprophylaxis
+D000099431	M000770497	N	Preventive Anticoagulant Therapy
+D000099431	M000770498	N	Thromboembolism Prevention
+D000099431	M000770499	N	Blood Clotting Prevention
+D000099433	M000769689	Y	Single-Session Intervention
+D000099433	M000770478	N	Single Session Psychotherapy
+D000099435	M000769692	Y	Anticipatory Grief
+D000099436	M000769705	Y	Fibroblast Growth Factor 21
+D000099437	M000769706	Y	Palliative Sedation
+D000099439	M000769951	Y	Customer Services
+D000099441	M000769953	Y	Fear of Missing Out
+D000099441	M000769954	N	State-FOMO
+D000099441	M000769955	N	Trait-FOMO
+D000099445	M000769965	Y	Private Equity
+D000099445	M000769966	N	Leveraged Buyout
+D000099445	M000769967	N	Venture Capital
+D000099446	M000770020	Y	Perineal Tear
+D000099447	M000770115	Y	Clinician Researcher
+D000099447	M000770500	N	Dentist-Scientist
+D000099447	M000770501	N	Nurse Researcher
+D000099449	M0002292	Y	Health Psychology
+D000099452	M000770210	Y	Missing Data
+D000099452	M000770211	N	Incomplete Data
+D000099452	M000770213	N	Missing Observation
+D000099453	M000770214	Y	Multiple Imputation
+D000099454	M000770217	Y	Sarcopenic Obesity
+D000099455	M000770218	Y	Sexting
+D000099455	M000770483	N	Sextortion
+D000099457	M000770273	Y	Neurodiversity
+D000099460	M000770309	Y	Public Health Program Planning
+D000099461	M000770207	Y	Esophagotomy
+D000099462	M000770313	N	Greater Wax Moth
+D000099462	M000770442	Y	Pyralidae
+D000099466	M000770326	Y	Left Bundle Branch Area Pacing
+D000099468	M000770330	Y	Genetic Counselors
+D000099470	M000769542	Y	Oncoplastic Surgical Procedures
+D000099470	M000770509	N	Oncoplastic and Reconstructive Breast Surgical Procedures
+D000099470	M000770510	N	Oncoplastic Breast Reduction
+D000099473	M000770343	Y	Therapeutic Writing
+D000099474	M000770346	Y	Empirical Treatment
+D000099478	M000770408	Y	Sex Offenders
+D000099478	M000770409	N	Child Molesters
+D000099480	M000770423	Y	Fibularis Muscles
+D000099480	M000770424	N	Fibularis Longus Muscle
+D000099480	M000770426	N	Fibularis Brevis Muscle
+D000099480	M000770427	N	Fibularis Tertius Muscle
+D000099483	M0590230	Y	Metabolic Dysfunction-Associated Steatohepatitis
+D000099484	M000770446	Y	Cryptogenic Steatotic Liver Disease
+D000099485	M000770447	Y	Metabolic and Alcohol Associated Liver Disease
+D000099487	M000770452	Y	Aortic Valve Neocuspidization
+D000099488	M000770453	Y	Professional Caregivers
+D000099491	M000770457	Y	Myocardial Fibrosis
+D000099491	M000770670	N	Cardiosclerosis
+D000099492	M000770458	Y	Bioink
+D000099493	M000770459	Y	Heat Shock Protein 90 beta Family Member 1
+D000099493	M0151235	N	Endoplasmin CB1
+D000099493	M0151236	N	Endoplasmin CB2
+D000099493	M0151237	N	Endoplasmin CB3
+D000099493	M0151238	N	Endoplasmin CB4
+D000099493	M0151239	N	Endoplasmin T1
+D000099493	M0151240	N	Endoplasmin T2
+D000099499	M000770465	Y	Advanced Paternal Age
+D000099501	M000770470	Y	Stabilometry
+D000099501	M000770471	N	Stabilography
+D000099502	M000770474	Y	Sequestrectomy
+D000099503	M000770477	Y	Covert Consciousness
+D000099505	M000770486	Y	Microbiome Therapeutics
+D000099507	M000770512	Y	Value of Information Analysis
+D000099508	M000770514	Y	Leydig Insulin-Like Proteins
+D000099508	M0357952	N	Relaxin-Insulin-Like Factor, RIF2
+D000099511	M000770536	Y	Heterochromia Iridum
+D000099511	M000770538	N	Segmental Heterochromia
+D000099511	M000770539	N	Partial Heterochromia
+D000099511	M000770540	N	Central Heterochromia
+D000099511	M000770675	N	Heterochromia Iridis
+D000099512	M000770541	Y	All of Us Research Program
+D000099512	M000770542	N	All of Us Cohort
+D000099512	M000770543	N	All of Us Biobank
+D000099512	M000770544	N	All of Us Database
+D000099513	M000770546	Y	Impostor Phenomenon
+D000099520	M000770571	Y	Amazonia
+D000099522	M000770600	Y	Activity Regulated Cytoskeletal-Associated Protein
+D000099523	M000770601	Y	Tunneling Nanotubes
+D000099527	M000770616	Y	Evidence Synthesis as Topic
+D000099529	M0013863	Y	Traditional Birth Attendants
 D000100	M0000146	Y	Acetrizoic Acid
 D000100	M0000147	N	Jodopax
 D000100	M0000148	N	Salpix
@@ -8154,6 +8380,11 @@ D000333	M0000511	Y	Aeromonas
 D000334	M0000512	Y	Aerophagy
 D000335	M0000513	Y	Aerosol Propellants
 D000336	M0000514	Y	Aerosols
+D000336	M000740745	N	Aerosolized Particles and Droplets
+D000336	M000740746	N	Spray Aerosol
+D000336	M000740749	N	Aerosolized Droplets
+D000336	M000740750	N	Aerosolized Particles
+D000336	M000769679	N	Sea Spray Aerosols
 D000337	M0000515	Y	Aerospace Medicine
 D000337	M0000516	N	Aviation Medicine
 D000337	M0000517	N	Medicine, Space
@@ -9231,7 +9462,6 @@ D000804	M0001205	N	Angiotensin II, Val(5)-
 D000804	M0055996	N	Angiotensin II, Ile(5)-
 D000805	M0001206	Y	Angiotensin III
 D000806	M0001207	Y	Angiotensin-Converting Enzyme Inhibitors
-D000806	M000768819	N	Angiotensin I-Converting Enzyme Inhibitors
 D000808	M0001208	Y	Angiotensinogen
 D000808	M0001209	N	Renin Substrate Tetradecapeptide
 D000809	M0001210	Y	Angiotensins
@@ -9314,6 +9544,7 @@ D000854	M0001275	N	Polyplax
 D000854	M0001276	N	Hoplopleura
 D000855	M0001278	Y	Anorexia
 D000856	M0001279	Y	Anorexia Nervosa
+D000856	M000769328	N	Atypical Anorexia Nervosa
 D000857	M000732165	N	Smell Dysfunction
 D000857	M000733075	N	Olfactory Impairment
 D000857	M000748147	N	Phantosmia
@@ -10433,8 +10664,8 @@ D001447	M0002153	Y	Balantidiasis
 D001448	M0002154	Y	Balantidium
 D001449	M0002155	Y	Balkan Nephropathy
 D001450	M0002156	Y	Ballistocardiography
-D001452	M0002161	Y	Balneology
-D001452	M0002162	N	Balneotherapy
+D001452	M0002162	Y	Balneology
+D001452	M000770666	N	Balneotherapy
 D001453	M0002163	Y	Balsams
 D001454	M0002164	Y	Baltic States
 D001455	M0002165	Y	Bambermycins
@@ -10603,7 +10834,6 @@ D001523	M0002289	Y	Mental Disorders
 D001523	M0002290	N	Diagnosis, Psychiatric
 D001523	M000606130	N	Mental Disorders, Severe
 D001524	M0002291	Y	Behavioral Medicine
-D001524	M0002292	N	Health Psychology
 D001525	M0002293	Y	Behavioral Sciences
 D001525	M0020212	N	Proxemics
 D001526	M0002294	Y	Behavioral Symptoms
@@ -10998,6 +11228,7 @@ D001692	M0002537	Y	Biological Transport
 D001693	M0002538	Y	Biological Transport, Active
 D001694	M0002539	N	Bacterial Warfare
 D001694	M0002540	Y	Biological Warfare
+D001694	M0556168	N	Biological Weapons
 D001695	M0002541	Y	Biology
 D001696	M0002542	Y	Biomechanical Phenomena
 D001696	M0002543	N	Kinematics
@@ -11700,7 +11931,8 @@ D002042	M0003037	Y	Bunyamwera virus
 D002042	M0003040	N	Batai virus
 D002042	M0003041	N	Cache Valley virus
 D002042	M0455285	N	Bunyamwera Group Viruses
-D002043	M0003042	Y	Bunyaviridae
+D002043	M0003042	Y	Peribunyaviridae
+D002043	M000769405	N	Bunyaviridae
 D002044	M0003043	Y	Bunyaviridae Infections
 D002044	M0003044	N	Infections, Bunyavirus
 D002044	M000644595	N	Oropouche Orthobunyavirus Infection
@@ -12340,6 +12572,7 @@ D002309	M0554084	N	Cardiovascular Disease Specialty
 D002309	M0554085	N	Vascular Medicine
 D002310	M0003462	Y	Cardiomyopathy, Alcoholic
 D002311	M0003463	Y	Cardiomyopathy, Dilated
+D002311	M000769923	N	Cardiomyopathy, Congestive
 D002311	M0453060	N	Cardiomyopathy, Familial Idiopathic
 D002312	M0003464	Y	Cardiomyopathy, Hypertrophic
 D002312	M000644373	N	Cardiomyopathy, Hypertrophic Obstructive
@@ -12456,6 +12689,7 @@ D002360	M0003577	N	Carubicin Hydrochloride
 D002363	M0003582	Y	Case Reports
 D002363	M0003583	N	Case Histories
 D002363	M0003584	N	Case Study
+D002363	M0025118	N	Clinical Conference
 D002364	M0003585	N	Acetylated, Dephosphorylated beta-Casein
 D002364	M0003586	N	alpha(S2)-Casein
 D002364	M0003587	N	alpha-Caseins
@@ -14325,12 +14559,12 @@ D003221	M0337389	N	Disorientation
 D003223	M0005002	Y	Congo
 D003224	M0005003	Y	Congo Red
 D003225	M0005004	Y	Hemorrhagic Fever Virus, Crimean-Congo
-D003226	M0005005	N	Conference Proceedings as Topic
-D003226	M0005006	Y	Congresses as Topic
+D003226	M0005006	Y	Conference Proceedings as Topic
 D003226	M0005007	N	Conferences
 D003226	M0005008	N	Conferences and Proceedings
 D003226	M0005009	N	Professional Meetings and Conferences
 D003226	M0005010	N	Conferences and Congresses
+D003226	M000769677	N	Congresses as Topic
 D003227	M0005011	Y	Conjugation, Genetic
 D003227	M0481505	N	Bacterial Conjugation
 D003228	M0005012	Y	Conjunctiva
@@ -14377,6 +14611,7 @@ D003249	M0005046	Y	Constitution and Bylaws
 D003250	M0005047	Y	Constriction
 D003250	M0005048	N	Clamping
 D003251	M0005049	Y	Constriction, Pathologic
+D003251	M000770671	N	Restenosis
 D003252	M0005050	Y	Construction Materials
 D003253	M0005051	N	Services, Advisory
 D003253	M0005052	Y	Consultants
@@ -14567,6 +14802,7 @@ D003361	M0005233	N	Cost Shifting
 D003362	M0005234	N	Cost Benefit
 D003362	M0005235	Y	Cost-Benefit Analysis
 D003362	M0005238	N	Cost-Benefit Data
+D003362	M000770677	N	Opportunity Cost
 D003362	M0589241	N	Cost-Utility Analysis
 D003362	M0589242	N	Marginal Analysis
 D003362	M0589245	N	Economic Evaluation
@@ -14690,6 +14926,7 @@ D003419	M000677398	N	Brief Advice
 D003420	M0005331	Y	Crisscross Heart
 D003421	M0005332	Y	Crithidia
 D003422	M0005333	Y	Critical Care
+D003422	M000770681	N	Acute Care
 D003422	M0025915	N	Intensive Care
 D003422	M0025916	N	Surgical Intensive Care
 D003423	M0005334	Y	Critical Period, Psychological
@@ -14947,6 +15184,7 @@ D003545	M0333361	N	Cysteine Hydrochloride
 D003546	M0005542	Y	Cysteine Endopeptidases
 D003547	M0005547	Y	Cysteine Synthase
 D003547	M0005548	N	Cysteine Synthase A
+D003547	M0070513	N	O-Acetylhomoserine (Thiol)-Lyase
 D003548	M0005549	Y	Cysteinyldopa
 D003549	M0005550	Y	Cystic Duct
 D003550	M0005551	Y	Cystic Fibrosis
@@ -15148,6 +15386,7 @@ D003644	M0005705	Y	Death Certificates
 D003644	M0005706	N	Death Records
 D003645	M0005707	Y	Death, Sudden
 D003646	M0005708	Y	Debridement
+D003646	M000770462	N	Necrectomy
 D003647	M0005709	Y	Debrisoquin
 D003647	M0005710	N	Tendor
 D003648	M0005711	Y	Decalcification Technique
@@ -15536,7 +15775,6 @@ D003865	M0536747	N	Paraphrenia, Involutional
 D003866	M0006032	N	Depression, Endogenous
 D003866	M0006033	Y	Depressive Disorder
 D003866	M0006034	N	Melancholia
-D003866	M0006035	N	Unipolar Depression
 D003866	M0006036	N	Depressive Syndrome
 D003866	M0006037	N	Depression, Neurotic
 D003867	M0006038	Y	Depth Perception
@@ -15636,7 +15874,6 @@ D003899	M0485035	N	Desoxi
 D003899	M0485036	N	Stiedex
 D003900	M0006087	Y	Desoxycorticosterone
 D003901	M0006088	Y	Desulfovibrio
-D003902	M0006089	N	Cleansing Agents
 D003902	M0006090	Y	Detergents
 D003902	M0006091	N	Synthetic Detergent
 D003902	M000643995	N	Detergent Pods
@@ -17173,6 +17410,7 @@ D004508	M0007097	Y	Education, Nursing, Baccalaureate
 D004509	M0007098	Y	Education, Nursing, Continuing
 D004510	M0007099	Y	Education, Nursing, Diploma Programs
 D004511	M0007100	Y	Education, Nursing, Graduate
+D004511	M000770311	N	Doctor of Nursing Practice
 D004512	M0007101	Y	Education, Pharmacy
 D004513	M0007102	Y	Education, Pharmacy, Continuing
 D004514	M0007103	Y	Education, Pharmacy, Graduate
@@ -18436,7 +18674,6 @@ D005102	M0592786	N	Expenditures, Out-of-Pocket
 D005103	M0008048	Y	Expert Systems
 D005104	M0008049	Y	Expert Testimony
 D005104	M0008050	N	Expert Witness
-D005104	M0008051	N	Expert Opinion
 D005105	M0008052	Y	Expiratory Reserve Volume
 D005106	M0008053	N	Curiosity
 D005106	M0008054	Y	Exploratory Behavior
@@ -18497,8 +18734,7 @@ D005145	M0008109	Y	Face
 D005146	M0008110	Y	Facial Asymmetry
 D005147	M0008111	Y	Facial Bones
 D005148	M0008112	Y	Facial Dermatoses
-D005148	M0008113	N	Favre-Racouchot Syndrome
-D005148	M0008114	N	Nodular Elastoidosis
+D005148	M0008114	N	Nodular Elastosis
 D005149	M0008115	Y	Facial Expression
 D005150	M0008116	Y	Facial Hemiatrophy
 D005151	M0008117	Y	Facial Injuries
@@ -18665,10 +18901,11 @@ D005231	M0008271	Y	Fatty Acids, Unsaturated
 D005231	M0008272	N	Polyunsaturated Fatty Acids
 D005232	M0008273	Y	Fatty Acids, Volatile
 D005233	M0008274	Y	Fatty Alcohols
-D005234	M0008275	Y	Fatty Liver
+D005234	M000770661	N	Visceral Steatosis
+D005234	M0008275	Y	Steatotic Liver Disease
 D005234	M0533572	N	Steatohepatitis
-D005235	M0008276	Y	Fatty Liver, Alcoholic
-D005235	M0533573	N	Alcoholic Steatohepatitis
+D005235	M0008276	Y	Alcohol-Associated Hepatic Steatosis
+D005235	M0533573	N	Alcohol-Associated Steatohepatitis
 D005236	M0008277	Y	Favism
 D005239	M000764549	N	Threat Cues
 D005239	M000764550	N	Threat Sensitivity
@@ -18895,7 +19132,6 @@ D005351	M0008448	Y	Fibromatosis, Gingival
 D005352	M0008449	Y	Fibromuscular Dysplasia
 D005353	M0008450	Y	Fibronectins
 D005354	M0008451	Y	Fibrosarcoma
-D005355	M0008452	N	Cirrhosis
 D005355	M0008453	Y	Fibrosis
 D005356	M0008454	Y	Fibromyalgia
 D005356	M0335635	N	Fibromyalgia, Primary
@@ -19070,7 +19306,8 @@ D005440	M0008580	Y	Fluid Therapy
 D005440	M0008581	N	Oral Rehydration Therapy
 D005440	M0008582	N	Rehydration
 D005440	M0008583	N	Oral Rehydration
-D005441	M0008584	Y	Fluids and Secretions
+D005441	M000770756	N	Fluids and Secretions
+D005441	M0008584	Y	Body Substances
 D005442	M000623512	N	Anexate
 D005442	M000623513	N	Lanexat
 D005442	M0008585	Y	Flumazenil
@@ -19344,6 +19581,7 @@ D005523	M0008704	Y	Food Supply
 D005524	M0008705	Y	Food Technology
 D005524	M0490254	N	Food Sciences
 D005525	M0008706	Y	Food-Processing Industry
+D005526	M000769629	N	Meal Replacements
 D005526	M0008707	N	Diet, Chemically Defined
 D005526	M0008708	N	Diet, Elemental
 D005526	M0008709	N	Diet, Formula
@@ -19383,7 +19621,7 @@ D005549	M0008743	Y	Foreign-Body Reaction
 D005550	M0008744	Y	Foreign Medical Graduates
 D005551	M0008745	Y	Foreign Professional Personnel
 D005552	M0008746	Y	Forelimb
-D005553	M0008747	Y	Forensic Dentistry
+D005553	M0008747	Y	Forensic Odontology
 D005554	M0008748	Y	Forensic Medicine
 D005554	M0008749	N	Medicine, Legal
 D005555	M0008750	Y	Forensic Psychiatry
@@ -19444,6 +19682,8 @@ D005589	M0452486	N	Alopex
 D005589	M0452487	N	Urocyon
 D005590	M0008799	Y	Fractional Precipitation
 D005591	M0008800	Y	Chemical Fractionation
+D005592	M000769675	N	Fracture Reduction
+D005592	M000769676	N	Skeletal Fixation
 D005592	M0008801	Y	Fracture Fixation
 D005593	M0008802	Y	Fracture Fixation, Internal
 D005594	M0008803	Y	Fracture Fixation, Intramedullary
@@ -20574,6 +20814,8 @@ D006201	M000767829	N	Plica neuropathica
 D006201	M000767830	N	Plica polonica
 D006201	M0009750	Y	Hair Diseases
 D006202	M0009751	Y	Hair Dyes
+D006203	M000770506	N	Shampoos
+D006203	M000770507	N	Hair Conditioners
 D006203	M0009752	Y	Hair Preparations
 D006204	M0009753	N	Electrolytic Depilation
 D006204	M0009754	Y	Hair Removal
@@ -20658,7 +20900,8 @@ D006244	M0009802	Y	Hardness
 D006245	M0009803	Y	Hardness Tests
 D006246	M0009804	Y	Harmaline
 D006247	M0009805	Y	Harmine
-D006248	M0009806	Y	Harringtonines
+D006248	M000770443	N	Harringtonines
+D006248	M0009806	Y	Cephalotaxine Alkaloids
 D006249	M0009807	Y	Hartmannella
 D006250	M0009808	Y	Hartnup Disease
 D006251	M0009809	Y	Harvey murine sarcoma virus
@@ -20803,9 +21046,6 @@ D006309	M0009923	Y	Hearing
 D006310	M000755644	N	Ear Molds, Hearing Aid
 D006310	M0009925	Y	Hearing Aids
 D006311	M0009926	Y	Hearing Disorders
-D006311	M0336587	N	Distorted Hearing
-D006311	M0336588	N	Dysacusis
-D006311	M0336589	N	Paracousis
 D006312	M000611137	N	Bilateral Deafness
 D006312	M0009927	Y	Hearing Loss, Bilateral
 D006313	M0009928	Y	Hearing Loss, Central
@@ -20815,6 +21055,7 @@ D006315	M0009930	Y	Hearing Loss, Functional
 D006316	M0009931	Y	Hearing Loss, High-Frequency
 D006317	M0009932	Y	Hearing Loss, Noise-Induced
 D006317	M0413333	N	Acoustic Trauma
+D006319	M000769572	N	Sudden Sensorineural Hearing Loss
 D006319	M0009934	Y	Hearing Loss, Sensorineural
 D006319	M0452653	N	Hearing Loss, Cochlear
 D006320	M000742206	N	Hearing in Noise Test
@@ -21015,6 +21256,7 @@ D006430	M0010095	N	Treehoppers
 D006430	M0010096	N	Whiteflies
 D006430	M0573287	N	Homoptera
 D006431	M0010097	Y	Hemobilia
+D006432	M000769932	N	Bronze Diabetes
 D006432	M0010098	Y	Hemochromatosis
 D006432	M0584970	N	Familial Hemochromatosis
 D006433	M0010099	N	alpha-Hemocyanins
@@ -21158,7 +21400,7 @@ D006517	M0010221	Y	Murine hepatitis virus
 D006517	M0382290	N	MHV-JHM
 D006518	M0010222	N	Hepatitis Virus, Marmoset
 D006518	M0010223	Y	Hepatitis Viruses
-D006519	M0010224	Y	Hepatitis, Alcoholic
+D006519	M0010224	Y	Alcohol-Associated Hepatitis
 D006519	M0010225	N	Chronic Alcoholic Hepatitis
 D006520	M0010226	Y	Hepatitis, Animal
 D006521	M0010227	Y	Hepatitis, Chronic
@@ -21312,6 +21554,7 @@ D006618	M0010364	Y	Hip Dislocation, Congenital
 D006618	M0564484	N	Hip Dysplasia, Congenital, Nonsyndromic
 D006619	M0010365	Y	Hip Dysplasia, Canine
 D006620	M000752257	N	Trochlear Fractures, Femur
+D006620	M000752305	N	Proximal Femoral Fractures
 D006620	M0010366	Y	Hip Fractures
 D006620	M0010367	N	Intertrochanteric Fractures
 D006620	M0010368	N	Subtrochanteric Fractures
@@ -21319,7 +21562,7 @@ D006620	M0010369	N	Trochanteric Fractures
 D006621	M0010370	Y	Hip Joint
 D006622	M0010371	N	Femoral Head Prosthesis
 D006622	M0010372	Y	Hip Prosthesis
-D006623	M0010373	Y	von Hippel-Lindau Disease
+D006623	M0010373	Y	von Hippel-Lindau Syndrome
 D006624	M0010374	Y	Hippocampus
 D006624	M0010375	N	Subiculum
 D006624	M0010376	N	Hippocampal Formation
@@ -21429,6 +21672,12 @@ D006689	M0551751	N	Mixed Cellularity Hodgkin's Lymphoma
 D006689	M0551752	N	Lymphocyte-Rich Classical Hodgkin's Lymphoma
 D006689	M0551753	N	Hodgkin Lymphoma, Adult
 D006690	M0010486	N	Bisbenzimidazole Trihydrochloride
+D006690	M0054641	N	A 37536
+D006690	M0054645	N	A 36683
+D006690	M0310892	N	A 36683, (S-(R*,R*))-isomer
+D006690	M0310893	N	A 36683, dihydrochloride, (S-(R*,R*))-isomer
+D006690	M0310894	N	A 36683, (R-(R*,S*))-isomer
+D006690	M0310895	N	A 36683, (R-(R*,R*))-isomer
 D006690	M0353557	N	NSC-322921
 D006690	M0353558	N	Hoechst 33258
 D006690	M0515726	Y	Bisbenzimidazole
@@ -21633,7 +21882,8 @@ D006816	M0010660	Y	Huntington Disease
 D006816	M0332772	N	Juvenile Huntington Disease
 D006816	M0332775	N	Akinetic-Rigid Variant of Huntington Disease
 D006816	M0332778	N	Huntington Disease, Late Onset
-D006818	M0010662	Y	Hyalin
+D006818	M000769612	Y	Hyalinization
+D006818	M0010662	N	Hyalin
 D006819	M0010663	Y	Hyaline Membrane Disease
 D006820	M0010664	Y	Hyaluronic Acid
 D006820	M0010665	N	Amvisc
@@ -21919,7 +22169,8 @@ D006976	M0010865	Y	Hypertension, Pulmonary
 D006977	M0010866	Y	Hypertension, Renal
 D006978	M0010867	N	Hypertension, Goldblatt
 D006978	M0010868	Y	Hypertension, Renovascular
-D006979	M0010869	Y	Hyperthermia, Induced
+D006979	M000770557	N	Hyperthermia, Induced
+D006979	M0010869	Y	Hyperthermia Therapy
 D006979	M0010870	N	Hyperthermia, Local
 D006980	M000606794	N	Primary Hyperthyroidism
 D006980	M0010871	Y	Hyperthyroidism
@@ -21944,6 +22195,7 @@ D006993	M0010885	Y	Hypnotics and Sedatives
 D006993	M0010886	N	Sedatives
 D006993	M0556127	N	Hypnotic Effect
 D006993	M0556128	N	Sedative Effect
+D006994	M000770552	N	Type IV Renal Tubular Acidosis
 D006994	M0010887	Y	Hypoaldosteronism
 D006994	M0010888	N	Hypoaldosteronism, Hyporeninemic
 D006995	M0010890	Y	Hypobetalipoproteinemias
@@ -23075,7 +23327,6 @@ D007586	M0011853	N	Resume, Job
 D007587	M0011854	Y	Job Description
 D007588	M0011855	Y	Job Satisfaction
 D007589	M0011856	Y	Job Syndrome
-D007589	M0545680	N	Hyper-Immunoglobulin E Syndrome, Autosomal Dominant
 D007589	M0545681	N	Hyper-Immunoglobulin E Syndrome, Autosomal Recessive
 D007590	M0011857	Y	Jogging
 D007591	M0011858	Y	Joint Commission on Accreditation of Healthcare Organizations
@@ -23091,6 +23342,7 @@ D007598	M0011867	Y	Journalism, Dental
 D007598	M0011868	N	Dental Periodicals Publishing
 D007599	M0011869	N	Jewish Ethics
 D007599	M0011870	Y	Judaism
+D007600	M000769645	N	Criticism
 D007600	M0011871	Y	Judgment
 D007601	M0011872	Y	Jugular Veins
 D007602	M0011873	Y	Jungian Theory
@@ -23312,6 +23564,8 @@ D007719	M000769046	N	Proximal Tibiofibular Joint
 D007719	M0012068	Y	Knee Joint
 D007720	M0012069	Y	Knee Prosthesis
 D007721	M0012070	Y	Knowledge of Results, Psychological
+D007722	M000767969	N	Health Beliefs
+D007722	M000767970	N	Patient Beliefs
 D007722	M0012073	Y	Health Knowledge, Attitudes, Practice
 D007723	M0012076	Y	Korea
 D007724	M0012079	Y	Vulvar Lichen Sclerosus
@@ -23655,7 +23909,7 @@ D007906	M0012349	Y	Lens Subluxation
 D007907	M0012350	Y	Lens Nucleus, Crystalline
 D007908	M0012351	Y	Lens, Crystalline
 D007909	M0012352	Y	Lenses
-D007910	M0012353	Y	Lenses, Intraocular
+D007910	M0012353	Y	Intraocular Lenses
 D007910	M0477909	N	Implantable Contact Lens
 D007911	M0012354	Y	Lentigo
 D007912	M0012355	Y	Lentinan
@@ -23787,7 +24041,7 @@ D008000	M0012467	Y	Library Surveys
 D008001	M0012468	Y	Library Technical Services
 D008002	M0012469	Y	Libya
 D008003	M0012470	Y	Phthiraptera
-D008003	M0012471	N	Rhyncophthirina
+D008003	M0012471	N	Rhynchophthirina
 D008004	M0012472	N	Licensure, Institutional, Personnel
 D008004	M0012473	N	Permits
 D008004	M0012474	Y	Licensure
@@ -24012,7 +24266,7 @@ D008101	M0453773	N	Entamoebiasis, Hepatic
 D008102	M0012635	Y	Liver Circulation
 D008103	M0012636	Y	Liver Cirrhosis
 D008103	M0012637	N	Fibrosis, Liver
-D008104	M0012638	Y	Liver Cirrhosis, Alcoholic
+D008104	M0012638	Y	Alcohol-Associated Liver Cirrhosis
 D008105	M000644439	N	Biliary Cirrhosis, Primary, 1
 D008105	M0012639	N	Primary Biliary Cholangitis
 D008105	M0012640	Y	Liver Cirrhosis, Biliary
@@ -24020,7 +24274,8 @@ D008105	M0012641	N	Secondary Biliary Cholangitis
 D008106	M0012642	Y	Liver Cirrhosis, Experimental
 D008107	M0012644	Y	Liver Diseases
 D008107	M0012645	N	Liver Dysfunction
-D008108	M0012646	Y	Liver Diseases, Alcoholic
+D008108	M000770613	N	Alcohol-Associated Liver Disease ALD
+D008108	M0012646	Y	Alcohol-Associated Liver Diseases
 D008109	M0012647	Y	Liver Diseases, Parasitic
 D008110	M0012648	Y	Liver Extracts
 D008110	M0012649	N	Perhepar
@@ -24778,6 +25033,7 @@ D008496	M0013222	Y	Medical Receptionists
 D008497	M0013223	Y	Medical Record Administrators
 D008497	M0013224	N	Medical Record Technicians
 D008498	M0013225	Y	Medical Record Linkage
+D008499	M000770615	N	Clinical Notes
 D008499	M0013226	N	Health Diaries
 D008499	M0013228	Y	Medical Records
 D008499	M0013229	N	Transcription, Medical
@@ -25743,7 +25999,6 @@ D008879	M0474320	N	ProAmatine
 D008879	M0474321	N	Midon
 D008880	M0013861	Y	Midwifery
 D008880	M0013862	N	Midwives
-D008880	M0013863	N	Traditional Birth Attendant
 D008881	M0013864	Y	Migraine Disorders
 D008881	M0335686	N	Acute Confusional Migraine
 D008881	M0335688	N	Status Migrainosus
@@ -25910,6 +26165,7 @@ D008952	M0585305	N	Mobile Health Vans
 D008953	M0013967	Y	Models, Anatomic
 D008953	M0013968	N	Moulages
 D008953	M0361894	N	Models, Surgical
+D008954	M000770565	N	Disease Models
 D008954	M0013969	Y	Models, Biological
 D008955	M0013970	Y	Models, Cardiovascular
 D008956	M0013971	Y	Models, Chemical
@@ -26122,6 +26378,7 @@ D009065	M0014136	Y	Mouth Rehabilitation
 D009066	M0014137	Y	Mouth, Edentulous
 D009067	M0014138	Y	Mouthwashes
 D009068	M0014139	Y	Movement
+D009069	M000601627	N	Motor Disorders
 D009069	M0014141	Y	Movement Disorders
 D009069	M0335699	N	Etat Marbre
 D009070	M0014142	Y	Moxalactam
@@ -26248,6 +26505,7 @@ D009129	M0014244	Y	Muscle Tonus
 D009130	M0014245	Y	Muscle, Smooth
 D009131	M0014246	Y	Muscle, Smooth, Vascular
 D009132	M0014247	Y	Muscles
+D009133	M000770508	N	Myopenia
 D009133	M0014249	Y	Muscular Atrophy
 D009133	M0336456	N	Neurogenic Muscular Atrophy
 D009134	M0014250	Y	Muscular Atrophy, Spinal
@@ -26748,7 +27006,10 @@ D009375	M0014597	N	Neoplasms, Epithelial
 D009375	M0014598	N	Glandular Neoplasms
 D009376	M0014599	Y	Neoplasms, Hormone-Dependent
 D009377	M0014600	Y	Multiple Endocrine Neoplasia
-D009378	M0014601	Y	Neoplasms, Multiple Primary
+D009378	M000770518	N	Coexisting Neoplasms
+D009378	M000770519	N	Contiguous Neoplasms
+D009378	M000770521	N	Collision Neoplasms
+D009378	M0014601	Y	Multiple Primary Neoplasms
 D009379	M0014602	N	Myoblastoma
 D009379	M0014603	Y	Neoplasms, Muscle Tissue
 D009379	M0014604	N	Myofibroblastoma
@@ -27663,12 +27924,14 @@ D009767	M0015161	Y	Obesity, Morbid
 D009768	M0015162	Y	Obidoxime Chloride
 D009768	M0015163	N	Obidoxime
 D009768	M0351237	N	Toxogonin
+D009769	M000770676	N	Parasocial Relationships
 D009769	M0015164	Y	Object Attachment
 D009769	M0015165	N	Symbiotic Relations (Psychology)
 D009769	M0015166	N	Emotional Bonds
 D009769	M0015167	N	Object Relations
 D009770	M0015168	Y	Obsessive Behavior
 D009770	M0015169	N	Obsessions
+D009771	M000770662	N	Scrupulosity
 D009771	M0015170	Y	Obsessive-Compulsive Disorder
 D009772	M0015172	Y	Obstetrical Forceps
 D009773	M0015173	Y	Obstetric Nursing
@@ -27771,7 +28034,6 @@ D009829	M0015249	N	Octadecenoic Acids
 D009829	M0015250	Y	Oleic Acids
 D009830	M0015251	Y	Olfactory Bulb
 D009830	M0015252	N	Accessory Olfactory Bulb
-D009830	M0015258	N	Olfactory Tract
 D009830	M0593113	N	Olfactory Glomerulus
 D009831	M0015253	Y	Olfactory Mucosa
 D009831	M0333149	N	Olfactory Epithelium
@@ -29221,6 +29483,7 @@ D010544	M0016376	Y	Peroxidases
 D010545	M0016377	Y	Peroxides
 D010546	M0016378	Y	Perphenazine
 D010546	M0016379	N	Trilafon
+D010547	M000769930	N	Alveolar Capillary Dysplasia With Misalignment Of Pulmonary Veins
 D010547	M0016380	Y	Persistent Fetal Circulation Syndrome
 D010548	M0016381	Y	Personal Health Services
 D010549	M0016382	Y	Personal Satisfaction
@@ -29672,7 +29935,7 @@ D010788	M0016761	Y	Photosynthesis
 D010788	M0489554	N	Reductive Pentose Phosphate Cycle
 D010788	M0492827	N	Dark Reactions of Photosynthesis
 D010788	M0492828	N	Carbon Fixation, Photosynthetic
-D010789	M000759021	N	Blue Light Therapy
+D010789	M000759021	N	Blue Light Phototherapy
 D010789	M000759022	N	Red Light Phototherapy
 D010789	M0016762	Y	Phototherapy
 D010791	M0016764	Y	Phrenic Nerve
@@ -30217,7 +30480,7 @@ D011080	M0017160	Y	Polychloroterphenyl Compounds
 D011081	M0017161	Y	Polychondritis, Relapsing
 D011083	M0017162	Y	Polycyclic Compounds
 D011084	M0017164	Y	Polycyclic Aromatic Hydrocarbons
-D011085	M0017165	Y	Polycystic Ovary Syndrome
+D011085	M0017165	Y	Polyendocrine Metabolic Ovarian Syndrome
 D011085	M0422470	N	Sclerocystic Ovaries
 D011086	M0017166	Y	Polycythemia
 D011086	M0017167	N	Erythrocytosis
@@ -30662,9 +30925,11 @@ D011268	M0461396	N	Pregnancy-Associated Plasma Protein C
 D011269	M0017497	Y	Pregnancy, Abdominal
 D011270	M0017498	Y	Pregnancy, Animal
 D011271	M000768621	N	Cervical Pregnancy
+D011271	M000769616	N	Ruptured Ectopic Pregnancy
 D011271	M0017499	Y	Pregnancy, Ectopic
 D011272	M0017501	Y	Pregnancy, Multiple
 D011273	M0017502	Y	Pregnancy, Prolonged
+D011274	M000769617	N	Ruptured Tubal Pregnancy
 D011274	M0017503	Y	Pregnancy, Tubal
 D011275	M0017504	Y	Pregnancy, Unwanted
 D011276	M0017505	Y	Pregnanediol
@@ -30787,6 +31052,7 @@ D011332	M0017592	Y	Privatization
 D011333	M0017593	Y	Pro-Opiomelanocortin
 D011333	M0084908	N	Preproopiomelanocortin
 D011333	M0145713	N	Opiocortin
+D011334	M000769506	N	Proactive Interference
 D011334	M0017594	Y	Proactive Inhibition
 D011335	M0017595	Y	Proadifen
 D011335	M0017596	N	SK&F-525-A
@@ -32357,6 +32623,7 @@ D012106	M0018834	N	Research Activities
 D012106	M0018840	N	Research Priorities
 D012107	M000605977	N	Data Adjustment
 D012107	M000625915	N	Research Strategy
+D012107	M000769978	N	Design-based Research
 D012107	M0018830	N	Research Methodology
 D012107	M0018843	N	Data Reporting
 D012107	M0018844	N	Experimental Design
@@ -32545,6 +32812,7 @@ D012211	M0019004	Y	Rhenium
 D012212	M0019006	Y	Rheology
 D012212	M0019007	N	Flowmetry
 D012212	M0019008	N	Velocimetry
+D012213	M000769484	N	Acute Rheumatic Fever
 D012213	M0019009	Y	Rheumatic Fever
 D012214	M0019010	Y	Rheumatic Heart Disease
 D012214	M0019011	N	Bouillaud Disease
@@ -32905,6 +33173,7 @@ D012440	M0019329	Y	Saccharomyces
 D012441	M0019330	Y	Saccharomyces cerevisiae
 D012442	M0019331	Y	Saccharomycopsis
 D012443	M0019332	Y	Saccharopine Dehydrogenases
+D012443	M0124047	N	Saccharopine Dehydrogenase (NADP, L-Glutamate-Forming)
 D012443	M0456328	N	Saccharopine Dehydrogenase (NAD+, L-Lysine Forming)
 D012443	M0456329	N	Saccharopine Dehydrogenase (NADP+, L-Lysine Forming)
 D012443	M0456330	N	Saccharopine Dehydrogenase (NAD+, L-Glutamate Forming)
@@ -33444,11 +33713,11 @@ D012730	M0019731	Y	Sex Chromosomes
 D012731	M0019732	Y	Sex Counseling
 D012732	M0019733	Y	Sex Determination Analysis
 D012733	M0019734	Y	Sex Differentiation
+D012734	M000769388	N	Atypical Genitalia
 D012734	M0010258	N	Hermaphroditism
 D012734	M0017947	N	Pseudohermaphroditism
 D012734	M0019735	Y	Disorders of Sex Development
 D012734	M0542457	N	Sex Differentiation Disorders
-D012734	M0543044	N	Intersexuality
 D012734	M0543045	N	Intersex Conditions
 D012734	M0545026	N	Ambiguous Genitalia
 D012735	M0019736	Y	Sexual Dysfunction, Physiological
@@ -34285,7 +34554,9 @@ D013188	M0020403	Y	Sri Lanka
 D013189	M0020404	Y	SRS-A
 D013190	M0020405	Y	SSPE Virus
 D013191	M0020406	Y	Stachybotrys
-D013192	M0020407	Y	Staff Development
+D013192	M000769956	N	Faculty Development
+D013192	M000770366	N	Staff Development
+D013192	M0020407	Y	Personnel Development
 D013192	M0020408	N	Human Resources Development
 D013192	M0505979	N	Cross-Training, Employee
 D013193	M0020409	Y	Stainless Steel
@@ -34374,6 +34645,7 @@ D013239	M0020478	Y	Stereotyped Behavior
 D013240	M000643098	N	Stigmatization
 D013240	M0020479	Y	Stereotyping
 D013241	M0020481	Y	Sterigmatocystin
+D013242	M000770203	N	Central Sterile Processing
 D013242	M0020482	Y	Sterilization
 D013243	M0020483	Y	Sterilization Reversal
 D013243	M0020484	N	Fallopian Tube Reanastomosis
@@ -34461,6 +34733,7 @@ D013285	M0336193	N	Convergent Comitant Strabismus
 D013285	M0337318	N	Mechanical Strabismus
 D013286	M0020560	Y	Datura stramonium
 D013287	M000639642	N	Club Drugs
+D013287	M000770504	N	Drugs of Abuse
 D013287	M0020561	N	Street Drugs
 D013287	M0020562	Y	Illicit Drugs
 D013287	M0020563	N	Recreational Drugs
@@ -34581,6 +34854,7 @@ D013342	M0337325	N	Stuttering, Childhood
 D013342	M0337326	N	Stuttering, Developmental
 D013342	M0574763	N	Stuttering, Familial Persistent 1
 D013343	M0020644	Y	Styrenes
+D013344	M000770421	N	Measles Inclusion Body Encephalitis
 D013344	M0020645	Y	Subacute Sclerosing Panencephalitis
 D013345	M0020646	Y	Subarachnoid Hemorrhage
 D013345	M0336182	N	Perinatal Subarachnoid Hemorrhage
@@ -34800,9 +35074,11 @@ D013452	M0020793	N	Sulfine Compounds
 D013452	M0020794	Y	Sulfonium Compounds
 D013453	M0020795	Y	Sulfonylurea Compounds
 D013454	M0020796	Y	Sulfoxides
+D013455	M000743265	N	Sulfur-32
 D013455	M0020797	Y	Sulfur
 D013456	M0020798	Y	Sulfur Acids
 D013456	M0020799	N	Sulfurous Acids
+D013457	M000770302	N	Sulfane
 D013457	M0020800	Y	Sulfur Compounds
 D013458	M0020801	Y	Sulfur Dioxide
 D013459	M0020802	Y	Sulfur Hexafluoride
@@ -35136,7 +35412,6 @@ D013631	M0336851	N	Tangier Disease Neuropathy
 D013633	M0021033	Y	Tanning
 D013634	M0021034	Y	Tannins
 D013635	M0021035	Y	Tantalum
-D013636	M000767444	N	Dodoma
 D013636	M0021036	N	Tanganyika
 D013636	M0021037	Y	Tanzania
 D013636	M0021038	N	Zanzibar
@@ -35255,6 +35530,8 @@ D013682	M0021121	N	Glycerol Teichoic Acids
 D013682	M0021122	Y	Teichoic Acids
 D013683	M000649000	N	Telangiectasia, Hereditary Hemorrhagic, Type 1
 D013683	M0021123	Y	Telangiectasia, Hereditary Hemorrhagic
+D013684	M000769443	N	Spider Angioma
+D013684	M000769444	N	Progressive Telangiectasia
 D013684	M0021124	Y	Telangiectasis
 D013684	M0417864	N	Spider Veins
 D013685	M0021125	Y	Telecommunications
@@ -35974,9 +36251,14 @@ D014003	M0021559	N	Tin Pyrophosphates
 D014004	M0021560	Y	Tin Radioisotopes
 D014005	M000622461	N	Trichophyton mentagrophytes Infection
 D014005	M000680577	N	Tinea Corporis
+D014005	M000680677	N	Trichophyton rubrum Infection
+D014005	M000755065	N	Deep Seated Dermatophytosis
+D014005	M000768463	N	Granuloma Trichophyticum
+D014005	M000770617	N	Trichophyton indotineae Infection
 D014005	M0021561	N	Epidermophytosis
 D014005	M0021562	Y	Tinea
 D014005	M0021563	N	Trichophytosis
+D014005	M0570225	N	Trichophyton Infections
 D014006	M0021564	Y	Tinea Capitis
 D014006	M0554867	N	Kerion Celsi
 D014007	M0021565	Y	Tinea Favosa
@@ -36384,7 +36666,7 @@ D014188	M000755138	N	Levotransposition of Great Vessels
 D014188	M000755139	N	Dextrotransposition of Great Vessels
 D014188	M0021842	Y	Transposition of Great Vessels
 D014189	M000764472	N	Gender Fluidity
-D014189	M0021843	Y	Transsexualism
+D014189	M0021843	Y	Transgender Identity
 D014190	M0021844	Y	Transvestism
 D014191	M0021845	N	Transamine
 D014191	M0021846	Y	Tranylcypromine
@@ -37019,6 +37301,7 @@ D014465	M0022238	Y	Ultrasonics
 D014466	M000622369	N	UV Radiation
 D014466	M0022240	Y	Ultraviolet Rays
 D014466	M0535281	N	Black Light, Ultraviolet
+D014467	M000769377	N	Narrowband UVB Phototherapy
 D014467	M0022241	Y	Ultraviolet Therapy
 D014468	M0022242	N	Hydrangin
 D014468	M0022243	N	Skimmetin
@@ -37452,6 +37735,7 @@ D014716	M0022629	N	Rest Vertical Dimension
 D014716	M0022630	Y	Vertical Dimension
 D014716	M0022631	N	Vertical Dimension at Rest
 D014716	M0022632	N	Vertical Dimension of Occlusion
+D014717	M000769704	N	Vertigo, Subjective
 D014717	M0022633	Y	Vertigo
 D014717	M0337354	N	Central Nervous System Origin Vertigo
 D014717	M0337355	N	Positional Vertigo
@@ -39031,7 +39315,7 @@ D015611	M0023953	Y	Hepatitis B Virus, Duck
 D015612	M0023954	Y	Phonophoresis
 D015613	M0023955	Y	Hepadnaviridae
 D015614	M0023956	Y	Histiocytosis
-D015615	M0023957	Y	Cystic Adenomatoid Malformation of Lung, Congenital
+D015615	M0023957	Y	Congenital Pulmonary Airway Malformation
 D015615	M0518871	N	Congenital Cystic Adenomatoid Malformation, Type I
 D015615	M0518872	N	Congenital Cystic Adenomatoid Malformation, Type II
 D015615	M0518873	N	Congenital Cystic Adenomatoid Malformation, Type III
@@ -39440,6 +39724,7 @@ D015815	M0024220	Y	Cell Adhesion Molecules
 D015815	M0024222	N	Saccharide-Mediated Cell Adhesion Molecules
 D015815	M0024223	N	Intercellular Adhesion Molecules
 D015815	M0024224	N	Leukocyte Adhesion Molecules
+D015815	M0250182	N	Adhesion Receptors
 D015816	M0024225	N	Axon-Associated Adhesion Molecules
 D015816	M0024226	Y	Cell Adhesion Molecules, Neuronal
 D015817	M0024227	Y	Eye Infections
@@ -39570,6 +39855,8 @@ D015902	M0024334	Y	Gamma Cameras
 D015903	M0024335	N	Moire Patterns
 D015903	M0024336	N	Moire Photographs
 D015903	M0024337	Y	Moire Topography
+D015904	M000769639	N	Duodenal Switch
+D015904	M000769640	N	Single Anastomosis Duodeno-Ileal Bypass with Sleeve Gastrectomy
 D015904	M0024338	Y	Biliopancreatic Diversion
 D015905	M0024339	N	Ballobes Balloon
 D015905	M0024340	N	Garren-Edwards Gastric Bubble
@@ -39895,6 +40182,7 @@ D016138	M0480183	N	Ambulation
 D016139	M000600716	N	Wushu
 D016139	M000600717	N	Hap Ki Do
 D016139	M000600718	N	Jujitsu
+D016139	M000770665	N	Ju Jutsu
 D016139	M0024649	N	Aikido
 D016139	M0024650	N	Judo
 D016139	M0024651	N	Karate
@@ -40075,9 +40363,7 @@ D016254	M0024825	N	Linker-Insertion Mutagenesis
 D016254	M0024826	N	Mutagenesis, Cassette
 D016254	M0024827	Y	Mutagenesis, Insertional
 D016254	M0024828	N	Viral Insertional Mutagenesis
-D016254	M0506942	N	Gene Insertion
 D016254	M0506943	N	Insertion Mutation
-D016254	M0506944	N	Sequence Insertion
 D016255	M0024829	Y	Anistreplase
 D016255	M0024830	N	Eminase
 D016255	M0333009	N	BRL-26921
@@ -40251,6 +40537,7 @@ D016355	M0025000	N	HTLV-I tax Genes
 D016355	M0025001	N	HTLV-II rex Genes
 D016355	M0025002	N	HTLV-II tax Genes
 D016356	M0025005	Y	Gene Products, tax
+D016357	M000770204	N	Sterile Processing Technicians
 D016357	M0025014	Y	Infection Control Practitioners
 D016358	M000731745	N	Index Case Epidemiology
 D016358	M000731746	N	Close Contact Epidemiology
@@ -40333,7 +40620,6 @@ D016425	M0025114	Y	Published Erratum
 D016426	M0025115	Y	Scientific Integrity Review
 D016427	M0025116	Y	Technical Report
 D016428	M0025117	Y	Journal Article
-D016429	M0025118	Y	Clinical Conference
 D016430	M0025119	Y	Clinical Trial
 D016431	M0025120	Y	Guideline
 D016433	M0025121	N	Press Releases
@@ -41143,6 +41429,9 @@ D016884	M0025689	Y	Polyendocrinopathies, Autoimmune
 D016884	M0025691	N	Polyglandular Type I Autoimmune Syndrome
 D016884	M0025692	N	Polyglandular Type II Autoimmune Syndrome
 D016884	M0552088	N	Polyglandular Type III Autoimmune Syndrome
+D016884	M0565787	N	Polyglandular Deficiency Syndrome, Persian-Jewish Type
+D016884	M0565788	N	Autoimmune Polyendocrinopathy Syndrome, Type I, Autosomal Dominant
+D016884	M0567913	N	Autoimmune Polyendocrinopathy Syndrome, Type I, With Reversible Metaphyseal Dysplasia
 D016885	M0025693	Y	United States Department of Agriculture
 D016887	M0025694	Y	Cardiopulmonary Resuscitation
 D016887	M0025695	N	Mouth-to-Mouth Resuscitation
@@ -41734,6 +42023,7 @@ D017245	M0329343	N	Foscarnet Manganese (2+) (2:3) Salt
 D017245	M0329344	N	Foscarnet Barium (2:3) Salt
 D017245	M0329346	N	Foscarnet Disodium Salt
 D017245	M0351398	N	Foscavir
+D017246	M000769931	N	Mitochondrial Ocular Myopathy
 D017246	M0026169	Y	Ophthalmoplegia, Chronic Progressive External
 D017247	M0026170	Y	Neutron Capture Therapy
 D017248	M0026171	Y	Enzyme Multiplied Immunoassay Technique
@@ -42538,7 +42828,9 @@ D017624	M0026692	Y	WAGR Syndrome
 D017626	M0026693	Y	Cochlear Nucleus
 D017628	M0026694	Y	Microglia
 D017629	M0026695	Y	Gap Junctions
-D017630	M0026696	Y	Connexins
+D017630	M000769621	N	Innexins
+D017630	M000770001	N	Connexins
+D017630	M0026696	Y	Gap Junction Proteins
 D017632	M0026697	N	Chrysotile
 D017632	M0026698	Y	Asbestos, Serpentine
 D017632	M0026699	N	Antigorite
@@ -43418,7 +43710,10 @@ D018189	M0027418	Y	Immunomagnetic Separation
 D018190	M0027419	Y	Neoplasm, Lymphatic Tissue
 D018191	M0027420	Y	Lymphangioma, Cystic
 D018192	M0027421	Y	Lymphangioleiomyomatosis
-D018193	M0027422	Y	Neoplasms, Complex and Mixed
+D018193	M000770526	N	Mixed Tumors
+D018193	M000770527	N	Combined Tumors
+D018193	M000770528	N	Biphasic Tumors
+D018193	M0027422	Y	Complex and Mixed Neoplasms
 D018194	M0027423	Y	Adenomyoma
 D018195	M0027424	Y	Adenosarcoma
 D018196	M0027425	Y	Carcinoma, Adenosquamous
@@ -43545,7 +43840,6 @@ D018292	M0027526	Y	Cystadenoma, Papillary
 D018293	M0027527	Y	Cystadenoma, Serous
 D018294	M0027528	Y	Neoplasms, Adnexal and Skin Appendage
 D018295	M0027529	Y	Neoplasms, Basal Cell
-D018295	M0333073	N	Basal Cell Cancer
 D018296	M0027530	Y	Pilomatrixoma
 D018297	M000751609	N	Neoplasms, Mucinous
 D018297	M000751610	N	Serous Neoplasms
@@ -43961,6 +44255,8 @@ D018567	M0027831	N	Male Breast Cancer
 D018567	M0027832	Y	Breast Neoplasms, Male
 D018568	M0027833	Y	Crown-Rump Length
 D018570	M000733076	N	Risk Analysis
+D018570	M000770183	N	Perceived Risk
+D018570	M000770184	N	Risk Perception
 D018570	M0027834	Y	Risk Assessment
 D018570	M0027835	N	Benefit-Risk Assessment
 D018570	M0408370	N	Risks and Benefits
@@ -45547,7 +45843,8 @@ D019651	M0029154	Y	Plastic Surgery Procedures
 D019651	M0328962	N	Cosmetic Surgical Procedures
 D019652	M0029155	Y	Extraction and Processing Industry
 D019653	M0029156	Y	Myeloablative Agonists
-D019654	M0029157	Y	Lens Implantation, Intraocular
+D019654	M000770469	N	Intraocular Lens Calculation
+D019654	M0029157	Y	Intraocular Lens Implantation
 D019655	M0029158	Y	Quantitative Trait, Heritable
 D019656	M0029159	Y	Loss of Heterozygosity
 D019657	M0029161	Y	Solanaceae
@@ -45676,6 +45973,7 @@ D019718	M0029275	Y	Receptors, CXCR4
 D019719	M0029276	Y	Diagnostic Equipment
 D019720	M0029277	Y	Otoscopes
 D019721	M0029278	Y	Ophthalmoscopes
+D019722	M000769642	N	Sphygmograph
 D019722	M0029279	Y	Sphygmomanometers
 D019723	M0029280	Y	Endoscopes
 D019724	M0029286	Y	Presumed Consent
@@ -46131,7 +46429,7 @@ D019956	M0029629	N	Body Rocking
 D019956	M0029630	N	Head Banging
 D019956	M0029631	Y	Stereotypic Movement Disorder
 D019957	M0029632	N	Developmental Coordination Disorder
-D019957	M0029633	Y	Motor Skills Disorders
+D019957	M0029633	Y	Developmental Motor Disorders
 D019958	M0029634	N	Disruptive Behavior Disorder
 D019958	M0029636	Y	Attention Deficit and Disruptive Behavior Disorders
 D019959	M0029638	Y	Feeding and Eating Disorders of Childhood
@@ -46654,7 +46952,6 @@ D020250	M0029913	N	Postoperative Nausea
 D020250	M0029914	N	Vomiting, Postoperative
 D020250	M0029915	Y	Postoperative Nausea and Vomiting
 D020252	M0029917	Y	Gastric Antral Vascular Ectasia
-D020252	M0533126	N	Watermelon stomach disease
 D020254	M0029918	Y	Tooth Ankylosis
 D020255	M0029919	Y	Vitreous Detachment
 D020255	M0029920	N	Posterior Vitreous Detachment
@@ -48790,6 +49087,7 @@ D026023	M0376891	N	S-3151
 D026082	M0053830	Y	Singlet Oxygen
 D026121	M0377033	Y	Indole Alkaloids
 D026122	M0017881	Y	Factor XIIIa
+D026122	M0275883	N	Transglutaminase 1
 D026122	M0384136	N	Plasma Transglutaminase
 D026141	M000763072	N	Drug Resistance, Extensively, Fungal
 D026141	M0377110	Y	Drug Resistance, Multiple, Fungal
@@ -49001,7 +49299,8 @@ D027522	M0383894	N	Marrubium vulgare
 D027523	M000608716	N	Lavandula angustifolia
 D027523	M0029235	Y	Lavandula
 D027541	M0029233	Y	Mentha
-D027542	M0029230	Y	Rosmarinus
+D027542	M000770566	N	Rosmarinus
+D027542	M0029230	Y	Salvia rosmarinus
 D027542	M0383896	N	Rosmarinus officinalis
 D027543	M0029232	Y	Salvia officinalis
 D027544	M0380250	Y	Salvia
@@ -49082,7 +49381,6 @@ D027821	M0418910	N	Haplophyllum
 D027821	M0418911	N	Swinglea
 D027821	M0418912	N	Severinia
 D027821	M0418913	N	Glycosmis
-D027821	M0418914	N	Atalantia
 D027821	M0418915	N	Acronychia
 D027821	M0418916	N	Bauerella
 D027821	M0448365	N	Raulinoa
@@ -49147,6 +49445,12 @@ D027901	M0448294	N	Hygrophila
 D027902	M0381111	Y	Justicia
 D027902	M0381112	N	Justicia adhatoda
 D027922	M0381131	Y	Caprifoliaceae
+D027922	M0400451	N	Centranthus
+D027922	M0471014	N	Succisa
+D027922	M0471015	N	Knautia
+D027922	M0471016	N	Cephalaria
+D027922	M0471017	N	Dipsacus
+D027922	M0471018	N	Scabiosa
 D027923	M000603119	N	Sambucus canadensis
 D027923	M0381132	Y	Sambucus
 D027923	M0383854	N	Elderberry
@@ -49222,8 +49526,6 @@ D028143	M0396574	N	Mahonia aquifolium
 D028144	M0381590	Y	Podophyllum peltatum
 D028145	M0381610	Y	Caulophyllum
 D028145	M0381611	N	Caulophyllum thalictroides
-D028161	M0381733	Y	Valerianaceae
-D028161	M0400451	N	Centranthus
 D028162	M0381734	Y	Heliotropium
 D028163	M0381735	Y	Viscaceae
 D028163	M0400464	N	Arceuthobium
@@ -49314,9 +49616,6 @@ D028502	M0382450	N	Knotweed
 D028502	M0382451	N	Smartweed
 D028502	M0382452	N	Bistort
 D028502	M0398833	N	Buckwheat, False
-D028503	M0029195	Y	Cephaelis
-D028503	M0382455	N	Uragoga
-D028503	M0386944	N	Cephaelis ipecacuanha
 D028521	M0029485	Y	Musa
 D028521	M0387987	N	Banana
 D028522	M0333080	Y	Musaceae
@@ -49532,7 +49831,6 @@ D029544	M0384919	Y	Foot-and-Mouth Disease Virus
 D029561	M000675597	N	Punicaceae
 D029561	M0384953	Y	Lythraceae
 D029562	M0384955	Y	Magnoliaceae
-D029562	M0448339	N	Michelia
 D029563	M0253556	Y	Cellular Apoptosis Susceptibility Protein
 D029581	M0384973	Y	Malpighiaceae
 D029581	M0418675	N	Malpighia glabra
@@ -49742,6 +50040,7 @@ D029768	M0385278	Y	Cornus
 D029768	M0385279	N	Dogwood
 D029768	M0385280	N	Corni Fructus
 D029769	M0385281	Y	Camptotheca
+D029770	M000770560	N	Chamaecostus cuspidatus
 D029770	M0385282	Y	Costus
 D029770	M0592382	N	Costus spicatus
 D029771	M000747115	N	Rhodiola crenulata
@@ -50097,7 +50396,6 @@ D031041	M0396486	N	Annona cherimolia
 D031042	M0396487	Y	Asimina
 D031043	M0396488	Y	Guatteria
 D031044	M0396489	Y	Polyalthia
-D031045	M0396490	Y	Rollinia
 D031046	M0396491	Y	Uvaria
 D031048	M0396498	Y	Cnidium
 D031048	M0396499	N	Cnidium monnieri
@@ -50191,7 +50489,6 @@ D031179	M000750085	N	Centaurea stoebe
 D031179	M0396811	Y	Centaurea
 D031180	M0396812	Y	Cirsium
 D031180	M0396813	N	Cirsium arvense
-D031181	M0396814	Y	Cnicus
 D031182	M0396815	Y	Echinops Plant
 D031182	M0410214	N	Echinops grijisii
 D031183	M0396816	Y	Onopordum
@@ -50739,7 +51036,8 @@ D032066	M0399811	N	Morinda citrifolia
 D032067	M0399812	Y	Oldenlandia
 D032068	M0399815	Y	Pausinystalia
 D032068	M0399816	N	Pausinystalia johimbe
-D032068	M0510557	N	Corynanthe
+D032069	M0382455	N	Uragoga
+D032069	M0386944	N	Cephaelis ipecacuanha
 D032069	M0399818	Y	Psychotria
 D032070	M0399819	Y	Uncaria
 D032081	M0399870	Y	Casimiroa
@@ -51278,6 +51576,8 @@ D034462	M0405699	N	Professional-Patient Disagreement
 D034462	M0416729	N	Disputes
 D034481	M0194752	N	hnRNP A2-B1
 D034481	M0405710	Y	Heterogeneous-Nuclear Ribonucleoprotein Group A-B
+D034481	M0405730	N	hnRNP B1
+D034481	M0503418	N	hnRNP A2
 D034482	M0405713	Y	Heterogeneous-Nuclear Ribonucleoprotein Group C
 D034482	M0406250	N	HNRNP C Protein
 D034501	M0194749	N	Telomer-Binding Protein, alpha-Subunit
@@ -51466,6 +51766,9 @@ D035723	M0408079	Y	Mesembryanthemum
 D035741	M0408089	Y	Vernonia
 D035742	M0408090	Y	Mikania
 D035761	M0007847	Y	Wedge Argument
+D035781	M000770667	N	Half Siblings
+D035781	M000770668	N	Half Sisters
+D035781	M000770669	N	Half Brothers
 D035781	M0015029	Y	Siblings
 D035781	M0408149	N	Brothers
 D035781	M0408150	N	Sisters
@@ -52564,6 +52867,7 @@ D044002	M0444133	N	Andreaeopsida
 D044003	M0028465	N	Sphagnum
 D044003	M0444134	Y	Sphagnopsida
 D044004	M0444137	Y	Xanthones
+D044005	M0312651	N	HCl Of 1,2,3,4-Tetrahydroisoquinoline
 D044005	M0444141	Y	Tetrahydroisoquinolines
 D044006	M0100420	Y	Receptors, Epoprostenol
 D044007	M0444146	Y	Moraxellaceae
@@ -54053,12 +54357,6 @@ D049914	M0471003	N	Chromosome Instability Syndromes
 D049914	M0474589	N	DNA Repair-Deficiency
 D049915	M0471006	Y	Ipomoea nil
 D049916	M0471011	Y	Polyplacophora
-D049917	M0471013	Y	Dipsacaceae
-D049917	M0471014	N	Succisa
-D049917	M0471015	N	Knautia
-D049917	M0471016	N	Cephalaria
-D049917	M0471017	N	Dipsacus
-D049917	M0471018	N	Scabiosa
 D049918	M000611455	N	Salacia oblonga
 D049918	M000612725	N	Salacia chinensis
 D049918	M0471023	Y	Salacia
@@ -54120,7 +54418,11 @@ D050111	M0472664	Y	Imino Sugars
 D050112	M0472665	Y	Imino Pyranoses
 D050112	M0472666	N	Piperidinediols
 D050113	M0472667	Y	Imino Furanoses
-D050130	M0472752	Y	Oncolytic Virotherapy
+D050130	M000770559	N	Oncolytic Immunotherapy
+D050130	M000770672	N	Oncolytic Virotherapy
+D050130	M000770673	N	Bacteria-based Cancer Therapy
+D050130	M000770674	N	Protozoa-based Immunotherapy
+D050130	M0472752	Y	Oncolytic Therapy
 D050150	M0009655	Y	Chalones
 D050151	M0472875	Y	Subcutaneous Fat
 D050152	M0472882	Y	Intra-Abdominal Fat
@@ -54784,6 +55086,7 @@ D051185	M0112636	Y	gamma Catenin
 D051186	M0165209	Y	Armadillo Domain Proteins
 D051187	M0112627	Y	Desmocollins
 D051188	M0001766	Y	Knowledge Bases
+D051188	M000770679	N	Knowledge Graphs
 D051189	M0014216	N	Acomys
 D051189	M0014217	N	Apodemus
 D051189	M0014218	N	Rats, Bandicoot
@@ -55415,7 +55718,6 @@ D052497	M0487300	N	Congenital Generalized Lipodystrophy Type 1
 D052497	M0487301	N	Congenital Generalized Lipodystrophy Type 2
 D052516	M0487455	Y	Sulfatidosis
 D052517	M0336078	Y	Multiple Sulfatase Deficiency Disease
-D052517	M0487462	N	Sulfatidosis, Juvenile, Austin Type
 D052536	M0335783	Y	Niemann-Pick Disease, Type A
 D052537	M0335784	Y	Niemann-Pick Disease, Type B
 D052537	M0335791	N	Niemann-Pick Disease, Type E
@@ -56298,10 +56600,11 @@ D054043	M0500374	N	Atomic Bombs
 D054043	M0500375	N	Hydrogen Bombs
 D054044	M0500376	Y	Weapons of Mass Destruction
 D054045	M0500381	Y	Biological Warfare Agents
-D054045	M0556168	N	Biological Weapons
 D054046	M0500451	Y	Plant Stomata
 D054047	M0500452	Y	Surgical Stomas
 D054048	M0500453	Y	Peritoneal Stomata
+D054058	M000770472	N	Acute Coronary Syndrome without ST-Segment Elevation
+D054058	M000770473	N	Acute Coronary Syndrome with ST-Segment Elevation
 D054058	M0500631	Y	Acute Coronary Syndrome
 D054059	M0005192	Y	Coronary Occlusion
 D054060	M0018127	Y	Pulmonary Infarction
@@ -57688,7 +57991,8 @@ D055824	M0592919	N	Essential Medicines List
 D055824	M0594263	N	Formularies, Drug
 D055824	M0594264	N	Preferred Drug List
 D055825	M0520893	Y	National Institute of Neurological Disorders and Stroke (U.S.)
-D055826	M0520898	Y	Afghan Campaign 2001-
+D055826	M000770757	N	Afghan Campaign 2001-
+D055826	M0520898	Y	Afghan Campaign, 2001-2021
 D055827	M0519192	Y	Integumentary System Physiological Phenomena
 D055847	M0004836	Y	Lynch Syndrome II
 D055848	M0017420	Y	Nuclear Power Plants
@@ -57714,6 +58018,8 @@ D055876	M0521338	Y	Landslides
 D055876	M0521550	N	Rockslides
 D055876	M0521551	N	Mudslides
 D055877	M0521372	Y	Biosurveillance
+D055879	M0506942	N	Gene Insertion
+D055879	M0506944	N	Sequence Insertion
 D055879	M0520446	Y	Gene Knock-In Techniques
 D055881	M0521611	Y	Chronobiology Discipline
 D055882	M0521710	Y	Nevus, Halo
@@ -57901,11 +58207,13 @@ D056484	M0527449	Y	Jumonji Domain-Containing Histone Demethylases
 D056485	M0527450	Y	Retinoblastoma-Binding Protein 2
 D056486	M000617465	N	Drug-Induced Liver Disease
 D056486	M000617466	N	Chemically-Induced Liver Toxicity
+D056486	M000769712	N	Chemical and Drug Induced Liver Injury
+D056486	M000769713	N	Radiation-Induced Hepatotoxicity
 D056486	M0010231	N	Hepatitis, Toxic
 D056486	M0454320	N	Hepatitis, Drug-Induced
-D056486	M0527454	Y	Chemical and Drug Induced Liver Injury
+D056486	M0527454	Y	Hepatotoxicity
 D056486	M0580006	N	Drug-Induced Acute Liver Injury
-D056487	M000624108	Y	Chemical and Drug Induced Liver Injury, Chronic
+D056487	M000624108	Y	Chronic Hepatotoxicity
 D056487	M000624109	N	Chemical-Induced Liver Injury, Chronic
 D056487	M0029256	N	Hepatitis, Chronic, Drug-Induced
 D056487	M0527457	N	Drug-Induced Liver Injury, Chronic
@@ -59437,6 +59745,7 @@ D059370	M0549698	Y	RNA Folding
 D059370	M0549699	N	RNA Unfolding
 D059370	M0549700	N	RNA Refolding
 D059371	M0392703	Y	DNA, B-Form
+D059372	M000770216	N	Intercalated-Motif DNA
 D059372	M0549712	Y	Nucleotide Motifs
 D059372	M0549713	N	DNA Motifs
 D059372	M0549714	N	RNA Motifs
@@ -59963,7 +60272,6 @@ D061108	M000759105	N	Mobile Social Networks
 D061108	M000759106	N	Social Tagging
 D061108	M000765083	N	Social Media Messaging
 D061108	M0545768	N	Web 2.0
-D061108	M0547491	N	Twitter Messaging
 D061108	M0556428	Y	Social Media
 D061125	M0556464	Y	Genes, Chloroplast
 D061145	M0556490	Y	Microvascular Decompression Surgery
@@ -60343,6 +60651,8 @@ D062505	M0568517	Y	Value-Based Purchasing
 D062506	M0568518	Y	Claudin-4
 D062507	M0568519	Y	Claudin-5
 D062525	M0568531	Y	Narrative Therapy
+D062526	M000770489	N	Nurse Navigation
+D062526	M000770490	N	Nurse Navigators
 D062526	M0568532	Y	Patient Navigation
 D062526	M0568533	N	Patient Navigators
 D062527	M0568534	Y	Meaningful Use
@@ -60646,6 +60956,7 @@ D063487	M0023903	Y	Prescription Drug Misuse
 D063505	M000645203	N	Covert Racism
 D063505	M0017523	Y	Racism
 D063506	M0017526	Y	Ageism
+D063507	M000770663	N	Misogyny
 D063507	M0011549	N	Gender Issues
 D063507	M0017525	N	Sex Discrimination
 D063507	M0017528	Y	Sexism
@@ -61207,6 +61518,7 @@ D064946	M0582817	Y	Hospice and Palliative Care Nursing
 D064946	M0588143	N	Hospice Nursing
 D064946	M0588144	N	Palliative Nursing
 D064966	M0022926	Y	British Virgin Islands
+D064987	M000770664	N	Exosome Therapy
 D064987	M0021593	N	Cell Therapy
 D064987	M0585307	Y	Cell- and Tissue-Based Therapy
 D064987	M0585308	N	Tissue Therapy
@@ -61381,8 +61693,7 @@ D065607	M0590168	N	Cytochrome P-450 Oxygenase Inhibitors
 D065608	M0590169	Y	Renal Reabsorption
 D065608	M0590170	N	Tubule Reabsorption
 D065609	M0590171	Y	Cytochrome P-450 CYP1A2 Inhibitors
-D065626	M0533561	Y	Non-alcoholic Fatty Liver Disease
-D065626	M0590230	N	Nonalcoholic Steatohepatitis
+D065626	M0533561	Y	Metabolic Dysfunction-Associated Steatotic Liver Disease
 D065627	M000644438	N	Pulmonary Hypertension, Primary, 1
 D065627	M0551524	Y	Familial Primary Pulmonary Hypertension
 D065627	M0552188	N	Idiopathic Pulmonary Arterial Hypertension
@@ -61636,6 +61947,7 @@ D066088	M0592533	Y	Infant Death
 D066106	M0592556	Y	Seoul
 D066107	M0592575	Y	Social Skills
 D066107	M0592576	N	Social Competence
+D066126	M000769709	N	Toxic Cardiomyopathy
 D066126	M0592728	Y	Cardiotoxicity
 D066127	M0592760	N	Cerebellar White Matter
 D066127	M0592773	Y	White Matter
@@ -61767,6 +62079,7 @@ D066280	M0593696	N	Secretory Circumventricular Organs
 D066280	M0593697	N	Sensory Circumventricular Organs
 D066288	M0593687	Y	Romanticism
 D066289	M000594887	N	Data Annotation
+D066289	M000759667	N	Biocuration
 D066289	M0593692	Y	Data Curation
 D066289	M0593695	N	Data Archiving
 D066290	M000634204	N	Pharmacy Library

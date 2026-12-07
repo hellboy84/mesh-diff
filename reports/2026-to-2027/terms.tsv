@@ -1,0 +1,679 @@
+DescriptorUI	Name	Change	Term
+D000067455	No-Show Patients	+	Did Not Attend
+D000068698	Tenofovir	+	GS-7340
+D000068698	Tenofovir	+	GS-734003
+D000068698	Tenofovir	+	L-alanine, N-((S)-(((1R)-2-(6-amino-9H-purin-9-yl)-1-methylethoxy)methyl)phenoxyphosphinyl)-, 1-methylethyl ester
+D000068698	Tenofovir	+	Tenofovir Disproxil Fumarate
+D000068698	Tenofovir	+	Vemlidy
+D000068698	Tenofovir	+	tenofovir alafenamide
+D000069452	Pathogen-Associated Molecular Pattern Molecules	+	Pathogen-Associated Molecular Pattern Molecules (PAMPS)
+D000069452	Pathogen-Associated Molecular Pattern Molecules	-	Molecules, Pathogen-Associated Molecular Pattern
+D000069452	Pathogen-Associated Molecular Pattern Molecules	-	PAMP
+D000069452	Pathogen-Associated Molecular Pattern Molecules	-	Pathogen Associated Molecular Pattern
+D000069452	Pathogen-Associated Molecular Pattern Molecules	-	Pathogen Associated Molecular Patterns
+D000069452	Pathogen-Associated Molecular Pattern Molecules	-	Pathogen-Associated Molecular Pattern
+D000069452	Pathogen-Associated Molecular Pattern Molecules	-	Pathogen-Associated Molecular Patterns
+D000069466	Red Meat	+	Mammalian Meat
+D000070005	Bifidobacterium adolescentis	+	Bifidobacterium faecale
+D000072183	Phosphatidylinositol-3,4,5-Trisphosphate 5-Phosphatases	+	PI(3,4,5)P3 5-Pase
+D000072183	Phosphatidylinositol-3,4,5-Trisphosphate 5-Phosphatases	+	Phosphatidylinositol-3,4,5-Trisphosphate 5-Phosphatase
+D000072183	Phosphatidylinositol-3,4,5-Trisphosphate 5-Phosphatases	+	PtdIns(3,4,5)P3 5-Phosphatase
+D000073888	Cell-Free Nucleic Acids	+	Extra-Cellular DNA
+D000073888	Cell-Free Nucleic Acids	+	Extracellular DNA
+D000074099	Equivalence Trials	+	Equivalence Clinical Trial
+D000074099	Equivalence Trials	+	Equivalence Trial
+D000074099	Equivalence Trials	+	Equivalence Trials
+D000074099	Equivalence Trials	+	Non-Inferiority Trial
+D000074099	Equivalence Trials	+	Noninferiority Trial
+D000074099	Equivalence Trials	+	Superiority Trial
+D000075522	Adaptive Clinical Trials	+	Adaptive Clinical Trial
+D000075522	Adaptive Clinical Trials	+	Adaptive Clinical Trials
+D000075522	Adaptive Clinical Trials	+	Platform Clinical Trial
+D000075522	Adaptive Clinical Trials	+	Platform Trial
+D000077182	Polylactic Acid-Polyglycolic Acid Copolymer	+	Poly D,L-Lactide-Co-Glycolic Acid
+D000077194	Chlorophyll A	+	Chlorophyll A'
+D000077603	Nandrolone Decanoate	+	Deca Durabellin
+D000077603	Nandrolone Decanoate	+	Deca Durabolin
+D000077863	Homoharringtonine	-	Cephalotaxine
+D000077863	Homoharringtonine	-	Omacetaxine
+D000078182	Systematic Review	+	Expedited Review
+D000078182	Systematic Review	+	Rapid Evidence Assessment
+D000078182	Systematic Review	+	Rapid Evidence Review
+D000078182	Systematic Review	+	Rapid Evidence Summary
+D000078182	Systematic Review	+	Rapid Review
+D000078182	Systematic Review	+	Rapid Systematic Review
+D000078182	Systematic Review	+	Rapid Umbrella Reviews
+D000078202	Systematic Reviews as Topic	+	Expedited Review as Topic
+D000078202	Systematic Reviews as Topic	+	Rapid Evidence Assessment as Topic
+D000078202	Systematic Reviews as Topic	+	Rapid Evidence Review as Topic
+D000078202	Systematic Reviews as Topic	+	Rapid Evidence Summary as Topic
+D000078202	Systematic Reviews as Topic	+	Rapid Reviews as Topic
+D000078202	Systematic Reviews as Topic	+	Rapid Systematic Review as Topic
+D000078202	Systematic Reviews as Topic	+	Rapid Umbrella Reviews as Topic
+D000083342	Health Belief Model	-	Health Belief Models
+D000083342	Health Belief Model	-	Health Beliefs
+D000083342	Health Belief Model	-	Patient Beliefs
+D000087302	Implicit Bias	+	Implicit Stereotype
+D000088343	Respiratory Aerosols and Droplets	+	Droplet Nuclei
+D000088343	Respiratory Aerosols and Droplets	-	Droplet Nucleus, Expiratory
+D000088343	Respiratory Aerosols and Droplets	-	Expiratory Droplet Nuclei
+D000088343	Respiratory Aerosols and Droplets	-	Expiratory Droplet Nucleus
+D000088942	Technology Addiction	+	Gaming Disorder
+D000089042	Coptis chinensis	+	Huanglian
+D000092862	Psychological Well-Being	-	Ill-Being, Psychological
+D000092862	Psychological Well-Being	-	Psychological Ill Being
+D000092862	Psychological Well-Being	-	Psychological Ill-Being
+D000092965	Food, Processed	+	Ultraprocessed Food
+D000092965	Food, Processed	+	Ultraprocessed Foods
+D000093142	Bridge Therapy	+	Bridging Therapy
+D000094504	Corneal Cross-Linking	+	Epithelium-off Collagen Cross-Linking
+D000094504	Corneal Cross-Linking	+	Ionto-CXL
+D000094504	Corneal Cross-Linking	+	Iontophoresis-Assisted CXL
+D000095062	Anticoagulation Bridge	+	Anticoagulant Bridging
+D000095062	Anticoagulation Bridge	+	Anticoagulation Bridging
+D000095062	Anticoagulation Bridge	+	Bridging Anticoagulants
+D000095062	Anticoagulation Bridge	+	Bridging Anticoagulation
+D000095062	Anticoagulation Bridge	+	Bridging Thrombolysis
+D000095062	Anticoagulation Bridge	+	Thrombolysis Bridging
+D000095143	Asia, Southern	+	Diego Garcia
+D000095402	Truck Drivers	+	Truckers
+D000095583	Continuous Glucose Monitoring	-	CGM Device
+D000095583	Continuous Glucose Monitoring	-	CGM Devices
+D000095583	Continuous Glucose Monitoring	-	Continuous Glucose Monitor
+D000095583	Continuous Glucose Monitoring	-	Continuous Glucose Monitoring Device
+D000095583	Continuous Glucose Monitoring	-	Device, CGM
+D000095583	Continuous Glucose Monitoring	-	Devices, CGM
+D000096983	Ginkgo Extract	+	EGb 761
+D000096983	Ginkgo Extract	+	EGb-761
+D000096983	Ginkgo Extract	+	EGb761
+D000096983	Ginkgo Extract	+	GBE 761
+D000096983	Ginkgo Extract	+	GBE 761 ONC
+D000096983	Ginkgo Extract	+	GBE-761
+D000096983	Ginkgo Extract	+	Ginkgo Biloba Extract
+D000096983	Ginkgo Extract	+	Ginkgo Leaf Extract
+D000096983	Ginkgo Extract	+	Ginkgo biloba extract 761
+D000096983	Ginkgo Extract	+	Rokan
+D000096983	Ginkgo Extract	+	Tanakan
+D000096983	Ginkgo Extract	+	Tebofortran
+D000096983	Ginkgo Extract	+	Tebokan
+D000096983	Ginkgo Extract	+	Tebonin
+D000097043	Interleukin-22	+	IL-10-related T cell-derived inducible factor, IL-TIF
+D000097043	Interleukin-22	+	IL-TIF
+D000097043	Interleukin-22	+	IL-TIFalpha
+D000097043	Interleukin-22	+	IL-TIFbeta
+D000097043	Interleukin-22	+	IL10-TIF factor
+D000097103	Digital Health	+	Digital Healthcare
+D000097103	Digital Health	+	Smart Healthcare
+D000098342	Large Language Models	+	Generative Language Models
+D000098342	Large Language Models	+	Large-Scale Language Models
+D000098342	Large Language Models	+	Pretrained Language Models
+D000098583	Scoping Review	+	Rapid Scoping Review
+D000098584	Scoping Reviews as Topic	+	Rapid Scoping Reviews as Topic
+D000099105	Autoimmune Inner Ear Disease	-	Autoimmune Sensorineural Hearing Loss
+D000099139	DNA Nanostructures	+	DNA Tetrahedron
+D000099196	cGAS-STING Signaling Pathway	+	STING Immune Signaling
+D000099196	cGAS-STING Signaling Pathway	+	STING Immune Signaling Pathway
+D000099196	cGAS-STING Signaling Pathway	+	STING Signaling
+D000099196	cGAS-STING Signaling Pathway	+	STING Signaling Pathway
+D000099268	Extrachromosomal DNA	-	Extra-Cellular DNA
+D000099268	Extrachromosomal DNA	-	Extracellular DNA
+D000099270	Y-Family DNA Polymerases	+	DNA Polymerase Eta
+D000099270	Y-Family DNA Polymerases	+	DNA Polymerase p.2018
+D000099270	Y-Family DNA Polymerases	+	POLH Protein
+D000099270	Y-Family DNA Polymerases	+	Poleta
+D000099270	Y-Family DNA Polymerases	+	RAD30A
+D000099270	Y-Family DNA Polymerases	+	Rad30 Protein
+D000099270	Y-Family DNA Polymerases	+	XP-V Protein
+D000099270	Y-Family DNA Polymerases	+	XPV Protein
+D000336	Aerosols	+	Aerosol Sprays
+D000336	Aerosols	+	Aerosolized Droplets
+D000336	Aerosols	+	Aerosolized Droplets and Particles
+D000336	Aerosols	+	Aerosolized Particles
+D000336	Aerosols	+	Aerosolized Particles and Droplets
+D000336	Aerosols	+	Sea Spray Aerosols
+D000336	Aerosols	+	Spray Aerosol
+D000336	Aerosols	-	Aerosol
+D000646	Ammotherapy	+	Psammotherapy
+D000856	Anorexia Nervosa	+	Atypical Anorexia Nervosa
+D001445	Bahrain	+	Kingdom of Bahrain
+D001524	Behavioral Medicine	-	Health Psychologies
+D001524	Behavioral Medicine	-	Health Psychology
+D001524	Behavioral Medicine	-	Psychologies, Health
+D001524	Behavioral Medicine	-	Psychology, Health
+D001631	Bhutan	+	Kingdom of Bhutan
+D001694	Biological Warfare	+	Biological Weapon
+D001694	Biological Warfare	+	Biological Weapons
+D001694	Biological Warfare	+	Bioweapon
+D001694	Biological Warfare	+	Weapon, Biological
+D001694	Biological Warfare	+	Weapons, Biological
+D001945	Breathing Exercises	-	Muscle Training, Respiratory
+D001945	Breathing Exercises	-	Respiratory Muscle Training
+D001945	Breathing Exercises	-	Training, Respiratory Muscle
+D001968	Bromisovalum	+	(Bromoiso-valeryl)urea
+D001968	Bromisovalum	+	alpha-BVU
+D002010	Brunei	+	Brunei Darussalam
+D002043	Peribunyaviridae	+	Peribunyaviridae
+D002160	Cambodia	+	Kingdom of Cambodia
+D002259	Carbonyl Cyanide p-Trifluoromethoxyphenylhydrazone	+	COCN 3FMeOPhHZN
+D002259	Carbonyl Cyanide p-Trifluoromethoxyphenylhydrazone	+	Carbonylcyanide 4-Trifluoromethoxyphenylhydrazone
+D002259	Carbonyl Cyanide p-Trifluoromethoxyphenylhydrazone	+	Carbonylcyanide p-Trifluoromethoxyphenylhydrazone
+D002311	Cardiomyopathy, Dilated	-	Cardiomyopathy, Dilated, with Conduction Deffect1
+D002363	Case Reports	+	Clinical Conference
+D002363	Case Reports	+	Clinico-Pathologic Conference
+D002363	Case Reports	+	Clinico-Pathological Conference
+D002687	Chitin Synthase	+	Chitin Synthase 2
+D002687	Chitin Synthase	+	Chitin-UDP Acetyl-glucosaminyl Transferase
+D003251	Constriction, Pathologic	+	Re-Stenosis
+D003251	Constriction, Pathologic	+	Restenosis
+D003362	Cost-Benefit Analysis	+	Alternative Cost
+D003362	Cost-Benefit Analysis	+	Opportunity Cost
+D003362	Cost-Benefit Analysis	+	Trade-off Cost
+D003422	Critical Care	+	Acute Care
+D003422	Critical Care	+	Immediate Care
+D003422	Critical Care	+	Rapid Care
+D003547	Cysteine Synthase	+	Acetylhomoserine Sulfhydrylase
+D003547	Cysteine Synthase	+	Homocysteine Synthase
+D003547	Cysteine Synthase	+	O-Acetyl-L-Homoserine Sulfhydrylase
+D003547	Cysteine Synthase	+	O-Acetylhomoserine (Thiol)-Lyase
+D003547	Cysteine Synthase	+	O-Acetylhomoserine Sulfhydrylase
+D003547	Cysteine Synthase	+	O-Acetylhomoserine-O-Acetylserine Sulfhydrylase
+D003547	Cysteine Synthase	+	O-Acetylserine(Thiol)Lyase
+D003547	Cysteine Synthase	+	OAH Sulfhydrylase
+D003616	Dandy-Walker Syndrome	+	Dandy Walker Cyst
+D003646	Debridement	+	Necrectomy
+D003731	Dental Caries	+	Tooth Decay
+D003865	Major Depressive Disorder	+	Depression, Unipolar
+D003865	Major Depressive Disorder	+	Unipolar Depression
+D003866	Depressive Disorder	-	Depression, Unipolar
+D003866	Depressive Disorder	-	Unipolar Depression
+D003902	Detergents	-	Agent, Cleansing
+D003902	Detergents	-	Agents, Cleansing
+D003902	Detergents	-	Cleansing Agent
+D003902	Detergents	-	Cleansing Agents
+D004062	DiGeorge Syndrome	-	Autosomal Dominant Opitz G Bbb Syndrome
+D004062	DiGeorge Syndrome	-	Autosomal Dominant Opitz G-Bbb Syndrome
+D004129	Dimethylpolysiloxanes	+	Dimethicone
+D004129	Dimethylpolysiloxanes	+	Dimethyl Polysiloxane
+D004129	Dimethylpolysiloxanes	+	Dimeticone
+D004511	Education, Nursing, Graduate	+	Doctor of Nursing Practice
+D005104	Expert Testimony	-	Expert Opinion
+D005104	Expert Testimony	-	Expert Opinions
+D005104	Expert Testimony	-	Opinion, Expert
+D005234	Steatotic Liver Disease	+	Steatotic Liver Disease
+D005234	Steatotic Liver Disease	+	Steatotic Liver Disease SLD
+D005234	Steatotic Liver Disease	-	Steatoses, Visceral
+D005234	Steatotic Liver Disease	-	Steatosis, Visceral
+D005234	Steatotic Liver Disease	-	Visceral Steatoses
+D005235	Alcohol-Associated Hepatic Steatosis	+	Alcohol-Associated Fatty Liver
+D005235	Alcohol-Associated Hepatic Steatosis	+	Alcohol-Associated Hepatic Steatosis
+D005235	Alcohol-Associated Hepatic Steatosis	+	Alcohol-Associated Steatohepatitis
+D005235	Alcohol-Associated Hepatic Steatosis	+	Alcohol-Related Fatty Liver
+D005235	Alcohol-Associated Hepatic Steatosis	+	Alcohol-Related Hepatic Steatosis
+D005235	Alcohol-Associated Hepatic Steatosis	+	Alcohol-Related Steatohepatitis
+D005235	Alcohol-Associated Hepatic Steatosis	+	Alcoholic Steatohepatitis (ASH)
+D005355	Fibrosis	-	Cirrhosis
+D005441	Body Substances	+	Body Substances
+D005441	Body Substances	-	Secretions and Fluids
+D005526	Food, Formulated	+	Meal Replacements
+D005553	Forensic Odontology	+	Forensic Odontology
+D005642	Fuchs' Endothelial Dystrophy	+	Dystrophia Epithelialis Corneae
+D005642	Fuchs' Endothelial Dystrophy	+	Fuchs' Dystrophy
+D005642	Fuchs' Endothelial Dystrophy	-	Dystrophy, Fuch's Endothelial
+D005642	Fuchs' Endothelial Dystrophy	-	Endothelial Dystrophy, Fuch's
+D005642	Fuchs' Endothelial Dystrophy	-	Fuch Endothelial Dystrophy
+D005642	Fuchs' Endothelial Dystrophy	-	Fuch's Endothelial Dystrophy
+D006115	Greece	+	Hellenic Republic
+D006203	Hair Preparations	+	Hair Conditioners
+D006203	Hair Preparations	+	Hair Shampoos
+D006203	Hair Preparations	+	Shampoos
+D006294	Health Resorts	+	Sanatorium Resorts
+D006311	Hearing Disorders	-	Distorted Hearing
+D006311	Hearing Disorders	-	Dysacusis
+D006311	Hearing Disorders	-	Hearing, Distorted
+D006311	Hearing Disorders	-	Paracousis
+D006311	Hearing Disorders	-	Paracusis
+D006319	Hearing Loss, Sensorineural	+	Sudden Sensorineural Hearing Loss
+D006319	Hearing Loss, Sensorineural	-	Deafness Neurosensory
+D006319	Hearing Loss, Sensorineural	-	Deafness, Neurosensory
+D006319	Hearing Loss, Sensorineural	-	Deafnesses, Sensoryneural
+D006319	Hearing Loss, Sensorineural	-	Sensoryneural Deafnesses
+D006519	Alcohol-Associated Hepatitis	+	Alcohol-Associated Hepatitis
+D006519	Alcohol-Associated Hepatitis	+	Alcohol-Related Hepatitis
+D006620	Hip Fractures	+	Femoral Fracture, Proximal
+D006620	Hip Fractures	+	Femoral Fractures, Proximal
+D006620	Hip Fractures	+	Femur Fracture, Proximal
+D006620	Hip Fractures	+	Femur Fractures, Proximal
+D006620	Hip Fractures	+	Fracture, Proximal Femoral
+D006620	Hip Fractures	+	Fracture, Proximal Femur
+D006620	Hip Fractures	+	Fractures, Proximal Femoral
+D006620	Hip Fractures	+	Proximal Femoral Fracture
+D006620	Hip Fractures	+	Proximal Femoral Fractures
+D006620	Hip Fractures	+	Proximal Femur Fracture
+D006620	Hip Fractures	+	Proximal Femur Fractures
+D006630	Hispanic or Latino	+	Latine
+D006690	Bisbenzimidazole	+	(S,S)-1,2-bis(5-methoxy-2-benzimidazolyl)-1,2-ethanediol
+D006690	Bisbenzimidazole	+	A 36683
+D006690	Bisbenzimidazole	+	A 36683, (R-(R*,R*))-isomer
+D006690	Bisbenzimidazole	+	A 36683, (R-(R*,S*))-isomer
+D006690	Bisbenzimidazole	+	A 36683, (S-(R*,R*))-isomer
+D006690	Bisbenzimidazole	+	A 36683, dihydrochloride, (S-(R*,R*))-isomer
+D006690	Bisbenzimidazole	+	A 37536
+D006690	Bisbenzimidazole	+	A-36683
+D006690	Bisbenzimidazole	+	Abbot 36683
+D006690	Bisbenzimidazole	+	Bis-Benzimidazole
+D006763	Hospitals, Chronic Disease	+	Sanatoria
+D006763	Hospitals, Chronic Disease	+	Sanatorium
+D006818	Hyalinization	+	Hyalinization
+D006923	Hymecromone	+	7-hydroxy-4-methylcoumarin
+D006979	Hyperthermia Therapy	+	Hyperthermia Therapy
+D006979	Hyperthermia Therapy	+	Hyperthermic Therapy
+D007600	Judgment	+	Criticism
+D007722	Health Knowledge, Attitudes, Practice	+	Health Beliefs
+D007722	Health Knowledge, Attitudes, Practice	+	Patient Beliefs
+D007759	Labyrinth Diseases	+	Labyrinthine Diseases
+D007759	Labyrinth Diseases	+	Labyrinthine Disorders
+D007839	Functional Laterality	+	Left-Handedness
+D007839	Functional Laterality	+	Right-Handedness
+D007910	Intraocular Lenses	+	Intra-Ocular Lenses
+D008003	Phthiraptera	+	Rhynchophthirina
+D008003	Phthiraptera	-	Rhyncophthirina
+D008103	Liver Cirrhosis	+	Cirrhosis
+D008104	Alcohol-Associated Liver Cirrhosis	+	Alcohol-Associated Cirrhosis
+D008104	Alcohol-Associated Liver Cirrhosis	+	Alcohol-Associated Liver Cirrhosis
+D008104	Alcohol-Associated Liver Cirrhosis	+	Alcohol-Related Cirrhosis
+D008104	Alcohol-Associated Liver Cirrhosis	+	Alcohol-Related Liver Cirrhosis
+D008108	Alcohol-Associated Liver Diseases	+	Alcohol-Associated Liver Disease ALD
+D008108	Alcohol-Associated Liver Diseases	+	Alcohol-Associated Liver Diseases
+D008108	Alcohol-Associated Liver Diseases	+	Alcohol-Related Liver Diseases
+D008499	Medical Records	+	Clinical Notes
+D008575	Meniere Disease	+	Idiopathic Endolymphatic Hydrops
+D008658	Inactivation, Metabolic	+	Detox
+D008658	Inactivation, Metabolic	+	Metabolic Detoxification
+D008849	Micronesia	+	Johnston Atoll
+D008880	Midwifery	-	Birth Attendant, Traditional
+D008880	Midwifery	-	Birth Attendants, Traditional
+D008880	Midwifery	-	Traditional Birth Attendant
+D008880	Midwifery	-	Traditional Birth Attendants
+D008952	Mobile Health Units	+	Mobile Health Clinics
+D008954	Models, Biological	+	Disease Modeling
+D008954	Models, Biological	+	Disease Models
+D009018	Morocco	+	Kingdom of Morocco
+D009069	Movement Disorders	+	Motor Disorders
+D009081	Mucolipidoses	+	Mucolipidosis 2
+D009133	Muscular Atrophy	+	Muscle Wasting
+D009133	Muscular Atrophy	+	Myopenia
+D009378	Multiple Primary Neoplasms	+	Coexisting Neoplasms
+D009378	Multiple Primary Neoplasms	+	Coexisting Tumors
+D009378	Multiple Primary Neoplasms	+	Collision Neoplasms
+D009378	Multiple Primary Neoplasms	+	Collision Tumors
+D009378	Multiple Primary Neoplasms	+	Contiguous Neoplasms
+D009378	Multiple Primary Neoplasms	+	Contiguous Tumors
+D009769	Object Attachment	+	Parasocial Attachment
+D009769	Object Attachment	+	Parasocial Interaction
+D009769	Object Attachment	+	Parasocial Relationships
+D009771	Obsessive-Compulsive Disorder	+	Scrupulosity
+D009830	Olfactory Bulb	-	Lateral Olfactory Tract
+D009830	Olfactory Bulb	-	Lateral Olfactory Tracts
+D009830	Olfactory Bulb	-	Olfactory Tract
+D009830	Olfactory Bulb	-	Olfactory Tract, Lateral
+D009830	Olfactory Bulb	-	Olfactory Tracts
+D009830	Olfactory Bulb	-	Olfactory Tracts, Lateral
+D009830	Olfactory Bulb	-	Tract, Lateral Olfactory
+D009830	Olfactory Bulb	-	Tract, Olfactory
+D009830	Olfactory Bulb	-	Tracts, Lateral Olfactory
+D009830	Olfactory Bulb	-	Tracts, Olfactory
+D009944	Organoplatinum Compounds	+	Organic-Platinum Complexes
+D009944	Organoplatinum Compounds	+	Organic-Platinum Compounds
+D009944	Organoplatinum Compounds	+	Organo-Platinum Compounds
+D009944	Organoplatinum Compounds	+	Organo-Platinum complexes
+D009944	Organoplatinum Compounds	+	Organoplatinum Complexes
+D009958	Orofaciodigital Syndromes	+	Oral-Facial-Digital Syndrome, Type 1
+D009958	Orofaciodigital Syndromes	+	Oral-Facial-Digital Syndrome, Type 2
+D009958	Orofaciodigital Syndromes	+	Orofaciodigital Syndrome 2
+D009958	Orofaciodigital Syndromes	+	Orofaciodigital Syndrome Type1
+D009958	Orofaciodigital Syndromes	+	Papillon-League-Psaume Syndrome
+D010038	Otorhinolaryngologic Diseases	+	Ear Nose and Throat Diseases
+D010038	Otorhinolaryngologic Diseases	-	Disease, Otorhinolaryngological
+D010038	Otorhinolaryngologic Diseases	-	Diseases, Otorhinolaryngological
+D010038	Otorhinolaryngologic Diseases	-	Otorhinolaryngologic Disease
+D010038	Otorhinolaryngologic Diseases	-	Otorhinolaryngological Disease
+D010038	Otorhinolaryngologic Diseases	-	Otorhinolaryngological Diseases
+D010052	Ovariectomy	+	Ovariotomy
+D010166	Palliative Care	+	Symptomatic Care
+D010166	Palliative Care	+	Symptomatic Therapy
+D010664	Phenylmethylsulfonyl Fluoride	+	4-PMSF
+D010664	Phenylmethylsulfonyl Fluoride	+	4-Toluenesulfonyl Fluoride
+D010664	Phenylmethylsulfonyl Fluoride	+	Para-Toluenesulfonyl Fluoride
+D010664	Phenylmethylsulfonyl Fluoride	+	Phenylmethane Sulfonyl Fluoride
+D010664	Phenylmethylsulfonyl Fluoride	+	TSF
+D010664	Phenylmethylsulfonyl Fluoride	+	Tosyl Fluoride
+D010664	Phenylmethylsulfonyl Fluoride	+	alpha-Tolylsulfonyl Fluoride
+D010664	Phenylmethylsulfonyl Fluoride	+	p-Toluenesulfonyl Fluoride
+D010789	Phototherapy	+	Blue Light Phototherapy
+D010789	Phototherapy	+	Red Light Therapy
+D010789	Phototherapy	+	Red-Light Therapy
+D011085	Polyendocrine Metabolic Ovarian Syndrome	+	Polyendocrine Metabolic Ovarian Syndrome
+D011085	Polyendocrine Metabolic Ovarian Syndrome	+	Polyendocrine Metabolic Ovarian Syndrome PMOS
+D011085	Polyendocrine Metabolic Ovarian Syndrome	-	Ovarian Degeneration, Sclerocystic
+D011085	Polyendocrine Metabolic Ovarian Syndrome	-	Ovarian Syndrome, Polycystic
+D011085	Polyendocrine Metabolic Ovarian Syndrome	-	Ovary Syndrome, Polycystic
+D011085	Polyendocrine Metabolic Ovarian Syndrome	-	Ovary, Sclerocystic
+D011085	Polyendocrine Metabolic Ovarian Syndrome	-	Sclerocystic Ovary
+D011085	Polyendocrine Metabolic Ovarian Syndrome	-	Stein Leventhal Syndrome
+D011085	Polyendocrine Metabolic Ovarian Syndrome	-	Syndrome, Polycystic Ovary
+D011085	Polyendocrine Metabolic Ovarian Syndrome	-	Syndrome, Stein-Leventhal
+D011094	Polyethyleneimine	+	PEI Compound
+D011094	Polyethyleneimine	+	Poly(Ethylene Imine)
+D011271	Pregnancy, Ectopic	+	Ruptured Ectopic Pregnancy
+D011274	Pregnancy, Tubal	+	Ruptured Tubal Pregnancy
+D011334	Proactive Inhibition	+	Proactive Interference
+D011375	Progesterone Reductase	-	3 beta Hydroxy delta 5 Steroid Dehydrogenase
+D011375	Progesterone Reductase	-	3 beta-Hydroxy-delta-5-Steroid Dehydrogenase
+D011375	Progesterone Reductase	-	Dehydrogenase, 3 beta-Hydroxy-delta-5-Steroid
+D011613	Psychotherapy	+	Psychological Therapy
+D011613	Psychotherapy	+	Therapy, Psychological
+D012107	Research Design	+	Design-based Research
+D012107	Research Design	+	Educational Design Research
+D012443	Saccharopine Dehydrogenases	+	Sac Dehydrogenase NADP Glu
+D012443	Saccharopine Dehydrogenases	+	Saccharopine Dehydrogenase (NADP, L-Glutamate-Forming)
+D012443	Saccharopine Dehydrogenases	+	Saccharopine Reductase
+D012734	Disorders of Sex Development	+	Atypical Genital
+D012734	Disorders of Sex Development	+	Atypical Genitalia
+D013192	Personnel Development	+	Development, Faculty
+D013192	Personnel Development	+	Employee Development
+D013192	Personnel Development	+	Faculty Development
+D013192	Personnel Development	+	Personnel Development
+D013242	Sterilization	+	Central Sterile Processing
+D013242	Sterilization	+	Sterile Processing
+D013287	Illicit Drugs	+	Drugs of Abuse
+D013305	Streptomyces griseus	+	Actinomyces fimicarius
+D013305	Streptomyces griseus	+	Streptomyces fimicarius
+D013455	Sulfur	+	Sulfur-32
+D013457	Sulfur Compounds	+	Sulfane
+D013636	Tanzania	-	Dar es Salaam capital until 1996.
+D013636	Tanzania	-	Dodoma
+D013684	Telangiectasis	+	Progressive Telangiectasia
+D013684	Telangiectasis	+	Spider Angioma
+D013684	Telangiectasis	+	Spider Nevus
+D013684	Telangiectasis	+	Spider Telangiectasia
+D013684	Telangiectasis	+	Vascular Spiders
+D013684	Telangiectasis	+	Venous Stars
+D013741	3-Oxo-5-alpha-Steroid 4-Dehydrogenase	+	3-Oxo-5-alpha-Steroid 4-Dehydrogenase (NADP(+))
+D013741	3-Oxo-5-alpha-Steroid 4-Dehydrogenase	+	Progesterone 5 alpha-Reductase
+D014005	Tinea	+	Deep Dermatophytosis
+D014005	Tinea	+	Deep Seated Dermatophytosis
+D014005	Tinea	+	Granuloma Trichophyticum
+D014005	Tinea	+	Majocchi's Granuloma
+D014005	Tinea	+	Trichophytic Granuloma
+D014005	Tinea	+	Trichophyton Infection
+D014005	Tinea	+	Trichophyton Infections
+D014005	Tinea	+	Trichophyton indotineae Infection
+D014005	Tinea	+	Trichophyton rubrum Infection
+D014005	Tinea	+	Trichophyton rubrum Infections
+D014189	Transgender Identity	+	Transgender Identity
+D014342	Truth Disclosure	+	Breaking Bad News
+D014467	Ultraviolet Therapy	+	Narrowband UV-B Phototherapy
+D014467	Ultraviolet Therapy	+	Narrowband UVB Phototherapy
+D014767	United States Virgin Islands	+	U.S. Virgin Islands
+D014767	United States Virgin Islands	+	US Virgin Islands
+D015526	AIDS Dementia Complex	+	HIV-Associated Neurocognitive Disorders
+D015615	Congenital Pulmonary Airway Malformation	+	Congenital Pulmonary Airway Malformation
+D015652	25-Hydroxyvitamin D 2	+	25-Hydroxyergocalciferol-
+D015652	25-Hydroxyvitamin D 2	+	25-Hydroxyvitamin D
+D015815	Cell Adhesion Molecules	+	Adhesion Receptor
+D015815	Cell Adhesion Molecules	+	Adhesion Receptors
+D015815	Cell Adhesion Molecules	+	Receptor, Adhesion
+D015904	Biliopancreatic Diversion	+	BPD-DS
+D015904	Biliopancreatic Diversion	+	Biliopancreatic Diversion with Duodenal Switch
+D015904	Biliopancreatic Diversion	+	Duodenal Switch
+D015904	Biliopancreatic Diversion	+	SADI-S
+D015904	Biliopancreatic Diversion	+	Single Anastomosis Duodeno-Ileal Bypass with Sleeve Gastrectomy
+D015914	Estrogen Replacement Therapy	+	Hormone Therapy for Menopause
+D015914	Estrogen Replacement Therapy	+	Menopausal Hormone Therapy
+D016139	Martial Arts	+	Hapkido
+D016139	Martial Arts	+	Jiu Jitsu
+D016139	Martial Arts	+	Jiu-Jitsu
+D016139	Martial Arts	+	Ju Jutsu
+D016139	Martial Arts	+	Jujutsu
+D016139	Martial Arts	+	Taekwondo
+D016139	Martial Arts	+	Wu Shu
+D016254	Mutagenesis, Insertional	-	Gene Insertion
+D016254	Mutagenesis, Insertional	-	Gene Insertions
+D016254	Mutagenesis, Insertional	-	Insertion, Gene
+D016254	Mutagenesis, Insertional	-	Insertion, Sequence
+D016254	Mutagenesis, Insertional	-	Insertions, Gene
+D016254	Mutagenesis, Insertional	-	Insertions, Sequence
+D016254	Mutagenesis, Insertional	-	Sequence Insertion
+D016254	Mutagenesis, Insertional	-	Sequence Insertions
+D016357	Infection Control Practitioners	+	Sterile Processing Technicians
+D016414	Resuscitation Orders	+	DNAR Order
+D016414	Resuscitation Orders	+	DNAR Orders
+D016414	Resuscitation Orders	+	Do Not Attempt Resuscitation Order
+D016414	Resuscitation Orders	+	Do-Not-Attempt-Resuscitation Order
+D016414	Resuscitation Orders	+	Do-Not-Attempt-Resuscitation Orders
+D016414	Resuscitation Orders	+	Order, DNAR
+D016414	Resuscitation Orders	+	Order, Do-Not-Attempt-Resuscitation
+D016446	Consensus Statement	+	Expert Opinion
+D016446	Consensus Statement	+	Expert Opinions
+D016446	Consensus Statement	+	Opinion, Expert
+D016750	Stiff-Person Syndrome	+	Congenital Stiff Person Syndrome
+D016750	Stiff-Person Syndrome	+	Exagerrated Startle Reflex
+D016750	Stiff-Person Syndrome	+	Familial Startle Disease
+D016750	Stiff-Person Syndrome	+	Hyperexplexia Hereditary
+D016750	Stiff-Person Syndrome	+	Kok Disease
+D016750	Stiff-Person Syndrome	+	Stiff Baby Syndrome
+D016884	Polyendocrinopathies, Autoimmune	+	Autoimmune Polyendocrine Syndrome, Type 1
+D016884	Polyendocrinopathies, Autoimmune	+	Autoimmune Polyendocrinopathy Syndrome, Type 1
+D016884	Polyendocrinopathies, Autoimmune	+	Autoimmune Polyendocrinopathy Syndrome, Type I, Autosomal Dominant
+D016884	Polyendocrinopathies, Autoimmune	+	Autoimmune Polyendocrinopathy Syndrome, Type I, With Reversible Metaphyseal Dysplasia
+D016884	Polyendocrinopathies, Autoimmune	+	Autoimmune Polyendocrinopathy-Candidiasis-Ectodermal Dystrophy (APECED)
+D016884	Polyendocrinopathies, Autoimmune	+	Hypoadrenocorticism With Hypoparathyroidism and Superficial Moniliasis
+D016884	Polyendocrinopathies, Autoimmune	+	Polyglandular Deficiency Syndrome, Persian-Jewish Type
+D016930	Saccharopolyspora	+	Saccharopolyspora spinosporotrichia
+D017485	1-Deoxynojirimycin	+	1-deoxy-nojirimycin
+D017630	Gap Junction Proteins	+	Innexin Proteins
+D017630	Gap Junction Proteins	+	Innexins
+D018086	Glutamate Dehydrogenase (NADP+)	+	Glutamate Dehydrogenase (NAD(P)+)
+D018193	Complex and Mixed Neoplasms	+	Biphasic Tumors
+D018193	Complex and Mixed Neoplasms	+	Combined Tumors
+D018193	Complex and Mixed Neoplasms	+	Mixed Tumors
+D018295	Neoplasms, Basal Cell	-	Basal Cell Cancer
+D018295	Neoplasms, Basal Cell	-	Basal Cell Cancers
+D018295	Neoplasms, Basal Cell	-	Cancer, Basal Cell
+D018295	Neoplasms, Basal Cell	-	Cancers, Basal Cell
+D018295	Neoplasms, Basal Cell	-	Cell Cancer, Basal
+D018295	Neoplasms, Basal Cell	-	Cell Cancers, Basal
+D018570	Risk Assessment	+	Perceived Risk
+D018570	Risk Assessment	+	Risk Perception
+D019484	Address	+	Keynote
+D019484	Address	+	Oration
+D019484	Address	+	Speeches
+D019587	Dietary Supplements	+	Diet Supplement
+D019587	Dietary Supplements	+	Diet Supplements
+D019587	Dietary Supplements	+	Nutritional Supplement
+D019587	Dietary Supplements	+	Nutritional Supplements
+D019587	Dietary Supplements	+	Supplements, Diet
+D019587	Dietary Supplements	+	Supplements, Nutritional
+D019587	Dietary Supplements	-	Neutraceutical
+D019587	Dietary Supplements	-	Nutraceutical
+D019587	Dietary Supplements	-	Nutriceutical
+D019587	Dietary Supplements	-	Supplement, Food
+D019587	Dietary Supplements	-	Supplement, Herbal
+D019654	Intraocular Lens Implantation	+	Intra-Ocular Lens Calculation
+D019654	Intraocular Lens Implantation	+	Intra-Ocular Lens Implantation
+D019654	Intraocular Lens Implantation	+	Intraocular Lens Calculation
+D019654	Intraocular Lens Implantation	-	Implantation, Intraocular Lens
+D019654	Intraocular Lens Implantation	-	Implantations, Intraocular Lens
+D019654	Intraocular Lens Implantation	-	Intraocular Lens Implantations
+D019654	Intraocular Lens Implantation	-	Lens Implantations, Intraocular
+D019722	Sphygmomanometers	+	Sphygmograph
+D019957	Developmental Motor Disorders	+	Developmental Motor Disorders
+D019957	Developmental Motor Disorders	-	Coordination Disorder, Developmental
+D019957	Developmental Motor Disorders	-	Developmental Coordination Disorders
+D019957	Developmental Motor Disorders	-	Motor Skills Disorder
+D019985	Benchmarking	-	Metrics
+D020252	Gastric Antral Vascular Ectasia	+	Watermelon Stomach Disease
+D020252	Gastric Antral Vascular Ectasia	-	Watermelon stomach disease
+D020914	Myopathies, Structural, Congenital	+	Myopathy, Centronuclear, Autosomal Recessive
+D020914	Myopathies, Structural, Congenital	+	Myotubular Myopathy, Autosomal Recessive
+D026122	Factor XIIIa	+	Epidermal Type I Transglutaminase
+D026122	Factor XIIIa	+	Keratinocyte Transglutaminase K
+D026122	Factor XIIIa	+	TGM1 Protein
+D026122	Factor XIIIa	+	Transglutaminase 1
+D026122	Factor XIIIa	+	Transglutaminase I
+D026122	Factor XIIIa	+	Transglutaminase K
+D026122	Factor XIIIa	+	Transglutaminase TGM1
+D026122	Factor XIIIa	+	Transglutaminase Type I
+D026122	Factor XIIIa	+	Transglutaminase1
+D027542	Salvia rosmarinus	+	Salvia rosmarinus
+D027922	Caprifoliaceae	+	Centranthus
+D027922	Caprifoliaceae	+	Cephalaria
+D027922	Caprifoliaceae	+	Cephalarias
+D027922	Caprifoliaceae	+	Dipsacaceae
+D027922	Caprifoliaceae	+	Dipsacus
+D027922	Caprifoliaceae	+	Knautia
+D027922	Caprifoliaceae	+	Knautias
+D027922	Caprifoliaceae	+	Scabiosa
+D027922	Caprifoliaceae	+	Scabiosas
+D027922	Caprifoliaceae	+	Succisa
+D027922	Caprifoliaceae	+	Succisas
+D027922	Caprifoliaceae	+	Teasel
+D027922	Caprifoliaceae	+	Teasels
+D027922	Caprifoliaceae	+	Valerianaceae
+D029562	Magnoliaceae	-	Michelia
+D029562	Magnoliaceae	-	Michelias
+D029770	Costus	+	Chamaecostus cuspidatus
+D029770	Costus	+	Costus cuspidatus
+D029770	Costus	+	Costus igneus
+D031041	Annona	+	Rollinia
+D031041	Annona	+	Rollinias
+D031180	Cirsium	+	Cnicus
+D031566	Magnolia	+	Michelia
+D031566	Magnolia	+	Michelias
+D032069	Psychotria	+	Cephaeli
+D032069	Psychotria	+	Cephaelis
+D032069	Psychotria	+	Cephaelis ipecacuanha
+D032069	Psychotria	+	Cephaelis ipecacuanhas
+D032069	Psychotria	+	Psychotria ipecacuanha
+D032069	Psychotria	+	Psychotria ipecacuanhas
+D032069	Psychotria	+	Uragoga
+D032069	Psychotria	+	Uragogas
+D032069	Psychotria	+	ipecacuanha, Psychotria
+D032069	Psychotria	+	ipecacuanhas, Cephaelis
+D032341	Withania	+	Ashwagandha
+D032341	Withania	+	Aswal
+D032902	Ganoderma	+	Polyporus tsugae
+D034481	Heterogeneous-Nuclear Ribonucleoprotein Group A-B	+	hnRNP A2
+D034481	Heterogeneous-Nuclear Ribonucleoprotein Group A-B	+	hnRNP A2 protein
+D034481	Heterogeneous-Nuclear Ribonucleoprotein Group A-B	+	hnRNP B1
+D035781	Siblings	+	Half Brothers
+D035781	Siblings	+	Half Siblings
+D035781	Siblings	+	Half Sisters
+D044005	Tetrahydroisoquinolines	+	1,2,3,4-Tetrahydro-2-Azanaphthalene
+D044005	Tetrahydroisoquinolines	+	1,2,3,4-Tetrahydroisoquinoline
+D044005	Tetrahydroisoquinolines	+	3,4-Dihydro-1H-Isoquinoline
+D044005	Tetrahydroisoquinolines	+	HCl Of 1,2,3,4-Tetrahydroisoquinoline
+D044005	Tetrahydroisoquinolines	+	Isoquinoline, 1,2,3,4-Tetrahydro-
+D044005	Tetrahydroisoquinolines	+	Tetrahydroisoquinoline
+D047748	Pituitary ACTH Hypersecretion	+	Cushing Syndrome, Pituitary-Dependent
+D047748	Pituitary ACTH Hypersecretion	+	Hypercortisolism Disorder, Pituitary-Dependent
+D047748	Pituitary ACTH Hypersecretion	+	Hypercortisolism, Pituitary-Dependent
+D047748	Pituitary ACTH Hypersecretion	+	Pituitary Dependent Cushing Syndrome
+D047748	Pituitary ACTH Hypersecretion	+	Pituitary Dependent Hypercortisolism
+D047748	Pituitary ACTH Hypersecretion	+	Pituitary Dependent Hypercortisolism Disorder
+D047748	Pituitary ACTH Hypersecretion	+	Pituitary-Dependent Cushing Syndrome
+D047748	Pituitary ACTH Hypersecretion	+	Pituitary-Dependent Hypercortisolism
+D047748	Pituitary ACTH Hypersecretion	+	Pituitary-Dependent Hypercortisolism Disorder
+D047748	Pituitary ACTH Hypersecretion	+	Pituitary-Dependent Hypercortisolism Disorders
+D047748	Pituitary ACTH Hypersecretion	+	Pituitary-Dependent Hypercortisolisms
+D047748	Pituitary ACTH Hypersecretion	-	Cushing Syndrome, Pituitary-Dependant
+D047748	Pituitary ACTH Hypersecretion	-	Hypercortisolism Disorder, Pituitary-Dependant
+D047748	Pituitary ACTH Hypersecretion	-	Hypercortisolism, Pituitary-Dependant
+D047748	Pituitary ACTH Hypersecretion	-	Pituitary Dependant Cushing Syndrome
+D047748	Pituitary ACTH Hypersecretion	-	Pituitary Dependant Hypercortisolism
+D047748	Pituitary ACTH Hypersecretion	-	Pituitary Dependant Hypercortisolism Disorder
+D047748	Pituitary ACTH Hypersecretion	-	Pituitary-Dependant Cushing Syndrome
+D047748	Pituitary ACTH Hypersecretion	-	Pituitary-Dependant Hypercortisolism
+D047748	Pituitary ACTH Hypersecretion	-	Pituitary-Dependant Hypercortisolism Disorder
+D047748	Pituitary ACTH Hypersecretion	-	Pituitary-Dependant Hypercortisolism Disorders
+D047748	Pituitary ACTH Hypersecretion	-	Pituitary-Dependant Hypercortisolisms
+D050130	Oncolytic Therapy	+	Bacteria-based Cancer Therapy
+D050130	Oncolytic Therapy	+	Bacteria-based Immunotherapy
+D050130	Oncolytic Therapy	+	Oncolytic Immunotherapy
+D050130	Oncolytic Therapy	+	Oncolytic Therapy
+D050130	Oncolytic Therapy	+	Oncolytic Virus Immunotherapy
+D050130	Oncolytic Therapy	+	Protozoa-based Immunotherapy
+D050607	Organogold Compounds	+	Organic-Gold Compounds
+D050607	Organogold Compounds	+	Organo-Gold Compounds
+D051188	Knowledge Bases	+	Knowledge Graphs
+D054045	Biological Warfare Agents	-	Biological Weapon
+D054045	Biological Warfare Agents	-	Biological Weapons
+D054045	Biological Warfare Agents	-	Weapon, Biological
+D054045	Biological Warfare Agents	-	Weapons, Biological
+D054058	Acute Coronary Syndrome	+	Acute Coronary Syndrome with ST-Segment Elevation
+D054058	Acute Coronary Syndrome	+	Acute Coronary Syndrome without ST-Segment Elevation
+D054198	Precursor Cell Lymphoblastic Leukemia-Lymphoma	-	ALL, Childhood
+D054198	Precursor Cell Lymphoblastic Leukemia-Lymphoma	-	Leukemia, Acute Lymphoblastic
+D055191	Delayed Emergence from Anesthesia	-	Block, Residual
+D055191	Delayed Emergence from Anesthesia	-	Blocks, Residual
+D055191	Delayed Emergence from Anesthesia	-	Residual Block
+D055191	Delayed Emergence from Anesthesia	-	Residual Blocks
+D055826	Afghan Campaign, 2001-2021	+	Afghan Campaign, 2001-2021
+D055826	Afghan Campaign, 2001-2021	+	Afghan War, 2001-2021
+D055826	Afghan Campaign, 2001-2021	-	2001- Afghan War
+D055826	Afghan Campaign, 2001-2021	-	2001- Afghan Wars
+D055826	Afghan Campaign, 2001-2021	-	Afghan War, 2001
+D055826	Afghan Campaign, 2001-2021	-	Afghan War, 2001-
+D055826	Afghan Campaign, 2001-2021	-	Afghan Wars, 2001-
+D055826	Afghan Campaign, 2001-2021	-	War, 2001- Afghan
+D055826	Afghan Campaign, 2001-2021	-	Wars, 2001- Afghan
+D055879	Gene Knock-In Techniques	+	Gene Insertion
+D055879	Gene Knock-In Techniques	+	Gene Insertions
+D055879	Gene Knock-In Techniques	+	Insertion, Gene
+D055879	Gene Knock-In Techniques	+	Insertion, Sequence
+D055879	Gene Knock-In Techniques	+	Insertions, Gene
+D055879	Gene Knock-In Techniques	+	Insertions, Sequence
+D055879	Gene Knock-In Techniques	+	Sequence Insertion
+D055879	Gene Knock-In Techniques	+	Sequence Insertions
+D056486	Hepatotoxicity	+	Hepatic Toxicity
+D056486	Hepatotoxicity	+	Hepatotoxicity
+D056486	Hepatotoxicity	+	Irradiation-Induced Hepatotoxicity
+D056486	Hepatotoxicity	+	Liver Toxicity
+D056486	Hepatotoxicity	+	Radiation Hepatotoxicity
+D056486	Hepatotoxicity	+	Radiation-Induced Hepatic Toxicity
+D056486	Hepatotoxicity	+	Radiation-Induced Hepatotoxicity
+D056486	Hepatotoxicity	+	Radiation-Induced Liver Disease
+D056486	Hepatotoxicity	+	Radiation-Induced Liver Toxicity
+D056487	Chronic Hepatotoxicity	+	Chronic Chemical-Induced Liver Injury
+D056487	Chronic Hepatotoxicity	+	Chronic Chemically-Induced Liver Injury
+D056487	Chronic Hepatotoxicity	+	Chronic Hepatotoxicity
+D059372	Nucleotide Motifs	+	Intercalated Motif
+D059372	Nucleotide Motifs	+	Intercalated-Motif DNA
+D059372	Nucleotide Motifs	+	i-Motif DNA
+D061108	Social Media	-	Messaging, Twitter
+D061108	Social Media	-	Twitter Messaging
+D062526	Patient Navigation	+	Nurse Navigation
+D062526	Patient Navigation	+	Nurse Navigators
+D063507	Sexism	+	Misogyny
+D064987	Cell- and Tissue-Based Therapy	+	Exosome Therapy
+D065626	Metabolic Dysfunction-Associated Steatotic Liver Disease	+	MASLD
+D065626	Metabolic Dysfunction-Associated Steatotic Liver Disease	+	Metabolic Dysfunction Associated Steatotic Liver Disease
+D065626	Metabolic Dysfunction-Associated Steatotic Liver Disease	+	Metabolic Dysfunction-Associated Steatotic Liver Disease
+D065626	Metabolic Dysfunction-Associated Steatotic Liver Disease	+	Metabolic Dysfunction-Associated Steatotic Liver MASL
+D065626	Metabolic Dysfunction-Associated Steatotic Liver Disease	-	Metabolic Dysfunction-Associated Steatohepatitis
+D065626	Metabolic Dysfunction-Associated Steatotic Liver Disease	-	Nonalcoholic Steatohepatitides
+D065626	Metabolic Dysfunction-Associated Steatotic Liver Disease	-	Nonalcoholic Steatohepatitis
+D065626	Metabolic Dysfunction-Associated Steatotic Liver Disease	-	Steatohepatitides, Nonalcoholic
+D065626	Metabolic Dysfunction-Associated Steatotic Liver Disease	-	Steatohepatitis, Nonalcoholic
+D065886	Neurodevelopmental Disorders	-	Child Mental Disorder
+D065886	Neurodevelopmental Disorders	-	Child Mental Disorders
+D065886	Neurodevelopmental Disorders	-	Disorder, Child Mental
+D065886	Neurodevelopmental Disorders	-	Mental Disorder, Child
+D065886	Neurodevelopmental Disorders	-	Mental Disorders Diagnosed in Childhood
+D065886	Neurodevelopmental Disorders	-	Mental Disorders Usually Diagnosed in Infancy, Childhood or Adolescence
+D065886	Neurodevelopmental Disorders	-	Mental Disorders, Child
+D066126	Cardiotoxicity	+	Cardiotoxic Effects
+D066126	Cardiotoxicity	+	Toxic Cardiomyopathy
+D066289	Data Curation	+	Biocuration
+D066289	Data Curation	+	Biocurations
+D066330	Printing, Three-Dimensional	+	Additive Manufacturing

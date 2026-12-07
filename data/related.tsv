@@ -520,7 +520,7 @@ D000084062	Skeletal Muscle Enlargement	D006965	Hyperplasia
 D000084062	Skeletal Muscle Enlargement	D006984	Hypertrophy
 D000084062	Skeletal Muscle Enlargement	D018482	Muscle, Skeletal
 D000084063	Reinfection	D000085343	Latent Infection
-D000084462	Hyperthermia	D006979	Hyperthermia, Induced
+D000084462	Hyperthermia	D006979	Hyperthermia Therapy
 D000084462	Hyperthermia	D008305	Malignant Hyperthermia
 D000084802	Caregiver Burden	D017028	Caregivers
 D000084902	Sustenance	D009751	Nutritional Requirements
@@ -552,7 +552,6 @@ D000087502	Brain-Gut Axis	D000069196	Gastrointestinal Microbiome
 D000087522	Cyanobacteria Toxins	D014121	Toxoids
 D000088064	Elite Controllers	D058070	Asymptomatic Diseases
 D000088102	Orthorexia Nervosa	D000072001	Diet, Healthy
-D000088342	Aerosolized Particles and Droplets	D000336	Aerosols
 D000088362	Opsonization	D009895	Opsonin Proteins
 D000088522	Overdiagnosis	D062528	Medicalization
 D000088543	Aquatic Therapy	D001452	Balneology
@@ -640,6 +639,7 @@ D000095488	Nicotine Replacement Therapy	D061485	Tobacco Use Cessation Devices
 D000095500	Diet, Plant-Based	D000066988	Vegetarians
 D000095500	Diet, Plant-Based	D060434	Herbivory
 D000095582	Disaster Nursing	D054597	Disaster Medicine
+D000095583	Continuous Glucose Monitoring	D000099342	Continuous Glucose Monitoring Device
 D000095602	Angucyclines and Angucyclinones	D000880	Anthraquinones
 D000095644	Intestinal Barrier Function	D007408	Intestinal Absorption
 D000095742	Red Light	D010778	Photochemotherapy
@@ -656,7 +656,6 @@ D000096042	Symptom Burden	D012720	Severity of Illness Index
 D000096042	Symptom Burden	D018434	Sickness Impact Profile
 D000096062	Post-Exercise Recovery	D012146	Rest
 D000096102	Public Health Infrastructure	D006295	Health Resources
-D000096104	Biocuration	D008492	Medical Informatics Computing
 D000096182	Treatment Delay	D061665	Time-to-Treatment
 D000096224	Gender-Nonconforming Persons	D005783	Gender Identity
 D000096224	Gender-Nonconforming Persons	D063106	Transgender Persons
@@ -702,6 +701,16 @@ D000099114	Surrogacy	D013533	Gestational Carriers
 D000099123	Epitranscriptome	D012323	RNA Processing, Post-Transcriptional
 D000099126	Glycobiology	D054794	Glycomics
 D000099312	Cognitive Enhancement	D018697	Nootropic Agents
+D000099321	Aneurysm Flow Diverters	D000094682	Endovascular Aneurysm Repair
+D000099364	Nuclear Receptor Coactivator 4	D019189	Iron Metabolism Disorders
+D000099367	Sleep-Wake Cycle	D012890	Sleep
+D000099367	Sleep-Wake Cycle	D014851	Wakefulness
+D000099370	Lipophilicity	D057927	Hydrophobic and Hydrophilic Interactions
+D000099398	Autoimmune Sensorineural Hearing Loss	D006312	Hearing Loss, Bilateral
+D000099419	All-on-Four	D007575	Jaw, Edentulous
+D000099501	Stabilometry	D011187	Posture
+D000099529	Traditional Birth Attendants	D008880	Midwifery
+D000099529	Traditional Birth Attendants	D059037	Doulas
 D000101	Acetyl-CoA C-Acetyltransferase	D000102	Acetyl-CoA C-Acyltransferase
 D000102	Acetyl-CoA C-Acyltransferase	D000101	Acetyl-CoA C-Acetyltransferase
 D000109	Acetylcholine	D011950	Receptors, Cholinergic
@@ -1046,7 +1055,7 @@ D001078	APUD Cells	D019858	Enteroendocrine Cells
 D001079	Apudoma	D009377	Multiple Endocrine Neoplasia
 D001098	Spider Bites	D013111	Spider Venoms
 D001103	Arboviruses	D001116	Arenaviridae
-D001103	Arboviruses	D002043	Bunyaviridae
+D001103	Arboviruses	D002043	Peribunyaviridae
 D001103	Arboviruses	D012087	Reoviridae
 D001103	Arboviruses	D014035	Togaviridae
 D001103	Arboviruses	D018067	Flaviviridae
@@ -1468,7 +1477,7 @@ D002375	Catalepsy	D002389	Catatonia
 D002375	Catalepsy	D046352	Freezing Reaction, Cataleptic
 D002385	Cataplexy	D002375	Catalepsy
 D002387	Cataract Extraction	D001036	Aphakia, Postcataract
-D002387	Cataract Extraction	D007910	Lenses, Intraocular
+D002387	Cataract Extraction	D007910	Intraocular Lenses
 D002387	Cataract Extraction	D019591	Pseudophakia
 D002388	Catastrophic Illness	D007354	Insurance, Major Medical
 D002389	Catatonia	D002375	Catalepsy
@@ -2324,6 +2333,7 @@ D004837	Epinephrine	D011941	Receptors, Adrenergic
 D004843	Epistasis, Genetic	D020412	Multifactorial Inheritance
 D004843	Epistasis, Genetic	D060045	Genes, Modifier
 D004854	Herpesvirus 4, Human	D015673	Fatigue Syndrome, Chronic
+D004856	Postural Balance	D000099501	Stabilometry
 D004864	Equipment and Supplies	D002379	Catalogs, Commercial as Topic
 D004866	Equipment Contamination	D050456	Fomites
 D004867	Equipment Design	D003779	Denture Design
@@ -2485,7 +2495,7 @@ D005333	Fetus	D033042	Fetal Research
 D005334	Fever	D000893	Anti-Inflammatory Agents
 D005334	Fever	D000894	Anti-Inflammatory Agents, Non-Steroidal
 D005334	Fever	D006360	Heat-Shock Proteins
-D005334	Fever	D006979	Hyperthermia, Induced
+D005334	Fever	D006979	Hyperthermia Therapy
 D005334	Fever	D008305	Malignant Hyperthermia
 D005334	Fever	D011749	Pyrogens
 D005336	Fiber Optic Technology	D055100	Optical Fibers
@@ -2838,6 +2848,7 @@ D006309	Hearing	D001844	Bone Conduction
 D006311	Hearing Disorders	D019986	Persons with Hearing Disabilities
 D006312	Hearing Loss, Bilateral	D003638	Deafness
 D006313	Hearing Loss, Central	D000160	Vestibulocochlear Nerve Diseases
+D006319	Hearing Loss, Sensorineural	D003639	Hearing Loss, Sudden
 D006321	Heart	D000790	Angiocardiography
 D006321	Heart	D000889	Anti-Arrhythmia Agents
 D006321	Heart	D001450	Ballistocardiography
@@ -2869,7 +2880,7 @@ D006355	Heart-Lung Machine	D010106	Oxygenators
 D006356	Heartburn	D005764	Gastroesophageal Reflux
 D006358	Hot Temperature	D002151	Calorimetry
 D006358	Hot Temperature	D003889	Desert Climate
-D006358	Hot Temperature	D006979	Hyperthermia, Induced
+D006358	Hot Temperature	D006979	Hyperthermia Therapy
 D006358	Hot Temperature	D014329	Tropical Climate
 D006358	Hot Temperature	D017694	Rewarming
 D006360	Heat-Shock Proteins	D000076249	Heat Shock Transcription Factors
@@ -3026,8 +3037,8 @@ D006973	Hypertension	D014655	Vascular Resistance
 D006974	Hypertension, Malignant	D020343	Hypertensive Encephalopathy
 D006975	Hypertension, Portal	D011170	Portasystemic Shunt, Surgical
 D006976	Hypertension, Pulmonary	D011660	Pulmonary Heart Disease
-D006979	Hyperthermia, Induced	D000084462	Hyperthermia
-D006979	Hyperthermia, Induced	D006358	Hot Temperature
+D006979	Hyperthermia Therapy	D000084462	Hyperthermia
+D006979	Hyperthermia Therapy	D006358	Hot Temperature
 D006980	Hyperthyroidism	D008135	Long-Acting Thyroid Stimulator
 D006980	Hyperthyroidism	D013956	Antithyroid Agents
 D006983	Hypertrichosis	D006628	Hirsutism
@@ -3208,7 +3219,7 @@ D007372	Interferons	D017471	Receptors, Interferon
 D007375	Interleukin-1	D017472	Receptors, Interleukin-1
 D007376	Interleukin-2	D015375	Receptors, Interleukin-2
 D007377	Interleukin-3	D016185	Receptors, Interleukin-3
-D007391	International Cooperation	D003226	Congresses as Topic
+D007391	International Cooperation	D003226	Conference Proceedings as Topic
 D007393	International Educational Exchange	D005550	Foreign Medical Graduates
 D007398	Interpersonal Relations	D017004	Codependency, Psychological
 D007398	Interpersonal Relations	D033062	Friends
@@ -3239,7 +3250,7 @@ D007473	Ion Channels	D016623	Ion Pumps
 D007475	Ion Exchange Resins	D002852	Chromatography, Ion Exchange
 D007476	Ionophores	D002463	Cell Membrane Permeability
 D007486	Ipecac	D004640	Emetine
-D007486	Ipecac	D028503	Cephaelis
+D007486	Ipecac	D032069	Psychotria
 D007495	Iridium	D007496	Iridium Radioisotopes
 D007501	Iron	D005290	Ferric Compounds
 D007501	Iron	D005293	Ferritins
@@ -3269,7 +3280,7 @@ D007596	Joints	D001175	Arthrography
 D007596	Joints	D001178	Arthroplasty
 D007596	Joints	D001182	Arthroscopy
 D007599	Judaism	D007585	Jews
-D007603	Jurisprudence	D005553	Forensic Dentistry
+D007603	Jurisprudence	D005553	Forensic Odontology
 D007603	Jurisprudence	D005554	Forensic Medicine
 D007603	Jurisprudence	D033241	Lawyers
 D007606	Juxtaglomerular Apparatus	D012083	Renin
@@ -3368,7 +3379,7 @@ D007888	Leigh Disease	D030401	Cytochrome-c Oxidase Deficiency
 D007891	Leishmania	D019199	Leishmaniavirus
 D007903	Lens Capsule, Crystalline	D019923	Capsulorhexis
 D007908	Lens, Crystalline	D001035	Aphakia
-D007910	Lenses, Intraocular	D019654	Lens Implantation, Intraocular
+D007910	Intraocular Lenses	D019654	Intraocular Lens Implantation
 D007918	Leprosy	D007917	Leprostatic Agents
 D007926	Lesch-Nyhan Syndrome	D007041	Hypoxanthine Phosphoribosyltransferase
 D007938	Leukemia	D017254	Leukemic Infiltration
@@ -3610,8 +3621,6 @@ D008566	Membranes	D008565	Membrane Proteins
 D008566	Membranes	D009441	Neurilemma
 D008566	Membranes	D009685	Nuclear Envelope
 D008566	Membranes	D013583	Synovial Membrane
-D008570	Memory, Short-Term	D000098417	Long Short Term Memory
-D008575	Meniere Disease	D018159	Endolymphatic Hydrops
 D008575	Meniere Disease	D062086	Transtympanic Micropressure Treatment
 D008581	Meningitis	D013353	Subdural Effusion
 D008581	Meningitis	D055756	Meningeal Carcinomatosis
@@ -3662,6 +3671,7 @@ D008866	Microsurgery	D042282	Microdissection
 D008870	Microtubules	D050257	Tubulin Modulators
 D008872	Microwaves	D003972	Diathermy
 D008876	Middle Ear Ventilation	D000069356	Tympanocentesis
+D008880	Midwifery	D000099529	Traditional Birth Attendants
 D008880	Midwifery	D006700	Home Childbirth
 D008880	Midwifery	D009721	Nurse Midwives
 D008889	Military Personnel	D000079644	Military Health
@@ -3851,7 +3861,7 @@ D009372	Neoplasms, Connective Tissue	D012983	Soft Tissue Neoplasms
 D009374	Neoplasms, Experimental	D009368	Neoplasm Transplantation
 D009374	Neoplasms, Experimental	D014412	Tumor Virus Infections
 D009376	Neoplasms, Hormone-Dependent	D018931	Antineoplastic Agents, Hormonal
-D009378	Neoplasms, Multiple Primary	D016609	Neoplasms, Second Primary
+D009378	Multiple Primary Neoplasms	D016609	Neoplasms, Second Primary
 D009381	Neoplasms, Radiation-Induced	D007953	Leukemia, Radiation-Induced
 D009381	Neoplasms, Radiation-Induced	D016609	Neoplasms, Second Primary
 D009384	Paraneoplastic Endocrine Syndromes	D000182	ACTH Syndrome, Ectopic
@@ -3880,6 +3890,7 @@ D009456	Neurofibromatosis 1	D016514	Genes, Neurofibromatosis 1
 D009456	Neurofibromatosis 1	D025542	Neurofibromin 1
 D009456	Neurofibromatosis 1	D044542	LEOPARD Syndrome
 D009462	Neurology	D009422	Nervous System Diseases
+D009462	Neurology	D009488	Neurosciences
 D009469	Neuromuscular Junction	D009466	Neuromuscular Blocking Agents
 D009469	Neuromuscular Junction	D009467	Neuromuscular Depolarizing Agents
 D009469	Neuromuscular Junction	D011950	Receptors, Cholinergic
@@ -4066,10 +4077,8 @@ D010036	Otolaryngology	D010038	Otorhinolaryngologic Diseases
 D010036	Otolaryngology	D013506	Otologic Surgical Procedures
 D010036	Otolaryngology	D013517	Otorhinolaryngologic Surgical Procedures
 D010036	Otolaryngology	D059747	Nasal Surgical Procedures
-D010038	Otorhinolaryngologic Diseases	D004427	Ear Diseases
-D010038	Otorhinolaryngologic Diseases	D007818	Laryngeal Diseases
-D010038	Otorhinolaryngologic Diseases	D009668	Nose Diseases
-D010038	Otorhinolaryngologic Diseases	D010608	Pharyngeal Diseases
+D010038	Otorhinolaryngologic Diseases	D000072220	Otolaryngologists
+D010038	Otorhinolaryngologic Diseases	D013517	Otorhinolaryngologic Surgical Procedures
 D010040	Otosclerosis	D005276	Fenestration, Labyrinth
 D010040	Otosclerosis	D013200	Stapes Mobilization
 D010044	Outpatient Clinics, Hospital	D000553	Ambulatory Care
@@ -4409,7 +4418,7 @@ D011064	Poly Adenosine Diphosphate Ribose	D011065	Poly(ADP-ribose) Polymerases
 D011065	Poly(ADP-ribose) Polymerases	D000074747	Poly ADP Ribosylation
 D011083	Polycyclic Compounds	D006571	Heterocyclic Compounds
 D011084	Polycyclic Aromatic Hydrocarbons	D000072473	Fused-Ring Compounds
-D011085	Polycystic Ovary Syndrome	D017588	Hyperandrogenism
+D011085	Polyendocrine Metabolic Ovarian Syndrome	D017588	Hyperandrogenism
 D011111	Polymyalgia Rheumatica	D013700	Giant Cell Arteritis
 D011123	Polyploidy	D059007	Polytene Chromosomes
 D011125	Adenomatous Polyposis Coli	D005736	Gardner Syndrome
@@ -4434,6 +4443,7 @@ D011168	Portal System	D011172	Portography
 D011169	Portal Vein	D011172	Portography
 D011171	Portoenterostomy, Hepatic	D001656	Biliary Atresia
 D011182	Postoperative Care	D026741	Physical Therapy Modalities
+D011187	Posture	D000099501	Stabilometry
 D011187	Posture	D007024	Hypotension, Orthostatic
 D011187	Posture	D007697	Kinesics
 D011187	Posture	D056888	Patient Positioning
@@ -4900,7 +4910,7 @@ D012729	Sex Chromosome Aberrations	D025064	Sex Chromosome Disorders
 D012729	Sex Chromosome Aberrations	D058533	Sex Chromosome Disorders of Sex Development
 D012732	Sex Determination Analysis	D012723	Sex
 D012733	Sex Differentiation	D019849	Sex Determination Processes
-D012734	Disorders of Sex Development	D014189	Transsexualism
+D012734	Disorders of Sex Development	D014189	Transgender Identity
 D012734	Disorders of Sex Development	D063106	Transgender Persons
 D012736	Sex Education	D000074384	Sexual Health
 D012738	Sex Hormone-Binding Globulin	D000727	Androgen-Binding Protein
@@ -4943,6 +4953,7 @@ D012886	Skull	D002508	Cephalometry
 D012886	Skull	D003399	Craniotomy
 D012886	Skull	D007427	Intracranial Pressure
 D012886	Skull	D014207	Trephining
+D012890	Sleep	D000099367	Sleep-Wake Cycle
 D012890	Sleep	D017286	Polysomnography
 D012897	Slow Virus Diseases	D017096	Prion Diseases
 D012903	Smell	D000857	Olfaction Disorders
@@ -5361,9 +5372,9 @@ D014185	Transplantation, Isogeneic	D064596	Isografts
 D014187	Transportation of Patients	D055805	Moving and Lifting Patients
 D014187	Transportation of Patients	D058254	Stretchers
 D014188	Transposition of Great Vessels	D000069278	Arterial Switch Operation
-D014189	Transsexualism	D057829	Gender-Affirming Procedures
-D014189	Transsexualism	D057830	Gender-Affirming Surgery
-D014189	Transsexualism	D063106	Transgender Persons
+D014189	Transgender Identity	D057829	Gender-Affirming Procedures
+D014189	Transgender Identity	D057830	Gender-Affirming Surgery
+D014189	Transgender Identity	D063106	Transgender Persons
 D014194	Traumatology	D014947	Wounds and Injuries
 D014194	Traumatology	D061906	Advanced Trauma Life Support Care
 D014197	Trees	D065928	Forests
@@ -5574,6 +5585,7 @@ D014841	von Willebrand Factor	D056725	von Willebrand Disease, Type 1
 D014841	von Willebrand Factor	D056728	von Willebrand Disease, Type 2
 D014841	von Willebrand Factor	D056729	von Willebrand Disease, Type 3
 D014849	Waardenburg Syndrome	D016116	Piebaldism
+D014851	Wakefulness	D000099367	Sleep-Wake Cycle
 D014851	Wakefulness	D007319	Sleep Initiation and Maintenance Disorders
 D014857	Warfare	D003130	Combat Disorders
 D014857	Warfare	D014754	Violence
@@ -6057,7 +6069,7 @@ D016588	Anticarcinogenic Agents	D000970	Antineoplastic Agents
 D016588	Anticarcinogenic Agents	D016587	Antimutagenic Agents
 D016591	Histocytological Preparation Techniques	D053000	Analytic Sample Preparation Methods
 D016606	Thyroid Nodule	D006044	Goiter, Nodular
-D016609	Neoplasms, Second Primary	D009378	Neoplasms, Multiple Primary
+D016609	Neoplasms, Second Primary	D009378	Multiple Primary Neoplasms
 D016631	Lewy Bodies	D000080874	Synucleinopathies
 D016631	Lewy Bodies	D010300	Parkinson Disease
 D016631	Lewy Bodies	D020961	Lewy Body Disease
@@ -6298,8 +6310,8 @@ D017603	Signal Detection, Psychological	D012684	Sensory Thresholds
 D017606	Chlorine Compounds	D006843	Hydrocarbons, Chlorinated
 D017619	Hemibody Irradiation	D014916	Whole-Body Irradiation
 D017624	WAGR Syndrome	D016162	Genes, Wilms Tumor
-D017629	Gap Junctions	D017630	Connexins
-D017630	Connexins	D056266	Erythrokeratodermia Variabilis
+D017629	Gap Junctions	D017630	Gap Junction Proteins
+D017630	Gap Junction Proteins	D056266	Erythrokeratodermia Variabilis
 D017634	Self Tolerance	D001327	Autoimmune Diseases
 D017634	Self Tolerance	D017635	Clonal Anergy
 D017634	Self Tolerance	D017637	Clonal Deletion
@@ -6379,7 +6391,6 @@ D018101	Mice, Inbred mdx	D009136	Muscular Dystrophies
 D018106	CD28 Antigens	D018122	B7-1 Antigen
 D018149	Glucose Intolerance	D003920	Diabetes Mellitus
 D018149	Glucose Intolerance	D005951	Glucose Tolerance Test
-D018159	Endolymphatic Hydrops	D008575	Meniere Disease
 D018159	Endolymphatic Hydrops	D062086	Transtympanic Micropressure Treatment
 D018166	Health Care Reform	D018855	Single-Payer System
 D018168	Receptors, Retinoic Acid	D012177	Retinol-Binding Proteins
@@ -6756,8 +6767,8 @@ D019647	Oral Surgical Procedures	D013515	Surgery, Oral
 D019650	Hematopoietic Stem Cell Mobilization	D001781	Blood Component Removal
 D019650	Hematopoietic Stem Cell Mobilization	D018380	Hematopoietic Stem Cell Transplantation
 D019651	Plastic Surgery Procedures	D013518	Surgery, Plastic
-D019654	Lens Implantation, Intraocular	D007910	Lenses, Intraocular
-D019654	Lens Implantation, Intraocular	D019591	Pseudophakia
+D019654	Intraocular Lens Implantation	D007910	Intraocular Lenses
+D019654	Intraocular Lens Implantation	D019591	Pseudophakia
 D019655	Quantitative Trait, Heritable	D020412	Multifactorial Inheritance
 D019655	Quantitative Trait, Heritable	D040641	Quantitative Trait Loci
 D019655	Quantitative Trait, Heritable	D060045	Genes, Modifier
@@ -7441,7 +7452,6 @@ D028183	Loranthaceae	D028184	Phoradendron
 D028184	Phoradendron	D028183	Loranthaceae
 D028241	Camellia sinensis	D013662	Tea
 D028482	Hevea	D012408	Rubber
-D028503	Cephaelis	D007486	Ipecac
 D028601	Euthanasia, Active	D005066	Euthanasia, Passive
 D028601	Euthanasia, Active	D017236	Suicide, Assisted
 D028642	Persons with Psychiatric Disorders	D001523	Mental Disorders
@@ -7529,6 +7539,7 @@ D031300	Retinal Vasculitis	D012171	Retinal Vessels
 D031300	Retinal Vasculitis	D012173	Retinitis
 D031941	Hemorrhagic Septicemia, Viral	D006483	Hemorrhagic Septicemia
 D031948	Semiaquilegia	D031884	Aquilegia
+D032069	Psychotria	D007486	Ipecac
 D032085	Isochores	D001482	Base Composition
 D032085	Isochores	D020862	GC Rich Sequence
 D032306	Petunia	D027901	Acanthaceae
@@ -8026,7 +8037,7 @@ D050071	Bone Density Conservation Agents	D010024	Osteoporosis
 D050071	Bone Density Conservation Agents	D020845	Selective Estrogen Receptor Modulators
 D050071	Bone Density Conservation Agents	D050723	Fractures, Bone
 D050110	Bariatric Surgery	D049088	Bariatrics
-D050130	Oncolytic Virotherapy	D050504	Oncolytic Viruses
+D050130	Oncolytic Therapy	D050504	Oncolytic Viruses
 D050153	Abdominal Fat	D056128	Obesity, Abdominal
 D050172	Genes, X-Linked	D040181	Genetic Diseases, X-Linked
 D050174	Genetic Diseases, Y-Linked	D050173	Genes, Y-Linked
@@ -8064,7 +8075,7 @@ D050486	Serotonin Plasma Membrane Transport Proteins	D011985	Receptors, Serotoni
 D050487	Glycine Plasma Membrane Transport Proteins	D018009	Receptors, Glycine
 D050487	Glycine Plasma Membrane Transport Proteins	D018684	Glycine Agents
 D050489	Bunion, Tailor's	D006215	Hallux Valgus
-D050504	Oncolytic Viruses	D050130	Oncolytic Virotherapy
+D050504	Oncolytic Viruses	D050130	Oncolytic Therapy
 D050533	Glomerular Basement Membrane	D019867	Anti-Glomerular Basement Membrane Disease
 D050560	Homogentisate 1,2-Dioxygenase	D000474	Alkaptonuria
 D050596	Oncogene Fusion	D015514	Oncogene Proteins, Fusion
@@ -8452,7 +8463,7 @@ D056189	Viral Tropism	D018523	Tropism
 D056246	Chemistry, Analytic	D002624	Chemistry, Clinical
 D056265	Microbial Interactions	D059013	Microbial Consortia
 D056266	Erythrokeratodermia Variabilis	D007645	Keratoderma, Palmoplantar
-D056266	Erythrokeratodermia Variabilis	D017630	Connexins
+D056266	Erythrokeratodermia Variabilis	D017630	Gap Junction Proteins
 D056304	Genu Valgum	D012279	Rickets
 D056305	Genu Varum	D012279	Rickets
 D056325	Neuronal Tract-Tracers	D056347	Neuroanatomical Tract-Tracing Techniques
@@ -8577,7 +8588,6 @@ D057285	Precision Medicine	D066230	Patient-Specific Modeling
 D057286	Electronic Health Records	D008498	Medical Record Linkage
 D057386	Search Engine	D012984	Software
 D057545	Social Stigma	D012752	Shame
-D057567	Memory, Long-Term	D000098417	Long Short Term Memory
 D057668	Bloodless Medical and Surgical Procedures	D001802	Blood Substitutes
 D057668	Bloodless Medical and Surgical Procedures	D057725	Operative Blood Salvage
 D057685	Plant Weeds	D058728	Weed Control
@@ -8595,8 +8605,8 @@ D057792	Mirizzi Syndrome	D041781	Jaundice, Obstructive
 D057805	Pets	D001841	Human-Animal Bond
 D057826	Vitelliform Macular Dystrophy	D008268	Macular Degeneration
 D057828	Informed Consent By Minors	D003068	Coercion
-D057829	Gender-Affirming Procedures	D014189	Transsexualism
-D057830	Gender-Affirming Surgery	D014189	Transsexualism
+D057829	Gender-Affirming Procedures	D014189	Transgender Identity
+D057830	Gender-Affirming Surgery	D014189	Transgender Identity
 D057867	Endoleak	D019559	Capillary Leak Syndrome
 D057868	Anastomotic Leak	D000714	Anastomosis, Surgical
 D057885	Triploidy	D014314	Trisomy
@@ -8727,6 +8737,7 @@ D059007	Polytene Chromosomes	D062951	Endoreduplication
 D059013	Microbial Consortia	D056265	Microbial Interactions
 D059018	DNA Contamination	D005554	Forensic Medicine
 D059022	Food Safety	D000074341	Dietary Exposure
+D059037	Doulas	D000099529	Traditional Birth Attendants
 D059166	Osteology	D009985	Orthopedics
 D059168	Carotid Intima-Media Thickness	D017539	Tunica Intima
 D059168	Carotid Intima-Media Thickness	D017540	Tunica Media
@@ -8958,7 +8969,7 @@ D062951	Endoreduplication	D059007	Polytene Chromosomes
 D062985	Health Services for Transgender Persons	D063106	Transgender Persons
 D063106	Transgender Persons	D005783	Gender Identity
 D063106	Transgender Persons	D012734	Disorders of Sex Development
-D063106	Transgender Persons	D014189	Transsexualism
+D063106	Transgender Persons	D014189	Transgender Identity
 D063106	Transgender Persons	D062985	Health Services for Transgender Persons
 D063130	Maternal Death	D000099042	Pregnancy-Related Death
 D063168	Mandibular Osteotomy	D063175	Mandibular Reconstruction

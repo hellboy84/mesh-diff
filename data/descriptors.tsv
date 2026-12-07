@@ -218,7 +218,6 @@ D000068	Accreditation	1
 D000068016	Eubacteriales	1
 D000068036	Graphic Novel	2
 D000068037	South Sudan	4
-D000068079	Motor Disorders	1
 D000068097	Maternal Health	1
 D000068098	Seed Bank	1
 D000068099	Trauma and Stressor Related Disorders	1
@@ -1224,7 +1223,6 @@ D000073820	Scholarly Communication	1
 D000073839	Trisomy 13 Syndrome	1
 D000073840	Copper-Transporting ATPases	1
 D000073842	Trisomy 18 Syndrome	1
-D000073843	Equivalence Trial	2
 D000073846	Tobacco, Waterpipe	1
 D000073847	Smoking, Non-Tobacco Products	1
 D000073859	Survivorship	1
@@ -1306,7 +1304,7 @@ D000074082	Sodium-Hydrogen Exchanger 1	1
 D000074083	Sodium-Hydrogen Exchanger 3	1
 D000074084	THP-1 Cells	1
 D000074085	Mice, Knockout, ApoE	1
-D000074099	Equivalence Trials as Topic	1
+D000074099	Equivalence Trials	1
 D000074100	Funeral Homes	1
 D000074101	Cocaine Smoking	1
 D000074121	Protein Kinase C-theta	1
@@ -1503,7 +1501,7 @@ D000075442	Transplantation, Haploidentical	1
 D000075462	Serum Albumin, Human	1
 D000075482	Bedridden Persons	1
 D000075485	Population Health	1
-D000075522	Adaptive Clinical Trials as Topic	1
+D000075522	Adaptive Clinical Trials	1
 D000075523	Long-Acting Reversible Contraception	1
 D000075527	Prolotherapy	1
 D000075528	Aversive Agents	1
@@ -1600,7 +1598,6 @@ D000076282	Composting	1
 D000076302	Citrullination	1
 D000076322	Multimorbidity	1
 D000076342	Protein-Arginine Deiminases	1
-D000076362	Adaptive Clinical Trial	2
 D000076363	Academic Success	1
 D000076385	Diverticular Diseases	1
 D000076482	Daphniphyllum	1
@@ -2602,7 +2599,7 @@ D000087123	COVID-19 Nucleic Acid Testing	1
 D000087124	COVID-19 Serological Testing	1
 D000087162	N95 Respirators	1
 D000087222	Pseudoscience	1
-D000087302	Bias, Implicit	1
+D000087302	Implicit Bias	1
 D000087342	Self-Compassion	1
 D000087346	Sluggish Cognitive Tempo	1
 D000087366	Information Avoidance	1
@@ -2651,7 +2648,6 @@ D000088263	Mandibular Canal	1
 D000088282	Corticobasal Degeneration	1
 D000088302	HIV Non-Progressors	1
 D000088323	Vascular Depression	1
-D000088342	Aerosolized Particles and Droplets	1
 D000088343	Respiratory Aerosols and Droplets	1
 D000088362	Opsonization	1
 D000088383	Trogocytosis	1
@@ -2937,7 +2933,6 @@ D000092504	Fibula Fractures	1
 D000092522	Clinical Relevance	1
 D000092524	Femoral Fractures, Distal	1
 D000092525	Hoffa Fracture	1
-D000092526	Proximal Femoral Fractures	1
 D000092542	Dust Mite Allergy	1
 D000092562	Allergic Fungal Sinusitis	1
 D000092582	Drug Fever	1
@@ -3156,7 +3151,7 @@ D000095422	Psychological Safety	1
 D000095463	Photomechanical Print	2
 D000095482	RNA, Competitive Endogenous	1
 D000095483	Super Enhancers	1
-D000095485	Bulk Drugs	1
+D000095485	Active Pharmaceutical Ingredients	1
 D000095486	Cognitive Reflection	1
 D000095488	Nicotine Replacement Therapy	1
 D000095489	Dashboard Systems	1
@@ -3207,7 +3202,6 @@ D000096063	Post-Exercise Recovery Techniques	1
 D000096064	Sterilizing Immunity	1
 D000096102	Public Health Infrastructure	1
 D000096103	Comic Books as Topic	1
-D000096104	Biocuration	1
 D000096106	BNT162b5	1
 D000096122	Mitochondrial Processing Peptidase	1
 D000096142	Cutaneous Malignant Melanoma	1
@@ -3661,7 +3655,7 @@ D000099102	Persistent Postural-Perceptual Dizziness	1
 D000099103	Perilymphatic Fistula	1
 D000099105	Autoimmune Inner Ear Disease	1
 D000099106	Cervical Dizziness	1
-D000099110	Immunoediting, Cancer	1
+D000099110	Cancer Immunoediting	1
 D000099111	Dual-Task Tests	1
 D000099112	Carbon Nanomaterials	1
 D000099113	Carbon Quantum Dots	1
@@ -3684,7 +3678,7 @@ D000099138	Reverse Vaccinology	1
 D000099139	DNA Nanostructures	1
 D000099140	Plant-based Milk	1
 D000099141	Thermal Comfort	1
-D000099142	Radioembolization, Therapeutic	1
+D000099142	Therapeutic Radioembolization	1
 D000099144	Canadian Longitudinal Study on Aging	1
 D000099146	Autoimmune-Inflammatory Syndrome Induced by Adjuvants	1
 D000099147	Vascular Health	1
@@ -3811,6 +3805,126 @@ D000099313	Non-Melanoma Skin Neoplasms	1
 D000099314	Cutaneous Squamous Cell Carcinoma	1
 D000099316	Transcatheter Mitral Valve Replacement	1
 D000099317	Hippo Kinases	1
+D000099320	Virological Failure	1
+D000099321	Aneurysm Flow Diverters	1
+D000099322	Exon Skipping	1
+D000099323	Exon Skipping Therapy	1
+D000099326	Interferon-Induced Transmembrane Protein 1	1
+D000099327	Sodium-Hydrogen Exchanger Regulatory Factor	1
+D000099328	Nanozymes	1
+D000099332	Coronins	1
+D000099333	Genetic Code Expansion	1
+D000099334	Body Roundness Index	1
+D000099336	Drug Absorption	1
+D000099337	3beta-Hydroxysteroid Dehydrogenase Type 1	1
+D000099338	Lyn Protein-Tyrosine Kinase	1
+D000099339	Phoenixin	1
+D000099341	Respiratory Muscle Training	1
+D000099342	Continuous Glucose Monitoring Device	1
+D000099343	Digital Phenotyping	1
+D000099344	Hormone Receptor Positive Breast Cancer	1
+D000099348	Olfactory Tract	1
+D000099351	Phyllanthaceae	1
+D000099353	Engrailed Transcription Factors	1
+D000099354	Sports Physiology	1
+D000099355	Digital Twins	1
+D000099357	Forkhead Box Protein P3	1
+D000099358	Thioesters	1
+D000099359	Unilateral Sensorineural Hearing Loss	1
+D000099361	Ferritinophagy	1
+D000099364	Nuclear Receptor Coactivator 4	1
+D000099365	Ankyrin Repeat Proteins	1
+D000099367	Sleep-Wake Cycle	1
+D000099368	Non-Carious Cervical Lesions	1
+D000099369	Clipping	2
+D000099370	Lipophilicity	1
+D000099371	CASK Kinase	1
+D000099372	alpha-Gal Syndrome	1
+D000099373	Mountainous Regions	4
+D000099374	Phenylpropanoids	1
+D000099375	Phenylethanoids	1
+D000099376	Pertuzumab	1
+D000099377	Pulmonary Rehabilitation	1
+D000099378	Hematopoietic Progenitor Kinase 1	1
+D000099379	Combretastatins	1
+D000099383	Testosterone Replacement Therapy	1
+D000099385	Cupins	1
+D000099386	Mississippi River Valley	4
+D000099387	Pyrazolopyrimidines	1
+D000099388	STAT3 Inhibitors	1
+D000099389	Pathogen-Associated Molecular Patterns	1
+D000099391	Molecular Glues	1
+D000099395	Metaverse	1
+D000099396	Wolframin	1
+D000099397	C1 Compounds	1
+D000099398	Autoimmune Sensorineural Hearing Loss	1
+D000099400	Cell Factories	1
+D000099403	High Altitude Pulmonary Edema	1
+D000099404	Oral Microbiome	1
+D000099405	Cleaning Products	1
+D000099407	Digital Economy	1
+D000099409	Generally Recognized as Safe	1
+D000099410	Obstetric Violence	1
+D000099411	Phylodynamics	1
+D000099412	Pannexins	1
+D000099417	Complement C3a Receptors	1
+D000099418	Memory Engram	1
+D000099419	All-on-Four	1
+D000099420	Transdiagnostic Intervention	1
+D000099421	Medical Gas	1
+D000099422	Miasma Theory	1
+D000099424	Quantum Computing	1
+D000099426	Nutrition Counseling	1
+D000099429	Patagonia	4
+D000099431	Thromboprophylaxis	1
+D000099433	Single-Session Intervention	1
+D000099435	Anticipatory Grief	1
+D000099436	Fibroblast Growth Factor 21	1
+D000099437	Palliative Sedation	1
+D000099439	Customer Services	1
+D000099441	Fear of Missing Out	1
+D000099445	Private Equity	1
+D000099446	Perineal Tear	1
+D000099447	Clinician Researcher	1
+D000099449	Health Psychology	1
+D000099452	Missing Data	1
+D000099453	Multiple Imputation	1
+D000099454	Sarcopenic Obesity	1
+D000099455	Sexting	1
+D000099457	Neurodiversity	1
+D000099460	Public Health Program Planning	1
+D000099461	Esophagotomy	1
+D000099462	Pyralidae	1
+D000099466	Left Bundle Branch Area Pacing	1
+D000099468	Genetic Counselors	1
+D000099470	Oncoplastic Surgical Procedures	1
+D000099473	Therapeutic Writing	1
+D000099474	Empirical Treatment	1
+D000099478	Sex Offenders	1
+D000099480	Fibularis Muscles	1
+D000099483	Metabolic Dysfunction-Associated Steatohepatitis	1
+D000099484	Cryptogenic Steatotic Liver Disease	1
+D000099485	Metabolic and Alcohol Associated Liver Disease	1
+D000099487	Aortic Valve Neocuspidization	1
+D000099488	Professional Caregivers	1
+D000099491	Myocardial Fibrosis	1
+D000099492	Bioink	1
+D000099493	Heat Shock Protein 90 beta Family Member 1	1
+D000099499	Advanced Paternal Age	1
+D000099501	Stabilometry	1
+D000099502	Sequestrectomy	1
+D000099503	Covert Consciousness	1
+D000099505	Microbiome Therapeutics	1
+D000099507	Value of Information Analysis	1
+D000099508	Leydig Insulin-Like Proteins	1
+D000099511	Heterochromia Iridum	1
+D000099512	All of Us Research Program	1
+D000099513	Impostor Phenomenon	1
+D000099520	Amazonia	4
+D000099522	Activity Regulated Cytoskeletal-Associated Protein	1
+D000099523	Tunneling Nanotubes	1
+D000099527	Evidence Synthesis as Topic	1
+D000099529	Traditional Birth Attendants	1
 D000100	Acetrizoic Acid	1
 D000101	Acetyl-CoA C-Acetyltransferase	1
 D000102	Acetyl-CoA C-Acyltransferase	1
@@ -5660,7 +5774,7 @@ D002037	Bundle-Branch Block	1
 D002038	Bungarotoxins	1
 D002040	Levobunolol	1
 D002042	Bunyamwera virus	1
-D002043	Bunyaviridae	1
+D002043	Peribunyaviridae	1
 D002044	Bunyaviridae Infections	1
 D002045	Bupivacaine	1
 D002046	Bupranolol	1
@@ -6797,7 +6911,7 @@ D003221	Confusion	1
 D003223	Congo	4
 D003224	Congo Red	1
 D003225	Hemorrhagic Fever Virus, Crimean-Congo	1
-D003226	Congresses as Topic	1
+D003226	Conference Proceedings as Topic	1
 D003227	Conjugation, Genetic	1
 D003228	Conjunctiva	1
 D003229	Conjunctival Diseases	1
@@ -8722,8 +8836,8 @@ D005230	Fatty Acids, Nonesterified	1
 D005231	Fatty Acids, Unsaturated	1
 D005232	Fatty Acids, Volatile	1
 D005233	Fatty Alcohols	1
-D005234	Fatty Liver	1
-D005235	Fatty Liver, Alcoholic	1
+D005234	Steatotic Liver Disease	1
+D005235	Alcohol-Associated Hepatic Steatosis	1
 D005236	Favism	1
 D005239	Fear	1
 D005240	Feasibility Studies	1
@@ -8916,7 +9030,7 @@ D005437	Flucytosine	1
 D005438	Fludrocortisone	1
 D005439	Flufenamic Acid	1
 D005440	Fluid Therapy	1
-D005441	Fluids and Secretions	1
+D005441	Body Substances	1
 D005442	Flumazenil	1
 D005443	Flumethasone	1
 D005444	Flunarizine	1
@@ -9024,7 +9138,7 @@ D005549	Foreign-Body Reaction	1
 D005550	Foreign Medical Graduates	1
 D005551	Foreign Professional Personnel	1
 D005552	Forelimb	1
-D005553	Forensic Dentistry	1
+D005553	Forensic Odontology	1
 D005554	Forensic Medicine	1
 D005555	Forensic Psychiatry	1
 D005556	Form Perception	1
@@ -9685,7 +9799,7 @@ D006244	Hardness	1
 D006245	Hardness Tests	1
 D006246	Harmaline	1
 D006247	Harmine	1
-D006248	Harringtonines	1
+D006248	Cephalotaxine Alkaloids	1
 D006249	Hartmannella	1
 D006250	Hartnup Disease	1
 D006251	Harvey murine sarcoma virus	1
@@ -9952,7 +10066,7 @@ D006515	Hepatitis B virus	1
 D006516	Adenoviruses, Canine	1
 D006517	Murine hepatitis virus	1
 D006518	Hepatitis Viruses	1
-D006519	Hepatitis, Alcoholic	1
+D006519	Alcohol-Associated Hepatitis	1
 D006520	Hepatitis, Animal	1
 D006521	Hepatitis, Chronic	1
 D006522	Hepatitis, Infectious Canine	1
@@ -10046,7 +10160,7 @@ D006619	Hip Dysplasia, Canine	1
 D006620	Hip Fractures	1
 D006621	Hip Joint	1
 D006622	Hip Prosthesis	1
-D006623	von Hippel-Lindau Disease	1
+D006623	von Hippel-Lindau Syndrome	1
 D006624	Hippocampus	1
 D006625	Hippocratic Oath	1
 D006626	Hippurates	1
@@ -10223,7 +10337,7 @@ D006813	Humidity	1
 D006814	Hungary	4
 D006815	Hunger	1
 D006816	Huntington Disease	1
-D006818	Hyalin	1
+D006818	Hyalinization	1
 D006819	Hyaline Membrane Disease	1
 D006820	Hyaluronic Acid	1
 D006821	Hyaluronoglucosaminidase	1
@@ -10377,7 +10491,7 @@ D006975	Hypertension, Portal	1
 D006976	Hypertension, Pulmonary	1
 D006977	Hypertension, Renal	1
 D006978	Hypertension, Renovascular	1
-D006979	Hyperthermia, Induced	1
+D006979	Hyperthermia Therapy	1
 D006980	Hyperthyroidism	1
 D006981	Hyperthyroxinemia	1
 D006982	Hypertonic Solutions	1
@@ -11269,7 +11383,7 @@ D007906	Lens Subluxation	1
 D007907	Lens Nucleus, Crystalline	1
 D007908	Lens, Crystalline	1
 D007909	Lenses	1
-D007910	Lenses, Intraocular	1
+D007910	Intraocular Lenses	1
 D007911	Lentigo	1
 D007912	Lentinan	1
 D007913	Herpesvirus 1, Ranid	1
@@ -11451,11 +11565,11 @@ D008100	Liver Abscess	1
 D008101	Liver Abscess, Amebic	1
 D008102	Liver Circulation	1
 D008103	Liver Cirrhosis	1
-D008104	Liver Cirrhosis, Alcoholic	1
+D008104	Alcohol-Associated Liver Cirrhosis	1
 D008105	Liver Cirrhosis, Biliary	1
 D008106	Liver Cirrhosis, Experimental	1
 D008107	Liver Diseases	1
-D008108	Liver Diseases, Alcoholic	1
+D008108	Alcohol-Associated Liver Diseases	1
 D008109	Liver Diseases, Parasitic	1
 D008110	Liver Extracts	1
 D008111	Liver Function Tests	1
@@ -12670,7 +12784,7 @@ D009374	Neoplasms, Experimental	1
 D009375	Neoplasms, Glandular and Epithelial	1
 D009376	Neoplasms, Hormone-Dependent	1
 D009377	Multiple Endocrine Neoplasia	1
-D009378	Neoplasms, Multiple Primary	1
+D009378	Multiple Primary Neoplasms	1
 D009379	Neoplasms, Muscle Tissue	1
 D009380	Neoplasms, Nerve Tissue	1
 D009381	Neoplasms, Radiation-Induced	1
@@ -14316,7 +14430,7 @@ D011080	Polychloroterphenyl Compounds	1
 D011081	Polychondritis, Relapsing	1
 D011083	Polycyclic Compounds	1
 D011084	Polycyclic Aromatic Hydrocarbons	1
-D011085	Polycystic Ovary Syndrome	1
+D011085	Polyendocrine Metabolic Ovarian Syndrome	1
 D011086	Polycythemia	1
 D011087	Polycythemia Vera	1
 D011088	DNA Ligases	1
@@ -16331,7 +16445,7 @@ D013188	Sri Lanka	4
 D013189	SRS-A	1
 D013190	SSPE Virus	1
 D013191	Stachybotrys	1
-D013192	Staff Development	1
+D013192	Personnel Development	1
 D013193	Stainless Steel	1
 D013194	Staining and Labeling	1
 D013195	Stanford-Binet Test	1
@@ -17289,7 +17403,7 @@ D014185	Transplantation, Isogeneic	1
 D014186	Transportation	1
 D014187	Transportation of Patients	1
 D014188	Transposition of Great Vessels	1
-D014189	Transsexualism	1
+D014189	Transgender Identity	1
 D014190	Transvestism	1
 D014191	Tranylcypromine	1
 D014192	Trapidil	1
@@ -18563,7 +18677,7 @@ D015611	Hepatitis B Virus, Duck	1
 D015612	Phonophoresis	1
 D015613	Hepadnaviridae	1
 D015614	Histiocytosis	1
-D015615	Cystic Adenomatoid Malformation of Lung, Congenital	1
+D015615	Congenital Pulmonary Airway Malformation	1
 D015616	Histiocytosis, Non-Langerhans-Cell	1
 D015618	Histiocytosis, Sinus	1
 D015619	Respiratory System Abnormalities	1
@@ -19195,7 +19309,6 @@ D016425	Published Erratum	2
 D016426	Scientific Integrity Review	2
 D016427	Technical Report	2
 D016428	Journal Article	2
-D016429	Clinical Conference	2
 D016430	Clinical Trial	2
 D016431	Guideline	2
 D016433	News	2
@@ -20214,7 +20327,7 @@ D017624	WAGR Syndrome	1
 D017626	Cochlear Nucleus	1
 D017628	Microglia	1
 D017629	Gap Junctions	1
-D017630	Connexins	1
+D017630	Gap Junction Proteins	1
 D017632	Asbestos, Serpentine	1
 D017633	Magnesium Silicates	1
 D017634	Self Tolerance	1
@@ -20685,7 +20798,7 @@ D018189	Immunomagnetic Separation	1
 D018190	Neoplasm, Lymphatic Tissue	1
 D018191	Lymphangioma, Cystic	1
 D018192	Lymphangioleiomyomatosis	1
-D018193	Neoplasms, Complex and Mixed	1
+D018193	Complex and Mixed Neoplasms	1
 D018194	Adenomyoma	1
 D018195	Adenosarcoma	1
 D018196	Carcinoma, Adenosquamous	1
@@ -21922,7 +22035,7 @@ D019650	Hematopoietic Stem Cell Mobilization	1
 D019651	Plastic Surgery Procedures	1
 D019652	Extraction and Processing Industry	1
 D019653	Myeloablative Agonists	1
-D019654	Lens Implantation, Intraocular	1
+D019654	Intraocular Lens Implantation	1
 D019655	Quantitative Trait, Heritable	1
 D019656	Loss of Heterozygosity	1
 D019657	Solanaceae	1
@@ -22174,7 +22287,7 @@ D019951	DNA Polymerase beta	1
 D019954	Neurobehavioral Manifestations	1
 D019955	Conduct Disorder	1
 D019956	Stereotypic Movement Disorder	1
-D019957	Motor Skills Disorders	1
+D019957	Developmental Motor Disorders	1
 D019958	Attention Deficit and Disruptive Behavior Disorders	1
 D019959	Feeding and Eating Disorders of Childhood	1
 D019960	Elimination Disorders	1
@@ -23575,7 +23688,7 @@ D027521	Nepeta	1
 D027522	Marrubium	1
 D027523	Lavandula	1
 D027541	Mentha	1
-D027542	Rosmarinus	1
+D027542	Salvia rosmarinus	1
 D027543	Salvia officinalis	1
 D027544	Salvia	1
 D027561	Salvia miltiorrhiza	1
@@ -23659,7 +23772,6 @@ D028142	Berberis	1
 D028143	Mahonia	1
 D028144	Podophyllum peltatum	1
 D028145	Caulophyllum	1
-D028161	Valerianaceae	1
 D028162	Heliotropium	1
 D028163	Viscaceae	1
 D028181	Viscum	1
@@ -23700,7 +23812,6 @@ D028482	Hevea	1
 D028483	Abelmoschus	1
 D028501	Malva	1
 D028502	Polygonum	1
-D028503	Cephaelis	1
 D028521	Musa	1
 D028522	Musaceae	1
 D028523	Elettaria	1
@@ -24069,7 +24180,6 @@ D031041	Annona	1
 D031042	Asimina	1
 D031043	Guatteria	1
 D031044	Polyalthia	1
-D031045	Rollinia	1
 D031046	Uvaria	1
 D031048	Cnidium	1
 D031049	Eryngium	1
@@ -24121,7 +24231,6 @@ D031177	Carduus	1
 D031178	Carthamus	1
 D031179	Centaurea	1
 D031180	Cirsium	1
-D031181	Cnicus	1
 D031182	Echinops Plant	1
 D031183	Onopordum	1
 D031184	Sonchus	1
@@ -26479,7 +26588,6 @@ D049913	ACTH-Secreting Pituitary Adenoma	1
 D049914	DNA Repair-Deficiency Disorders	1
 D049915	Ipomoea nil	1
 D049916	Polyplacophora	1
-D049917	Dipsacaceae	1
 D049918	Salacia	1
 D049919	Erigeron	1
 D049920	Ralstonia pickettii	1
@@ -26518,7 +26626,7 @@ D050110	Bariatric Surgery	1
 D050111	Imino Sugars	1
 D050112	Imino Pyranoses	1
 D050113	Imino Furanoses	1
-D050130	Oncolytic Virotherapy	1
+D050130	Oncolytic Therapy	1
 D050150	Chalones	1
 D050151	Subcutaneous Fat	1
 D050152	Intra-Abdominal Fat	1
@@ -28707,7 +28815,7 @@ D055821	Poetry	2
 D055823	Cookbook	2
 D055824	Formulary	2
 D055825	National Institute of Neurological Disorders and Stroke (U.S.)	1
-D055826	Afghan Campaign 2001-	1
+D055826	Afghan Campaign, 2001-2021	1
 D055827	Integumentary System Physiological Phenomena	1
 D055847	Lynch Syndrome II	1
 D055848	Nuclear Power Plants	1
@@ -28831,8 +28939,8 @@ D056465	Retinoblastoma-Binding Protein 1	1
 D056466	Histone Demethylases	1
 D056484	Jumonji Domain-Containing Histone Demethylases	1
 D056485	Retinoblastoma-Binding Protein 2	1
-D056486	Chemical and Drug Induced Liver Injury	1
-D056487	Chemical and Drug Induced Liver Injury, Chronic	1
+D056486	Hepatotoxicity	1
+D056487	Chronic Hepatotoxicity	1
 D056488	Histone Chaperones	1
 D056489	Nucleoplasmins	1
 D056490	Nucleosome Assembly Protein 1	1
@@ -30885,7 +30993,7 @@ D065606	Metabolic Side Effects of Drugs and Substances	1
 D065607	Cytochrome P-450 Enzyme Inhibitors	1
 D065608	Renal Reabsorption	1
 D065609	Cytochrome P-450 CYP1A2 Inhibitors	1
-D065626	Non-alcoholic Fatty Liver Disease	1
+D065626	Metabolic Dysfunction-Associated Steatotic Liver Disease	1
 D065627	Familial Primary Pulmonary Hypertension	1
 D065628	Intestinal Reabsorption	1
 D065629	Peritoneal Absorption	1

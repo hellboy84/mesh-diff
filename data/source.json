@@ -1,21 +1,21 @@
 {
-  "file": "desc2026.xml",
-  "url": "https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/xmlmesh/desc2026.xml",
-  "last_modified": "Wed, 12 Aug 2026 18:05:02 GMT",
-  "content_length": 312952703,
+  "file": "desc2027.xml",
+  "url": "https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/xmlmesh/desc2027.xml",
+  "last_modified": "Tue, 01 Dec 2026 14:23:22 GMT",
+  "content_length": 314070625,
   "counts": {
-    "descriptors": 31110,
-    "dates": 31110,
-    "trees": 65360,
-    "concepts": 61794,
-    "concept_relations": 30684,
-    "terms": 267023,
-    "scopenotes": 33362,
-    "registry_numbers": 43245,
-    "qualifiers": 31110,
-    "related": 9213,
-    "entry_combinations": 1000,
-    "pharm_actions": 5084,
-    "notes": 103084
+    "descriptors": 31218,
+    "dates": 31218,
+    "trees": 65385,
+    "concepts": 62107,
+    "concept_relations": 30889,
+    "terms": 267911,
+    "scopenotes": 33533,
+    "registry_numbers": 43324,
+    "qualifiers": 31218,
+    "related": 9224,
+    "entry_combinations": 1008,
+    "pharm_actions": 5086,
+    "notes": 103500
   }
 }

@@ -1,0 +1,224 @@
+DescriptorUI	Name	OldParents	NewParents	OldTreeNumbers	NewTreeNumbers
+D000042	Absorption	Chemical Phenomena; Metabolism; Pharmacokinetics; Physical Phenomena	Chemical Phenomena; Physical Phenomena	G01.015, G02.010, G03.015, G03.787.024, G07.690.725.015	G01.015, G02.010
+D000067268	Isolated Heart Preparation	Investigative Techniques; Models, Animal	Models, Animal	E05.519, E05.598.750	E05.598.750
+D000067397	Nerve Agents	Chemical Warfare Agents; Specialty Uses of Chemicals	Chemical Warfare Agents	D27.720.599, D27.720.777.300.500	D27.720.777.300.500, D27.888.569.612.150.001
+D000067455	No-Show Patients	Office Visits; Patient Compliance; Patients	Office Visits; Patient Compliance; Patients	F01.100.150.750.500.600.750, F01.145.488.887.500.600.750, M01.643.550, N04.452.758.635.500, N05.300.150.800.500.600.750	F01.145.488.887.500.600.750, M01.643.550, N04.452.758.635.500, N05.300.150.800.500.600.750
+D000067491	Near Miss, Healthcare	Medical Errors; Medication Errors; Quality Assurance, Health Care	Medical Errors	E02.319.529.750, N02.421.450.500.750, N02.421.450.550, N04.761.700.594, N05.700.513	N02.421.450.550
+D000067699	Ataxin-3	Ataxins; Deubiquitinating Enzymes	Ataxins	D08.811.037.250, D12.776.631.069.875, D12.776.660.075.875	D12.776.631.069.875, D12.776.660.075.875
+D000067796	Whey	Milk	Dairy Products	A12.790.760, G07.203.100.700.750, G07.203.300.350.525.760, J02.200.700.750, J02.500.350.525.760	G07.203.300.350.526, J02.500.350.526
+D000067816	Whey Proteins	Milk Proteins; Whey	Milk Proteins	A12.790.520.500, A12.790.760.500, D12.776.256.159.750.816, G07.203.300.350.525.760.500, G07.203.300.428.159.812.500, J02.500.350.525.520.500, J02.500.350.525.760.500, J02.500.428.159.750.500	D12.776.256.159.750.816, G07.203.300.428.159.812.500, J02.500.428.159.750.500
+D000068236	Refugium	Ecological and Environmental Phenomena; Environment	Environment	G16.500.275.683, G16.500.819	G16.500.275.683
+D000068237	Distance Counseling	Counseling; Remote Consultation; Telemedicine	Counseling; Mental Health Teletherapy	F02.784.176.350, F04.408.413.437, H02.403.840.150, L01.462.500.847.652.138, N02.421.143.303.175, N02.421.461.363.437, N04.452.758.849.550.500, N04.590.374.800.138	F02.784.176.350, F04.408.413.437, F04.408.674.001, H02.403.840.300.001, L01.462.500.847.652.275.001, N02.421.143.303.175, N02.421.461.363.437, N02.421.461.472.001, N04.590.374.800.275.001
+D000068579	Celecoxib	Benzenesulfonamides; Pyrazoles; Sulfonamides	Benzenesulfonamides; Pyrazoles	D02.065.884.060.020, D02.455.426.559.389.085.020, D02.886.590.700.090.020, D02.886.590.700.247, D03.383.129.539.160	D02.065.884.060.020, D02.455.426.559.389.085.020, D02.886.590.700.090.020, D03.383.129.539.160
+D000068936	Theranostic Nanomedicine	Diagnosis; Medicine; Nanomedicine; Precision Medicine; Therapeutics	Diagnosis; Nanomedicine; Precision Medicine; Therapeutics	E01.894, E02.921, H01.603.600.500, H02.403.200.700.500, H02.403.845, J01.897.520.600.600.500	E01.894, E02.921, H01.603.600.500, H02.403.200.700.500, J01.897.520.600.600.500
+D000069341	Transitional Care	Continuity of Patient Care; Patient Care	Continuity of Patient Care	E02.760.169.812, E02.760.940, N02.421.585.169.812, N02.421.585.940, N04.590.233.727.210.812	E02.760.169.812, N02.421.585.169.812, N04.590.233.727.210.812
+D000069467	Fecal Microbiota Transplantation	Biological Therapy	Microbiome Therapeutics	E02.095.231	E02.095.567.150
+D000069537	Adult Day Care Centers	Community Health Services; Senior Centers	Senior Centers	J03.850.500, N02.421.143.065	J03.850.500, N02.421.143.913.001
+D000070585	Cadherin Related Proteins	Cell Adhesion Molecules; Membrane Proteins	Cell Adhesion Molecules	D09.400.430.890.200.188, D12.776.395.550.200.188, D12.776.543.131	D09.400.430.890.200.188, D12.776.395.550.200.188
+D000070696	Buttermilk	Cultured Milk Products; Fermented Beverages; Milk	Cultured Milk Products; Fermented Beverages	A12.790.250, G07.203.100.559.750, G07.203.100.700.313.222, G07.203.200.563.750, G07.203.300.350.300.222, G07.203.300.350.525.250, J02.200.559.750, J02.200.700.250, J02.350.594.750, J02.500.350.300.222, J02.500.350.525.250	G07.203.100.559.750, G07.203.100.700.313.222, G07.203.200.563.750, G07.203.300.350.300.222, J02.200.559.750, J02.350.500.001, J02.350.594.750, J02.500.350.300.222
+D000070716	Kefir	Cultured Milk Products; Fermented Beverages; Milk	Cultured Milk Products; Fermented Beverages	A12.790.375, G07.203.100.559.875, G07.203.100.700.313.666, G07.203.100.700.375, G07.203.200.563.875, G07.203.300.350.300.666, G07.203.300.350.525.375, J02.200.559.875, J02.200.700.375, J02.350.594.875, J02.500.350.300.666, J02.500.350.525.375	G07.203.100.559.875, G07.203.100.700.313.666, G07.203.200.563.875, G07.203.300.350.300.666, J02.200.559.875, J02.350.500.666, J02.350.594.875, J02.500.350.300.666
+D000070736	Koumiss	Alcoholic Beverages; Cultured Milk Products; Fermented Beverages; Milk	Alcoholic Beverages; Cultured Milk Products; Fermented Beverages	A12.790.438, G07.203.100.559.937, G07.203.100.700.313.777, G07.203.100.700.438, G07.203.200.563.937, G07.203.300.350.300.777, G07.203.300.350.525.438, J02.200.100.550, J02.200.559.937, J02.200.700.438, J02.350.594.937, J02.500.350.300.777, J02.500.350.525.438	G07.203.100.559.937, G07.203.100.700.313.777, G07.203.200.563.937, G07.203.300.350.300.777, J02.200.100.550, J02.200.559.937, J02.350.500.777, J02.350.594.937, J02.500.350.300.777
+D000071076	Network Meta-Analysis as Topic	Meta-Analysis as Topic	Meta-Analysis as Topic	E05.318.370.500.501	E05.318.370.346.500.501, E05.581.500.451.501.001, N05.715.360.325.410.515.001, N06.850.520.445.346.500.001
+D000071219	Global Burden of Disease	Cost of Illness; Health Services Research; Health Status Indicators	Cost of Illness; Health Services Research	N03.219.151.165.500, N05.425.184, N05.715.360.300.800.438.375.182.500, N06.850.520.308.980.438.475.046.500, N06.850.520.308.980.438.475.091	N03.219.151.165.500, N05.425.184, N05.715.360.300.800.438.375.182.500, N06.850.520.308.980.438.475.046.500
+D000071252	Mentoring	Education; Education, Professional	Teaching	I02.358.859, I02.588	I02.903.191
+D000071421	Life History Traits	Biological Evolution; Biological Phenomena	Biological Evolution	G05.045.513, G16.075.478, G16.575	G05.045.513, G16.075.478
+D000072017	Deubiquitinating Enzymes	Enzymes	Peptide Hydrolases	D08.811.037	D08.811.277.656.281
+D000072599	Cardiorespiratory Fitness	Athletic Performance; Health; Physical Fitness	Physical Fitness	G11.427.685.500, I03.450.642.845.054.300, I03.450.642.845.054.800.500, N01.400.150, N01.400.545.500	G11.427.685.500, I03.450.642.845.054.800.500, N01.400.545.500
+D000072896	Morgue	Health Facilities; Hospital Departments	Health Facilities	N02.278.216.500.968.467, N02.278.590, N04.452.442.452.422.467	N02.278.590
+D000073458	Data Warehousing	Data Management; Information Storage and Retrieval	Information Storage and Retrieval	L01.313.500.750.280.300, L01.470.563.500, L01.470.688	L01.313.500.750.280.300, L01.470.688
+D000073820	Scholarly Communication	Communication; Social Networking	Communication	L01.143.865, L01.143.910.500	L01.143.865
+D000073887	Vaccination Coverage	Preventive Health Services; Vaccination	Epidemiologic Methods	N02.421.726.758.310.890.750, N02.421.726.930	E05.318.871, N06.850.520.916
+D000073938	Risk Evaluation and Mitigation	Risk Assessment; Risk Management	Risk Assessment	N04.452.871.758, N06.850.505.715.750	N06.850.505.715.750
+D000074141	Circulating Tumor DNA	Cell-Free Nucleic Acids; DNA, Neoplasm	Cell-Free Nucleic Acids; DNA, Neoplasm; Extrachromosomal DNA	D13.444.154.500, D13.444.308.425.500	D13.444.154.500, D13.444.308.425.500, D13.444.308.579.001
+D000074749	Deubiquitinating Enzyme CYLD	Deubiquitinating Enzymes; Tumor Suppressor Proteins	Deubiquitinating Enzymes; Tumor Suppressor Proteins; Ubiquitin Thiolesterase	D08.811.037.375, D12.776.624.776.482	D08.811.277.352.897.850.001, D08.811.277.656.281.001, D12.776.624.776.482
+D000075162	Abuse-Deterrent Formulations	Central Nervous System Agents; Dosage Forms; Drug Delivery Systems; Physiological Effects of Drugs; Sensory System Agents	Dosage Forms; Drug Delivery Systems; Therapeutic Uses	D26.255.075, D27.505.696.034, D27.505.696.663.850.007, D27.505.954.427.005, E02.319.300.127, E05.916.250.500	D26.255.075, D27.505.954.001, E02.319.300.127, E05.916.250.500
+D000075686	COP9 Signalosome Complex	Multiprotein Complexes; Ubiquitin-Specific Proteases	Multiprotein Complexes	D05.500.139, D08.811.037.750.250, D08.811.277.656.300.887.375	D05.500.139
+D000076246	CCCTC-Binding Factor	Chromosomal Proteins, Non-Histone; DNA-Binding Proteins; Poly-ADP-Ribose Binding Proteins; Repressor Proteins	Chromosomal Proteins, Non-Histone; Poly-ADP-Ribose Binding Proteins; Repressor Proteins	D12.776.157.687.157, D12.776.260.120, D12.776.660.235.050, D12.776.660.720.157, D12.776.664.235.050, D12.776.930.780.563	D12.776.157.687.157, D12.776.260.703.150, D12.776.660.235.050, D12.776.660.720.157, D12.776.664.235.050, D12.776.930.780.563
+D000076251	Wearable Electronic Devices	Electrical Equipment and Supplies	Digital Health; Electrical Equipment and Supplies	E07.305.906	E07.305.906, L01.313.500.750.235.001, N04.590.374.178.001, N05.300.291.001
+D000076783	Adverse Childhood Experiences	Social Problems; Sociological Factors; Violence	Social Problems; Sociological Factors	I01.198.240.856.175, I01.880.735.035, I01.880.853.050	I01.880.735.035, I01.880.853.050
+D000077300	Bosentan	Benzenesulfonamides; Pyrimidines; Sulfonamides	Benzenesulfonamides; Pyrimidines	D02.065.884.060.005, D02.455.426.559.389.085.005, D02.886.590.700.090.005, D02.886.590.700.143, D03.383.742.060	D02.065.884.060.005, D02.455.426.559.389.085.005, D02.886.590.700.090.005, D03.383.742.060
+D000077320	Biomineralization	Biochemical Phenomena; Growth and Development; Musculoskeletal Development	Biochemical Phenomena; Musculoskeletal Development	G02.111.092, G07.345.155, G07.345.500.325.377.625.050, G11.427.578.050	G02.111.092, G07.345.500.325.377.625.050, G11.427.578.050
+D000077409	Tamsulosin	Benzenesulfonamides; Sulfonamides	Benzenesulfonamides	D02.065.884.060.700, D02.065.884.863, D02.455.426.559.389.085.700, D02.886.590.700.090.700, D02.886.590.700.863	D02.065.884.060.700, D02.455.426.559.389.085.700, D02.886.590.700.090.700
+D000078002	Posttraumatic Growth, Psychological	Adaptation, Psychological; Psychological Phenomena	Resilience, Psychological	F01.058.683, F02.647	F02.940.001
+D000078202	Systematic Reviews as Topic	Review Literature as Topic	Evidence Synthesis as Topic; Review Literature as Topic	L01.462.500.682.759.575	E05.318.370.346.502, E05.581.500.451.503, L01.462.500.682.759.575, N05.715.360.325.410.517, N06.850.520.445.346.502
+D000078462	Therapeutic Alliance	Professional-Patient Relations; Psychotherapeutic Processes; Psychotherapy	Psychotherapeutic Processes	F01.829.401.650.918, F04.754.720.605, F04.754.932	F04.754.720.605
+D000078522	Grain Proteins	Dietary Proteins; Plant Proteins; Plant Proteins, Dietary	Plant Proteins, Dietary	D12.776.256.395, D12.776.765.433, G07.203.300.428.920.225, J02.500.428.920.250	D12.776.256.920.001, D12.776.765.836.001, G07.203.300.428.920.225, J02.500.428.920.250
+D000078562	Fruit Proteins	Dietary Proteins; Plant Proteins; Plant Proteins, Dietary	Plant Proteins, Dietary	D12.776.256.356, D12.776.765.354, G07.203.300.428.920.113, J02.500.428.920.125	D12.776.256.920.002, D12.776.765.836.002, G07.203.300.428.920.113, J02.500.428.920.125
+D000078563	Nut Proteins	Fruit Proteins; Plant Proteins, Dietary	Plant Proteins, Dietary	D12.776.256.356.500, D12.776.765.354.500, G07.203.300.428.920.450, J02.500.428.920.375	D12.776.256.920.251, D12.776.765.836.251, G07.203.300.428.920.450, J02.500.428.920.375
+D000078663	Egocentrism	Personality; Self Concept	Psychological Phenomena	F01.752.343, F01.752.747.792.379	F02.002
+D000079282	Vaccine Excipients	Excipients; Pharmaceutic Aids	Excipients	D26.650.800, D27.720.744.770.419.500	D26.650.700.419.001, D27.720.744.770.419.500
+D000080122	Edible Films	Food Packaging; Product Packaging	Food Packaging	J01.576.423.850.600.200, J01.576.761.350	J01.576.423.200.375.002, J01.576.423.850.600.200, J01.576.761.400.001
+D000080423	Universal Health Care	Health Services Accessibility; Health Services Administration; Social Control, Formal	Health Services Accessibility; Organization and Administration; Social Control, Formal	N03.706.871, N04.590.374.350.875, N04.940	N03.706.871, N04.452.740, N04.590.374.350.875
+D000080882	Ribosomal Protein L10	Ribosome Subunits	Ribosomal Proteins	A11.284.430.214.190.875.811.870.350	D12.776.835.914
+D000082622	Preoperative Exercise	Exercise; Perioperative Care	Exercise; Preoperative Care	E02.760.731.850, E04.604.875, G11.427.410.698.277.531, I03.350.531, N02.421.585.722.850	E02.760.731.775.752, G11.427.410.698.277.531, I03.350.531
+D000083342	Health Belief Model	Models, Psychological; Models, Theoretical	Models, Psychological	E05.599.323, E05.599.695.275	E05.599.695.275
+D000083362	Transtheoretical Model	Health Belief Model; Models, Theoretical	Models, Psychological	E05.599.323.500, E05.599.695.275.500, E05.599.925	E05.599.695.776
+D000087302	Implicit Bias	Prejudice	Prejudice	F01.145.813.550.281, F01.829.595.312	F01.145.813.550.281
+D000088343	Respiratory Aerosols and Droplets	Bodily Secretions; Body Fluids	Body Fluids	A12.200.617, A12.207.876	A12.207.876
+D000089804	Shelterin Complex	Multiprotein Complexes; Nucleoproteins; Telomere; Telomere-Binding Proteins	Chromosomal Proteins, Non-Histone; Multiprotein Complexes; Telomere; Telomere-Binding Proteins	A11.284.430.106.279.345.190.160.845.500, D05.500.918, D12.776.260.735.625, D12.776.660.235.700.625, D12.776.664.981, G05.360.160.845.500	A11.284.430.106.279.345.190.160.845.500, D05.500.918, D12.776.260.735.625, D12.776.660.235.700.625, D12.776.664.235.913, G05.360.160.845.500
+D000089862	Haptic Technology	Bioengineering; Man-Machine Systems; Technology; Virtual Reality	Bioengineering; Man-Machine Systems; Virtual Reality	J01.293.069.375, J01.897.380, J01.897.441.500, L01.224.160.875.500, L01.296.555.500	J01.293.069.375, J01.897.441.500, L01.224.160.875.500, L01.296.555.500
+D000090142	European Alpine Region	Europe	Europe; Mountainous Regions	Z01.542.025	Z01.542.025, Z01.659.002
+D000090182	Cognitive Psychology	Cognitive Science; Psychology	Psychology	F04.096.628.017, F04.096.628.255.750	F04.096.628.017
+D000090262	Hunting	Human Activities; Recreation	Human Activities	I03.400, I03.450.642.637	I03.400
+D000093743	Random Forest	Decision Theory; Decision Trees	Decision Trees	G17.162.500.500, G17.162.750	G17.162.500.500
+D000094504	Corneal Cross-Linking	Photochemotherapy	Photochemotherapy; Refractive Surgical Procedures	E02.186.500.500, E02.319.685.500, E02.774.722.218	E02.186.500.500, E02.319.685.500, E02.774.722.218, E04.540.825.343
+D000095164	Maldives	Asia, Southern	Asia, Southern; Indian Ocean Islands	Z01.252.245.782.906	Z01.252.245.782.906, Z01.639.520.510
+D000096266	Himalayas	Asia, Southern	Asia, Southern; Mountainous Regions	Z01.252.245.782.813	Z01.252.245.782.813, Z01.659.001
+D000097103	Digital Health	Delivery of Health Care; Informatics; Telecommunications	Delivery of Health Care; Medical Informatics Applications	L01.313.375, L01.462.500.847.125, N04.590.374.178, N05.300.291	L01.313.500.750.235, N04.590.374.178, N05.300.291
+D000097188	Radiomics	Diagnostic Imaging	Radiographic Image Interpretation, Computer-Assisted	E01.370.350.705	E01.158.600.680.001, E01.370.350.350.700.001, E01.370.350.700.705.001, L01.313.500.750.100.158.600.680.001
+D000097793	Legumins	Plant Proteins	Cupins; Plant Proteins	D12.776.765.510	D12.776.214.500, D12.776.765.510
+D000097849	UK Biobank	Databases, Factual	Biological Specimen Banks; Databases, Factual	L01.313.500.750.300.188.400.753, L01.470.750.750.753	L01.313.500.750.300.188.400.753, L01.470.750.750.753, N02.278.065.901
+D000098342	Large Language Models	Computing Methodologies; Deep Learning	Deep Learning; Generative Artificial Intelligence	G17.035.250.500.250.500, G17.485.500.500, L01.224.050.375.530.250.500, L01.224.050.375.605.500.500, L01.224.494	G17.035.250.001.001, G17.035.250.500.250.500, G17.485.500.500, L01.224.050.375.308.001, L01.224.050.375.530.250.500, L01.224.050.375.605.500.500
+D000098565	Kiribati	Pacific Islands	Micronesia	Z01.639.760.295, Z01.678.101.295	Z01.639.760.680.576, Z01.678.101.680.576
+D000098584	Scoping Reviews as Topic	Review Literature as Topic	Evidence Synthesis as Topic; Review Literature as Topic	L01.462.500.682.759.363	E05.318.370.346.501, E05.581.500.451.502, L01.462.500.682.759.363, N05.715.360.325.410.516, N06.850.520.445.346.501
+D000098842	Generative Artificial Intelligence	Artificial Intelligence	Artificial Intelligence	L01.224.050.375.308	G17.035.250.001, L01.224.050.375.308
+D000099094	Network Meta-Analysis	Meta-Analysis	Meta-Analysis	V03.600.001	V02.912.625.504.001, V03.500.004.001, V03.600.001
+D000099100	Sex Differences	Physiological Phenomena	Sex Characteristics	G07.757	G07.748.001
+D000099120	Bioisosterism	Chemistry, Pharmaceutical	Chemistry Techniques, Synthetic	H01.158.703.007.001	E05.197.001
+D000099121	Integrated Stress Response	Stress, Physiological	Signal Transduction; Stress, Physiological	G07.775.563	G02.111.820.300, G04.835.350, G07.775.563
+D000099137	Bacilloscopy	Diagnostic Techniques, Respiratory System	Bacteriological Techniques; Diagnostic Techniques, Respiratory System	E01.370.386.001	E01.370.225.875.150.001, E01.370.386.001, E05.200.875.150.001
+D000099138	Reverse Vaccinology	Vaccinology	Chemistry Techniques, Synthetic; Vaccine Development	H02.403.894.001	E05.197.477, E05.952.375, J01.897.836.249.469
+D000099141	Thermal Comfort	Body Temperature	Environment, Controlled	G07.110.754	N06.230.150.485
+D000099204	Host-Directed Therapy	Therapeutics	Immunotherapy	E02.534	E02.095.465.425.001
+D000099250	DNA Excision Repair Protein ERCC-5	DNA Helicases; Nuclear Proteins; Transcription Factors	DNA Helicases; Nuclear Proteins	D08.811.277.040.025.159.001, D08.811.399.340.001, D12.776.660.250, D12.776.930.129	D08.811.277.040.025.159.001, D08.811.399.340.001, D12.776.660.250
+D000099266	Engrailed 2 Protein	Homeodomain Proteins; Nerve Tissue Proteins	Engrailed Transcription Factors	D12.776.260.400.152, D12.776.631.397	D12.776.260.400.154.001, D12.776.930.129.001
+D000099272	Replisomes	DNA-Directed DNA Polymerase; Multienzyme Complexes	DNA-Directed DNA Polymerase; Multienzyme Complexes	D05.500.562.688, D08.811.913.696.445.308.300.813	D05.500.562.688, D08.811.600.768, D08.811.913.696.445.308.300.813
+D000099314	Cutaneous Squamous Cell Carcinoma	Non-Melanoma Skin Neoplasms	Carcinoma, Squamous Cell; Non-Melanoma Skin Neoplasms	C04.557.470.200.649.001, C04.588.805.511.001, C17.800.882.623.001	C04.557.470.200.400.001, C04.557.470.200.649.001, C04.557.470.700.400.001, C04.588.805.511.001, C17.800.882.623.001
+D000377	Agnosia	Perceptual Disorders	Perceptual Disorders	C10.597.606.762.100, C23.888.592.604.764.100, F01.700.750.100	C10.597.606.762.100, C23.888.592.604.764.100
+D000427	Alcohol Deterrents	Central Nervous System Agents	Abuse-Deterrent Formulations	D27.505.954.427.020	D27.505.954.001.001
+D000432	Methanol	Alcohols	Alcohols; C1 Compounds	D02.033.623	D01.200.001.160, D02.033.623
+D000647	Amnesia	Memory Disorders; Neurocognitive Disorders	Memory Disorders; Neurocognitive Disorders	C10.597.606.525.100, C23.888.592.604.529.100, F01.700.625.100, F03.615.200	C10.228.140.776.002, C10.597.606.525.100, C23.888.592.604.529.100
+D000653	Amniotic Fluid	Fetus; Fluids and Secretions	Bodily Secretions; Body Fluids; Fetus	A12.098, A16.378.149	A12.200.050, A12.207.050, A16.378.149
+D001010	Anxiety, Separation	Anxiety Disorders; Neurodevelopmental Disorders	Anxiety Disorders	F03.080.300, F03.625.047	F03.080.300
+D001202	Ascitic Fluid	Body Fluids	Exudates and Transudates	A12.207.119	A12.383.100
+D001308	Auditory Perceptual Disorders	Auditory Diseases, Central; Cognition Disorders; Perceptual Disorders	Auditory Diseases, Central; Cognition Disorders	C09.218.807.186.094, C10.228.140.068.094, C10.597.606.762.200, C23.888.592.604.764.200, F01.700.750.200, F03.615.250.100	C09.218.807.186.094, C10.228.140.068.094, C10.228.140.776.025.100
+D001452	Balneology	Therapeutics	Complementary Therapies	E02.056	E02.190.219
+D001578	Benzopyrans	Heterocyclic Compounds, 2-Ring; Pyrans	Heterocyclic Compounds, 2-Ring	D03.383.663.283, D03.633.100.150	D03.633.100.150
+D001601	Bereavement	Emotions	Mental Processes	F01.470.142	F02.463.141
+D001646	Bile	Bodily Secretions	Bodily Secretions; Body Fluids	A12.200.087	A12.200.087, A12.207.101
+D001825	Body Fluid Compartments	Body Fluids; Tissues	Tissues	A10.082, A12.207.180	A10.082
+D002113	Calcification, Physiologic	Biomineralization; Bone Development	Bone Development	G07.345.155.500, G07.345.500.325.377.625.050.500.175, G11.427.578.050.500.175	G07.345.500.325.377.625.050.500.175, G11.427.578.050.500.175
+D002245	Carbon Dioxide	Carbon Compounds, Inorganic; Gases; Oxides	C1 Compounds; Gases; Oxides	D01.200.200, D01.362.150, D01.650.550.200	D01.200.001.050, D01.362.150, D01.650.550.200
+D002248	Carbon Monoxide	Carbon Compounds, Inorganic; Gases; Oxides	C1 Compounds; Gases; Oxides	D01.200.250, D01.362.200, D01.650.550.250	D01.200.001.100, D01.362.200, D01.650.550.250
+D002389	Catatonia	Behavioral Symptoms; Neurobehavioral Manifestations	Neurobehavioral Manifestations	C10.597.606.115, C23.888.592.604.115, F01.145.126.156, F01.700.165	C10.597.606.115, C23.888.592.604.115
+D002653	Child Behavior Disorders	Neurodevelopmental Disorders	Mental Disorders	F03.625.141	F03.165
+D002934	Cinnamates	Acids, Carbocyclic	Phenylpropionates	D02.241.223.200	D02.241.223.701.001
+D003126	Colostrum	Bodily Secretions	Bodily Secretions; Body Fluids	A12.200.194	A12.200.194, A12.207.218
+D003221	Confusion	Neurobehavioral Manifestations	Mental Processes; Neurobehavioral Manifestations	C10.597.606.337, C23.888.592.604.339, F01.700.250	C10.597.606.337, C23.888.592.604.339, F02.463.203
+D003226	Conference Proceedings as Topic	Organizations	Organizations; Publications	N03.540.199	L01.462.500.682.366, N03.540.204
+D003244	Consciousness Disorders	Neurobehavioral Manifestations; Neurocognitive Disorders	Neurobehavioral Manifestations	C10.597.606.358, C23.888.592.604.359, F01.700.315, F03.615.300	C10.597.606.358, C23.888.592.604.359
+D003245	Consensus Statements as Topic	Congresses as Topic; Review Literature as Topic	Conference Proceedings as Topic; Evidence Synthesis as Topic; Review Literature as Topic	L01.462.500.682.759.150, N03.540.199.205	E05.318.370.346.001, E05.581.500.451.001, L01.462.500.682.366.205, L01.462.500.682.759.150, N05.715.360.325.410.001, N06.850.520.445.346.001
+D003358	Cosmetics	Household Products; Personal Care Products; Specialty Uses of Chemicals	Personal Care Products	D27.720.269, D27.720.693.001, J01.516.213	D27.720.693.002, J01.516.627.002
+D003693	Delirium	Confusion; Neurocognitive Disorders	Confusion; Neurocognitive Disorders	C10.597.606.337.500, C23.888.592.604.339.500, F01.700.250.500, F03.615.350	C10.228.140.776.050, C10.597.606.337.500, C23.888.592.604.339.500
+D003704	Dementia	Brain Diseases; Neurocognitive Disorders	Neurocognitive Disorders	C10.228.140.380, F03.615.400	C10.228.140.776.056
+D003807	Dentin Sensitivity	Tooth Diseases	Non-Carious Cervical Lesions	C07.793.266	C07.793.818.001.001
+D003902	Detergents	Household Products; Surface-Active Agents	Cleaning Products; Surface-Active Agents	D27.720.877.265, J01.516.381	D27.720.209.265, D27.720.877.270, J01.516.001.381
+D004202	Disinfectants	Anti-Infective Agents; Specialty Uses of Chemicals	Anti-Infective Agents; Cleaning Products	D27.505.954.122.425, D27.720.274	D27.505.954.122.425, D27.720.209.266
+D004272	DNA, Mitochondrial	DNA, Circular	DNA, Circular; Extrachromosomal DNA	D13.444.308.283.225	D13.444.308.283.225, D13.444.308.579.171
+D004688	Encopresis	Behavioral Symptoms; Elimination Disorders; Signs and Symptoms, Digestive	Behavioral Symptoms; Fecal Incontinence; Signs and Symptoms, Digestive	C23.888.821.266, F01.145.126.837, F03.388.300	C06.405.469.860.300.240, C23.888.821.266, F01.145.126.837
+D004719	Endomyocardial Fibrosis	Cardiomyopathies	Myocardial Fibrosis	C14.280.238.406	C14.280.238.563.406
+D004775	Enuresis	Behavioral Symptoms; Elimination Disorders; Urination Disorders	Behavioral Symptoms; Urination Disorders	C12.050.351.968.934.252, C12.200.777.934.284, C12.950.934.252, F01.145.126.856, F03.388.400	C12.050.351.968.934.252, C12.200.777.934.284, C12.950.934.252, F01.145.126.856
+D005533	Foot Dermatoses	Foot Diseases	Skin Diseases	C17.800.321.125	C17.800.296
+D005534	Foot Diseases	Musculoskeletal Diseases; Skin Diseases	Musculoskeletal Diseases	C05.360, C17.800.321	C05.360
+D005573	Formycins	Pyrimidine Nucleosides; Ribonucleosides	Pyrazolopyrimidines; Pyrimidine Nucleosides; Ribonucleosides	D03.383.742.680.350, D13.570.685.350, D13.570.800.410	D03.383.129.539.869.001, D03.383.742.655.001, D03.383.742.680.350, D13.570.685.350, D13.570.800.410
+D005750	Gastric Juice	Bodily Secretions	Bodily Secretions; Body Fluids	A12.200.307	A12.200.307, A12.207.300
+D005783	Gender Identity	Identification, Psychological; Psychosexual Development	Psychosexual Development	F01.393.446.250, F01.752.747.385.200, F01.752.747.722.200, F02.739.794.793.200	F02.739.794.793.200
+D006212	Hallucinations	Perceptual Disorders	Perceptual Disorders	C10.597.606.762.300, C23.888.592.604.764.300, F01.700.750.300	C10.597.606.762.300, C23.888.592.604.764.300
+D006313	Hearing Loss, Central	Auditory Diseases, Central; Hearing Loss, Sensorineural	Auditory Diseases, Central	C09.218.458.341.887.432, C09.218.807.186.432, C10.228.140.068.432, C10.597.751.418.341.887.432, C23.888.592.763.393.341.887.432	C09.218.807.186.432, C10.228.140.068.432
+D006818	Hyalinization	Fluids and Secretions	Pathologic Processes	A12.580	C23.550.418
+D007088	Illusions	Perception; Perceptual Disorders	Perception; Perceptual Disorders	C10.597.606.762.400, C23.888.592.604.764.400, F01.700.750.400, F02.463.593.446	C10.597.606.762.400, C23.888.592.604.764.400, F02.463.593.446
+D007102	Immersion Foot	Foot Diseases	Foot Dermatoses; Foot Diseases	C17.800.321.500	C05.360.450, C17.800.296.251
+D007197	Indians, Central American	American Indian or Alaska Native; Central American People	American Indian or Alaska Native; Central American People; North American People	M01.270.968.500.575, M01.686.429.500, M01.686.477.250.575	M01.270.968.500.575, M01.686.429.500, M01.686.477.002
+D007198	Indians, North American	American Indian or Alaska Native	American Indian or Alaska Native; North American People	M01.270.968.500.600, M01.686.477.250.600	M01.270.968.500.600, M01.686.477.001
+D007419	Intestinal Secretions	Bodily Secretions	Bodily Secretions; Body Fluids	A12.200.390	A12.200.390, A12.207.408
+D007722	Health Knowledge, Attitudes, Practice	Attitude to Health	Attitude to Health; Psychological Phenomena	F01.100.150.500, N05.300.150.410	F02.001, N05.300.150.410
+D008569	Memory Disorders	Neurobehavioral Manifestations	Memory; Neurobehavioral Manifestations	C10.597.606.525, C23.888.592.604.529, F01.700.625	C10.597.606.525, C23.888.592.604.529, F02.463.425.540.216
+D008697	Methane	Alkanes	Alkanes; C1 Compounds	D02.455.326.146.571	D01.200.001.150, D02.455.326.146.571
+D008892	Milk	Beverages; Bodily Secretions; Dairy Products; Fluids and Secretions	Beverages; Bodily Secretions; Body Fluids; Dairy Products	A12.200.455, A12.790, G07.203.100.700, G07.203.300.350.525, J02.200.700, J02.500.350.525	A12.200.455, A12.207.670, G07.203.100.700, G07.203.300.350.525, J02.200.700, J02.500.350.525
+D008894	Milk Proteins	Animal Proteins, Dietary; Milk	Animal Proteins, Dietary	A12.790.520, D12.776.256.159.750, G07.203.300.428.159.812, J02.500.350.525.520, J02.500.428.159.750	D12.776.256.159.750, G07.203.300.428.159.812, J02.500.428.159.750
+D008895	Milk, Human	Bodily Secretions; Milk	Milk	A12.200.467, A12.790.500, G07.203.100.700.500, G07.203.300.350.525.500, J02.200.700.500, J02.500.350.525.500	A12.200.455.500, A12.207.670.500, G07.203.100.700.500, J02.200.700.500
+D009155	Mutism	Neurodevelopmental Disorders; Speech Disorders	Mental Disorders; Neurodevelopmental Disorders; Speech Disorders	C10.597.606.150.500.800.500, C23.888.592.604.150.500.800.500, F03.625.875	C10.580.189, C10.597.606.150.500.800.500, C23.888.592.604.150.500.800.500, F03.575
+D009771	Obsessive-Compulsive Disorder	Anxiety Disorders	Mental Disorders	F03.080.600	F03.653
+D009822	Oils, Volatile	Oils	Plant Oils	D10.627.675	D10.627.700.672, D20.215.784.750.672
+D010189	Pancreatic Juice	Bodily Secretions	Bodily Secretions; Body Fluids	A12.200.567	A12.200.567, A12.207.850
+D010468	Perceptual Disorders	Neurobehavioral Manifestations	Neurobehavioral Manifestations; Perception	C10.597.606.762, C23.888.592.604.764, F01.700.750	C10.597.606.762, C23.888.592.604.764, F02.463.593.564
+D010591	Phantom Limb	Perceptual Disorders; Postoperative Pain	Perceptual Disorders; Postoperative Pain	C10.597.606.762.700, C23.550.767.700.500, C23.888.592.604.764.700, C23.888.592.612.832.500, F01.700.750.700	C10.597.606.762.700, C23.550.767.700.500, C23.888.592.604.764.700, C23.888.592.612.832.500
+D010626	Phenylethyl Alcohol	Ethanol	Ethanol; Phenols	D02.033.375.650	D02.033.375.650, D02.455.426.559.389.657.669
+D010693	Phloretin	Flavonoids; Hydroxypropiophenone; Phloroglucinol	Hydroxypropiophenone; Phloroglucinol	D02.455.426.559.389.657.684.602, D02.522.818.561.602, D03.383.663.283.266.450.550	D02.455.426.559.389.657.684.602, D02.522.818.561.602
+D010957	Plasmids	Genetic Structures	Extrachromosomal DNA; Genetic Structures	G05.360.600	D13.444.308.579.172, G05.360.600
+D011085	Polyendocrine Metabolic Ovarian Syndrome	Ovarian Cysts	Metabolic Diseases; Ovarian Diseases	C04.182.612.765, C12.050.351.500.056.630.580.765, C12.100.250.056.630.580.765, C19.391.630.580.765	C12.050.351.500.056.630.739, C12.100.250.056.630.739, C18.452.781, C19.391.630.739
+D011595	Psychomotor Agitation	Aberrant Motor Behavior in Dementia; Dyskinesias; Psychomotor Disorders	Dyskinesias; Psychomotor Disorders	C10.597.350.600, C10.597.606.881.700, C23.888.592.350.600, C23.888.592.604.882.700, F01.145.126.050.625, F01.700.875.700	C10.597.350.600, C10.597.606.881.700, C23.888.592.350.600, C23.888.592.604.882.700
+D011691	Puromycin	Adenosine; Aminoglycosides; Cinnamates	Adenosine; Aminoglycosides	D02.241.223.200.380, D03.633.100.759.590.138.711, D09.408.051.788, D13.570.583.138.711	D03.633.100.759.590.138.711, D09.408.051.788, D13.570.583.138.711
+D012148	Restless Legs Syndrome	Nervous System Diseases; Parasomnias; Sleep Disorders, Intrinsic	Parasomnias; Sleep Disorders, Intrinsic	C10.803, C10.886.425.800.700, C10.886.659.634, F03.870.400.800.700, F03.870.664.634	C10.886.425.800.700, C10.886.659.634
+D012162	Retinal Degeneration	Eye Diseases, Hereditary; Retinal Diseases	Retinal Diseases	C11.270.612, C11.768.585	C11.768.585
+D012213	Rheumatic Fever	Arthritis; Rheumatic Diseases; Streptococcal Infections	Arthritis; Immune System Diseases; Rheumatic Diseases; Streptococcal Infections	C01.150.252.410.890.731, C05.550.114.843, C05.799.825, C17.300.775.860	C01.150.252.410.890.731, C05.550.114.843, C05.799.825, C17.300.775.860, C20.881
+D012463	Saliva	Bodily Secretions	Bodily Secretions; Body Fluids	A12.200.666	A12.200.666, A12.207.880
+D012661	Semen	Bodily Secretions	Bodily Secretions; Body Fluids	A12.200.732	A12.200.732, A12.207.885
+D012727	Sex Characteristics	Reproductive Physiological Phenomena	Physiological Phenomena; Reproductive Physiological Phenomena	G08.686.815	G07.748, G08.686.815
+D012749	Sexually Transmitted Diseases	Communicable Diseases; Genital Diseases; Infections	Communicable Diseases; Genital Diseases	C01.221.812, C01.778, C12.100.937, C23.550.291.531.937	C01.221.812, C12.100.937, C23.550.291.531.937
+D012892	Sleep Deprivation	Dyssomnias; Sleep; Sleep Wake Disorders	Dyssomnias; Sleep	C10.886.425.175, C23.888.592.796.772, F02.830.855.671, F03.870.400.099	C10.886.425.175, F02.830.855.671
+D012893	Sleep Wake Disorders	Mental Disorders; Nervous System Diseases; Neurologic Manifestations	Nervous System Diseases	C10.886, C23.888.592.796, F03.870	C10.886
+D012906	Smoke	Particulate Matter	Aerosols; Particulate Matter	D20.633.937	D20.280.055.751, D20.633.937
+D012915	Soaps	Detergents; Household Products	Detergents; Pharmaceutical Vehicles	D27.720.877.265.861, J01.516.872	D26.650.700.420, D27.720.209.265.861, D27.720.744.770.420, D27.720.877.270.861, J01.516.001.381.872
+D013183	Sputum	Bodily Secretions	Body Fluids	A12.200.808	A12.207.902
+D013287	Illicit Drugs	Pharmaceutical Preparations	Controlled Substances	D26.878	D26.049.050
+D013542	Sweat	Bodily Secretions	Bodily Secretions; Body Fluids	A12.200.849	A12.200.849, A12.207.915
+D013666	Tears	Bodily Secretions	Bodily Secretions; Body Fluids	A12.200.882	A12.200.882, A12.207.921
+D013716	Tennis Elbow	Elbow Injuries; Elbow Tendinopathy	Elbow Tendinopathy	C05.651.869.435.500, C26.088.134.750, C26.874.800.500.500	C05.651.869.435.500, C26.088.134.625.750, C26.874.800.500.500
+D014074	Tooth Calcification	Calcification, Physiologic; Dental Physiological Phenomena	Dental Physiological Phenomena	G07.345.155.500.710, G10.549.800	G10.549.800
+D014342	Truth Disclosure	Disclosure	Disclosure	F01.829.401.046.800, I01.880.604.583.080.134.800	I01.880.604.583.080.134.800
+D014556	Urine	Body Fluids	Bodily Secretions; Body Fluids	A12.207.927	A12.200.909, A12.207.927
+D014632	Valerian	Valerianaceae	Caprifoliaceae	B01.875.800.575.912.250.328.937.888	B01.875.800.575.912.250.328.750.888
+D014688	Venoms	Bodily Secretions; Complex Mixtures; Toxins, Biological	Bodily Secretions; Body Fluids; Complex Mixtures; Toxins, Biological	A12.200.935, D20.888, D23.946.833	A12.200.935, A12.207.935, D20.888, D23.946.833
+D015201	Meta-Analysis as Topic	Epidemiologic Research Design; Research Design	Evidence Synthesis as Topic	E05.318.370.500, E05.581.500.501, N05.715.360.325.515, N06.850.520.445.500	E05.318.370.346.500, E05.581.500.451.501, N05.715.360.325.410.515, N06.850.520.445.346.500
+D016523	Foot Ulcer	Foot Diseases; Leg Ulcer	Foot Dermatoses; Leg Ulcer	C17.800.321.250, C17.800.893.592.450	C17.800.296.001, C17.800.893.592.450
+D016578	Crack Cocaine	Cocaine; Illicit Drugs	Cocaine	D02.145.074.722.388.250, D03.132.889.354.250, D03.605.084.500.722.388.250, D03.605.869.388.250, D26.878.250	D02.145.074.722.388.250, D03.132.889.354.250, D03.605.084.500.722.388.250, D03.605.869.388.250
+D017058	Mexican Americans	Hispanic or Latino; Racial Groups	Hispanic or Latino	M01.270.953.250, M01.686.477.625.188.441.250, M01.686.477.625.594.610	M01.270.953.250, M01.686.477.625.188.441.250
+D017408	Guidelines as Topic	Quality Assurance, Health Care	Evidence Synthesis as Topic; Quality Assurance, Health Care	N04.761.700.350, N05.700.350	E05.318.370.346.251, E05.581.500.451.251, N04.761.700.350, N05.700.350, N05.715.360.325.410.258, N06.850.520.445.346.251
+D017487	Ankyrins	Membrane Proteins	Intracellular Signaling Peptides and Proteins; Membrane Proteins	D12.776.543.080	D12.644.360.063, D12.776.476.063, D12.776.543.080
+D017630	Gap Junction Proteins	Membrane Transport Proteins	Membrane Transport Proteins	D12.776.543.585.250	D12.776.157.530.350, D12.776.543.585.250
+D018639	Contact Lens Solutions	Disinfectants; Solutions	Anti-Infective Agents; Solutions	D26.776.210, D27.505.954.122.425.150, D27.720.274.150	D26.776.210, D27.505.954.122.407
+D018742	DNA, Chloroplast	DNA, Circular; DNA, Plant	DNA, Circular; DNA, Plant; Extrachromosomal DNA	D13.444.308.283.170, D13.444.308.435.275	D13.444.308.283.170, D13.444.308.435.275, D13.444.308.579.170
+D019504	Eulogy	Publication Formats	Address	V02.375	V02.085.001
+D019531	Lecture	Publication Formats	Address	V02.533	V02.085.376
+D019551	Dental Disinfectants	Disinfectants	Anti-Infective Agents	D27.505.954.122.425.300, D27.720.274.300	D27.505.954.122.416
+D019954	Neurobehavioral Manifestations	Behavior and Behavior Mechanisms; Neurologic Manifestations	Neurologic Manifestations	C10.597.606, C23.888.592.604, F01.700	C10.597.606, C23.888.592.604
+D019962	Reactive Attachment Disorder	Neurodevelopmental Disorders	Mental Disorders	F03.625.937	F03.688
+D019965	Neurocognitive Disorders	Mental Disorders	Brain Diseases	F03.615	C10.228.140.776
+D020178	Sleep Disorders, Circadian Rhythm	Chronobiology Disorders; Dyssomnias; Occupational Diseases	Chronobiology Disorders; Occupational Diseases	C10.281.800, C10.886.425.200, C24.900, F03.870.400.200	C10.886.001.800, C24.900
+D020179	Jet Lag Syndrome	Chronobiology Disorders; Sleep Disorders, Circadian Rhythm; Travel-Related Illness	Chronobiology Disorders; Travel-Related Illness	C10.281.440, C10.886.425.200.500, C23.888.914.500, F03.870.400.200.500, I03.883.855.500	C10.886.001.440, C23.888.914.500, I03.883.855.500
+D020236	Amnesia, Transient Global	Amnesia; Brain Diseases	Amnesia	C10.228.140.060, C10.597.606.525.100.800, C23.888.592.604.529.100.800, F01.700.625.100.800, F03.615.200.800	C10.228.140.776.002.800, C10.597.606.525.100.800, C23.888.592.604.529.100.800
+D020420	Cyst Fluid	Exudates and Transudates	Body Fluids	A12.383.200	A12.207.235
+D020915	Korsakoff Syndrome	Memory Disorders	Memory Disorders	C10.597.606.525.400, C23.888.592.604.529.400, F01.700.625.400	C10.597.606.525.400, C23.888.592.604.529.400
+D020947	Tea Tree Oil	Oils, Volatile; Plant Oils	Oils, Volatile	D10.627.675.775, D10.627.700.940, D20.215.784.750.940	D10.627.700.672.940, D20.215.784.750.672.001
+D021081	Chronobiology Disorders	Nervous System Diseases	Sleep Wake Disorders	C10.281	C10.886.001
+D027542	Salvia rosmarinus	Lamiaceae	Salvia	B01.875.800.575.912.250.583.520.757	B01.875.800.575.912.250.583.520.922.771
+D029803	Phyllanthus	Euphorbiaceae	Phyllanthaceae	B01.875.800.575.912.250.859.797.438.622	B01.875.800.575.912.250.859.797.700.001
+D032404	Nardostachys	Valerianaceae	Caprifoliaceae	B01.875.800.575.912.250.328.937.443	B01.875.800.575.912.250.328.750.443
+D032405	Patrinia	Valerianaceae	Caprifoliaceae	B01.875.800.575.912.250.328.937.665	B01.875.800.575.912.250.328.750.665
+D032406	Valerianella	Valerianaceae	Caprifoliaceae	B01.875.800.575.912.250.328.937.944	B01.875.800.575.912.250.328.750.944
+D035321	Telomeric Repeat Binding Protein 1	Shelterin Complex; Telomere-Binding Proteins	Shelterin Complex	A11.284.430.106.279.345.190.160.845.500.500, D12.776.260.735.750, D12.776.660.235.700.750, D12.776.664.981.500	A11.284.430.106.279.345.190.160.845.500.500, D12.776.260.735.625.001, D12.776.660.235.700.625.001, D12.776.664.235.913.500, G05.360.160.845.500.001
+D035341	Telomeric Repeat Binding Protein 2	Shelterin Complex; Telomere-Binding Proteins	Shelterin Complex	A11.284.430.106.279.345.190.160.845.500.750, D12.776.260.735.875, D12.776.660.235.700.875, D12.776.664.981.750, G05.360.160.845.500.500	A11.284.430.106.279.345.190.160.845.500.750, D12.776.260.735.625.002, D12.776.660.235.700.625.875, D12.776.664.235.913.750, G05.360.160.845.500.500
+D035781	Siblings	Family; Persons	Family; Persons	F01.829.263.937, I01.880.853.150.719, M01.781	I01.880.853.150.719, M01.781
+D043222	Ubiquitin Thiolesterase	Deubiquitinating Enzymes; Parkinson Disease Associated Proteins; Thiolester Hydrolases	Parkinson Disease Associated Proteins; Thiolester Hydrolases	D08.811.037.500, D08.811.277.352.897.850, D12.776.705.937	D08.811.277.352.897.850, D12.776.705.937
+D044467	American Indian or Alaska Native	Indigenous Peoples; North American People; Racial Groups	Indigenous Peoples; Racial Groups	M01.270.968.500, M01.686.477.250, M01.686.477.625.594.500	M01.270.968.500, M01.686.477.625.594.500
+D056486	Hepatotoxicity	Drug-Related Side Effects and Adverse Reactions; Liver Diseases; Poisoning	Drug-Related Side Effects and Adverse Reactions; Liver Diseases; Poisoning; Radiation Injuries	C06.552.100, C25.100.562, C25.723.260	C06.552.100, C25.100.562, C25.723.260, C26.733.599, G01.750.748.500.599, N06.850.460.350.850.500.254, N06.850.810.300.360.254
+D057227	Femininity	Gender Identity; Social Behavior	Social Behavior	F01.145.813.199, F01.393.446.250.500, F01.752.747.385.200.500	F01.145.813.199
+D057228	Masculinity	Gender Identity; Social Behavior	Social Behavior	F01.145.813.376, F01.393.446.250.750, F01.752.747.385.200.750	F01.145.813.376
+D057286	Electronic Health Records	Medical Records Systems, Computerized	Digital Health; Medical Records Systems, Computerized	E05.318.308.940.968.625.500, N04.452.859.564.650.125, N05.715.360.300.715.500.530.250, N06.850.520.308.940.968.625.250	E05.318.308.940.968.625.500, L01.313.500.750.235.002, N04.452.859.564.650.125, N04.590.374.178.002, N05.715.360.300.715.500.530.250, N06.850.520.308.940.968.625.250
+D059607	Polydipsia, Psychogenic	Behavioral Symptoms; Neurobehavioral Manifestations; Polydipsia	Polydipsia	C23.550.759.500, C23.888.663.500, F01.145.126.968, F01.700.812	C23.550.759.500, C23.888.663.500
+D061108	Social Media	Communications Media; Internet	Communications Media; Digital Media; Internet	L01.224.230.110.500.750, L01.462.500.751	L01.224.230.110.250.200, L01.224.230.110.500.750, L01.462.500.590.250.200, L01.462.500.751, L01.462.563.200
+D062026	Alice in Wonderland Syndrome	Migraine Disorders; Perceptual Disorders; Vision Disorders	Migraine Disorders; Vision Disorders	C10.228.140.546.399.750.124, C10.597.606.762.150, C10.597.751.941.036, C23.888.592.604.764.150, C23.888.592.763.941.036, F01.700.750.150	C10.228.140.546.399.750.124, C10.597.751.941.036, C23.888.592.763.941.036
+D063166	Maxillary Osteotomy	Orthognathic Surgical Procedures	Orthognathic Surgical Procedures	E06.645.562.750	E04.545.562.504, E04.555.580.289.504, E06.645.562.750
+D063168	Mandibular Osteotomy	Orthognathic Surgical Procedures	Orthognathic Surgical Procedures	E06.645.562.374	E04.545.562.502, E04.555.580.289.502, E06.645.562.374
+D063172	Genioplasty	Orthognathic Surgical Procedures	Orthognathic Surgical Procedures	E06.645.562.249	E04.545.562.501, E04.555.580.289.501, E06.645.562.249
+D063175	Mandibular Reconstruction	Orthognathic Surgical Procedures	Orthognathic Surgical Procedures	E06.645.562.500	E04.545.562.503, E04.555.580.289.503, E06.645.562.500
+D063465	Skin Cream	Cosmetics; Skin Care	Skin Care	E02.547.800.500, J01.516.213.249	E02.547.800.500
+D063507	Sexism	Prejudice; Social Discrimination	Prejudice; Social Discrimination	F01.145.813.550.750, F01.145.813.629.750, F01.829.595.750	F01.145.813.550.750, F01.145.813.629.750
+D063607	Dander	Bodily Secretions	Body Substances; Epidermis	A12.200.250	A10.272.497.350, A12.295, A17.815.250.350
+D064086	Medical Marijuana	Pharmaceutical Preparations	Controlled Substances	D26.528	D26.049.200
+D064548	Hand Sanitizers	Anti-Infective Agents, Local; Disinfectants	Anti-Infective Agents, Local	D27.505.954.122.187.500, D27.505.954.122.425.650, D27.720.274.650	D27.505.954.122.187.500
+D064570	Ubiquitin-Specific Proteases	Deubiquitinating Enzymes; Endopeptidases	Endopeptidases	D08.811.037.750, D08.811.277.656.300.887	D08.811.277.656.300.887
+D065567	Absorption, Physiological	Absorption	Metabolism; Physiological Phenomena	G03.015.500, G03.787.024.500, G07.690.725.015.500	G03.023, G07.001
+D065886	Neurodevelopmental Disorders	Mental Disorders	Nervous System Diseases	F03.625	C10.580
+D066126	Cardiotoxicity	Drug-Related Side Effects and Adverse Reactions; Heart Diseases; Pathologic Processes; Radiation Injuries	Drug-Related Side Effects and Adverse Reactions; Heart Diseases; Pathologic Processes; Poisoning; Radiation Injuries	C14.280.260, C23.550.161, C25.100.389, C26.733.266, G01.750.748.500.266	C14.280.260, C23.550.161, C25.100.389, C25.723.219, C26.733.266, G01.750.748.500.266
