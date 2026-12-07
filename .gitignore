@@ -1,0 +1,8 @@
+# NLM から取得した元の XML（1ファイル約300MB）。scripts/fetch.py で取り直せるのでコミットしない
+raw/
+# 作業用（試しに変換した TSV やレポート）
+build/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
