@@ -1,0 +1,172 @@
+---
+layout: default
+title: 差分の一覧
+---
+{% comment %}
+レポートの詳細 TSV を読み込んで、全件を並べ替え・絞り込みできる表にする。
+  table.html?src=reports/2018-to-2019/qualifiers.tsv
+{% endcomment %}
+<style>
+  #tv-controls { display: flex; flex-wrap: wrap; gap: .5em 1em; align-items: center; margin: 1em 0; }
+  #tv-filter { flex: 1 1 18em; padding: .3em .5em; font-size: 1em; }
+  #tv-pager button { padding: .2em .7em; font-size: .95em; }
+  #tv-table td { vertical-align: top; }
+  #tv-table th.tv-sort { cursor: pointer; user-select: none; white-space: nowrap; }
+  #tv-table th.tv-sort::after { content: " ↕"; color: #bbb; }
+  #tv-table th.tv-sort[aria-sort="ascending"]::after { content: " ▲"; color: inherit; }
+  #tv-table th.tv-sort[aria-sort="descending"]::after { content: " ▼"; color: inherit; }
+</style>
+
+<h2 id="tv-title">差分の一覧</h2>
+<p id="tv-meta"></p>
+<div id="tv-controls">
+  <input id="tv-filter" type="search" placeholder="絞り込み（例：C10、名称や UI の一部。空白区切りで AND）" aria-label="絞り込み">
+  <span id="tv-count" aria-live="polite"></span>
+  <span id="tv-pager">
+    <button type="button" id="tv-prev">← 前の100件</button>
+    <span id="tv-page"></span>
+    <button type="button" id="tv-next">次の100件 →</button>
+  </span>
+</div>
+<p>見出しをクリックすると全件を並べ替えます（昇順 → 降順 → 元の順）。</p>
+<div style="overflow-x: auto"><table id="tv-table"><thead></thead><tbody></tbody></table></div>
+<p id="tv-pager2">
+  <button type="button" id="tv-prev2">← 前の100件</button>
+  <span id="tv-page2"></span>
+  <button type="button" id="tv-next2">次の100件 →</button>
+</p>
+
+<script>
+(function () {
+  var PAGE = 100;
+  var TITLES = {
+    added: "追加された主標目", deleted: "削除された主標目", renamed: "名称が変わった主標目",
+    tree_moved: "ツリー上の位置が変わった主標目", tree_renumbered: "ツリー番号だけ変わった主標目",
+    terms: "同義語（エントリー語）が変わった主標目", scopenotes: "定義（優先概念のスコープノート）が変わった主標目",
+    qualifiers: "使える副標目が変わった主標目", related: "関連語（See Related）が変わった主標目",
+    other_changes: "その他の項目の変更"
+  };
+  var ANCHOR = { tree_renumbered: "tree_moved" };
+  var LABELS = {
+    DescriptorUI: "UI", Name: "名称", OldName: "旧名称", NewName: "新名称",
+    Categories: "カテゴリー", OldCategories: "旧カテゴリー", NewCategories: "新カテゴリー",
+    TreeNumbers: "ツリー番号", OldTreeNumbers: "旧ツリー番号", NewTreeNumbers: "新ツリー番号",
+    ScopeNote: "定義", OldScopeNote: "旧の定義", NewScopeNote: "新しい定義",
+    MovedTo: "行き先（推定）", MovedToCategories: "行き先のカテゴリー", MovedToTreeNumbers: "行き先のツリー番号",
+    OldParents: "旧の上位", NewParents: "新の上位", Change: "変更", Term: "用語",
+    Added: "追加", Removed: "削除", Table: "表", "Columns...": "内容"
+  };
+  var $ = function (id) { return document.getElementById(id); };
+  var src = new URLSearchParams(location.search).get("src") || "";
+  var m = src.match(/^reports\/((\d{4})-to-(\d{4}))\/([a-z_]+)\.tsv$/);
+  if (!m) { $("tv-meta").textContent = "表示する一覧が指定されていません。各年版のレポートのリンクから開いてください。"; return; }
+  var dir = m[1], key = m[4];
+  var title = (TITLES[key] || key) + "（" + m[2] + "年版 → " + m[3] + "年版）";
+  $("tv-title").textContent = title;
+  document.title = title;
+  var back = "reports/" + dir + "/#" + (ANCHOR[key] || key);
+  $("tv-meta").innerHTML = '<a href="' + back + '">← レポートに戻る</a> · 元の TSV: <a href="' + src + '">' + key + '.tsv</a>';
+
+  // csv.writer（タブ区切り・必要なときだけ "…" で囲む）の出力を読む
+  function parseTSV(text) {
+    var rows = [], row = [], f = "", q = false, i = 0, c;
+    for (; i < text.length; i++) {
+      c = text[i];
+      if (q) {
+        if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; }
+        else f += c;
+      } else if (c === '"' && f === "") q = true;
+      else if (c === "\t") { row.push(f); f = ""; }
+      else if (c === "\n") { row.push(f); rows.push(row); row = []; f = ""; }
+      else if (c !== "\r") f += c;
+    }
+    if (f !== "" || row.length) { row.push(f); rows.push(row); }
+    return rows;
+  }
+
+  var collator = new Intl.Collator("ja", { numeric: true, sensitivity: "base" });
+  var header, all, shown, page = 0, sortCol = -1, sortDir = 0;
+
+  function render() {
+    var tbody = $("tv-table").tBodies[0], frag = document.createDocumentFragment();
+    var pages = Math.max(1, Math.ceil(shown.length / PAGE));
+    if (page >= pages) page = pages - 1;
+    shown.slice(page * PAGE, page * PAGE + PAGE).forEach(function (r) {
+      var tr = document.createElement("tr");
+      header.forEach(function (h, i) {
+        var td = document.createElement("td"), v = r[i] || "";
+        if (h === "DescriptorUI" && /^D\d+$/.test(v)) {
+          var a = document.createElement("a");
+          a.href = "https://meshb.nlm.nih.gov/record/ui?ui=" + v; a.textContent = v; a.rel = "noopener";
+          td.appendChild(a);
+        } else td.textContent = v;
+        tr.appendChild(td);
+      });
+      frag.appendChild(tr);
+    });
+    tbody.replaceChildren(frag);
+    $("tv-count").textContent = (shown.length === all.length ? "" : all.length + " 件中 ") + shown.length + " 件";
+    ["", "2"].forEach(function (s) {
+      $("tv-page" + s).textContent = (page + 1) + " / " + pages + " ページ";
+      $("tv-prev" + s).disabled = page === 0;
+      $("tv-next" + s).disabled = page >= pages - 1;
+    });
+    $("tv-pager2").hidden = pages < 2;
+  }
+
+  function apply() {
+    var words = $("tv-filter").value.toLowerCase().split(/\s+/).filter(Boolean);
+    shown = all.filter(function (r) {
+      var s = r.lower || (r.lower = r.join("\t").toLowerCase());
+      return words.every(function (w) { return s.indexOf(w) >= 0; });
+    });
+    if (sortDir) {
+      shown.sort(function (a, b) {
+        var x = a[sortCol] || "", y = b[sortCol] || "";
+        if (!x || !y) return (!x) - (!y);  // 空欄はいつも最後
+        return sortDir * collator.compare(x, y);
+      });
+    }
+    render();
+  }
+
+  fetch(src).then(function (r) {
+    if (!r.ok) throw new Error(r.status);
+    return r.text();
+  }).then(function (text) {
+    var rows = parseTSV(text);
+    header = rows.shift();
+    // other_changes.tsv は表ごとに列の数が違うので、残りの列を「内容」にまとめる
+    if (header[header.length - 1] === "Columns...") {
+      var n = header.length - 1;
+      rows = rows.map(function (r) { return r.slice(0, n).concat([r.slice(n).join(" | ")]); });
+    }
+    all = rows;
+    var tr = document.createElement("tr");
+    header.forEach(function (h, i) {
+      var th = document.createElement("th");
+      th.textContent = LABELS[h] || h;
+      th.className = "tv-sort";
+      th.title = "クリックで並べ替え";
+      th.addEventListener("click", function () {
+        sortDir = sortCol !== i ? 1 : sortDir === 1 ? -1 : sortDir === -1 ? 0 : 1;
+        sortCol = i;
+        document.querySelectorAll("#tv-table th").forEach(function (t) { t.removeAttribute("aria-sort"); });
+        if (sortDir) th.setAttribute("aria-sort", sortDir === 1 ? "ascending" : "descending");
+        page = 0; apply();
+      });
+      tr.appendChild(th);
+    });
+    $("tv-table").tHead.appendChild(tr);
+    var timer;
+    $("tv-filter").addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(function () { page = 0; apply(); }, 150); });
+    ["", "2"].forEach(function (s) {
+      $("tv-prev" + s).addEventListener("click", function () { page--; render(); if (s) $("tv-title").scrollIntoView(); });
+      $("tv-next" + s).addEventListener("click", function () { page++; render(); if (s) $("tv-title").scrollIntoView(); });
+    });
+    apply();
+  }).catch(function (e) {
+    $("tv-meta").textContent = "一覧を読み込めませんでした（" + e.message + "）: " + src;
+  });
+})();
+</script>

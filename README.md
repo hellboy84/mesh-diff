@@ -33,6 +33,7 @@ MeSH（Medical Subject Headings）の主標目が、各年版のあいだでど�
 
 - 一覧の「カテゴリー」は、ツリー番号の中分類（`C10` など）です。**記号の意味は [カテゴリー一覧（日本語の参考訳つき）](categories.md) を見てください**。このカテゴリー一覧はこれはこれでこの分野の人には役立つツールかと思います！ツリー番号そのものは TSV にあります。
 - 公開ページ（GitHub Pages）では、表の見出しをクリックすると並べ替えられます（昇順 → 降順 → 元の順）。
+- 100件を超える一覧は、レポートのページには載せず、別の一覧ページにしています。一覧ページでは全件を並べ替え・絞り込み（空白区切りで AND）でき、100件ずつ表示します。
 
 | 項目 | 内容 |
 |---|---|
@@ -94,6 +95,7 @@ git diff mesh-2026 mesh-2027 -- data/descriptors.tsv
 | [scripts/fetch.py](scripts/fetch.py) | NLM から `descYYYY.xml` を `raw/` に取得する（サーバーの更新日を見て、変わっていなければ取らない） |
 | [scripts/normalize.py](scripts/normalize.py) | XML → `data/*.tsv` |
 | [scripts/report.py](scripts/report.py) | 2つの版の TSV を比べて `reports/` に差分のまとめを作る |
+| [table.html](table.html) | 詳細の TSV を全件、並べ替え・絞り込みできる表で見る一覧ページ（GitHub Pages 用） |
 | `data/` | 最新の年版の TSV |
 | `reports/` | 年版間の差分のまとめ（README.md と詳細の TSV） |
 | `raw/` | 元の XML（git には入れない） |
