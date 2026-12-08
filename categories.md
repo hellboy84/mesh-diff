@@ -72,7 +72,7 @@ MeSH の主標目は、ツリー番号（例: `C10.228.662`）で分野の階層
 | 記号 | 英語名 | 日本語（参考訳） |
 |---|---|---|
 | B01 | [Eukaryota](https://meshb.nlm.nih.gov/record/ui?ui=D056890) | 真核生物 |
-| B02 | [Archaea](https://meshb.nlm.nih.gov/record/ui?ui=D001105) | 古細菌（アーキア） |
+| B02 | [Archaea](https://meshb.nlm.nih.gov/record/ui?ui=D001105) | 古細菌 |
 | B03 | [Bacteria](https://meshb.nlm.nih.gov/record/ui?ui=D001419) | 細菌 |
 | B04 | [Viruses](https://meshb.nlm.nih.gov/record/ui?ui=D014780) | ウイルス |
 | B05 | [Organism Forms](https://meshb.nlm.nih.gov/record/ui?ui=D056891) | 生物の形態 |
@@ -252,7 +252,7 @@ MeSH の主標目は、ツリー番号（例: `C10.228.662`）で分野の階層
 
 | 記号 | 英語名 | 日本語（参考訳） |
 |---|---|---|
-| M01 | [Persons](https://meshb.nlm.nih.gov/record/ui?ui=D009272) | 人（人の集団） |
+| M01 | [Persons](https://meshb.nlm.nih.gov/record/ui?ui=D009272) | 人 |
 
 [↑ 大分類に戻る](#top-level)
 
