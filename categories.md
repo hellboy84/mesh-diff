@@ -52,7 +52,7 @@ MeSH の主標目は、ツリー番号（例: `C10.228.662`）で分野の階層
 | A09 | [Sense Organs](https://meshb.nlm.nih.gov/record/ui?ui=D012679) | 感覚器 |
 | A10 | [Tissues](https://meshb.nlm.nih.gov/record/ui?ui=D014024) | 組織 |
 | A11 | [Cells](https://meshb.nlm.nih.gov/record/ui?ui=D002477) | 細胞 |
-| A12 | [Body Substances](https://meshb.nlm.nih.gov/record/ui?ui=D005441) | 体内の物質（体液・分泌物など） |
+| A12 | [Body Substances](https://meshb.nlm.nih.gov/record/ui?ui=D005441) | 身体物質 |
 | A13 | [Animal Structures](https://meshb.nlm.nih.gov/record/ui?ui=D000825) | 動物の構造 |
 | A14 | [Stomatognathic System](https://meshb.nlm.nih.gov/record/ui?ui=D013284) | 口腔顎顔面系 |
 | A15 | [Hemic and Immune Systems](https://meshb.nlm.nih.gov/record/ui?ui=D006424) | 血液系・免疫系 |
