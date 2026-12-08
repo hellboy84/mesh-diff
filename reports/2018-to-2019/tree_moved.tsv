@@ -1,0 +1,159 @@
+DescriptorUI	Name	OldCategories	NewCategories	OldParents	NewParents	OldTreeNumbers	NewTreeNumbers
+D000022	Abortion, Spontaneous	C13	C13, G08	Pregnancy Complications	Pregnancy Complications; Pregnancy Outcome	C13.703.039	C13.703.039, G08.686.784.769.496.125
+D000068036	Graphic Novels	V02	V02	Pictorial Works; Publication Formats	Pictorial Work	V02.503, V02.700.375	V02.700.415
+D000068296	Risedronic Acid	D02	D02, D03	Etidronic Acid	Diphosphonates; Pyridines	D02.705.429.500.830.500	D02.705.429.500.872, D03.383.725.836
+D000068776	Sleep Aids, Pharmaceutical	D27	D27	Therapeutic Uses	Hypnotics and Sedatives	D27.505.954.842	D27.505.696.277.350.500, D27.505.954.427.210.350.500
+D000068800	Etanercept	D12	D12	Immunoglobulin G; Receptors, Tumor Necrosis Factor	Immunoglobulin Fc Fragments; Receptors, Tumor Necrosis Factor	D12.776.124.486.485.114.619.393.261, D12.776.124.790.651.114.619.393.261, D12.776.377.715.548.114.619.393.261, D12.776.543.750.705.852.760.232	D12.644.541.500.697.624, D12.776.124.486.485.538.500.624, D12.776.124.486.485.680.697.624, D12.776.124.790.651.538.500.624, D12.776.124.790.651.680.660.624, D12.776.377.715.548.538.500.624, D12.776.377.715.548.680.660.624, D12.776.543.750.705.852.760.232
+D000069473	Radiation Dose Hypofractionation	E02	E02	Dose Fractionation; Radiotherapy Dosage	Dose Fractionation, Radiation	E02.815.639.200.500, E02.815.639.600	E02.815.639.200.500
+D000071436	Thermotolerance	G07, G16	G07, G16	Acclimatization	Acclimatization; Heat-Shock Response	G07.025.133.500, G16.012.500.133.500	G07.025.133.500, G07.775.500.500, G16.012.500.133.500
+D000073564	Desulfovibrionaceae	B03	B03	Deltaproteobacteria	Desulfovibrionales; Gram-Negative Anaerobic Bacteria; Sulfur-Reducing Bacteria	B03.660.125.138	B03.440.425.200, B03.660.125.144.500, B03.900.360
+D000073924	Graphic Novels as Topic	L01	J01, L01	Books, Illustrated	Books, Illustrated	L01.178.682.192.289.500	J01.897.280.500.117.500, L01.178.682.192.289.500
+D000074164	Nicotine Chewing Gum	D05, D09, G07, J01, J02	D05, D09, E02, G07, J02	Chewing Gum; Tobacco Products	Chewing Gum; Tobacco Use Cessation Devices	D05.750.078.739.249.500, D09.698.700.249.500, G07.203.300.140.200.500, J01.637.767.844.250, J02.500.140.200.500	D05.750.078.739.249.500, D09.698.700.249.500, E02.980.500, G07.203.300.140.200.500, J02.500.140.200.500
+D000075923	Wildfires	G01, N06	G01, N06	Fires; Geological Phenomena	Fires; Geological Phenomena; Natural Disasters	G01.311.988, N06.230.216.875	G01.311.988, N06.230.100.230.925, N06.230.216.875
+D000157	Aconitine	D02, D03	D02, D03	Alkaloids; Diterpenes	Diterpene Alkaloids	D02.455.849.291.037, D03.132.030	D02.455.849.291.184.037, D03.132.301.030
+D000710	Anaplasmataceae	B03	B03	Alphaproteobacteria; Gram-Negative Bacteria	Gram-Negative Bacteria; Rickettsiales	B03.440.040, B03.660.050.020	B03.440.040, B03.660.050.783.500
+D000922	Immunotoxins	D12, D27	D12, D27	Immunoconjugates; Noxae	Immunoconjugates	D12.776.124.790.651.114.580.450, D12.776.377.715.548.114.580.450, D27.888.569.271	D12.776.124.790.651.114.580.450, D12.776.377.715.548.114.580.450, D27.888.569.257.500
+D001613	beta 2-Microglobulin	D12	D12, D23	Beta-Globulins	Beta-Globulins; Histocompatibility Antigens Class I	D12.776.124.790.223.100, D12.776.377.715.182.100	D12.776.124.790.223.100, D12.776.377.715.182.100, D12.776.395.550.489.100, D12.776.543.550.439.100, D23.050.301.500.100.175, D23.050.705.552.100.175
+D001846	Bone Development	G07, G11	G07, G11	Musculoskeletal Development	Biomineralization	G07.345.500.325.377.625.100, G11.427.578.100	G07.345.500.325.377.625.050.500, G11.427.578.050.500
+D001869	Book Imprints	L01	L01	Books	Book Industry; Books	L01.178.682.192.122	L01.178.682.192.122, L01.737.150.159
+D002045	Bupivacaine	D02, D03	D02	Anilides; Pipecolic Acids	Anilides	D02.065.199.239, D02.092.146.113.239, D03.383.621.758.323	D02.065.199.239, D02.092.146.113.239
+D002055	Burnout, Professional	C24, F02	C24, F01, F02	Occupational Stress	Burnout, Psychological; Occupational Stress	C24.580.500, F02.830.900.666.500	C24.580.500, F01.145.126.990.367.500, F02.830.900.333.500
+D002099	Cacao	B01	B01	Sterculiaceae	Malvaceae	B01.650.940.800.575.912.250.915.144	B01.650.940.800.575.912.250.859.821.500.164
+D002113	Calcification, Physiologic	G07, G11	G07, G11	Bone Development; Growth and Development	Biomineralization; Bone Development	G07.345.186, G07.345.500.325.377.625.100.175, G11.427.578.100.175	G07.345.155.500, G07.345.500.325.377.625.050.500.175, G11.427.578.050.500.175
+D002116	Calcitonin	D06, D12	D06, D12	Neuropeptides; Peptide Hormones	Neuropeptides; Peptide Hormones; Thyroid Hormones	D06.472.699.150, D12.644.400.095, D12.644.548.150, D12.776.631.650.095	D06.472.699.150, D06.472.931.052, D12.644.400.095, D12.644.548.150, D12.776.631.650.095
+D002120	Calcium Channel Agonists	D27	D27	Membrane Transport Modulators; Vasoconstrictor Agents	Calcium-Regulating Hormones and Agents; Membrane Transport Modulators; Vasoconstrictor Agents	D27.505.519.562.124, D27.505.954.411.793.205	D27.505.519.562.124, D27.505.696.260.250, D27.505.954.411.793.205
+D002121	Calcium Channel Blockers	D27	D27	Cardiovascular Agents; Membrane Transport Modulators	Calcium-Regulating Hormones and Agents; Cardiovascular Agents; Membrane Transport Modulators	D27.505.519.562.249, D27.505.954.411.192	D27.505.519.562.249, D27.505.696.260.500, D27.505.954.411.192
+D002282	Adenocarcinoma, Bronchiolo-Alveolar	C04	C04	Adenocarcinoma	Adenocarcinoma of Lung	C04.557.470.200.025.030	C04.557.470.200.025.022.500, C04.588.894.797.520.055.500
+D002378	Catalog, Bookseller	L01	V02	Catalogs, Commercial	Catalog	L01.178.682.290.183.249	V02.240.050
+D002382	Catalog, Publisher	L01	V02	Catalogs, Commercial	Catalog	L01.178.682.290.183.416	V02.240.219
+D002395	Catecholamines	D02	D02	Amines; Biogenic Monoamines	Amines; Catechols	D02.092.211.215.311, D02.092.311	D02.092.311, D02.455.426.559.389.657.166.175
+D002444	Cefuroxime	D02, D03	D02, D03	Cefotaxime	Cephalosporins	D02.065.589.099.249.190.190.165, D02.886.665.074.190.190.165, D03.633.100.300.249.190.190.165	D02.065.589.099.249.188, D02.886.665.074.188, D03.633.100.300.249.188
+D002609	Chediak-Higashi Syndrome	C15, C20	C11, C15, C20	Phagocyte Bactericidal Dysfunction	Albinism; Phagocyte Bactericidal Dysfunction	C15.378.553.774.257, C20.673.774.257	C11.270.040.772, C15.378.553.774.257, C20.673.774.257
+D002696	Chlamydomonas	B01	B01	Volvocida	Chlorophyta	B01.650.940.150.925.344	B01.650.940.150.385
+D002932	Cineangiography	E01	E01	Angiography; Cineradiography	Angiography	E01.370.350.700.060.190, E01.370.350.700.150.190, E01.370.370.050.190	E01.370.350.700.060.190, E01.370.370.050.190
+D002933	Cineradiography	E01	E01	Radiography	Fluoroscopy	E01.370.350.700.150	E01.370.350.700.225.469
+D002938	Ciona intestinalis	B01	B01	Urochordata	Ciona	B01.050.150.200.727.300, B01.050.500.272.727.300	B01.050.150.200.727.150.500, B01.050.500.272.727.150.500
+D003103	Coloboma	C11, C16	C11, C16	Eye Abnormalities	Eye Abnormalities; Eye Diseases, Hereditary	C11.250.110, C16.131.384.282	C11.250.110, C11.270.147, C16.131.384.282
+D003117	Color Vision Defects	C10, C11, C23	C10, C11, C23	Vision Disorders	Cone Dystrophy; Vision Disorders	C10.597.751.941.256, C11.966.256, C23.888.592.763.941.256	C10.597.751.941.256, C11.270.151.500, C11.966.256, C23.888.592.763.941.256
+D003628	Database Management Systems	L01, N04	L01, N04	Management Information Systems; Software	Computing Methodologies; Management Information Systems; Software	L01.224.900.280, L01.313.500.750.300.680.110, N04.452.515.110	L01.224.068, L01.224.900.280, N04.452.515.110
+D003901	Desulfovibrio	B03	B03	Deltaproteobacteria; Gram-Negative Anaerobic Straight, Curved, and Helical Rods; Sulfur-Reducing Bacteria	Desulfovibrionaceae; Gram-Negative Anaerobic Straight, Curved, and Helical Rods; Sulfur-Reducing Bacteria	B03.440.425.410.350, B03.660.125.125, B03.900.350	B03.440.425.410.350, B03.660.125.144.500.875, B03.900.350
+D003912	Dextrins	D09	D05, D09	Starch	Starch	D09.301.915.400, D09.698.365.855.400	D05.750.078.562.855.375, D09.301.915.400, D09.698.365.855.400
+D004020	Dictionary, Polyglot	L01	V02	Dictionaries as Topic	Dictionary	L01.178.682.192.836.285.561	V02.310.475
+D004280	Dobutamine	D02	D02	Catecholamines; Phenethylamines	Catecholamines; Phenethylamines	D02.092.311.220, D02.092.471.683.410	D02.092.311.220, D02.092.471.683.410, D02.455.426.559.389.657.166.175.220
+D004295	Dihydroxyphenylalanine	D02, D12	D02, D12	Catecholamines; Phenylalanine; Tyrosine	Catecholamines; Phenylalanine; Tyrosine	D02.092.311.200, D12.125.072.050.685.400, D12.125.072.050.875.130	D02.092.311.200, D02.455.426.559.389.657.166.175.200, D12.125.072.050.685.400, D12.125.072.050.875.130
+D004298	Dopamine	D02	D02	Catecholamines	Biogenic Monoamines; Catecholamines	D02.092.211.215.311.342, D02.092.311.342	D02.092.211.215.406, D02.092.311.342, D02.455.426.559.389.657.166.175.342
+D004341	Drug Evaluation	E05	E05	Evaluation Studies as Topic	Drug Development; Evaluation Studies as Topic	E05.337.425	E05.290.625, E05.337.425
+D004353	Drug Evaluation, Preclinical	E05	E05	Drug Discovery; Evaluation Studies as Topic	Drug Development; Evaluation Studies as Topic	E05.295.750, E05.337.550	E05.290.750, E05.337.550
+D004837	Epinephrine	D02	D02	Catecholamines; Ethanolamines	Biogenic Monoamines; Catecholamines; Ethanolamines	D02.033.100.291.310, D02.092.063.291.310, D02.092.211.215.311.461, D02.092.311.461	D02.033.100.291.310, D02.092.063.291.310, D02.092.211.215.454, D02.092.311.461, D02.455.426.559.389.657.166.175.461
+D005101	Expeditions	C23	I03	Motion Sickness	Travel	C23.888.571.420	I03.883.532
+D006246	Harmaline	D03	D03	Carbolines; Indole Alkaloids	Carbolines; Harmala Alkaloids	D03.132.436.444, D03.633.100.473.402.444, D03.633.300.154.333	D03.633.100.473.402.222.250, D03.633.300.154.333
+D006247	Harmine	D03	D03	Carbolines; Indole Alkaloids	Carbolines; Harmala Alkaloids	D03.132.436.477, D03.633.100.473.402.477, D03.633.300.154.344	D03.633.100.473.402.222.500, D03.633.300.154.344
+D006280	Health Workforce	N02, N05	N02, N04, N05	Health Care Facilities, Manpower, and Services; Health Resources	Health Care Facilities, Manpower, and Services; Health Resources; Workforce	N02.350, N05.300.420.400	N02.350, N04.452.525.500, N05.300.420.400
+D006556	Heroin Dependence	C25	C25, F03	Opioid-Related Disorders; Substance-Related Disorders	Opioid-Related Disorders	C25.775.425, C25.775.675.400	C25.775.675.400, F03.900.675.300
+D006623	von Hippel-Lindau Disease	C10, C14	C10, C14, C16	Angiomatosis; Neurocutaneous Syndromes	Angiomatosis; Ciliopathies; Neurocutaneous Syndromes	C10.562.925, C14.907.077.925	C10.562.925, C14.907.077.925, C16.131.077.245.750, C16.320.184.750
+D006700	Home Childbirth	G08	G08	Parturition	Birth Setting	G08.686.784.769.490.124	G08.686.784.769.490.062.500
+D007545	Isoproterenol	D02	D02	Catecholamines; Ethanolamines	Catecholamines; Ethanolamines	D02.033.100.291.439, D02.092.063.291.439, D02.092.311.649	D02.033.100.291.439, D02.092.063.291.439, D02.092.311.649, D02.455.426.559.389.657.166.175.649
+D007690	Polycystic Kidney Diseases	C12, C13, C16	C12, C13, C16	Abnormalities, Multiple; Genetic Diseases, Inborn; Kidney Diseases, Cystic	Abnormalities, Multiple; Ciliopathies; Kidney Diseases, Cystic	C12.777.419.403.875, C13.351.968.419.403.875, C16.131.077.717, C16.320.798	C12.777.419.403.875, C13.351.968.419.403.875, C16.131.077.717, C16.320.184.625
+D007795	Laminaria	B01	B01	Phaeophyta	Kelp	B01.750.600.450	B01.750.600.425.500
+D007845	Laughter	F01	F01	Emotions; Nonverbal Communication	Nonverbal Communication	F01.145.209.530.614, F01.470.693	F01.145.209.530.614
+D007991	Libraries, Dental	J03, L01	J03, L01	Libraries	Libraries, Special	J03.400.596.363, L01.346.596.388	J03.400.596.831.500, L01.346.596.719.500
+D007992	Libraries, Hospital	J03, N02, N04	J03, L01, N02, N04	Hospital Administration; Libraries	Hospital Administration; Libraries, Special	J03.400.596.463, N02.278.216.500.998, N04.452.442.600	J03.400.596.831.875, L01.346.596.719.813, N02.278.216.500.998, N04.452.442.600
+D007993	Libraries, Medical	J03, L01	J03, L01	Libraries	Libraries, Special	J03.400.596.563, L01.346.596.613	J03.400.596.831.937, L01.346.596.719.875
+D007994	Libraries, Nursing	J03, L01	J03, L01	Libraries	Libraries, Special	J03.400.596.663, L01.346.596.663	J03.400.596.831.968, L01.346.596.719.937
+D008331	Management Information Systems	L01, N04	N04	Information Systems; Organization and Administration	Organization and Administration	L01.313.500.750.300.680, N04.452.515	N04.452.515
+D008342	Mandibulofacial Dysostosis	C05, C16	C05, C11, C16	Craniofacial Dysostosis	Coloboma; Craniofacial Dysostosis	C05.116.099.370.231.576, C05.660.207.231.576, C16.131.621.207.231.576	C05.116.099.370.231.576, C05.660.207.231.576, C11.270.147.750, C16.131.621.207.231.576
+D008388	Marital Therapy	F04	F04	Psychotherapy, Group	Couples Therapy	F04.754.864.581.550	F04.754.864.581.136.500
+D008544	Melanocytes	A11	A11	Epithelial Cells	Epidermal Cells; Epithelial Cells	A11.436.613	A11.409.750, A11.436.613
+D008595	Menorrhagia	C13, C23	C13, C23	Menstruation Disturbances; Uterine Hemorrhage	Menstruation Disturbances; Uterine Hemorrhage	C13.351.500.852.691.449, C23.550.568.875	C13.351.500.852.691.449, C23.550.414.993.350, C23.550.568.875
+D008598	Menstruation	G08	G08	Menstrual Cycle; Reproductive Physiological Phenomena	Menstrual Cycle	G08.686.605.428, G08.686.617	G08.686.605.428
+D008921	Religious Missions	J03, K01	K01, N03	Non-Medical Public and Private Facilities; Religion	Faith-Based Organizations; Religion	J03.748, K01.844.777	K01.844.777, N03.540.297.500
+D009317	National Library of Medicine (U.S.)	I01, J03, L01, N03	I01, J03, L01, N03	Information Centers; Libraries, Medical; National Institutes of Health (U.S.)	Libraries, Medical; National Institutes of Health (U.S.)	I01.409.418.750.600.650.496.490, J03.400.596.563.725, L01.346.798, N03.540.052.750.490, N03.540.348.500.500.600.650.496.742	I01.409.418.750.600.650.496.490, J03.400.596.831.937.725, L01.346.596.719.875.500, N03.540.052.750.490, N03.540.348.500.500.600.650.496.742
+D009638	Norepinephrine	D02	D02	Amino Alcohols; Catecholamines; Ethanolamines	Amino Alcohols; Biogenic Monoamines; Catecholamines; Ethanolamines	D02.033.100.291.502, D02.092.063.480, D02.092.211.215.311.560, D02.092.311.830	D02.033.100.291.502, D02.092.063.480, D02.092.211.215.746, D02.092.311.830, D02.455.426.559.389.657.166.175.830
+D009647	Normetanephrine	D02, D23	D02, D23	Biomarkers, Tumor; Epinephrine; Norepinephrine	Biomarkers, Tumor; Norepinephrine	D02.033.100.291.502.651, D02.092.063.480.651, D02.092.211.215.311.560.651, D02.092.311.461.651, D23.101.140.540	D02.033.100.291.502.651, D02.092.063.480.651, D02.092.211.215.746.651, D02.092.311.830.700, D02.455.426.559.389.657.166.175.830.700, D23.101.140.540
+D009757	Nylons	D05, D25, J01	D05, D25, J01	Manufactured Materials; Plastics; Textiles	Manufactured Materials; Plastics	D05.750.716.392, D25.720.716.392, J01.576.655.937.800.600, J01.637.051.720.716.392, J01.637.548	D05.750.716.392, D25.720.716.392, J01.637.051.720.716.392, J01.637.548
+D010303	Paromomycin	D09	D09	Neomycin	Aminoglycosides	D09.408.051.623.635	D09.408.051.706
+D011495	Histone-Lysine N-Methyltransferase	D08	D08	Protein Methyltransferases	Histone Methyltransferases	D08.811.913.555.500.800.400	D08.811.913.555.500.800.200.500
+D012162	Retinal Degeneration	C11	C11	Retinal Diseases	Eye Diseases, Hereditary; Retinal Diseases	C11.768.585	C11.270.612, C11.768.585
+D012175	Retinoblastoma	C04, C11	C04, C11	Neoplasms, Neuroepithelial; Retinal Neoplasms	Eye Diseases, Hereditary; Neoplasms, Neuroepithelial; Retinal Neoplasms	C04.557.465.625.600.725, C04.557.470.670.725, C04.557.580.625.600.725, C04.588.364.818.760, C11.319.475.760, C11.768.717.760	C04.557.465.625.600.725, C04.557.470.670.725, C04.557.580.625.600.725, C04.588.364.818.760, C11.270.862, C11.319.475.760, C11.768.717.760
+D012423	Rural Health	N01	N01	Health	Population Health	N01.400.650	N01.400.548.750
+D012648	Self Care	E02, N02	E02, I03, N02	Rehabilitation; Therapeutics	Activities of Daily Living; Rehabilitation; Therapeutics	E02.900, N02.421.784.680	E02.900, I03.050.563, N02.421.784.680
+D012780	Short-Wave Therapy	E02	E02	Diathermy	Diathermy; Radiofrequency Therapy	E02.565.280.853	E02.565.280.853, E02.808.875
+D013784	Textiles	J01	J01	Textile Industry	Manufactured Materials	J01.576.655.937.800	J01.637.836
+D014504	Urban Health	N01	N01	Health	Population Health	N01.400.800	N01.400.548.875
+D014674	Plant Proteins, Dietary	D12, G07, J02	D12, G07, J02	Dietary Proteins; Plant Proteins; Vegetables	Dietary Proteins; Plant Proteins	D12.776.256.920, D12.776.765.836, G07.203.300.428.920, G07.203.300.850.900, J02.500.428.920, J02.500.850.900	D12.776.256.920, D12.776.765.836, G07.203.300.428.920, J02.500.428.920
+D014925	Wit and Humor as Topic	K01	F01, K01	Literature	Attitude; Literature	K01.517.946	F01.100.960, K01.517.946
+D014935	Wool	A13, A17, J01	A13, A17	Animal Structures; Hair; Manufactured Materials; Textiles	Animal Structures; Hair	A13.970, A17.360.855, J01.576.655.937.800.800, J01.637.883	A13.970, A17.360.855
+D015195	Drug Design	E05, H01	E05, H01	Drug Discovery	Drug Development	E05.295.500, H01.158.703.007.675.500, H01.181.466.675.500	E05.290.500, H01.158.703.007.338.500, H01.181.466.338.500
+D015198	Designer Drugs	D26	D26	Pharmaceutical Preparations	Synthetic Drugs	D26.200	D26.909.500
+D015603	Keratinocytes	A11	A11	Epithelial Cells	Epidermal Cells; Epithelial Cells	A11.436.397	A11.409.500, A11.436.397
+D016610	Tissue Embedding	E01, E05	E01, E05	Histocytological Preparation Techniques	Tissue Preservation	E01.370.225.500.620.720, E01.370.225.750.600.720, E05.200.500.620.720, E05.200.750.600.720	E01.370.225.500.620.760.440, E01.370.225.750.600.760.440, E05.200.500.620.760.440, E05.200.750.600.760.440
+D016737	Proctocolectomy, Restorative	E04	E04	Colectomy	Colectomy; Proctectomy	E04.210.219.620	E04.210.219.620, E04.210.895.500
+D016854	Dental Anxiety	F01	F01	Anxiety; Fear	Anxiety	F01.470.132.300, F01.470.361.300	F01.470.132.300
+D016910	Orthodontic Brackets	E06	E06	Orthodontic Appliances	Orthodontic Appliances, Fixed	E06.658.453.590	E06.658.453.255.500
+D016968	Wolinella	B03	B03	Epsilonproteobacteria; Gram-Negative Anaerobic Straight, Curved, and Helical Rods	Gram-Negative Anaerobic Straight, Curved, and Helical Rods; Helicobacteraceae	B03.440.425.410.875, B03.660.150.920	B03.440.425.410.875, B03.660.150.235.500.500
+D016998	Helicobacter	B03	B03	Epsilonproteobacteria; Gram-Negative Bacteria	Gram-Negative Bacteria; Helicobacteraceae	B03.440.500, B03.660.150.280	B03.440.500, B03.660.150.235.500.250
+D017115	Catheter Ablation	E04	E02, E04	Ablation Techniques	Radiofrequency Ablation	E04.014.085	E02.808.750.500, E04.014.760.500
+D017277	Drug Approval	E05, I01	E05, I01	Drug and Narcotic Control; Evaluation Studies as Topic	Drug Development; Drug and Narcotic Control; Evaluation Studies as Topic	E05.337.300, I01.880.604.605.250.250	E05.290.250, E05.337.300, I01.880.604.605.250.250
+D017334	Teicoplanin	D09, D12	D09, D12	Glycopeptides	Lipoglycopeptides	D09.400.420.900, D12.644.233.900	D09.400.420.405.500, D12.644.233.352.500
+D018441	Biofilms	G06	A20, G06	Microbiological Phenomena	Bacterial Structures; Microbiological Phenomena	G06.120	A20.593, G06.120
+D018572	Disease-Free Survival	E01, E05, N05, N06	E01, E05, N05, N06	Prognosis; Survival Analysis	Survival Analysis; Treatment Outcome	E01.789.200, E05.318.740.998.300, N05.715.360.750.795.300, N06.850.520.830.998.300	E01.789.800.190, E05.318.740.998.300, N05.715.360.750.795.300, N06.850.520.830.998.300
+D018796	Immunoconjugates	D12	D12, D27	Antibodies	Antibodies; Noxae	D12.776.124.790.651.114.580, D12.776.377.715.548.114.580	D12.776.124.790.651.114.580, D12.776.377.715.548.114.580, D27.888.569.257
+D018862	Merkel Cells	A08, A11	A08, A11	Epithelial Cells; Mechanoreceptors	Epidermal Cells; Epithelial Cells; Mechanoreceptors	A08.675.650.915.750.425, A08.800.950.750.425, A11.436.660, A11.671.650.915.750.425	A08.675.650.915.750.425, A08.800.950.750.425, A11.409.875, A11.436.660, A11.671.650.915.750.425
+D018881	Suburban Health	N01	N01	Health	Population Health	N01.400.700	N01.400.548.813
+D018977	Micronutrients	D27, G07, J02	D27, G07, J02	Food; Growth Substances	Nutrients	D27.505.696.377.605, G07.203.300.631, J02.500.631	D27.505.696.377.683.500, G07.203.300.681.500, J02.500.681.500
+D019440	Anti-Obesity Agents	D27	D27	Central Nervous System Agents	Therapeutic Uses	D27.505.954.427.140	D27.505.954.203
+D019657	Solanaceae	B01	B01	Magnoliopsida	Solanales	B01.650.940.800.575.912.250.905	B01.650.940.800.575.912.250.908.500
+D019660	Malvaceae	B01	B01	Magnoliopsida	Malvales	B01.650.940.800.575.912.250.700	B01.650.940.800.575.912.250.859.821.500
+D019980	Amoxicillin-Potassium Clavulanate Combination	D02, D03	D02, D03, D26	Amoxicillin; Clavulanic Acid	Amoxicillin; Clavulanic Acid; Drug Combinations	D02.065.589.099.374.160.060, D02.065.589.099.750.750.050.050.060, D02.886.108.750.750.050.050.060, D03.633.100.300.374.160.060, D03.633.100.300.750.750.050.050.500	D02.065.589.099.374.160.060, D02.065.589.099.750.750.050.050.060, D02.886.108.750.750.050.050.060, D03.633.100.300.374.160.060, D03.633.100.300.750.750.050.050.500, D26.310.102
+D020494	Phrase	V02	V02	Dictionary	Publication Formats	V02.310.500	V02.699
+D020502	Terminology	V02	V02	Dictionary	Publication Formats	V02.310.750	V02.938
+D020788	Bardet-Biedl Syndrome	C10, C16	C10, C11, C16	Ciliopathies; Hypothalamic Diseases	Ciliopathies; Hypothalamic Diseases; Retinitis Pigmentosa	C10.228.140.617.200, C16.131.077.245.125, C16.320.184.125	C10.228.140.617.200, C11.270.684.624, C16.131.077.245.125, C16.320.184.125
+D028101	Papaveraceae	B01	B01	Magnoliopsida	Ranunculales	B01.650.940.800.575.912.250.795	B01.650.940.800.575.912.250.836.500
+D029626	Ranunculaceae	B01	B01	Magnoliopsida	Ranunculales	B01.650.940.800.575.912.250.838	B01.650.940.800.575.912.250.836.750
+D029633	Schisandraceae	B01	B01	Magnoliopsida	Austrobaileyales	B01.650.940.800.575.912.250.889	B01.650.940.800.575.912.250.103.500
+D030262	Soybean Proteins	D12, G07, J02	D12, G07, J02	Plant Proteins; Soy Foods	Plant Proteins; Plant Proteins, Dietary; Soy Foods	D12.776.765.741, G07.203.300.850.450.500.750, J02.500.850.800.500.750	D12.776.765.741, G07.203.300.428.920.750, G07.203.300.850.450.500.750, J02.500.428.920.750, J02.500.850.800.500.750
+D031308	Salicaceae	B01	B01	Magnoliopsida	Malpighiales	B01.650.940.800.575.912.250.437	B01.650.940.800.575.912.250.859.797.875
+D031310	Fumariaceae	B01	B01	Magnoliopsida	Papaveraceae	B01.650.940.800.575.912.250.443	B01.650.940.800.575.912.250.836.500.469
+D031825	Primula	B01	B01	Primulaceae	Magnoliopsida	B01.650.940.800.575.912.250.341.984.774	B01.650.940.800.575.912.250.828
+D031951	Resedaceae	B01	B01	Magnoliopsida	Rosanae	B01.650.940.800.575.912.250.839	B01.650.940.800.575.912.250.859.891
+D032107	Populus	B01	B01	Salicaceae	Salicaceae	B01.650.940.800.575.912.250.881.666	B01.650.940.800.575.912.250.859.797.875.453
+D032108	Salix	B01	B01	Salicaceae	Salicaceae	B01.650.940.800.575.912.250.881.833	B01.650.940.800.575.912.250.859.797.875.833
+D037821	Casearia	B01	B01	Salicaceae	Salicaceae	B01.650.940.800.575.912.250.881.333	B01.650.940.800.575.912.250.859.797.875.250
+D042802	Oxalobacteraceae	B03	B03	Betaproteobacteria; Gram-Negative Aerobic Rods and Cocci	Burkholderiales; Gram-Negative Aerobic Rods and Cocci	B03.440.400.425.587, B03.660.075.600	B03.440.400.425.587, B03.660.075.090.883
+D044645	Fucus	B01	B01	Phaeophyta	Kelp	B01.750.600.212	B01.750.600.425.250
+D044662	Macrocystis	B01	B01	Phaeophyta	Kelp	B01.750.600.480	B01.750.600.425.750
+D045282	Bilophila	B03	B03	Deltaproteobacteria; Gram-Negative Anaerobic Straight, Curved, and Helical Rods	Desulfovibrionaceae; Gram-Negative Anaerobic Straight, Curved, and Helical Rods	B03.440.425.410.200, B03.660.125.087	B03.440.425.410.200, B03.660.125.144.500.500
+D046609	Libraries, Digital	J03, L01	J03, L01	Libraries; Online Systems	Libraries, Special; Online Systems	J03.400.596.413, L01.313.500.750.300.742.470, L01.346.596.438	J03.400.596.831.750, L01.313.500.750.300.742.470, L01.346.596.719.750
+D049970	Graves Ophthalmopathy	C11, C19, C20	C11, C16, C19, C20	Eye Diseases, Hereditary; Graves Disease	Eye Diseases, Hereditary; Genetic Diseases, Inborn; Graves Disease	C11.270.842, C11.675.349.500.500, C19.874.283.605.500, C19.874.397.370.500, C20.111.555.500	C11.270.240, C11.675.349.500.500, C16.320.347, C19.874.283.605.500, C19.874.397.370.500, C20.111.555.500
+D050050	Protein Carbonylation	G02, G03, G07	G02, G03, G05, G07	Biochemical Phenomena; Oxidative Stress	Oxidative Stress; Protein Processing, Post-Translational	G02.111.682, G03.673.690, G07.775.750.750	G02.111.660.871.790.600.350, G02.111.691.600.350, G03.673.690, G03.734.871.790.600.350, G05.308.670.600.350, G07.775.750.750
+D053549	Pachyonychia Congenita	C16, C17	C16, C17	Ectodermal Dysplasia; Nail Diseases	Ectodermal Dysplasia; Nail Diseases	C16.131.831.350.856, C16.320.850.250.856, C17.800.529.594, C17.800.804.350.856, C17.800.827.250.856	C16.131.077.350.856, C16.131.831.350.856, C16.320.850.250.856, C17.800.529.594, C17.800.804.350.856, C17.800.827.250.856
+D053717	Pneumonia, Ventilator-Associated	C01, C08	C01, C08	Cross Infection; Pneumonia; Ventilator-Induced Lung Injury	Cross Infection; Pneumonia	C01.539.248.500, C08.381.520.750.750, C08.381.677.800, C08.730.610.750	C01.539.248.500, C08.381.677.800, C08.730.610.750
+D054304	Anti-Mullerian Hormone	D06	D06, D09, D12	Testicular Hormones	Glycoproteins; Testicular Hormones	D06.472.334.984.500	D06.472.334.984.500, D09.400.430.625, D12.776.395.089
+D054884	Host-Pathogen Interactions	G06, G16	G06, G16	Biological Phenomena; Microbiological Phenomena	Host Microbial Interactions; Microbiological Phenomena	G06.380, G16.543	G06.462, G16.527.200
+D055049	Salt Tolerance	G07, G16	G07, G16	Acclimatization	Acclimatization; Salt Stress	G07.025.133.250, G16.012.500.133.250	G07.025.133.250, G07.775.813.500, G16.012.500.133.250
+D055315	Prolamins	D12	D12	Seed Storage Proteins	Grain Proteins; Seed Storage Proteins	D12.776.765.725.500	D12.776.765.433.500, D12.776.765.725.500
+D055534	Bulbo-Spinal Atrophy, X-Linked	C10, C16	C10, C16	Genetic Diseases, X-Linked; Heredodegenerative Disorders, Nervous System; Muscular Atrophy, Spinal	Genetic Diseases, X-Linked; Heredodegenerative Disorders, Nervous System; Muscular Atrophy, Spinal	C10.228.854.468.399, C10.574.500.175, C10.574.562.500.374, C10.668.467.500.186, C16.320.322.076	C10.228.854.468.399, C10.574.500.175, C10.574.562.500.374, C10.668.467.500.186, C16.320.322.076, C16.320.400.100
+D055864	Droughts	G16	G16, N06	Climatic Processes; Weather	Climatic Processes; Natural Disasters; Weather	G16.500.175.781, G16.500.750.775.154	G16.500.175.781, G16.500.750.775.154, N06.230.100.230.150
+D055866	Earthquakes	G01	G01, N06	Geological Phenomena	Geological Phenomena; Natural Disasters	G01.311.250	G01.311.250, N06.230.100.230.200
+D055867	Cyclonic Storms	G16	G16, N06	Climatic Processes	Climatic Processes; Natural Disasters	G16.500.175.500	G16.500.175.500, N06.230.100.230.100
+D055868	Floods	G16	G16, N06	Climatic Processes	Climatic Processes; Natural Disasters	G16.500.175.812	G16.500.175.812, N06.230.100.230.250
+D055869	Tornadoes	G16	G16, N06	Weather	Natural Disasters; Weather	G16.500.750.775.745	G16.500.750.775.745, N06.230.100.230.850
+D055871	Tidal Waves	G01, G16, N06	G01, G16, N06	Climatic Processes; Geological Phenomena; Water Movements	Climatic Processes; Geological Phenomena; Natural Disasters; Water Movements	G01.311.910, G16.500.175.875, N06.230.132.644.750.500	G01.311.910, G16.500.175.875, N06.230.100.230.800, N06.230.132.644.750.500
+D055875	Avalanches	G01	G01, N06	Geological Phenomena	Geological Phenomena; Natural Disasters	G01.311.085	G01.311.085, N06.230.100.230.050
+D055876	Landslides	G01	G01, N06	Geological Phenomena	Geological Phenomena; Natural Disasters	G01.311.603	G01.311.603, N06.230.100.230.625
+D056324	Diffusion Tensor Imaging	E01, E05	E01, E05	Neuroimaging	Diffusion Magnetic Resonance Imaging; Neuroimaging	E01.370.350.578.750, E01.370.376.537.500, E05.629.750	E01.370.350.578.750, E01.370.350.825.500.150.500, E01.370.376.537.500, E05.629.750
+D056925	Circadian Rhythm Signaling Peptides and Proteins	D12	D12	Peptides; Proteins	Intracellular Signaling Peptides and Proteins	D12.644.128, D12.776.189	D12.644.360.138, D12.776.476.156
+D057185	Sedentary Behavior	F01	F01	Life Style	Behavior; Life Style	F01.829.458.705	F01.145.749, F01.829.458.705
+D057193	Medical Tourism	C23, N05	N05	Delivery of Health Care; Motion Sickness	Delivery of Health Care	C23.888.571.710, N05.300.515	N05.300.515
+D057210	Delayed Diagnosis	E01, E02	E01, E02, N02	Diagnosis; Therapeutics	Diagnosis; Patient Care; Therapeutics	E01.110, E02.288	E01.110, E02.288, E02.760.273, N02.421.585.273
+D057218	Blogging	L01	L01	Internet	Communication; Communications Media; Writing	L01.224.230.110.500.500	L01.143.140, L01.178.148, L01.559.423.906.296
+D058110	Counterfeit Drugs	D26	D26	Pharmaceutical Preparations	Substandard Drugs	D26.099	D26.894.500
+D058492	Drug Repositioning	E05	E05	Drug Discovery	Drug Development	E05.295.875	E05.290.875
+D058747	CHARGE Syndrome	C16	C11, C16	Abnormalities, Multiple; Genetic Diseases, Inborn	Abnormalities, Multiple; Coloboma; Genetic Diseases, Inborn	C16.131.077.239, C16.320.165	C11.270.147.500, C16.131.077.239, C16.320.165
+D058767	Protein Unfolding	E05, G01, G02	G01, G02	Investigative Techniques; Protein Folding	Protein Folding	E05.793, G01.154.651.750, G02.111.688.750	G01.154.651.750, G02.111.688.750
+D058849	Protein Refolding	E05, G01, G02	G01, G02	Investigative Techniques; Protein Folding	Protein Folding	E05.790, G01.154.651.501, G02.111.688.501	G01.154.651.501, G02.111.688.501
+D061108	Social Media	L01	L01	Internet	Communications Media; Internet	L01.224.230.110.500.750	L01.178.751, L01.224.230.110.500.750
+D061208	Pulsed Radiofrequency Treatment	E02	E02	Electric Stimulation Therapy	Electric Stimulation Therapy; Radiofrequency Therapy	E02.331.599, E02.779.468.599, E02.831.535.468.599	E02.331.599, E02.779.468.599, E02.808.500, E02.831.535.468.599
+D061485	Tobacco Use Cessation Devices	J01	E02	Manufactured Materials	Therapeutics	J01.637.847	E02.980
+D061766	Proton Therapy	E02	E02	Radiotherapy	Heavy Ion Radiotherapy	E02.815.435	E02.815.250.500
+D064587	Osmoregulation	G02, G03, G07	G02, G03, G07	Biochemical Phenomena; Homeostasis; Metabolism	Biochemical Phenomena; Homeostasis; Metabolism; Stress, Physiological	G02.111.635, G03.615, G07.410.810	G02.111.635, G03.615, G07.410.810, G07.775.625

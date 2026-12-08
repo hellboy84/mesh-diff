@@ -1,0 +1,28 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000066988	Vegetarians	M01	Diet, Plant-Based	
+D000068237	Distance Counseling	F02, F04, H02, L01, N02, N04	Mental Health Teletherapy	
+D000088522	Overdiagnosis	E01, N02, N05	Medicalization	
+D000092943	Resource-Limited Settings	N03, N05	Medically Underserved Area; Wilderness Medicine	
+D000094383	T-Cell Exhaustion	G12	T-Cell Senescence	
+D000402	Airway Obstruction	C08	Respiratory Aspiration	
+D001771	Blood Banks	N02		Blood Banking
+D004249	DNA Damage	G05		Pyrimidine Dimers
+D004260	DNA Repair	G02, G05	DNA Damage; DNA Damage Tolerance; DNA Repair Enzymes	Pyrimidine Dimers
+D005191	Family Characteristics	F01, I01, N01, N06	Social Determinants of Health	
+D007795	Laminaria	B01	Edible Seaweeds	
+D009849	Olivopontocerebellar Atrophies	C10, C16	Olivary Degeneration	Multiple System Atrophy
+D012111	Residence Characteristics	N01, N06	Social Determinants of Health	
+D012146	Rest	I03	Post-Exercise Recovery	
+D013975	Thyroxine-Binding Proteins	D09, D12	Thyroid Hormone-Binding Proteins	
+D017982	Receptors, Biogenic Amine	D12	Trace Amine-Associated Receptors	
+D018923	Persian Gulf Syndrome	C24, C26, I01	Open Waste Burning	
+D019114	Remote Consultation	L01, N04	Distance Counseling	
+D019457	Chromosome Breakage	C23, G05	Chromosome Breakpoints	
+D020903	Tanacetum parthenium	B01	Parthenium hysterophorus	
+D044723	Chondrus	B01	Edible Seaweeds	
+D053120	Respiratory Aspiration	C08, C23	Airway Obstruction	
+D056905	Chromosome Breakpoints	G05	Chromosome Breakage	
+D060434	Herbivory	F01, G07	Diet, Plant-Based	
+D061485	Tobacco Use Cessation Devices	E02	Nicotine Replacement Therapy	
+D061665	Time-to-Treatment	E02, N02	Treatment Delay	
+D062528	Medicalization	I01	Overdiagnosis	

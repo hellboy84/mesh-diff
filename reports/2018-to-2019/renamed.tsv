@@ -1,0 +1,127 @@
+DescriptorUI	OldName	NewName	Categories	TreeNumbers
+D000068296	Risedronate Sodium	Risedronic Acid	D02, D03	D02.705.429.500.872, D03.383.725.836
+D000069059	Atorvastatin Calcium	Atorvastatin	D03, D10	D03.383.129.578.075, D10.251.450.200
+D000069449	Cinacalcet Hydrochloride	Cinacalcet	D02, D04	D02.455.426.559.847.638.183, D04.615.638.183
+D000069473	Dose Hypofractionation	Radiation Dose Hypofractionation	E02	E02.815.639.200.500
+D000069520	Blogs	Blog	V01, V02	V01.175.125, V02.170.250, V02.530.150.250
+D000070116	Loteae	Lotus	B01	B01.650.940.800.575.912.250.401.565
+D000070376	Value-Based Insurance	Value-Based Health Insurance	N03, N04	N03.219.521.576.343.972, N04.761.744.750
+D000070996	ATP Binding Cassette Transporter, Sub-Family G	ATP Binding Cassette Transporter, Subfamily G	D12	D12.776.157.530.100.228, D12.776.395.550.020.457, D12.776.543.550.192.457, D12.776.543.585.100.228
+D000070997	ATP Binding Cassette Transporter, Sub-Family G, Member 2	ATP Binding Cassette Transporter, Subfamily G, Member 2	D12	D12.776.157.530.100.228.500, D12.776.395.550.020.457.500, D12.776.543.550.192.457.500, D12.776.543.585.100.228.500
+D000070998	ATP Binding Cassette Transporter, Sub-Family G, Member 1	ATP Binding Cassette Transporter, Subfamily G, Member 1	D12	D12.776.157.530.100.228.250, D12.776.395.550.020.457.250, D12.776.543.550.192.457.250, D12.776.543.585.100.228.250
+D000071018	ATP Binding Cassette Transporter, Sub-Family G, Member 5	ATP Binding Cassette Transporter, Subfamily G, Member 5	D10, D12	D10.532.137, D12.776.157.530.100.228.750, D12.776.395.550.020.457.750, D12.776.521.181, D12.776.543.550.192.457.750, D12.776.543.585.100.228.750
+D000071019	ATP Binding Cassette Transporter, Sub-Family G, Member 8	ATP Binding Cassette Transporter, Subfamily G, Member 8	D10, D12	D10.532.160, D12.776.157.530.100.228.875, D12.776.395.550.020.457.875, D12.776.521.212, D12.776.543.550.192.457.875, D12.776.543.585.100.228.875
+D000071181	ATP-Binding Cassette Sub-Family B Member 2	ATP Binding Cassette Transporter, Subfamily B, Member 2	D12	D12.776.157.530.100.075.250, D12.776.157.530.450.074.500.500.250.250, D12.776.395.550.020.400.305, D12.776.543.550.192.400.305, D12.776.543.585.100.200.250, D12.776.543.585.450.074.500.500.250.250
+D000071450	ATP-Binding Cassette, Sub-Family B, Member 3	ATP Binding Cassette Transporter, Subfamily B, Member 3	D12	D12.776.157.530.100.075.500, D12.776.157.530.450.074.500.500.250.375, D12.776.395.550.020.400.458, D12.776.543.550.192.400.458, D12.776.543.585.100.200.375, D12.776.543.585.450.074.500.500.250.375
+D000072438	Calendars	Calendar	V02	V02.220
+D000073874	ATP Binding Cassette Transporter, Sub-Family A	ATP Binding Cassette Transporter, Subfamily A	D12	D12.776.157.530.100.050, D12.776.395.550.020.381, D12.776.543.550.192.381, D12.776.543.585.100.190
+D000073882	ATP Binding Cassette Transporter, Sub-Family A, Member 4	ATP Binding Cassette Transporter, Subfamily A, Member 4	D12	D12.776.157.530.100.050.750, D12.776.395.550.020.381.750, D12.776.543.550.192.381.750, D12.776.543.585.100.190.750
+D000074020	ATP Binding Cassette Subfamily B Member 11	ATP Binding Cassette Transporter, Subfamily B, Member 11	D12	D12.776.157.530.100.075.125, D12.776.157.530.450.074.500.500.250.438, D12.776.395.550.020.400.534, D12.776.543.550.192.400.534, D12.776.543.585.100.200.438, D12.776.543.585.450.074.500.500.250.438
+D000074061	ATP Binding Cassette Transporter, Sub-Family D	ATP Binding Cassette Transporter, Subfamily D	D12	D12.776.157.530.100.209, D12.776.395.550.020.419, D12.776.543.550.192.419, D12.776.543.585.100.209
+D000074063	ATP Binding Cassette Transporter, Sub-Family D, Member 1	ATP Binding Cassette Transporter, Subfamily D, Member 1	D12	D12.776.157.530.100.209.500, D12.776.395.550.020.419.500, D12.776.543.550.192.419.500, D12.776.543.585.100.209.500
+D000074262	Canola Oil	Rapeseed Oil	D10, D20	D10.627.700.066, D20.215.784.750.066
+D001330	Automatic Data Processing	Electronic Data Processing	L01	L01.224.085
+D001556	Lindane	Hexachlorocyclohexane	D02	D02.455.526.439.600
+D002378	Catalogs, Booksellers'	Catalog, Bookseller	V02	V02.240.050
+D002379	Catalogs, Commercial	Catalogs, Commercial as Topic	L01	L01.178.682.290.183
+D002380	Catalogs, Drug	Catalogs, Drug as Topic	L01	L01.178.682.290.283
+D002382	Catalogs, Publishers'	Catalog, Publisher	V02	V02.240.219
+D002383	Catalogs, Union	Catalogs, Union as Topic	L01	L01.178.682.290.483
+D004015	Dictionaries, Chemical	Dictionaries, Chemical as Topic	L01	L01.178.682.192.836.285.206
+D004018	Dictionaries, Medical	Dictionaries, Medical as Topic	L01	L01.178.682.192.836.285.419, L01.178.682.192.836.842.385
+D004020	Dictionaries, Polyglot as Topic	Dictionary, Polyglot	V02	V02.310.475
+D004207	Dispensatories	Dispensatories as Topic	L01	L01.178.682.192.836.390
+D005571	Formularies, Homeopathic	Formularies, Homeopathic as Topic	L01	L01.178.682.192.836.535.435
+D005572	Formularies, Hospital	Formularies, Hospital as Topic	L01	L01.178.682.192.836.535.561
+D006280	Health Manpower	Health Workforce	N02, N04, N05	N02.350, N04.452.525.500, N05.300.420.400
+D006692	Classical swine fever virus	Classical Swine Fever Virus	B04	B04.820.250.700.125
+D007240	Arteritis Virus, Equine	Equartevirus	B04	B04.820.504.080.500.100
+D008493	Medical Missions, Official	Medical Missions	I01	I01.615.500.750
+D009105	Multiple Personality Disorder	Dissociative Identity Disorder	F03	F03.300.500
+D009629	Person-Centered Therapy	Person-Centered Psychotherapy	F04	F04.754.592
+D009728	Nurses' Aides	Nursing Assistants	M01, N02	M01.526.485.067.652, N02.360.067.652
+D010603	Pharmacopoeias, Homeopathic	Pharmacopoeias, Homeopathic as Topic	L01	L01.178.682.192.836.749.599
+D011996	Records as Topic	Records	E05, L01, N04, N05, N06	E05.318.308.940, L01.399.250.900, N04.452.859, N05.715.360.300.715, N06.850.520.308.940
+D012601	Scopolamine Hydrobromide	Scopolamine	D02, D03	D02.145.074.722.822.775, D03.132.760.180.848, D03.132.889.601.775, D03.605.084.500.722.822.775, D03.605.869.822.775
+D014016	Tissue Conditioning (Dental)	Tissue Conditioning, Dental	E06	E06.780.895
+D014674	Vegetable Proteins	Plant Proteins, Dietary	D12, G07, J02	D12.776.256.920, D12.776.765.836, G07.203.300.428.920, J02.500.428.920
+D015928	Cognitive Therapy	Cognitive Behavioral Therapy	F04	F04.754.137.350
+D016416	Meeting Abstracts	Meeting Abstract	V02	V02.650
+D016418	Legal Cases	Legal Case	V02	V02.610
+D016423	Congresses	Congress	V02	V02.270
+D018435	ATP Binding Cassette Transporter, Sub-Family B	ATP Binding Cassette Transporter, Subfamily B	D12	D12.776.157.530.100.075, D12.776.157.530.450.074.500.500.250, D12.776.395.550.020.400, D12.776.543.550.192.400, D12.776.543.585.100.200, D12.776.543.585.450.074.500.500.250
+D019472	Universal Coverage	Universal Health Insurance	N03	N03.219.521.576.265.500
+D019477	Portraits	Portrait	V01, V02	V01.185.843, V02.700.600
+D019478	Academic Dissertations	Academic Dissertation	V02	V02.050
+D019479	Account Books	Account Book	V02	V02.060
+D019480	Advertisements	Advertisement	V01, V02	V01.100, V02.355.249
+D019482	Almanacs	Almanac	V02	V02.110
+D019484	Addresses	Address	V02	V02.070
+D019487	Annual Reports	Annual Report	V02	V02.130
+D019488	Architectural Drawings	Architectural Drawing	V01, V02	V01.140, V02.140
+D019490	Broadsides	Broadside	V02	V02.200
+D019492	Caricatures	Caricature	V01, V02	V01.185.500, V02.700.074
+D019493	Cartoons	Cartoon	V02	V02.540.200, V02.700.149
+D019494	Catalogs	Catalog	V02	V02.240
+D019497	Diaries	Diary	V02	V02.305
+D019500	Encyclopedias	Encyclopedia	V02	V02.350
+D019504	Eulogies	Eulogy	V02	V02.375
+D019505	Funeral Sermons	Funeral Sermon	V02	V02.375.400
+D019508	Guidebooks	Guidebook	V02	V02.510
+D019509	Herbals	Herbal	V02	V02.695.500
+D019519	Posters	Poster	V02	V02.355.500
+D019523	Sermons	Sermon	V02	V02.070.750
+D019525	Price Lists	Price List	V02	V02.240.500
+D019528	Lecture Notes	Lecture Note	V02	V02.607
+D019531	Lectures	Lecture	V02	V02.070.500
+D019539	Pharmacopoeias	Pharmacopoeia	V02	V02.695
+D019583	Dose Fractionation	Dose Fractionation, Radiation	E02	E02.815.639.200
+D020168	ATP-Binding Cassette, Sub-Family B, Member 1	ATP Binding Cassette Transporter, Subfamily B, Member 1	D12	D12.776.157.530.100.075.063, D12.776.157.530.450.074.500.500.250.125, D12.776.395.550.020.400.153, D12.776.543.550.192.400.153, D12.776.543.585.100.200.125, D12.776.543.585.450.074.500.500.250.125
+D020466	Atlases	Atlas	V02	V02.150
+D020468	Charts	Chart	V01, V02	V01.200, V02.245
+D020470	Collected Works	Collected Work	V02	V02.260
+D020471	Collections	Collection	V02	V02.265
+D020472	Drawings	Drawing	V01, V02	V01.185.625, V02.700.300
+D020475	Examination Questions	Examination Question	V02	V02.395
+D020476	Exhibitions	Exhibition	V02	V02.415
+D020478	Forms	Form	V02	V02.460
+D020479	Handbooks	Handbook	V02	V02.520
+D020480	Humor	Wit and Humor	V02	V02.540
+D020481	Indexes	Index	V02	V02.550
+D020484	Laboratory Manuals	Laboratory Manual	V02	V02.605
+D020486	Manuscripts	Manuscript	V02	V02.630
+D020488	Nurses' Instruction	Nurses Instruction	V02	V02.668
+D020489	Outlines	Outline	V02	V02.670
+D020490	Patents	Patent	V02	V02.675
+D020492	Periodicals	Periodical	V02	V02.690
+D020494	Phrases	Phrase	V02	V02.699
+D020495	Pictorial Works	Pictorial Work	V02	V02.700
+D020496	Popular Works	Popular Work	V02	V02.725
+D020501	Tables	Table	V02	V02.930
+D020507	Resource Guides	Resource Guide	V02	V02.750
+D022902	Unpublished Works	Unpublished Work	V02	V02.950
+D022903	Government Publications	Government Document	V02	V02.500
+D022921	Book Reviews	Book Review	V02	V02.180
+D022922	Fictional Works	Fictional Work	V02	V02.450
+D022923	Textbooks	Textbook	V02	V02.660.500
+D026323	Myristica fragrans	Myristica	B01	B01.650.940.800.575.912.250.765.500
+D027381	Solute Carrier Organic Anion Transporter Family Member 1b1	Liver-Specific Organic Anion Transporter 1	D12	D12.776.157.530.450.074.500.781.500, D12.776.157.530.937.580, D12.776.543.585.450.074.500.875.500, D12.776.543.585.937.901
+D027885	Astragalus membranaceus	Astragalus propinquus	B01	B01.650.940.800.575.912.250.401.087.750
+D031308	Flacourtiaceae	Salicaceae	B01	B01.650.940.800.575.912.250.859.797.875
+D031955	Frangula	Rhamnus	B01	B01.650.940.800.575.912.250.859.937.437.316
+D053279	Polyacetylenes	Polyynes	D02	D02.455.326.397.680
+D055049	Salt-Tolerance	Salt Tolerance	G07, G16	G07.025.133.250, G07.775.813.500, G16.012.500.133.250
+D055823	Cookbooks	Cookbook	V02	V02.272
+D055824	Formularies	Formulary	V02	V02.480
+D056571	Postcards	Postcard	V02	V02.731
+D057185	Sedentary Lifestyle	Sedentary Behavior	F01	F01.145.749, F01.829.458.705
+D058490	46, XY Disorders of Sex Development	Disorder of Sex Development, 46,XY	C12, C13, C16, C19	C12.706.316.096, C13.351.875.253.096, C16.131.939.316.096, C19.391.119.096
+D059036	Photographs	Photograph	V02	V02.697
+D059630	Mesenchymal Stromal Cells	Mesenchymal Stem Cells	A11	A11.329.830.500, A11.872.590.500
+D060245	Tetraspanin-29	Tetraspanin 29	D12	D12.776.395.550.018, D12.776.543.550.090, D12.776.543.900.109
+D060265	Tetraspanin-25	Tetraspanin 25	D12	D12.776.543.900.055
+D061485	Tobacco Use Cessation Products	Tobacco Use Cessation Devices	E02	E02.980
+D062210	Personal Narratives	Personal Narrative	V01, V02	V01.175.500, V02.170.750, V02.530.150.750
+D063947	Slavery	Enslavement	I01	I01.880.735.384.350
+D063948	Slaves	Enslaved Persons	M01	M01.210
+D066309	Public Service Announcements	Public Service Announcement	V02	V02.736

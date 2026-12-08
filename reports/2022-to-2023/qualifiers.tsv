@@ -1,0 +1,26 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000069036	Insulin Glargine	D06, D12	AN	
+D000069452	Pathogen-Associated Molecular Pattern Molecules	D23	PH	
+D000070628	Closed Fracture Reduction	E02		ED,LJ,RH
+D000073296	Noncommunicable Diseases	C23	BL,CF,CI,CN,CO,DG,DH,DI,EM,EN,ET,GE,HI,IM,ME,MI,PA,PP,PS,RT,SU,UR,VE,VI	
+D000078625	Euthanasia, Involuntary	I01	ES,HI,LJ,MT	
+D000086382	COVID-19	C01, C08		DT
+D000089122	Adolescent Fathers	F01, I01, M01	CL,ED,HI,LJ,PX,SN	
+D000091443	Community Support	I01, N02	MT	ME
+D001213	Asian	M01	EH	
+D001250	Asthma, Exercise-Induced	C08, C20		CI
+D001771	Blood Banks	N02		MT,OG
+D004550	Elbow	A01		IN
+D004551	Elbow Joint	A02		IN
+D005654	Fundus Oculi	A09	DE,RE	
+D006442	Glycated Hemoglobin	D09, D12, D23		BI,DF
+D006630	Hispanic or Latino	M01	EH	
+D008933	Mitochondrial Swelling	G04		ES
+D010155	Palatal Expansion Technique	E06	MT	
+D010413	Penis	A05		TR
+D011674	Pulse	G09	DE,GE,IM,PH,RE	AE,CL,EC,ES,HI,IS,MO,MT,NU,PX,SN,ST,TD,VE
+D012900	Smallpox Vaccine	D20	AD,AE,AG,AI,AN,BI,BL,CF,CH,CL,CS,EC,GE,HI,IM,IP,ME,PD,PK,PO,RE,SD,ST,TO,TU,UR	
+D013405	Suicide	F01, I01		PC
+D017127	Glycation End Products, Advanced	D09, D23		DE,UL
+D018889	Ilizarov Technique	E02, E04	MT	
+D044127	Epigenesis, Genetic	G05		ES

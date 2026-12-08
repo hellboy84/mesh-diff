@@ -1,0 +1,44 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000076251	Wearable Electronic Devices	E07	Motion Capture	
+D000079644	Military Health	N01	Veterans Health	
+D000085143	Routinely Collected Health Data	N03, N05	Registries	
+D000091203	MTOR Inhibitors	D27	TOR Serine-Threonine Kinases	
+D000091443	Community Support	I01, N02	Social Determinants of Health	
+D001771	Blood Banks	N02	Blood Banking; Blood Donation; Blood Preservation	
+D001782	Blood Donors	M01	Blood Donation; Phlebotomy	
+D001793	Blood Preservation	E02, E05	Hematologic Tests	
+D002339	Carotid Arteries	A07	Ultrasonography, Carotid Arteries	
+D002578	Uterine Cervical Dysplasia	C04, C12		Cervical Intraepithelial Neoplasia
+D002583	Uterine Cervical Neoplasms	C04, C12		Cervical Intraepithelial Neoplasia
+D003153	Community Health Services	N02	Paramedicine	
+D003342	Corpus Striatum	A08	Medium Spiny Neurons	
+D003750	Dental Fissures	A14, C07	Pit and Fissure Sealants	
+D004634	Emergency Medical Technicians	M01, N02	Emergency Medical Services; Paramedicine; Paramedics	
+D004635	Emergency Medicine	H02	Paramedicine	
+D006023	Glycoproteins	D09, D12	Glycosylation	
+D006031	Glycosylation	G02, G03	Glycoproteins	
+D008212	Lymphocyte Depletion	E02, E05	T-Cell Exhaustion	
+D008305	Malignant Hyperthermia	C23		Hyperthermia
+D008517	Phytotherapy	E02	Herbal Medicine; Traditional Medicine Practitioners	
+D008519	Medicine, Traditional	E02, I01	Traditional Medicine Practitioners	
+D009039	Motion Perception	F02	Motion Capture	
+D010895	Pit and Fissure Sealants	D25, J01	Dental Fissures	
+D010956	Plasmapheresis	E02, E04	Blood Donation	
+D010983	Plateletpheresis	E02, E05	Blood Donation	
+D011320	Primary Health Care	N04	Access to Primary Care	
+D012947	Social Work	I01, N02		Community Health Services
+D014545	Urinary Calculi	C12, C23	Crystalluria	
+D014728	Veterans	M01	Military Personnel	
+D016488	Medicine, African Traditional	E02, I01	Traditional Medicine Practitioners	
+D017127	Glycation End Products, Advanced	D09, D23	Protein Degradation End Products	
+D018962	Phlebotomy	E01, E02, E04, E05	Blood Donation; Blood Donors	
+D019423	Shamanism	E02, I01	Traditional Medicine Practitioners	
+D023822	Tissue Engineering	E05, J01	Microphysiological Systems	
+D029001	Herbal Medicine	H01, H02	Plant Extracts; Traditional Medicine Practitioners	
+D039741	Antigens, Dermatophagoides	D23	Dust Mite Allergy	
+D055317	Evidence-Based Practice	H02	Evidence Gaps	
+D055864	Droughts	G16, N06	Drought Resistance	
+D062106	Protein Degradation End Products	D12	Glycation End Products, Advanced	
+D063505	Racism	F01, I01	Antiracism	
+D064210	Secondary Metabolism	G03	Phytoalexins	
+D065310	Squamous Intraepithelial Lesions of the Cervix	C04, C12, C23		Cervical Intraepithelial Neoplasia

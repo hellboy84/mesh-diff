@@ -1,0 +1,1945 @@
+Table	Change	Columns...
+concepts	+	D000068016	M000601524	Y	Eubacteriales
+concepts	+	D000068536	M000603052	Y	Bacillota
+concepts	+	D000070018	M000608878	Y	Lactiplantibacillus pentosus
+concepts	+	D000071228	M0054792	N	Polyanions
+concepts	+	D000071228	M0054793	N	Cationic Polyelectrolytes
+concepts	+	D000071228	M0054794	N	Polycations
+concepts	+	D000071838	M000768622	N	Asprosin
+concepts	+	D000072601	M000769155	N	High Flow Nasal Canula
+concepts	+	D000073599	M000768854	N	Behavioral Risk Factors
+concepts	+	D000073599	M000768855	N	Lifestyle Risk Factors
+concepts	+	D000073818	M000623979	Y	Procedural Pain
+concepts	+	D000075522	M000768766	N	Platform Trials as Topic
+concepts	+	D000076362	M000768746	N	Platform Trial
+concepts	+	D000077705	M000769164	N	Television Watching
+concepts	+	D000078783	M000769153	N	Standing Postures
+concepts	+	D000078783	M000769154	N	Standing Still
+concepts	+	D000079404	M000644348	N	Programmed Cell Death
+concepts	+	D000083202	M000768889	N	Cardiovascular Stroke Risk Factors
+concepts	+	D000085943	M000731573	Y	Food Markets
+concepts	+	D000085943	M000769135	N	Supermarkets
+concepts	+	D000085943	M000769136	N	Farmers' Markets
+concepts	+	D000085943	M000769137	N	Fresh Markets
+concepts	+	D000085943	M000769138	N	Meat Markets
+concepts	+	D000085943	M000769139	N	Seafood Markets
+concepts	+	D000085943	M000769213	N	Live Poultry Markets
+concepts	+	D000085943	M000769214	N	Bushmeat Markets
+concepts	+	D000086522	M000768503	N	Financial Instability
+concepts	+	D000094742	M000601810	N	Secreted Frizzled Related Protein 1
+concepts	+	D000094742	M000769086	N	Secreted Frizzled Related Protein-3
+concepts	+	D000095383	M0398371	N	Trace Amine-Associated Receptor 1
+concepts	+	D000096142	M000761585	Y	Cutaneous Malignant Melanoma
+concepts	+	D000097664	M000764306	Y	Lymantria dispar
+concepts	+	D000097664	M000764321	N	Lymantria dispar dispar
+concepts	+	D000097664	M000768710	N	Flighted Spongy Moth Complex
+concepts	+	D000098382	M000766393	N	Disordered Eating Behavior
+concepts	+	D000098382	M000768512	N	Stress Eating
+concepts	+	D000098382	M000768513	N	Restrictive Eating
+concepts	+	D000098584	M000767016	Y	Scoping Reviews as Topic
+concepts	+	D000099090	M000768057	Y	Colorectal Surgical Procedures
+concepts	+	D000099092	M000767880	Y	Drinking Establishments
+concepts	+	D000099092	M000768964	N	Nightclubs
+concepts	+	D000099096	M000768155	Y	Personal Care Products
+concepts	+	D000099097	M000768157	Y	Aerogels
+concepts	+	D000099097	M000768158	N	Silica Aerogels
+concepts	+	D000099097	M000768336	N	Carbon Aerogels
+concepts	+	D000099097	M000768337	N	Hybrid Aerogels
+concepts	+	D000099097	M000768338	N	Polymer Aerogels
+concepts	+	D000099098	M000768244	Y	Microneedle Drug Delivery
+concepts	+	D000099099	M000768262	Y	Vestibular Migraine
+concepts	+	D000099100	M000677389	N	Sexual Dichromatism
+concepts	+	D000099100	M000768274	Y	Sex Differences
+concepts	+	D000099101	M000768275	Y	Cortisol Awakening Response
+concepts	+	D000099102	M000768280	Y	Persistent Postural-Perceptual Dizziness
+concepts	+	D000099103	M000768281	Y	Perilymphatic Fistula
+concepts	+	D000099105	M000768287	Y	Autoimmune Inner Ear Disease
+concepts	+	D000099105	M000768288	N	Autoimmune Hearing Loss
+concepts	+	D000099106	M000768291	Y	Cervical Dizziness
+concepts	+	D000099110	M000768301	Y	Immunoediting, Cancer
+concepts	+	D000099111	M000768302	Y	Dual-Task Tests
+concepts	+	D000099112	M000768303	Y	Carbon Nanomaterials
+concepts	+	D000099113	M000768304	Y	Carbon Quantum Dots
+concepts	+	D000099114	M000768309	Y	Surrogacy
+concepts	+	D000099114	M000768310	N	Gestational Surrogacy
+concepts	+	D000099114	M000768311	N	Traditional Surrogacy
+concepts	+	D000099120	M000768383	Y	Bioisosterism
+concepts	+	D000099121	M000768384	Y	Integrated Stress Response
+concepts	+	D000099122	M000768385	Y	Auditory Acuity
+concepts	+	D000099123	M000768386	Y	Epitranscriptome
+concepts	+	D000099125	M000768422	Y	Lip Augmentation
+concepts	+	D000099125	M000768500	N	Lip Filler Augmentation
+concepts	+	D000099125	M000768501	N	Lip Lift
+concepts	+	D000099125	M000768502	N	Perioral Augmentation
+concepts	+	D000099126	M000768425	Y	Glycobiology
+concepts	+	D000099126	M000768494	N	Glycochemistry
+concepts	+	D000099126	M000768495	N	Structural Glycobiology
+concepts	+	D000099128	M000768441	Y	Respiratory Therapists
+concepts	+	D000099129	M000768443	Y	Epitranscriptomics
+concepts	+	D000099130	M000768459	Y	Blood-Spinal Cord Barrier
+concepts	+	D000099131	M000768464	Y	Infographic
+concepts	+	D000099132	M000768481	Y	Perineuronal Nets
+concepts	+	D000099132	M000768482	N	Perinodal Extracellular Matrix
+concepts	+	D000099134	M000768484	Y	Recipient Vessels
+concepts	+	D000099134	M000768485	N	Target Vessels
+concepts	+	D000099136	M000768487	Y	Carotid Webs
+concepts	+	D000099136	M000768488	N	Symptomatic Carotid Webs
+concepts	+	D000099137	M000768490	Y	Bacilloscopy
+concepts	+	D000099138	M000768508	Y	Reverse Vaccinology
+concepts	+	D000099139	M000768510	Y	DNA Nanostructures
+concepts	+	D000099139	M000768511	N	DNA Origami
+concepts	+	D000099140	M000768516	Y	Plant-based Milk
+concepts	+	D000099141	M000768557	Y	Thermal Comfort
+concepts	+	D000099142	M000768610	Y	Radioembolization, Therapeutic
+concepts	+	D000099144	M000768708	Y	Canadian Longitudinal Study on Aging
+concepts	+	D000099146	M000768738	Y	Autoimmune-Inflammatory Syndrome Induced by Adjuvants
+concepts	+	D000099147	M000768739	Y	Vascular Health
+concepts	+	D000099148	M000768753	Y	UGT1A1 Enzyme
+concepts	+	D000099149	M000768754	Y	Ezrin
+concepts	+	D000099150	M000768755	Y	Receptor, Farnesoid X-Activated
+concepts	+	D000099151	M000768757	Y	MAP Kinase Kinase Kinase 7
+concepts	+	D000099152	M000768758	Y	Cadherin 5
+concepts	+	D000099152	M0250094	N	Antigen HECMA 112
+concepts	+	D000099153	M000768759	Y	Pentraxins
+concepts	+	D000099153	M0208443	N	Pentraxin 3
+concepts	+	D000099153	M0244833	N	Neuronal Pentraxin
+concepts	+	D000099154	M000768820	Y	Picornavirales
+concepts	+	D000099156	M000768822	Y	Superoxide Dismutase 2
+concepts	+	D000099157	M000768823	Y	Sphingosine Kinase
+concepts	+	D000099157	M0363535	N	Sphingosine Kinase-1
+concepts	+	D000099157	M0457839	N	Sphingosine Kinase-2
+concepts	+	D000099158	M000768825	Y	Proteoglycan 4
+concepts	+	D000099159	M000768826	Y	Tacrolimus Binding Protein 5
+concepts	+	D000099160	M000768832	Y	LexA Repressor Protein
+concepts	+	D000099161	M000768835	Y	Kcnj11 Channel
+concepts	+	D000099162	M000768836	Y	Endothelial PAS Domain-Containing Protein 1
+concepts	+	D000099163	M000768839	Y	Myosin Binding Protein C
+concepts	+	D000099164	M000768841	Y	Magnetic Particle Imaging
+concepts	+	D000099165	M000768842	Y	Force Potentiation
+concepts	+	D000099165	M000769150	N	Post-Tetanic Potentiation
+concepts	+	D000099165	M000769151	N	Post-Activation Potentiation
+concepts	+	D000099165	M000769152	N	Staircase Potentiation
+concepts	+	D000099166	M000768843	Y	Polyacrylamides
+concepts	+	D000099166	M000768844	N	Polyacrylamide AES-10
+concepts	+	D000099166	M000768997	N	Linear Polyacrylamide
+concepts	+	D000099166	M0066846	N	HPA-I
+concepts	+	D000099166	M0066847	N	HPA-V
+concepts	+	D000099166	M0066848	N	Polyacrylamide P100
+concepts	+	D000099166	M0367628	N	Polyacrylamide AES-5
+concepts	+	D000099166	M0367629	N	Polyacrylamide AES-7
+concepts	+	D000099166	M0466086	N	Duracryl Liquid Acrylamide
+concepts	+	D000099166	M0466087	N	Rhinohide Liquid Acrylamide
+concepts	+	D000099167	M000768845	Y	Fibroblast Activation Protein Alpha
+concepts	+	D000099169	M000768847	Y	Fos-Related Antigen 1
+concepts	+	D000099169	M0231190	N	35 kDa FRA Antigen
+concepts	+	D000099170	M000768848	Y	Bis(5'-adenosyl)triphosphatase
+concepts	+	D000099173	M000768852	Y	Natural Resistance-associated Macrophage Protein 1
+concepts	+	D000099174	M000768853	Y	Pigment Epithelium-Derived Factor
+concepts	+	D000099175	M000768856	Y	Heparanase
+concepts	+	D000099176	M000768858	Y	Noggin Protein
+concepts	+	D000099177	M000768859	Y	Tsg101 Protein
+concepts	+	D000099178	M000768867	Y	Retinoid Isomerohydrolase
+concepts	+	D000099179	M000768868	Y	Myocilin
+concepts	+	D000099180	M000768869	Y	Interleukin-24
+concepts	+	D000099181	M000768870	Y	Dectin-1
+concepts	+	D000099182	M000768871	Y	Phosphoinositide 5-Phosphatases
+concepts	+	D000099183	M000768872	Y	Sortilin
+concepts	+	D000099183	M0528239	N	Sortilin 1
+concepts	+	D000099184	M000768876	Y	Serum-Glucocorticoid Regulated Kinases
+concepts	+	D000099185	M000768881	Y	Interferon Regulatory Factor-8
+concepts	+	D000099186	M000768882	Y	Histone Deacetylase 3
+concepts	+	D000099187	M000768888	Y	Major Vault Protein
+concepts	+	D000099188	M000768895	Y	Alternative Oxidase
+concepts	+	D000099189	M000768896	Y	Lysophospholipase D
+concepts	+	D000099189	M000768897	N	Autotaxin
+concepts	+	D000099190	M000768898	Y	MAP-Kinase-Activated Kinase 2
+concepts	+	D000099190	M0223393	N	HSP25 Kinase
+concepts	+	D000099192	M000768900	Y	CD69 Antigens
+concepts	+	D000099193	M000768901	Y	rab11 GTP-Binding Proteins
+concepts	+	D000099193	M0235360	N	rab11a Protein
+concepts	+	D000099193	M0235361	N	rab11b Protein
+concepts	+	D000099194	M000675457	N	Ozempic
+concepts	+	D000099194	M000750806	N	Rybelsus
+concepts	+	D000099194	M000765395	N	Wegovy
+concepts	+	D000099194	M000768902	Y	Semaglutide
+concepts	+	D000099196	M000768905	Y	cGAS-STING Signaling Pathway
+concepts	+	D000099196	M000769194	N	cGAS-STING Immunity Pathway
+concepts	+	D000099196	M000769195	N	cGAS-STING Activation
+concepts	+	D000099197	M000768906	Y	STING Protein
+concepts	+	D000099200	M000768920	Y	Scaffold Protein ILK
+concepts	+	D000099201	M000744192	N	Timbetasin
+concepts	+	D000099201	M000768934	Y	Thymosin beta(4)
+concepts	+	D000099202	M000768947	Y	PTEN-Induced Putative Kinase
+concepts	+	D000099203	M000768949	Y	Neurodevelopment
+concepts	+	D000099204	M000768950	Y	Host-Directed Therapy
+concepts	+	D000099207	M000768953	Y	SS-A Antigen
+concepts	+	D000099207	M0559182	N	Ro60 Antigen
+concepts	+	D000099208	M000768954	Y	TRIM21 Protein
+concepts	+	D000099209	M000768956	Y	Sodium-Iodide Symporters
+concepts	+	D000099210	M000768957	Y	Melanopsin
+concepts	+	D000099211	M000768958	Y	Phospholamban
+concepts	+	D000099214	M000768967	Y	Retinol-Binding Proteins, Interstitial
+concepts	+	D000099215	M000768968	Y	DC-Specific ICAM-3 Grabbing Nonintegrin
+concepts	+	D000099216	M000768969	Y	Chondroitin Sulfate Proteoglycan 4
+concepts	+	D000099217	M000768970	Y	Cuproptosis
+concepts	+	D000099218	M000768972	Y	Interferon Regulatory Factor-4
+concepts	+	D000099219	M000768973	Y	Royal Jelly
+concepts	+	D000099220	M000768974	Y	Pressurized Intraperitoneal Aerosol Chemotherapy
+concepts	+	D000099221	M000768975	Y	Protein Kinase C zeta
+concepts	+	D000099222	M000768984	Y	betaIG-H3 Protein
+concepts	+	D000099224	M000768988	Y	p300-CBP-Associated Factor
+concepts	+	D000099226	M000758029	N	Dolutegravir S,R Isomer
+concepts	+	D000099226	M000758030	N	Dolutegravir S,S-Isomer
+concepts	+	D000099226	M000768992	Y	Dolutegravir
+concepts	+	D000099226	M0562622	N	S-GSK1349572
+concepts	+	D000099226	M0586939	N	Tivicay
+concepts	+	D000099226	M0586940	N	Dolutegravir Sodium
+concepts	+	D000099226	M0586941	N	GSK 1349572A
+concepts	+	D000099226	M0586942	N	Dolutegravir Sodium Monohydrate
+concepts	+	D000099227	M000758038	N	Abacavir Hydrochloride Monohydrate
+concepts	+	D000099227	M000758039	N	Abacavir Sulfate, (+)-
+concepts	+	D000099227	M000758045	N	DRG-0257
+concepts	+	D000099227	M000758046	N	Abamune
+concepts	+	D000099227	M000758049	N	trans-Abacavir
+concepts	+	D000099227	M000758050	N	(+-)-Abacavir Sulfate
+concepts	+	D000099227	M000758052	N	(+)-Abacavir
+concepts	+	D000099227	M000758053	N	(1R,4R)-Abacavir
+concepts	+	D000099227	M000768993	Y	Abacavir
+concepts	+	D000099227	M0277558	N	1592U89
+concepts	+	D000099227	M0366721	N	Ziagen
+concepts	+	D000099227	M0398226	N	Abacavir Sulfate
+concepts	+	D000099227	M0547817	N	Abacavir Succinate
+concepts	+	D000099228	M000768994	Y	Diamine N-Acetyltransferase
+concepts	+	D000099228	M0307306	N	Spermidine N(8)-Acetyltransferase
+concepts	+	D000099229	M000768995	Y	RE1-Silencing Transcription Factor
+concepts	+	D000099231	M000768999	Y	Lipopolysaccharide-Binding Protein
+concepts	+	D000099232	M000769000	Y	Proto-Oncogene Protein Spi-1
+concepts	+	D000099233	M000769001	Y	Monocarboxylate Transport Protein 1
+concepts	+	D000099235	M000769004	Y	Cyclic Guanosine Monophosphate-Adenosine Monophosphate Synthase
+concepts	+	D000099236	M000769005	Y	Solute Carrier Family 11, Member 2
+concepts	+	D000099237	M000769007	Y	UDP-Galactose Translocators
+concepts	+	D000099238	M000769009	Y	Drug Dispensaries
+concepts	+	D000099240	M000769010	Y	Asparaginyl Endopeptidase
+concepts	+	D000099242	M000769012	Y	Atrial Natriuretic Factor Receptor B
+concepts	+	D000099244	M000769014	Y	Pseudobulbar Affect
+concepts	+	D000099245	M000769018	N	Exomphalos
+concepts	+	D000099245	M0010270	Y	Omphalocele
+concepts	+	D000099246	M000769019	Y	Cucurbit(n)urils
+concepts	+	D000099247	M000769020	Y	Taurine Transporters
+concepts	+	D000099248	M000769021	Y	S100 Calcium Binding Protein A10
+concepts	+	D000099249	M000769022	Y	Proteoglycan Link Protein
+concepts	+	D000099249	M0468753	N	UTI-BP(40)
+concepts	+	D000099250	M000769023	Y	DNA Excision Repair Protein ERCC-5
+concepts	+	D000099251	M000769024	Y	Myocardin
+concepts	+	D000099252	M000769025	Y	Fatty Acid Amide Hydrolases
+concepts	+	D000099253	M000769026	Y	Trans-Activation Responsive RNA-Binding Protein
+concepts	+	D000099253	M0186425	N	Protamine RNA Binding Protein
+concepts	+	D000099254	M000769027	Y	Organic Cation Transporter 3
+concepts	+	D000099255	M000769028	Y	Growth Arrest-Specific Protein 6
+concepts	+	D000099256	M000769029	Y	Infographics as Topic
+concepts	+	D000099257	M000769042	Y	Meiotic Recombination Protein SPO11
+concepts	+	D000099259	M000769056	Y	N-myc Downstream-Regulated Gene 1 Protein
+concepts	+	D000099260	M000769060	Y	Empty Spiracles Homeobox Proteins
+concepts	+	D000099261	M000769061	Y	Homeobox A1 Protein
+concepts	+	D000099262	M000769062	Y	Thrombospondin 2
+concepts	+	D000099264	M000769069	Y	Connexin 50
+concepts	+	D000099266	M000769073	Y	Engrailed 2 Protein
+concepts	+	D000099267	M000769075	Y	Pseudothrombocytopenia
+concepts	+	D000099268	M000769076	Y	Extrachromosomal DNA
+concepts	+	D000099268	M000769077	N	Extrachromosomal Circular DNA
+concepts	+	D000099268	M000769225	N	Extracellular DNA
+concepts	+	D000099270	M000769080	Y	Y-Family DNA Polymerases
+concepts	+	D000099271	M000769081	Y	Prostasin
+concepts	+	D000099272	M000769082	Y	Replisomes
+concepts	+	D000099273	M000769083	Y	Neurabins
+concepts	+	D000099273	M0283458	N	Neurabin I
+concepts	+	D000099273	M0283459	N	Neurabin II
+concepts	+	D000099274	M000769085	Y	Frizzled-Related Proteins
+concepts	+	D000099274	M000769087	N	Membrane Frizzled-Related Protein
+concepts	+	D000099285	M000769130	Y	Spatial Transcriptomics
+concepts	+	D000099289	M000734106	N	(1S)-1-(4-Fluorophenyl)-1-(2-(4-(6-(1-methyl-1H-pyrazol-4-yl)pyrrolo(2,1-f)(1,2,4)triazin-4-yl)-1-piperazinyl)-5-pyrimidinyl)ethanamine
+concepts	+	D000099289	M000734107	N	BLU-285
+concepts	+	D000099289	M000750845	N	Ayvakit
+concepts	+	D000099289	M000769159	Y	Avapritinib
+concepts	+	D000099290	M000769160	Y	Evidence Synthesis
+concepts	+	D000099291	M000769166	Y	Adducins
+concepts	+	D000099291	M0150246	N	ADD-87
+concepts	+	D000099291	M0150247	N	ADD-95
+concepts	+	D000099291	M0150248	N	CaM-BP103-97
+concepts	+	D000099291	M0150250	N	alpha-Adducin
+concepts	+	D000099291	M0150251	N	beta-Adducin
+concepts	+	D000099291	M0150252	N	beta4-Adducin
+concepts	+	D000099291	M0150253	N	gamma-Adducin
+concepts	+	D000099293	M000769169	Y	Protein Kinase C-lambda
+concepts	+	D000099293	M0283245	N	Protein Kinase C lambda-iota
+concepts	+	D000099294	M000769170	Y	Polyoxometalates
+concepts	+	D000099295	M000769171	Y	Formyltetrahydrofolate Dehydrogenase
+concepts	+	D000099298	M000769176	Y	Tuberculosis Disease
+concepts	+	D000099300	M000769182	Y	Serine Racemase
+concepts	+	D000099301	M000769183	Y	Hydroxyacylglutathione Hydrolase
+concepts	+	D000099302	M0333008	Y	Reiki
+concepts	+	D000099303	M000769186	Y	Septal Myectomy
+concepts	+	D000099303	M000769187	N	Apical Myectomy
+concepts	+	D000099308	M000769206	Y	Nursing Home Residents
+concepts	+	D000099311	M000769215	Y	Dentin Sialophosphoprotein
+concepts	+	D000099312	M000769238	Y	Cognitive Enhancement
+concepts	+	D000099313	M000769239	Y	Non-Melanoma Skin Neoplasms
+concepts	+	D000099313	M000769287	N	Keratinocyte Carcinoma
+concepts	+	D000099314	M000769240	Y	Cutaneous Squamous Cell Carcinoma
+concepts	+	D000099316	M000769247	Y	Transcatheter Mitral Valve Replacement
+concepts	+	D000099317	M000769248	Y	Hippo Kinases
+concepts	+	D000806	M000768819	N	Angiotensin I-Converting Enzyme Inhibitors
+concepts	+	D000951	M000768948	N	Neoantigens
+concepts	+	D001430	M000768509	N	Lanthipeptides
+concepts	+	D002280	M0003431	Y	Basal Cell Carcinoma
+concepts	+	D002280	M0521708	N	Pigmented Basal Cell Carcinoma
+concepts	+	D002450	M000768317	N	Intertissue Communication
+concepts	+	D002635	M000768768	N	Ctexli
+concepts	+	D002654	M000769030	N	Early Childhood Education and Care
+concepts	+	D003075	M000768345	N	Sexarche
+concepts	+	D003245	M0005033	Y	Consensus Statements as Topic
+concepts	+	D003266	M000768312	N	Care Cascade
+concepts	+	D003865	M0006031	Y	Major Depressive Disorder
+concepts	+	D004189	M000769286	N	Disaster Training
+concepts	+	D004416	M000761586	N	Dysplastic Nevus Syndrome, Hereditary
+concepts	+	D004634	M000768129	N	Emergency Medical Service Personnel
+concepts	+	D005080	M000768828	N	Jump Test
+concepts	+	D005081	M000768885	N	Physical Activity Intervention
+concepts	+	D005095	M0172742	N	Poly(A)-Specific Ribonuclease
+concepts	+	D005209	M000768707	N	Fasciola gigantica
+concepts	+	D005211	M000768705	N	Fasciola hepatica Infection
+concepts	+	D005211	M000768706	N	Fasciola gigantic Infection
+concepts	+	D005322	M0008405	Y	Premature Rupture of Fetal Membranes
+concepts	+	D006031	M000768432	N	Sialylation
+concepts	+	D006031	M000768433	N	GlcNAcylation
+concepts	+	D006031	M000768434	N	Fucosylation
+concepts	+	D006031	M000768435	N	Galactosylation
+concepts	+	D006031	M000768436	N	N-linked Glycosylation
+concepts	+	D006031	M000768437	N	O-linked Glycosylation
+concepts	+	D006031	M000768438	N	Phosphoglycosylation
+concepts	+	D006178	M0009718	Y	Romani People
+concepts	+	D006334	M000769149	N	Cardiac Monitoring
+concepts	+	D006497	M0010194	Y	Heparan Sulfate
+concepts	+	D006618	M000769050	N	Congenital Dysplasia Of The Hip
+concepts	+	D007719	M000769046	N	Proximal Tibiofibular Joint
+concepts	+	D007814	M000768694	N	Caterpillars
+concepts	+	D008019	M000768873	N	Lifestyle Behavior
+concepts	+	D008019	M000768874	N	Lifestyle Habits
+concepts	+	D008019	M000768875	N	Lifestyle Patterns
+concepts	+	D008362	M000769089	N	Rhamnosides
+concepts	+	D008924	M000768678	N	Demodicosis
+concepts	+	D008924	M000768679	N	Demodex Blepharitis
+concepts	+	D008924	M000768680	N	Demodex Folliculitis
+concepts	+	D008924	M000768681	N	Demodex folliculorum Infestations
+concepts	+	D008925	M000768677	N	Demodex
+concepts	+	D010148	M0015750	Y	Intractable Pain
+concepts	+	D010149	M000676157	N	Acute Postoperative Pain
+concepts	+	D010149	M000676158	N	Chronic Postoperative Pain
+concepts	+	D010149	M0015751	Y	Postoperative Pain
+concepts	+	D011271	M000768621	N	Cervical Pregnancy
+concepts	+	D011978	M0275903	N	Nicotinic Receptor alpha4
+concepts	+	D011978	M0283998	N	Nicotinic Receptor alpha3
+concepts	+	D011978	M0377791	N	Nicotinic Receptor beta2
+concepts	+	D012323	M000768355	N	RNA Acetylation
+concepts	+	D012753	M000769053	N	Folie a Trois
+concepts	+	D012890	M000769017	N	Nighttime Sleep
+concepts	+	D013002	M0014953	N	Nonsuppressible Insulin-Like Activity
+concepts	+	D013002	M0014954	N	NSILA-P
+concepts	+	D013002	M0014955	N	NSILA-S
+concepts	+	D013049	M0100774	N	alpha-Fodrin
+concepts	+	D013049	M0100775	N	beta-Fodrin
+concepts	+	D013049	M0100778	N	Fodrin
+concepts	+	D013810	M000768499	N	Drugs, Narrow Therapeutic Index
+concepts	+	D014038	M000768529	N	Bidets
+concepts	+	D014894	M000768619	N	Metrology
+concepts	+	D014894	M0022916	N	Weight Scales
+concepts	+	D014943	M000768479	N	Planetary Health
+concepts	+	D015444	M000768356	N	Active Breaks
+concepts	+	D015837	M000768261	N	Vestibular Dysfunction
+concepts	+	D015837	M000768277	N	Vestibulopathy
+concepts	+	D015837	M000768298	N	Age-Related Vestibular Loss
+concepts	+	D015894	M000768594	N	Pangenome, Human
+concepts	+	D016194	M0267020	N	Glutamate Receptor, Ionotropic, N-Methyl-D-Aspartate-Associated Protein 1
+concepts	+	D016194	M0406701	N	N-Methyl D-Aspartate Receptor Subtype 2A
+concepts	+	D016292	M0024899	Y	Procedural Sedation
+concepts	+	D016419	M0025107	Y	Seminal Article
+concepts	+	D016423	M000768959	N	Congresses
+concepts	+	D016423	M0025112	Y	Conference Proceedings
+concepts	+	D016446	M0005032	N	Consensus Workshops
+concepts	+	D016446	M0025136	Y	Consensus Statement
+concepts	+	D016495	M000768134	N	Police Personnel
+concepts	+	D016678	M000768465	N	Pangenome
+concepts	+	D016678	M000768774	N	Accessory Genome
+concepts	+	D016678	M000768775	N	Core Genome
+concepts	+	D016679	M000768598	N	Pangenome, Viral
+concepts	+	D016680	M000768600	N	Pangenome, Bacterial
+concepts	+	D016681	M000768601	N	Pangenome, Fungal
+concepts	+	D016767	M000768620	N	Caroli's Syndrome
+concepts	+	D016903	M000767971	N	Assessment of Medication Adherence
+concepts	+	D016903	M000767972	N	Fidelity Monitoring
+concepts	+	D016903	M000767973	N	Medication Adherence Rate
+concepts	+	D017507	M000768210	N	Anjouan
+concepts	+	D017507	M000768211	N	Grande Comore
+concepts	+	D017507	M000768212	N	Moheli
+concepts	+	D017871	M0148076	N	Calcium-Dependent Protein Kinases
+concepts	+	D018091	M0255598	N	Glutamate Receptor Ionotropic, AMPA 1
+concepts	+	D018092	M000769168	N	GLUK5 Receptor
+concepts	+	D018092	M0027288	Y	Kainic Acid Receptors
+concepts	+	D018092	M0272969	N	Gluk1 Kainate Receptor
+concepts	+	D018184	M000768668	N	Human MetapneumoVirus Infection
+concepts	+	D018503	M000768597	N	Pangenome, Protozoan
+concepts	+	D018696	M000768353	N	Neurotrophic Agents
+concepts	+	D018719	M0028048	Y	Erb-b2 Receptor Tyrosine Kinases
+concepts	+	D018740	M000768305	N	Allelic Heterogeneity
+concepts	+	D018740	M000768306	N	Locus Heterogeneity
+concepts	+	D018745	M000768596	N	Pangenome, Plant
+concepts	+	D019310	M000768462	N	Hyperplasia, Reactive Lymphoid
+concepts	+	D019805	M000757192	N	SM-88
+concepts	+	D019892	M0300602	N	PERK Kinase
+concepts	+	D020252	M0533126	N	Watermelon stomach disease
+concepts	+	D020338	M000768279	N	Acute Unilateral Peripheral Vestibulopathy
+concepts	+	D020745	M000768599	N	Pangenome, Archaeal
+concepts	+	D020864	M0282590	N	Voltage-dependent Calcium Channel (P-Q Type)
+concepts	+	D020868	M000769140	N	Virus-Induced Gene Silencing
+concepts	+	D027425	M0238823	Y	ATP-Binding Cassette, Sub-Family C Proteins
+concepts	+	D028361	M000768616	N	Mitochondrial DNA Depletion Syndromes
+concepts	+	D029626	M0418771	N	Hepatica, Plant
+concepts	+	D031310	M0397109	Y	Fumarioideae
+concepts	+	D046129	M000768745	N	Ebola Zaire Vaccine
+concepts	+	D046971	M0456029	Y	Paraclostridium bifermentans
+concepts	+	D046973	M0456043	Y	Ruminiclostridium cellulolyticum
+concepts	+	D047009	M0456150	Y	Hathewaya histolytica
+concepts	+	D047989	M0460356	Y	Paraclostridium sordellii
+concepts	+	D047991	M0460358	Y	Acetoanaerobium sticklandii
+concepts	+	D048013	M0460431	Y	Acetivibrio thermocellus
+concepts	+	D048191	M0460813	Y	Lactiplantibacillus plantarum
+concepts	+	D048691	M0462202	N	Grifola Frondosa
+concepts	+	D049329	M000769161	N	Nanomachines
+concepts	+	D049750	M000768595	N	Pangenome, Insect
+concepts	+	D049751	M000768602	N	Pangenome, Helminth
+concepts	+	D050396	M0232666	N	Polycystic Kidney Disease 1 Protein
+concepts	+	D050396	M0261687	N	Polycystic Kidney Disease 2 Protein
+concepts	+	D050826	M0248723	N	Cytokine Inducible SH2-Containing Protein
+concepts	+	D050862	M000769165	N	FAD-Dependent Sulfhydryl Oxidase
+concepts	+	D050862	M0079166	N	S-S Cross-Linking Enzyme
+concepts	+	D050862	M0079169	N	Sulfhydryl Oxidases
+concepts	+	D051792	M000768452	Y	Basic Helix-Loop-Helix Proteins
+concepts	+	D051792	M0481850	N	Basic Helix-Loop-Helix Transcription Factors
+concepts	+	D051860	M0188653	Y	Fragile X Messenger Ribonucleoprotein 1
+concepts	+	D053566	M0494723	Y	Hygiene Products
+concepts	+	D053591	M0336362	N	Referred Facial Pain
+concepts	+	D053591	M0494875	Y	Referred Pain
+concepts	+	D053803	M000768489	N	Forensic Genealogy
+concepts	+	D054794	M000768496	N	Glycogenomics
+concepts	+	D054794	M000768497	N	Glycoinformatics
+concepts	+	D054794	M000768498	N	Glycoproteomics
+concepts	+	D055101	M000768354	N	Computer Assisted Sperm Analysis
+concepts	+	D057140	M000768709	N	Takeaway Food
+concepts	+	D057177	M000768530	N	TDP-43-Mediated Neurodegeneration
+concepts	+	D057185	M000768880	N	Sedentary Work
+concepts	+	D060731	M000768133	N	Hazmat Control Personnel
+concepts	+	D060851	M0555633	Y	Gulf of America
+concepts	+	D061388	M000768130	N	Fire Control Personnel
+concepts	+	D063026	M0570928	Y	Dual Medicare Medicaid Eligibility
+concepts	+	D063127	M0571399	Y	Secondary Health Care
+concepts	+	D063128	M0571400	Y	Tertiary Health Care
+concepts	-	D000068016	M000601524	Y	Clostridiales
+concepts	-	D000068536	M000603052	Y	Firmicutes
+concepts	-	D000068816	M0175557	N	CD 271
+concepts	-	D000070018	M000608878	Y	Lactobacillus pentosus
+concepts	-	D000073599	M000625740	N	Risky Health Behavior
+concepts	-	D000073818	M000623979	Y	Pain, Procedural
+concepts	-	D000084322	M000681744	N	Superior Semicircular Canal Dehiscence
+concepts	-	D000085943	M000731573	Y	Supermarkets
+concepts	-	D000092443	M000752291	N	Fractured Knee
+concepts	-	D000095362	M000758180	Y	Dietary Patterns
+concepts	-	D000096142	M000761585	Y	Melanoma, Cutaneous Malignant
+concepts	-	D000096142	M000761586	N	Familial Atypical Mole-Malignant Melanoma Syndrome
+concepts	-	D000097664	M000764306	Y	Flighted Spongy Moth Complex
+concepts	-	D000097664	M000764307	N	Lymantria dispar
+concepts	-	D000098322	M000766393	Y	Disordered Eating Behavior
+concepts	-	D000098346	M000766447	Y	Meta-Research
+concepts	-	D000098584	M000767016	Y	Scoping Review as Topic
+concepts	-	D000098724	M000767828	N	Frontline Public Safety Workers
+concepts	-	D000098724	M000768129	N	Emergency Medical Service Personnel
+concepts	-	D000098724	M000768130	N	Fire Control Personnel
+concepts	-	D000098724	M000768132	N	Frontline Health Care Workers
+concepts	-	D000098724	M000768133	N	Hazmat Control Personnel
+concepts	-	D000098724	M000768134	N	Police Personnel
+concepts	-	D000099059	M000767971	Y	Assessment of Medication Adherence
+concepts	-	D000099059	M000767972	N	Fidelity Monitoring
+concepts	-	D000099059	M000767973	N	Medication Adherence Rate
+concepts	-	D000099059	M000767974	N	Medication Adherence Pattern
+concepts	-	D000099090	M000768057	Y	Surgical Procedures, Colorectal
+concepts	-	D000099092	M000767880	Y	Nightclubs
+concepts	-	D002280	M0003431	Y	Carcinoma, Basal Cell
+concepts	-	D002280	M0521708	N	Carcinoma, Basal Cell, Pigmented
+concepts	-	D003245	M0005032	N	Consensus Workshops
+concepts	-	D003245	M0005033	Y	Consensus Development Conferences as Topic
+concepts	-	D003358	M000648319	N	Personal Care Products
+concepts	-	D003865	M0006031	Y	Depressive Disorder, Major
+concepts	-	D005322	M0008405	Y	Fetal Membranes, Premature Rupture
+concepts	-	D005944	M0483109	N	Dona
+concepts	-	D005944	M0483111	N	Xicil
+concepts	-	D006178	M0009718	Y	Roma
+concepts	-	D006497	M0010194	Y	Heparitin Sulfate
+concepts	-	D006554	M0010270	N	Omphalocele
+concepts	-	D008924	M0013931	N	Mange
+concepts	-	D009293	M0014476	N	Opiate Dependence
+concepts	-	D009632	M0014953	Y	Nonsuppressible Insulin-Like Activity
+concepts	-	D009632	M0014954	N	NSILA-P
+concepts	-	D009632	M0014955	N	NSILA-S
+concepts	-	D010148	M0015750	Y	Pain, Intractable
+concepts	-	D010149	M000676157	N	Postoperative Pain, Acute
+concepts	-	D010149	M000676158	N	Postoperative Pain, Chronic
+concepts	-	D010149	M0015751	Y	Pain, Postoperative
+concepts	-	D011559	M000768044	N	Benign Intracranial Hypertension
+concepts	-	D012727	M000677389	N	Sexual Dichromatism
+concepts	-	D012890	M000644797	N	Sleeping Habits
+concepts	-	D014894	M0022916	N	Scales
+concepts	-	D016292	M0024899	Y	Conscious Sedation
+concepts	-	D016419	M0025107	Y	Classical Article
+concepts	-	D016423	M0025112	Y	Congress
+concepts	-	D016446	M0025136	Y	Consensus Development Conference
+concepts	-	D017209	M000644348	N	Programmed Cell Death
+concepts	-	D018092	M0027288	Y	Receptors, Kainic Acid
+concepts	-	D018285	M000605291	N	Perihilar Cholangiocarcinoma
+concepts	-	D018719	M0028048	Y	Receptor, ErbB-2
+concepts	-	D019003	M0028380	N	HapII Endonuclease
+concepts	-	D019124	M0333008	N	Reiki
+concepts	-	D019274	M0538304	N	OnabotulinumtoxinA
+concepts	-	D019708	M0029263	Y	Korarchaeota
+concepts	-	D027425	M0238823	Y	Multidrug Resistance-Associated Proteins
+concepts	-	D029626	M0418771	N	Hepatica
+concepts	-	D031310	M0397109	Y	Fumariaceae
+concepts	-	D046971	M0456029	Y	Clostridium bifermentans
+concepts	-	D046973	M0456043	Y	Clostridium cellulolyticum
+concepts	-	D047009	M0456150	Y	Clostridium histolyticum
+concepts	-	D047989	M0460356	Y	Clostridium sordellii
+concepts	-	D047991	M0460358	Y	Clostridium sticklandii
+concepts	-	D048013	M0460431	Y	Clostridium thermocellum
+concepts	-	D048191	M0460813	Y	Lactobacillus plantarum
+concepts	-	D048691	M0462202	N	Grifola frondosa
+concepts	-	D051792	M0481850	Y	Basic Helix-Loop-Helix Transcription Factors
+concepts	-	D051860	M0188653	Y	Fragile X Mental Retardation Protein
+concepts	-	D053566	M0494723	Y	Feminine Hygiene Products
+concepts	-	D053591	M0336362	N	Facial Pain, Referred
+concepts	-	D053591	M0494875	Y	Pain, Referred
+concepts	-	D059905	M0552002	N	Non-Bacterial Thrombotic Endocarditis
+concepts	-	D060851	M0555633	Y	Gulf of Mexico
+concepts	-	D063026	M0570928	Y	Dual MEDICAID MEDICARE Eligibility
+concepts	-	D063127	M0571399	Y	Secondary Care
+concepts	-	D063128	M0571400	Y	Tertiary Healthcare
+concepts	-	D066246	M000639368	N	HER Family Receptors
+concepts	-	D066246	M000640721	N	EGF Receptors
+concept_relations	+	D000071228	NRW	M000616036	M0054792
+concept_relations	+	D000071228	NRW	M000616036	M0054793
+concept_relations	+	D000071228	NRW	M000616036	M0054794
+concept_relations	+	D000071838	NRW	M0132396	M000768622
+concept_relations	+	D000072601	NRW	M0003664	M000769155
+concept_relations	+	D000073599	NRW	M000622391	M000768854
+concept_relations	+	D000073599	NRW	M000622391	M000768855
+concept_relations	+	D000075522	NRW	M000630637	M000768766
+concept_relations	+	D000076362	NRW	M000633177	M000768746
+concept_relations	+	D000077705	NRW	M000641320	M000769164
+concept_relations	+	D000078783	NRW	M000610851	M000769153
+concept_relations	+	D000078783	NRW	M000610851	M000769154
+concept_relations	+	D000079404	NRW	M000644347	M000644348
+concept_relations	+	D000083202	NRW	M000678838	M000768889
+concept_relations	+	D000085943	NRW	M000731573	M000769135
+concept_relations	+	D000085943	NRW	M000731573	M000769136
+concept_relations	+	D000085943	NRW	M000731573	M000769137
+concept_relations	+	D000085943	NRW	M000731573	M000769138
+concept_relations	+	D000085943	NRW	M000731573	M000769139
+concept_relations	+	D000085943	NRW	M000731573	M000769213
+concept_relations	+	D000085943	NRW	M000731573	M000769214
+concept_relations	+	D000086522	REL	M000732585	M000768503
+concept_relations	+	D000094742	NRW	M000756345	M000601810
+concept_relations	+	D000094742	NRW	M000756345	M000769086
+concept_relations	+	D000095383	NRW	M000758221	M0398371
+concept_relations	+	D000097664	NRW	M000764306	M000768710
+concept_relations	+	D000097664	REL	M000764306	M000764321
+concept_relations	+	D000098382	NRW	M000766576	M000768512
+concept_relations	+	D000098382	NRW	M000766576	M000768513
+concept_relations	+	D000098382	REL	M000766576	M000766393
+concept_relations	+	D000098724	REL	M000767275	M000767827
+concept_relations	+	D000098724	REL	M000767275	M000768131
+concept_relations	+	D000099092	NRW	M000767880	M000768964
+concept_relations	+	D000099097	NRW	M000768157	M000768158
+concept_relations	+	D000099097	NRW	M000768157	M000768336
+concept_relations	+	D000099097	NRW	M000768157	M000768337
+concept_relations	+	D000099097	NRW	M000768157	M000768338
+concept_relations	+	D000099100	NRW	M000768274	M000677389
+concept_relations	+	D000099105	NRW	M000768287	M000768288
+concept_relations	+	D000099114	NRW	M000768309	M000768310
+concept_relations	+	D000099114	NRW	M000768309	M000768311
+concept_relations	+	D000099125	NRW	M000768422	M000768500
+concept_relations	+	D000099125	NRW	M000768422	M000768501
+concept_relations	+	D000099125	REL	M000768422	M000768502
+concept_relations	+	D000099126	NRW	M000768425	M000768494
+concept_relations	+	D000099126	NRW	M000768425	M000768495
+concept_relations	+	D000099132	REL	M000768481	M000768482
+concept_relations	+	D000099134	BRD	M000768484	M000768485
+concept_relations	+	D000099136	NRW	M000768487	M000768488
+concept_relations	+	D000099139	REL	M000768510	M000768511
+concept_relations	+	D000099152	REL	M000768758	M0250094
+concept_relations	+	D000099153	NRW	M000768759	M0208443
+concept_relations	+	D000099153	NRW	M000768759	M0244833
+concept_relations	+	D000099157	REL	M000768823	M0363535
+concept_relations	+	D000099157	REL	M000768823	M0457839
+concept_relations	+	D000099165	NRW	M000768842	M000769150
+concept_relations	+	D000099165	NRW	M000768842	M000769151
+concept_relations	+	D000099165	NRW	M000768842	M000769152
+concept_relations	+	D000099166	NRW	M000768843	M000768844
+concept_relations	+	D000099166	NRW	M000768843	M000768997
+concept_relations	+	D000099166	NRW	M000768843	M0066846
+concept_relations	+	D000099166	NRW	M000768843	M0066847
+concept_relations	+	D000099166	NRW	M000768843	M0066848
+concept_relations	+	D000099166	NRW	M000768843	M0367628
+concept_relations	+	D000099166	NRW	M000768843	M0367629
+concept_relations	+	D000099166	NRW	M000768843	M0466086
+concept_relations	+	D000099166	NRW	M000768843	M0466087
+concept_relations	+	D000099169	NRW	M000768847	M0231190
+concept_relations	+	D000099183	NRW	M000768872	M0528239
+concept_relations	+	D000099189	NRW	M000768896	M000768897
+concept_relations	+	D000099190	NRW	M000768898	M0223393
+concept_relations	+	D000099193	NRW	M000768901	M0235360
+concept_relations	+	D000099193	NRW	M000768901	M0235361
+concept_relations	+	D000099194	NRW	M000768902	M000675457
+concept_relations	+	D000099194	NRW	M000768902	M000750806
+concept_relations	+	D000099194	REL	M000768902	M000765395
+concept_relations	+	D000099196	NRW	M000768905	M000769194
+concept_relations	+	D000099196	NRW	M000768905	M000769195
+concept_relations	+	D000099201	NRW	M000768934	M000744192
+concept_relations	+	D000099207	NRW	M000768953	M0559182
+concept_relations	+	D000099226	NRW	M000768992	M000758029
+concept_relations	+	D000099226	NRW	M000768992	M000758030
+concept_relations	+	D000099226	NRW	M000768992	M0562622
+concept_relations	+	D000099226	NRW	M000768992	M0586939
+concept_relations	+	D000099226	NRW	M000768992	M0586940
+concept_relations	+	D000099226	NRW	M000768992	M0586941
+concept_relations	+	D000099226	NRW	M000768992	M0586942
+concept_relations	+	D000099227	NRW	M000768993	M000758038
+concept_relations	+	D000099227	NRW	M000768993	M000758039
+concept_relations	+	D000099227	NRW	M000768993	M000758045
+concept_relations	+	D000099227	NRW	M000768993	M000758046
+concept_relations	+	D000099227	NRW	M000768993	M000758049
+concept_relations	+	D000099227	NRW	M000768993	M000758050
+concept_relations	+	D000099227	NRW	M000768993	M000758052
+concept_relations	+	D000099227	NRW	M000768993	M000758053
+concept_relations	+	D000099227	NRW	M000768993	M0277558
+concept_relations	+	D000099227	NRW	M000768993	M0366721
+concept_relations	+	D000099227	NRW	M000768993	M0398226
+concept_relations	+	D000099227	NRW	M000768993	M0547817
+concept_relations	+	D000099228	REL	M000768994	M0307306
+concept_relations	+	D000099245	NRW	M0010270	M000769018
+concept_relations	+	D000099249	REL	M000769022	M0468753
+concept_relations	+	D000099253	NRW	M000769026	M0186425
+concept_relations	+	D000099268	NRW	M000769076	M000769077
+concept_relations	+	D000099268	NRW	M000769076	M000769225
+concept_relations	+	D000099273	NRW	M000769083	M0283458
+concept_relations	+	D000099273	NRW	M000769083	M0283459
+concept_relations	+	D000099274	NRW	M000769085	M000769087
+concept_relations	+	D000099289	BRD	M000769159	M000734106
+concept_relations	+	D000099289	NRW	M000769159	M000734107
+concept_relations	+	D000099289	NRW	M000769159	M000750845
+concept_relations	+	D000099291	NRW	M000769166	M0150246
+concept_relations	+	D000099291	NRW	M000769166	M0150247
+concept_relations	+	D000099291	NRW	M000769166	M0150248
+concept_relations	+	D000099291	NRW	M000769166	M0150250
+concept_relations	+	D000099291	NRW	M000769166	M0150251
+concept_relations	+	D000099291	NRW	M000769166	M0150252
+concept_relations	+	D000099291	NRW	M000769166	M0150253
+concept_relations	+	D000099293	NRW	M000769169	M0283245
+concept_relations	+	D000099303	NRW	M000769186	M000769187
+concept_relations	+	D000099313	NRW	M000769239	M000769287
+concept_relations	+	D000806	NRW	M0001207	M000768819
+concept_relations	+	D000843	NRW	M0001253	M0579717
+concept_relations	+	D000951	NRW	M0001435	M000768948
+concept_relations	+	D001430	NRW	M0002136	M000768509
+concept_relations	+	D002450	REL	M0003742	M000768317
+concept_relations	+	D002635	NRW	M0004029	M000768768
+concept_relations	+	D002654	BRD	M0004053	M000769030
+concept_relations	+	D003075	REL	M0004728	M000768345
+concept_relations	+	D003266	NRW	M0005074	M000768312
+concept_relations	+	D004189	REL	M0006559	M000769286
+concept_relations	+	D004416	NRW	M0006928	M000761586
+concept_relations	+	D004634	BRD	M0007274	M000768129
+concept_relations	+	D005080	NRW	M0008002	M000768828
+concept_relations	+	D005081	NRW	M0008006	M000768885
+concept_relations	+	D005095	NRW	M0008035	M0172742
+concept_relations	+	D005209	NRW	M0008240	M000768707
+concept_relations	+	D005211	NRW	M0008242	M000768705
+concept_relations	+	D005211	NRW	M0008242	M000768706
+concept_relations	+	D006031	NRW	M0009504	M000768432
+concept_relations	+	D006031	NRW	M0009504	M000768433
+concept_relations	+	D006031	NRW	M0009504	M000768434
+concept_relations	+	D006031	NRW	M0009504	M000768435
+concept_relations	+	D006031	NRW	M0009504	M000768436
+concept_relations	+	D006031	NRW	M0009504	M000768437
+concept_relations	+	D006031	NRW	M0009504	M000768438
+concept_relations	+	D006334	NRW	M0009954	M000769149
+concept_relations	+	D006618	BRD	M0010364	M000769050
+concept_relations	+	D007719	NRW	M0012068	M000769046
+concept_relations	+	D007814	NRW	M0012219	M000768694
+concept_relations	+	D008019	NRW	M0012501	M000768873
+concept_relations	+	D008019	NRW	M0012501	M000768874
+concept_relations	+	D008019	NRW	M0012501	M000768875
+concept_relations	+	D008362	NRW	M0013005	M000769089
+concept_relations	+	D008924	NRW	M0013932	M000768678
+concept_relations	+	D008924	NRW	M0013932	M000768679
+concept_relations	+	D008924	NRW	M0013932	M000768680
+concept_relations	+	D008924	NRW	M0013932	M000768681
+concept_relations	+	D008925	NRW	M0013934	M000768677
+concept_relations	+	D011271	NRW	M0017499	M000768621
+concept_relations	+	D011978	NRW	M0018611	M0275903
+concept_relations	+	D011978	NRW	M0018611	M0283998
+concept_relations	+	D011978	NRW	M0018611	M0377791
+concept_relations	+	D012323	NRW	M0019156	M000768355
+concept_relations	+	D012753	REL	M0019762	M000769053
+concept_relations	+	D012890	NRW	M0019957	M000769017
+concept_relations	+	D013002	NRW	M0020150	M0014953
+concept_relations	+	D013002	NRW	M0020150	M0014954
+concept_relations	+	D013002	NRW	M0020150	M0014955
+concept_relations	+	D013049	NRW	M0020228	M0100774
+concept_relations	+	D013049	NRW	M0020228	M0100775
+concept_relations	+	D013049	NRW	M0020228	M0100778
+concept_relations	+	D013810	REL	M0021294	M000768499
+concept_relations	+	D014038	NRW	M0021621	M000768529
+concept_relations	+	D014894	NRW	M0022914	M000768619
+concept_relations	+	D014943	REL	M0588145	M000768479
+concept_relations	+	D015444	NRW	M0023802	M000768356
+concept_relations	+	D015837	NRW	M0024253	M000768298
+concept_relations	+	D015837	REL	M0024253	M000768261
+concept_relations	+	D015837	REL	M0024253	M000768277
+concept_relations	+	D015894	REL	M0024325	M000768594
+concept_relations	+	D016194	NRW	M0024713	M0267020
+concept_relations	+	D016194	NRW	M0024713	M0406701
+concept_relations	+	D016423	REL	M0025112	M000768959
+concept_relations	+	D016446	NRW	M0025136	M0005032
+concept_relations	+	D016495	BRD	M0025185	M000768134
+concept_relations	+	D016678	REL	M0025412	M000768465
+concept_relations	+	D016678	REL	M0025412	M000768774
+concept_relations	+	D016678	REL	M0025412	M000768775
+concept_relations	+	D016679	REL	M0025413	M000768598
+concept_relations	+	D016680	REL	M0025414	M000768600
+concept_relations	+	D016681	REL	M0025415	M000768601
+concept_relations	+	D016767	REL	M0025558	M000768620
+concept_relations	+	D016903	NRW	M0025724	M000767971
+concept_relations	+	D016903	NRW	M0025724	M000767972
+concept_relations	+	D016903	NRW	M0025724	M000767973
+concept_relations	+	D017507	NRW	M0026567	M000768210
+concept_relations	+	D017507	NRW	M0026567	M000768211
+concept_relations	+	D017507	NRW	M0026567	M000768212
+concept_relations	+	D017871	NRW	M0027001	M0148076
+concept_relations	+	D018091	NRW	M0027286	M0255598
+concept_relations	+	D018092	NRW	M0027288	M000769168
+concept_relations	+	D018092	NRW	M0027288	M0272969
+concept_relations	+	D018184	NRW	M0027412	M000768668
+concept_relations	+	D018503	REL	M0027746	M000768597
+concept_relations	+	D018696	REL	M0028008	M000768353
+concept_relations	+	D018740	NRW	M0028075	M000768305
+concept_relations	+	D018740	NRW	M0028075	M000768306
+concept_relations	+	D018745	REL	M0028080	M000768596
+concept_relations	+	D019310	REL	M0028754	M000768462
+concept_relations	+	D019805	NRW	M0029394	M000757192
+concept_relations	+	D019892	NRW	M0029534	M0300602
+concept_relations	+	D020252	NRW	M0029917	M0533126
+concept_relations	+	D020338	NRW	M0328661	M000768279
+concept_relations	+	D020745	REL	M0328027	M000768599
+concept_relations	+	D020864	NRW	M0328047	M0282590
+concept_relations	+	D020868	NRW	M0328026	M000769140
+concept_relations	+	D028361	NRW	M0335637	M000768616
+concept_relations	+	D046129	NRW	M0452769	M000768745
+concept_relations	+	D049329	NRW	M0464113	M000769161
+concept_relations	+	D049750	REL	M0469744	M000768595
+concept_relations	+	D049751	REL	M0469745	M000768602
+concept_relations	+	D050396	NRW	M0474795	M0232666
+concept_relations	+	D050396	NRW	M0474795	M0261687
+concept_relations	+	D050826	NRW	M0478075	M0248723
+concept_relations	+	D050862	NRW	M0478367	M000769165
+concept_relations	+	D050862	NRW	M0478367	M0079166
+concept_relations	+	D050862	NRW	M0478367	M0079169
+concept_relations	+	D051792	NRW	M000768452	M0481850
+concept_relations	+	D053803	NRW	M0496629	M000768489
+concept_relations	+	D054794	NRW	M0507718	M000768496
+concept_relations	+	D054794	NRW	M0507718	M000768497
+concept_relations	+	D054794	NRW	M0507718	M000768498
+concept_relations	+	D055101	NRW	M0513760	M000768354
+concept_relations	+	D057140	REL	M0534816	M000768709
+concept_relations	+	D057177	NRW	M0534988	M000768530
+concept_relations	+	D057185	NRW	M0535007	M000768880
+concept_relations	+	D060731	REL	M0555123	M000768133
+concept_relations	+	D061388	REL	M0557289	M000768130
+concept_relations	-	D000068816	NRW	M0175560	M0175557
+concept_relations	-	D000073599	BRD	M000622391	M000625740
+concept_relations	-	D000084322	NRW	M000681743	M000681744
+concept_relations	-	D000092443	REL	M000752191	M000752291
+concept_relations	-	D000096142	NRW	M000761585	M000761586
+concept_relations	-	D000097664	NRW	M000764306	M000764307
+concept_relations	-	D000098724	NRW	M000767275	M000767827
+concept_relations	-	D000098724	NRW	M000767275	M000767828
+concept_relations	-	D000098724	NRW	M000767275	M000768129
+concept_relations	-	D000098724	NRW	M000767275	M000768130
+concept_relations	-	D000098724	NRW	M000767275	M000768131
+concept_relations	-	D000098724	NRW	M000767275	M000768132
+concept_relations	-	D000098724	NRW	M000767275	M000768133
+concept_relations	-	D000098724	NRW	M000767275	M000768134
+concept_relations	-	D000099059	NRW	M000767971	M000767972
+concept_relations	-	D000099059	NRW	M000767971	M000767973
+concept_relations	-	D000099059	NRW	M000767971	M000767974
+concept_relations	-	D000843	REL	M0001253	M0579717
+concept_relations	-	D003245	NRW	M0005033	M0005032
+concept_relations	-	D003358	BRD	M0005228	M000648319
+concept_relations	-	D005944	NRW	M0009332	M0483109
+concept_relations	-	D005944	NRW	M0009332	M0483111
+concept_relations	-	D006554	NRW	M0010269	M0010270
+concept_relations	-	D008924	NRW	M0013932	M0013931
+concept_relations	-	D009293	NRW	M0014475	M0014476
+concept_relations	-	D009632	NRW	M0014953	M0014954
+concept_relations	-	D009632	NRW	M0014953	M0014955
+concept_relations	-	D011559	NRW	M0017966	M000768044
+concept_relations	-	D012727	NRW	M0019727	M000677389
+concept_relations	-	D012890	REL	M0019957	M000644797
+concept_relations	-	D017209	NRW	M0026116	M000644348
+concept_relations	-	D018285	REL	M0027516	M000605291
+concept_relations	-	D019003	REL	M0028377	M0028380
+concept_relations	-	D019124	NRW	M0028532	M0333008
+concept_relations	-	D019274	REL	M0028703	M0538304
+concept_relations	-	D059905	NRW	M0551919	M0552002
+concept_relations	-	D066246	NRW	M0593322	M000639368
+concept_relations	-	D066246	NRW	M0593322	M000640721
+entry_combinations	+	D000348	Q000506	D000096702	
+entry_combinations	+	D012083	Q000037	D000092502	
+entry_combinations	+	D015850	Q000037	D000093242	
+entry_combinations	+	D055118	Q000009	D016903	
+entry_combinations	-	D055118	Q000706	D000099059	
+pharm_actions	+	D000099194	D000097789	Glucagon-Like Peptide-1 Receptor Agonists
+pharm_actions	+	D000099194	D019440	Anti-Obesity Agents
+pharm_actions	+	D000099226	D019428	HIV Integrase Inhibitors
+pharm_actions	+	D000099227	D018894	Reverse Transcriptase Inhibitors
+pharm_actions	+	D000099227	D019380	Anti-HIV Agents
+pharm_actions	+	D000099289	D000970	Antineoplastic Agents
+pharm_actions	+	D011374	D000081227	Neurosteroids
+notes	+	D000068016	HistoryNote	2026(2016)
+notes	+	D000068016	PublicMeSHNote	2026(2016)
+notes	+	D000068536	HistoryNote	2026(2016)
+notes	+	D000068536	PublicMeSHNote	2026(2016)
+notes	+	D000070018	HistoryNote	2026 (2017)
+notes	+	D000070018	PublicMeSHNote	2026; was Lactobacillus pentosus 2017-2025
+notes	+	D000071228	HistoryNote	2026; POLYANIONS was indexed under POLYMERS 1975-2016 and under POLYELECTROLYTES 2017-2025; POLYCATIONS was indexed under POLYMERS 1975-2016 and under POLYELECTROLYTES 2017-2025
+notes	+	D000071228	PublicMeSHNote	2026 (2017)
+notes	+	D000079404	HistoryNote	2026; for PROGRAMMED CELL DEATH see APOPTOSIS 2020-2025
+notes	+	D000079404	PublicMeSHNote	2026; for PROGRAMMED CELL DEATH use APOPTOSIS 2020-2025
+notes	+	D000085943	HistoryNote	2026 (2021); use SUPERMARKETS 2021-2025
+notes	+	D000085943	PublicMeSHNote	2026; see SUPERMARKETS 2021-2025
+notes	+	D000094742	HistoryNote	2026 (2023); for SECRETED FRIZZLED RELATED PROTEIN-1 use WD REPEAT CONTAINING PLANAR CELL POLARITY EFFECTOR (NM) 1997-2025
+notes	+	D000094742	PublicMeSHNote	2026; for SECRETED FRIZZLED RELATED PROTEIN-1 see WD REPEAT CONTAINING PLANAR CELL POLARITY EFFECTOR (NM) 1997-2025
+notes	+	D000095383	HistoryNote	2026 (2024); for TRACE AMINE-ASSOCIATED RECEPTOR 1 use TRACE AMINE-ASSOCIATED RECEPTOR 1(NM) 2001-2025
+notes	+	D000095383	PublicMeSHNote	2026; for TRACE AMINE-ASSOCIATED RECEPTOR 1 see TRACE AMINE-ASSOCIATED RECEPTOR 1(NM) 2001-2025; TRACE AMINE-ASSOCIATED RECEPTOR 1(NM) was indexed under RECEPTORS, G-PROTEIN COUPLED 2001-2025
+notes	+	D000097664	HistoryNote	2026; was Flighted Spongy Moth Complex 2024-2026; for Lymantria dispar dispar use under Moths 2024-2026
+notes	+	D000097664	PublicMeSHNote	2026; was Flighted Spongy Moth Complex 2024-2026; for Lymantria dispar dispar see under Moths 2024-2026
+notes	+	D000098382	HistoryNote	2026(2025)
+notes	+	D000098382	PublicMeSHNote	2026: for DISORDERED EATING BEHAVIOR, see DISORDERED EATING BEHAVIOR (2025-2026)
+notes	+	D000099055	Annotation	Indexers: Do not use. Use OUTCOME EXPECTATIONS instead.
+notes	+	D000099096	HistoryNote	2026 (1966)
+notes	+	D000099096	PublicMeSHNote	2026; PERSONAL CARE PRODUCS was indexed under COSMETICS 1966-2025
+notes	+	D000099097	HistoryNote	2026
+notes	+	D000099097	PreviousIndexing	Gels (1999-2025)
+notes	+	D000099097	PublicMeSHNote	2026
+notes	+	D000099098	HistoryNote	2026
+notes	+	D000099098	PreviousIndexing	Needles (1972-2025)
+notes	+	D000099098	PublicMeSHNote	2026
+notes	+	D000099099	HistoryNote	2026
+notes	+	D000099099	PreviousIndexing	Migraine Disorders (1999-2025)
+notes	+	D000099099	PreviousIndexing	Vertigo (1999-2025)
+notes	+	D000099099	PublicMeSHNote	2026
+notes	+	D000099100	HistoryNote	2026 (1966)
+notes	+	D000099100	PublicMeSHNote	2026
+notes	+	D000099101	HistoryNote	2026
+notes	+	D000099101	PreviousIndexing	Hydrocortisone (2003-2025)
+notes	+	D000099101	PublicMeSHNote	2026
+notes	+	D000099102	HistoryNote	2026
+notes	+	D000099102	PreviousIndexing	Vestibular Diseases (2008-2025)
+notes	+	D000099102	PublicMeSHNote	2026
+notes	+	D000099103	HistoryNote	2026
+notes	+	D000099103	PreviousIndexing	Fistula (1970-2025)
+notes	+	D000099103	PreviousIndexing	Labyrinth Diseases (1970-2025)
+notes	+	D000099103	PublicMeSHNote	2026
+notes	+	D000099105	HistoryNote	2026
+notes	+	D000099105	PreviousIndexing	Autoimmune Diseases (1979-2025)
+notes	+	D000099105	PreviousIndexing	Hearing Disorders (1979-2025)
+notes	+	D000099105	PublicMeSHNote	2026
+notes	+	D000099106	HistoryNote	2026
+notes	+	D000099106	PreviousIndexing	Vertigo (1973-2025)
+notes	+	D000099106	PublicMeSHNote	2026
+notes	+	D000099110	HistoryNote	2026
+notes	+	D000099110	PreviousIndexing	Neoplasms/immunology (2002-2025)
+notes	+	D000099110	PublicMeSHNote	2026
+notes	+	D000099111	HistoryNote	2026
+notes	+	D000099111	PublicMeSHNote	2026
+notes	+	D000099112	HistoryNote	2026
+notes	+	D000099112	PreviousIndexing	Carbon (1993-2025)
+notes	+	D000099112	PreviousIndexing	Nanomaterials (1993-2025)
+notes	+	D000099112	PublicMeSHNote	2026
+notes	+	D000099113	HistoryNote	2026
+notes	+	D000099113	PreviousIndexing	Carbon (2002-2025)
+notes	+	D000099113	PreviousIndexing	Quantum Dots (2002-2025)
+notes	+	D000099113	PublicMeSHNote	2026
+notes	+	D000099114	HistoryNote	2026
+notes	+	D000099114	PublicMeSHNote	2026
+notes	+	D000099120	HistoryNote	2026
+notes	+	D000099120	PreviousIndexing	Structure-Activity Relationship (1985-2025)
+notes	+	D000099120	PublicMeSHNote	2026
+notes	+	D000099121	HistoryNote	2026
+notes	+	D000099121	PreviousIndexing	PI scattered
+notes	+	D000099121	PublicMeSHNote	2026
+notes	+	D000099122	HistoryNote	2026
+notes	+	D000099122	PublicMeSHNote	2026
+notes	+	D000099123	HistoryNote	2026
+notes	+	D000099123	PublicMeSHNote	2026
+notes	+	D000099125	HistoryNote	2026
+notes	+	D000099125	PreviousIndexing	Cosmetic Techniques (1998-2025)
+notes	+	D000099125	PreviousIndexing	Lip (1965-2025)
+notes	+	D000099125	PublicMeSHNote	2026
+notes	+	D000099126	HistoryNote	2026 (2008)
+notes	+	D000099126	PublicMeSHNote	2026 (2008); GLYCOBIOLOGY was indexed under GLYCOMICS 2008-2025
+notes	+	D000099128	HistoryNote	2026
+notes	+	D000099128	PreviousIndexing	Respiratory Therapy (1976-2025)
+notes	+	D000099128	PublicMeSHNote	2026
+notes	+	D000099129	HistoryNote	2026
+notes	+	D000099129	PublicMeSHNote	2026
+notes	+	D000099130	HistoryNote	2026
+notes	+	D000099130	PreviousIndexing	Spinal Cord (1966-2025)
+notes	+	D000099130	PublicMeSHNote	2026
+notes	+	D000099131	Annotation	This heading is used as a Publication Type. INDEXER: Do not use. Infographics as a subject are indexed under the main heading INFOGRAPHICS AS TOPIC.
+notes	+	D000099131	HistoryNote	2026
+notes	+	D000099132	ConsiderAlso	Nerve Net
+notes	+	D000099132	HistoryNote	2026
+notes	+	D000099132	PreviousIndexing	Extracellular Matrix (1993-2025)
+notes	+	D000099132	PublicMeSHNote	2026
+notes	+	D000099134	HistoryNote	2026
+notes	+	D000099134	PreviousIndexing	Blood Vessels (1976-2025)
+notes	+	D000099134	PublicMeSHNote	2026
+notes	+	D000099136	HistoryNote	2026
+notes	+	D000099136	PreviousIndexing	Carotid Artery Diseases (2015-2025)
+notes	+	D000099136	PublicMeSHNote	2026
+notes	+	D000099137	HistoryNote	2026
+notes	+	D000099137	PreviousIndexing	Mycobacterium Tuberculosis (1969-2025)
+notes	+	D000099137	PublicMeSHNote	2026
+notes	+	D000099138	HistoryNote	2026
+notes	+	D000099138	PublicMeSHNote	2026
+notes	+	D000099139	HistoryNote	2026
+notes	+	D000099139	PreviousIndexing	DNA (1966-2025)
+notes	+	D000099139	PreviousIndexing	Nanostructures (2005-2025)
+notes	+	D000099139	PublicMeSHNote	2026
+notes	+	D000099140	HistoryNote	2026
+notes	+	D000099140	PublicMeSHNote	2026
+notes	+	D000099141	HistoryNote	2026
+notes	+	D000099141	PreviousIndexing	Body Temperature (1966-2025)
+notes	+	D000099141	PublicMeSHNote	2026
+notes	+	D000099142	HistoryNote	2026
+notes	+	D000099142	PreviousIndexing	Embolization, Therapeutic (1979-2025)
+notes	+	D000099142	PublicMeSHNote	2026
+notes	+	D000099144	HistoryNote	2026
+notes	+	D000099144	PreviousIndexing	Longitudinal Studies (1979-2025)
+notes	+	D000099144	PublicMeSHNote	2026
+notes	+	D000099146	HistoryNote	2026
+notes	+	D000099146	PublicMeSHNote	2026
+notes	+	D000099147	HistoryNote	2026
+notes	+	D000099147	PublicMeSHNote	2026
+notes	+	D000099148	HistoryNote	2026; UGT1A1 ENZYME was indexed under GLUCURONOSYLTRANSFERASE 2001-2026
+notes	+	D000099148	PublicMeSHNote	2026 (2001)
+notes	+	D000099149	HistoryNote	2026 (1986)
+notes	+	D000099149	PublicMeSHNote	2026; EZRIN was indexed under CYTOSKELETAL PROTEINS 2007-2025, and under PHOSPHOPROTEINS 1986-2006
+notes	+	D000099150	HistoryNote	2026 (1995)
+notes	+	D000099150	PublicMeSHNote	2026; RECEPTOR, FARNESOID X-ACTIVATED was indexed under DNA-BINDING PROTEINS and TRANSCRIPTION FACTORS 1995-2009
+notes	+	D000099151	HistoryNote	2026 (1999)
+notes	+	D000099151	PublicMeSHNote	2026; MAP KINASE KINASE KINASE 7 was indexed under MAP KINASES KINASE KINASES 2000-2025, and under PROTEIN-SERINE THREONINE KINASES 1999
+notes	+	D000099152	HistoryNote	2026 (1995)
+notes	+	D000099152	PublicMeSHNote	2026; CADHERIN 5 was indexed under CADHERINS and ANTIGENS, CD 1995-2025
+notes	+	D000099153	HistoryNote	2026 (1992)
+notes	+	D000099153	PublicMeSHNote	2026; PTX3 PROTEIN was indexed under SERUM AMYLOID P COMPONENT and C-REACTIVE PROTEIN 1992-2025; NEURONAL PENTRAXIN was indexed under C-REACTIVE PROTEIN and NERVE TISSUE PROTEINS 1995-2025
+notes	+	D000099154	HistoryNote	2026
+notes	+	D000099154	PublicMeSHNote	2026
+notes	+	D000099156	HistoryNote	2026 (2001)
+notes	+	D000099156	PublicMeSHNote	2026 (2001); SUPEROXIDE DISMUTASE 2 was indexed under SUPEROXIDE DISMUTASE 2001-2025
+notes	+	D000099157	HistoryNote	2026 (1975)
+notes	+	D000099157	PublicMeSHNote	2026; SPHINGOSINE KINASE was indexed under PHOSPHOTRANSFERASES (ALCOHOL GROUP ACCEPTOR) 1993-2025 and under PHOSPHOTRANSFERASES, ATP 1975-1993 and under SPHINGOSINE 1975-1982
+notes	+	D000099158	HistoryNote	2026 (1985); was LUBRICIN 1985-2025
+notes	+	D000099158	PublicMeSHNote	2026 (1985); see LUBRICIN 1985-2025; was indexed under GLYCOPROTEINS 1985-2025
+notes	+	D000099159	HistoryNote	2026 (2000)
+notes	+	D000099159	PublicMeSHNote	2026; TACROLIMUS BINDING PROTEIN 5 was indexed under IMMUNOPHILINS 1999-2000, and under CARRIER PROTEINS; DNA-BINDING PROTEINS; HEAT SCHOCK PROTEINS 1991-1998
+notes	+	D000099160	HistoryNote	2026 (1980); use LEXA PROTEIN, BACTERIA 1980-2025
+notes	+	D000099160	PublicMeSHNote	2026; see LEXA PROTEIN, BACTERIA 1980-2025; LEXA REPRESSOR PROTEIN was indexed under BACTERIAL PROTEINS and SERINE ENDOPEPTIDASES 1980-2025
+notes	+	D000099161	HistoryNote	2026 (2004); use KIR6.2 CHANNEL (NM) 2004-2025
+notes	+	D000099161	PublicMeSHNote	2026; see KIR6.2 CHANNEL (NM) 2004-2025; KCNJ11 CHANNEL was indexed under POTASSIUM CHANNELS, INWARDLY RECTIFYING 2004-2025
+notes	+	D000099162	HistoryNote	2026 (1997)
+notes	+	D000099162	PublicMeSHNote	2026; ENDOTHELIAL PAS DOMAIN-CONTAINING PROTEIN 1 was indexed under BASIC HELIX-LOOP-HELIX TRANSCRIPTION FACTORS 2006-2025, and under TRANS-ACTIVATORS 1997-2005
+notes	+	D000099163	HistoryNote	2026 (1993)
+notes	+	D000099163	PublicMeSHNote	2026 (1993); MYOSIN-BINDING PROTEIN C was indexed under CARRIER PROTEINS 1993-2025
+notes	+	D000099164	HistoryNote	2026
+notes	+	D000099164	PreviousIndexing	Tomography (2008-2025)
+notes	+	D000099164	PublicMeSHNote	2026
+notes	+	D000099165	HistoryNote	2026
+notes	+	D000099165	PreviousIndexing	Isometric Contraction (2000-2025)
+notes	+	D000099165	PublicMeSHNote	2026
+notes	+	D000099166	HistoryNote	2026 (1978); use POLYACRYLAMIDE (NM)1978-2025
+notes	+	D000099166	PublicMeSHNote	2026; see POLYACRYLAMIDE (NM) 1978-2025; POLYACRYLAMIDE (NM) was indexed under ACRYLIC RESINS 1978-2025
+notes	+	D000099167	HistoryNote	2026 (1994)
+notes	+	D000099167	PublicMeSHNote	2026 (1994); FIBROBLAST ACTIVATION PROTEIN ALPHA was indexed under MEMBRANE PROTEINS and ENDOPEPTIDASES 1994-2025
+notes	+	D000099169	HistoryNote	2026 (1994)
+notes	+	D000099169	PublicMeSHNote	2026 (1994); FOS-RELATED ANTIGEN 1 was indexed under PROTO-ONCOGENE PROTEINS C-FOS 1994-2025
+notes	+	D000099170	HistoryNote	2026 (1977)
+notes	+	D000099170	PublicMeSHNote	2026; BIS(5'-ADENOSYL)TRIPHOSPHATASE was indexed under ACID ANHYDRIDE HYDROLASES 1994-2025, under PHOSPHATASES 1980-93, under PHOSPHODIESTERASES 1977-79 and RIBONUCLEOTIDES 1977-82. FRAGILE HISTIDINE TRIAD PROTEIN was indexed under ACID ANHYDRIDE HYDROLASES and NEOPLASM PROTEINS 2002-2025, and under PROTEINS 1996-2001
+notes	+	D000099173	HistoryNote	2026 (1993)
+notes	+	D000099173	PublicMeSHNote	2026; NATURAL RESISTANCE-ASSOCIATED MACROPHAGE PROTEIN 1 was indexed under CATION TRANSPORT PROTEINS 2002-2025, and under CARRIER PROTEINS and MEMBRANE PROTEINS 1993-2001
+notes	+	D000099174	HistoryNote	2026; PIGMENT EPITHELIUM-DERIVED FACTOR was indexed under EYE PROTEINS, NERVE GROWTH FACTORS, and SERPINS 1994-2025, and under PROTEINS 1993
+notes	+	D000099174	PublicMeSHNote	2026 (1993)
+notes	+	D000099175	HistoryNote	2026 (1983)
+notes	+	D000099175	PublicMeSHNote	2026; HEPARANASE was indexed under GLUCURONIDASE 2005-2025 and under GLYCOSIDE HYDROLASES 1983-2004
+notes	+	D000099176	HistoryNote	2026(1992)
+notes	+	D000099176	PublicMeSHNote	2026; NOGGIN PROTEIN was indexed under CARRIER PROTEINS 2005-2025; and under PROTEINS 1992-2005
+notes	+	D000099177	HistoryNote	2026 (1996)
+notes	+	D000099177	PublicMeSHNote	2026 (1996); TSG101 PROTEIN was indexed under ENDOSOMAL SORTING COMPLEXES REQUIRED FOR TRANSPORT 2010-2025 and under DNA-BINDING PROTEINS and TRANSCRIPTION FACTORS 1996-2025
+notes	+	D000099178	HistoryNote	2026 (1987)
+notes	+	D000099178	PublicMeSHNote	2026; RETINOID ISOMEROHYDROLASE was indexed under CIS-TRANS ISOMERASES 1998-2025, and under ISOMERASES 1987-1997.
+notes	+	D000099179	HistoryNote	2026 (1997); use TRABECULAR MESHWORK-INDUCED GLUCOCORTICOID RESPONSE PROTEIN (NM) 1997-2025
+notes	+	D000099179	PublicMeSHNote	2026; see TRABECULAR MESHWORK-INDUCED GLUCOCORTICOID RESPONSE PROTEIN (NM) 1997-2025; MYOCILIN was indexed under CYTOSKELETAL PROTEINS, EYE PROTEINS, and GLYCOPROTEINS 1997-2025.
+notes	+	D000099180	HistoryNote	2026 (1996)
+notes	+	D000099180	PublicMeSHNote	2026; INTERLEUKIN-24 was indexed under INTERLEUKINS 2003-2025, and under GROWTH SUBSTANCES 1996-2002.
+notes	+	D000099181	HistoryNote	2026 (2000)
+notes	+	D000099181	PublicMeSHNote	2026; DECTIN-1 was indexed under LECTINS, C-TYPE 2013-2025, and under MEMBRANE PROTEINS and NERVE TISSUE PROTEINS 2000-2012
+notes	+	D000099182	HistoryNote	2026 (1973)
+notes	+	D000099182	PublicMeSHNote	2026; PHOSPHOINOSITIDE 5-PHOSPHATASES was indexed under PHOSPHORIC MONOESTER HYDROLASES 1983-2025, under PHOSPHATASES 1973-1980 and under PHOSPHOINOSITIDES 1973-1982
+notes	+	D000099183	HistoryNote	2026 (1997)
+notes	+	D000099183	PublicMeSHNote	2026; SORTILIN was indexed under ADAPTOR PROTEINS, VESICULAR TRANSPORT 2010-2025, and under MEMBRANE GLYCOPROTEINS and NERVE TISSUE PROTEINS 1997-2009
+notes	+	D000099184	HistoryNote	2026 (1993); use SERUM-GLUCOCORTICOID REGULATED KINASE (NM) 1993-2025
+notes	+	D000099184	PublicMeSHNote	2026; see SERUM-GLUCOCORTICOID REGULATED KINASE (NM) 1993-2025; SERUM-GLUCOCORTICOID REGULATED KINASES was indexed under PROTEIN SERINE-THREONINE KINASES and IMMEDIATE-EARLY PROTEINS 2006-2025, and under NUCLEAR PROTEINS 1993-2005
+notes	+	D000099185	HistoryNote	2026 (1990)
+notes	+	D000099185	PublicMeSHNote	2026; INTERFERON REGULATORY FACTOR-8 was indexed under INTERFERON REGULATORY FACTORS 2005-2025, and under REPRESSOR PROTEINS 1990-2005, and under CARRIER PROTEINS 1990-1998
+notes	+	D000099186	HistoryNote	2026 (2001)
+notes	+	D000099186	PublicMeSHNote	2026; HISTONE DEACETYLASE 3 was indexed under HISTONE DEACETYLASES 2001-2025
+notes	+	D000099187	HistoryNote	2026 (1995)
+notes	+	D000099187	PublicMeSHNote	2026; MAJOR VAULT PROTEIN was indexed under VAULT RIBONUCLEOPROTEIN PARTICLES 1999-2025, and under RIBONUCLEOPROTEINS1995-1998
+notes	+	D000099188	HistoryNote	2026 (1994)
+notes	+	D000099188	PublicMeSHNote	2026; ALTERNATIVE OXIDASE was indexed under MITOCHONDRIAL PROTEINS 2002-2025 and under OXIDOREDUCTASES and PLANT PROTEINS 1994-2025
+notes	+	D000099189	HistoryNote	2026 (1987); use ALKYLGLYEROPHOSPHOETHANOLAMINE PHOSPHODIESTERASE (NM) 1987-2025
+notes	+	D000099189	PublicMeSHNote	2026; see ALKYLGLYEROPHOSPHOETHANOLAMINE PHOSPHODIESTERASE (NM) 1987-2025; LYSOPHOSPHOLIPASE D was indexed under PHOSPHORIC DIESTER HYDROLASES 1987-2025
+notes	+	D000099190	HistoryNote	2026 (1993)
+notes	+	D000099190	PublicMeSHNote	2026; MAP-KINASE-ACTIVATED KINASE 2 was indexed under PROTEIN SERINE-THREONINE KINASES and INTRACELLULAR SIGNALING PEPTIDES AND PROTEINS 1993-2025
+notes	+	D000099192	HistoryNote	2026(1988)
+notes	+	D000099192	PublicMeSHNote	2026; CD69 ANTIGENS was indexed under ANTIGENS, DIFFERENTIATION, T-LYMPHOCYTE, ANTIGENS, CD, and LECTINS-C-TYPE 1989-2025, and under ANTIGENS, SURFACE 1988
+notes	+	D000099193	HistoryNote	2026 (1999); use RAB11 PROTEIN 1999-2026
+notes	+	D000099193	PublicMeSHNote	2026; see RAB11 PROTEIN 1999-2026; RAB11 GTP-BINDING PROTEINS was indexed under RAB GTP-BINDING PROTEINS 2000-2025, and under GTP-BINDING PROTEINS 1994-1999
+notes	+	D000099194	HistoryNote	2026 (2014)
+notes	+	D000099194	PublicMeSHNote	2026; SEMAGLUTIDE was indexed under GLUCAGON-LIKE PEPTIDES 2014-2025
+notes	+	D000099196	HistoryNote	2026
+notes	+	D000099196	PreviousIndexing	Signal Transduction (2015-2025)
+notes	+	D000099196	PublicMeSHNote	2026
+notes	+	D000099197	HistoryNote	2026
+notes	+	D000099197	PreviousIndexing	Membrane Proteins (2008-2025)
+notes	+	D000099197	PublicMeSHNote	2026
+notes	+	D000099200	HistoryNote	2026 (1996); use INTEGRIN-LINKED KINASE (NM) 1996-2026
+notes	+	D000099200	PublicMeSHNote	2026; see INTEGRIN-LINKED KINASE (NM) 1996-2026; INTEGRIN-LINKED KINASE was indexed under PROTEIN SERINE-THREONINE KINASES 1996-2026
+notes	+	D000099201	HistoryNote	2026 (1982)
+notes	+	D000099201	PublicMeSHNote	2026; THYMOSIN BETA(4) was indexed under THYMOSIN 1982-2025
+notes	+	D000099202	HistoryNote	2026 (2001)
+notes	+	D000099202	PublicMeSHNote	2026; PTEN-INDUCED PUTATIVE KINASE was indexed under PROTEIN KINASES 2001-2026
+notes	+	D000099203	HistoryNote	2026
+notes	+	D000099203	PublicMeSHNote	2026
+notes	+	D000099204	HistoryNote	2026
+notes	+	D000099204	PublicMeSHNote	2026
+notes	+	D000099207	HistoryNote	2026 (1982)
+notes	+	D000099207	PublicMeSHNote	2026; SS-A ANTIGEN was indexed under RIBONUCLEOPROTEINS 2003-2025, and under AUTOANTIGENS 1982-2002, and under ANTIGENS 1982-1985
+notes	+	D000099208	HistoryNote	2026; use SS-A ANTIGEN (NM) 1982-2025
+notes	+	D000099208	PublicMeSHNote	2026; TRIM21 PROTEIN was indexed under RIBONUCLEOPROTEINS 2003-2025, and under AUTOANTIGENS 1982-2002, and under ANTIGENS 1982-1985
+notes	+	D000099209	HistoryNote	2026 (1991)
+notes	+	D000099209	PublicMeSHNote	2026; SODIUM-IODIDE SYMPORTERS was indexed under SYMPORTERS 2001-2025, and under CARRIER PROTEINS and MEMBRANE PROTEINS 1991-2001
+notes	+	D000099210	HistoryNote	2026 (1998)
+notes	+	D000099210	PublicMeSHNote	2026; MELANOPSIN was indexed under ROD OPSINS 1998-2025
+notes	+	D000099211	HistoryNote	2026 (1978)
+notes	+	D000099211	PublicMeSHNote	2026; PHOSPHOLAMBAN was indexed under CALCIUM-BINDING PROTEINS 1980-2025, and under CARRIER PROTEINS 1978-1980
+notes	+	D000099214	HistoryNote	2026 (1984); use INTERSTITIAL RETINOL-BINDING PROTEIN (NM) 1984-2025
+notes	+	D000099214	PublicMeSHNote	2026; RETINOL-BINDING PROTEIN, INTERSTITIAL was indexed under EYE PROTEINS 1999-2025 and under RETINOL-BINDING PROTEINS 1984-2025
+notes	+	D000099215	HistoryNote	2026 (2000)
+notes	+	D000099215	PublicMeSHNote	2026; DC-SPECIFICICAM-3 GRABBING NONINTEGRIN was indexed under RECEPTORS, CELL SURFACE, CELL ADHESION MOLECULES, and LECTINS, C-TYPE 2003-2025, and under LECTINS 2000-2002
+notes	+	D000099216	HistoryNote	2026 (1981)
+notes	+	D000099216	PublicMeSHNote	2026; CHONDROITIN SULFATE PROTEOGLYCAN 4 was indexed under ANTIGENS and PROTEOGLYCANS 1981-2025
+notes	+	D000099217	HistoryNote	2026
+notes	+	D000099217	PublicMeSHNote	2026
+notes	+	D000099218	HistoryNote	2026 (1995)
+notes	+	D000099218	PublicMeSHNote	2026; was indexed under INTERFERON REGULATORY FACTORS 2005-2025, and under DNA-BINDING PROTEINS; TRANSCRIPTION FACTORS 1995-2005
+notes	+	D000099219	HistoryNote	2026 (1989)
+notes	+	D000099219	PublicMeSHNote	2026; ROYAL JELLY was indexed under FATTY ACIDS 1989-2025
+notes	+	D000099220	HistoryNote	2026
+notes	+	D000099220	PublicMeSHNote	2026
+notes	+	D000099221	HistoryNote	2026 (1994)
+notes	+	D000099221	PublicMeSHNote	2026; PROTEIN KINASE C ZETA was indexed under PROTEIN KINASE C 1994-2025
+notes	+	D000099222	HistoryNote	2026 (1992)
+notes	+	D000099222	PublicMeSHNote	2026; BETAIG-H3 PROTEIN was indexed under EXTRACELLULAR MATRIX PROTEINS; TRANSFORMING GROWTH FACTOR BETA 2004-2026 and under EYE PROTEINS 1992-2004
+notes	+	D000099224	HistoryNote	2026 (1996)
+notes	+	D000099224	PublicMeSHNote	2026; was indexed under P300-CBP TRANSCRIPTION FACTORS 2008-2025 and under CELL CYCLE PROTEINS; HISTONE ACETYLTRANSFERASES; TRANSCRIPTION FACTORS 2006-2007 and under ACETYLTRANSFERASES 1996-2005
+notes	+	D000099226	HistoryNote	2026 (2011)
+notes	+	D000099226	PublicMeSHNote	2026; DOLUTEGRAVIR was indexed under HETEROCYCLIC COMPOUNDS, 3-RING; OXAZINES; PIPERAZINES; PYRIDONES 2011-2025
+notes	+	D000099227	HistoryNote	2026 (1997)
+notes	+	D000099227	PublicMeSHNote	2026; ABACAVIR was indexed under CYCLOPROPANES; DEOXYADENOSINES 1997-2025
+notes	+	D000099228	HistoryNote	2026 (1981)
+notes	+	D000099228	PublicMeSHNote	2026; DIAMINE N-ACETYLTRANSFERASE was indexed under ACETYLTRANSFERASES 1981-2025
+notes	+	D000099229	HistoryNote	2026 (1995)
+notes	+	D000099229	PublicMeSHNote	2026 (1995); RE1-SILENCING TRANSCRIPTION FACTOR was indexed under REPRESSOR PROTEINS 1996-2025 and under TRANSCRIPTION FACTORS 1995
+notes	+	D000099231	HistoryNote	2026 (1989)
+notes	+	D000099231	PublicMeSHNote	2026; LIPOPOLYSACCHARIDE-BINDING PROTEIN was indexed under ACUTE-PHASE PROTEINS; CARRIER PROTEINS; MEMBRANE GLYCOPROTEINS 1989-2025
+notes	+	D000099232	HistoryNote	2026 (1990); use PROTO-ONCOGENE PROTEIN SPI-1 (NM) 1990-2025
+notes	+	D000099232	PublicMeSHNote	2026; PROTO-ONCOGENE PROTEIN SPI-1 was indexed under PROTO-ONCOGENE PROTEINS and TRANS-ACTIVATORS 1990-2025
+notes	+	D000099233	HistoryNote	2026 (2001)
+notes	+	D000099233	PublicMeSHNote	2026; MONOCARBOXYLATE TRANSPORT PROTEIN 1 was indexed under MONOCARBOXYLIC ACID TRANSPORTERS and SYMPORTERS 2001-2025
+notes	+	D000099235	HistoryNote	2026
+notes	+	D000099235	PreviousIndexing	Nucleotidyltransferases (2013-2025)
+notes	+	D000099235	PublicMeSHNote	2026
+notes	+	D000099236	HistoryNote	2026 (2001); use SOLUTE CARRIER FAMILY 11- (PROTON-COUPLED DIVALENT METAL ION TRANSPORTERS), MEMBER 2 (NM) 2001-2025
+notes	+	D000099236	PublicMeSHNote	2026; SOLUTE CARRIER FAMILY 11, MEMBER 2 was indexed under CATION TRANSPORT PROTEINS 2006-2025 and under IRON-BINDING PROTEINS 2001-2006 and under CARRIER PROTEINS 2001-2004
+notes	+	D000099237	HistoryNote	2026 (1997); see UDP-GALACTOSE TRANSLOCATOR (NM) 1997-2025
+notes	+	D000099237	PublicMeSHNote	2026; UDP-GALACTOSE TRANSLOCATORS was indexed under MONOSACCHARIDE TRANSPORT PROTEINS 1997-2025
+notes	+	D000099238	HistoryNote	2026
+notes	+	D000099238	PublicMeSHNote	2026
+notes	+	D000099240	HistoryNote	2026 (1991); use ASPARAGINYLENDOPEPTIDASE (NM) 1991-2025
+notes	+	D000099240	PublicMeSHNote	2026; ASPARAGINYL ENDOPEPTIDASE was indexed under CYSTEINE ENDOPEPTIDASES 2005-2025 and under ENDOPEPTIDASES 1991-2004
+notes	+	D000099242	HistoryNote	2026 (1996)
+notes	+	D000099242	PublicMeSHNote	2026; ATRIAL NATRIURETIC FACTOR RECEPTOR B was indexed under RECEPTORS, ATRIAL NATRIURETIC FACTOR 2008-2025 and under GUANYLATE CYCLASE 1996-2008
+notes	+	D000099244	HistoryNote	2026
+notes	+	D000099244	PublicMeSHNote	2026
+notes	+	D000099245	HistoryNote	2026; use HERNIA, UMBILICAL 1980-2025
+notes	+	D000099245	PreviousIndexing	HERNIA, UMBILICAL (1980-2025)
+notes	+	D000099245	PublicMeSHNote	2026; see HERNIA, UMBILICAL 1980-2025, see UMBILICAL HERNIA 1963-1979
+notes	+	D000099246	HistoryNote	2026 (2006); see CUCURBIT(N)URIL (NM) 2006-2025
+notes	+	D000099246	PublicMeSHNote	2026; CUCURBIT(N)URILS was indexed under HETEROCYCLIC COMPOUNDS, 2-RING; IMIDAZOLIDINES; MACROCYCLIC COMPOUNDS 2006-2025
+notes	+	D000099247	HistoryNote	2026 (1992); use TAURINE TRANSPORTER (NM) 1992-2025
+notes	+	D000099247	PublicMeSHNote	2026; TAURINE TRANSPORTERS was indexed under MEMBRANE GLYCOPROTEINS and MEMBRANE TRANSPORT PROTEINS 2004-2025 and under CARRIER PROTEINS 1992-2004
+notes	+	D000099248	HistoryNote	2026 (2001)
+notes	+	D000099248	PublicMeSHNote	2026; S100 CALCIUM BINDING PROTEIN A10 was indexed under ANNEXIN A2 and S100 PROTEINS 2004-2025 and under CALCIUM-BINDING PROTEINS 2001-2004
+notes	+	D000099249	HistoryNote	2026 (1980); see LINK PROTEIN (NM) 1980-2026
+notes	+	D000099249	PublicMeSHNote	2026; PROTEOGLYCAN LINK PROTEIN was indexed under PROTEOGLYCANS 2005-2025 and under EXTRACELLULAR MATRIX PROTEINS 1991-2025 and under GLYCOPROTEINS 1980-2004
+notes	+	D000099250	HistoryNote	2026 (1993)
+notes	+	D000099250	PublicMeSHNote	2026; DNA EXCISION REPAIR PROTEIN ERCC-5 was indexed under DNA-BINDING PROTEINS; ENDONUCLEASES; NUCLEAR PROTEINS; TRANSCRIPTION FACTORS 1993-2025
+notes	+	D000099251	HistoryNote	2026 (2001)
+notes	+	D000099251	PublicMeSHNote	2026; MYOCARDIN was indexed under NUCLEAR PROTEINS and TRANS-ACTIVATORS 2001-2025
+notes	+	D000099252	HistoryNote	2026 (1996); use FATTY ACID AMIDE HYDROLASE (NM) 1996-2025
+notes	+	D000099252	PublicMeSHNote	2026; see FATTY ACID AMIDE HYDROLASE (NM) 1996-2025; FATTY ACID AMIDE HYDROLASE was indexed under AMIDOHYDROLASES 1996-2025
+notes	+	D000099253	HistoryNote	2026 (1991)
+notes	+	D000099253	PublicMeSHNote	2026; TRANS-ACTIVATION RESPONSIVE RNA-BINDING PROTEIN was indexed under RNA-BINDING PROTEINS 1992-2025 and under CARRIER PROTEINS 1991
+notes	+	D000099254	HistoryNote	2026 (1999); see SOLUTE CARRIER FAMILY 22 (ORGANIC CATION TRANSPORTER), MEMBER 3 (NM) 1999-2025
+notes	+	D000099254	PublicMeSHNote	2026; ORGANIC CATION TRANSPORTER 3 was indexed under ORGANIC CATION TRANSPORT PROTEINS 2004-2025 and under CARRIER PROTEINS 1999-2003
+notes	+	D000099255	HistoryNote	2026 (1993)
+notes	+	D000099255	PublicMeSHNote	2026; GROWTH ARREST-SPECIFIC PROTEIN 6 was indexed under INTERCELLULAR SIGNALING PEPTIDES AND PROTEINS 2004-2025, and under PROTEINS 1993-2003
+notes	+	D000099256	Annotation	Do not confuse with the Publication Type INFOGRAPHIC
+notes	+	D000099256	HistoryNote	2026
+notes	+	D000099256	PublicMeSHNote	2026
+notes	+	D000099257	HistoryNote	2026 (1999)
+notes	+	D000099257	PublicMeSHNote	2026; MEIOTIC RECOMBINATION PROTEIN SPO11 was indexed under ENDODEOXYRIBONUCLEASES 2011-2025, and under ESTERASES 1999-2010
+notes	+	D000099259	HistoryNote	2026 (1997)
+notes	+	D000099259	PublicMeSHNote	2026; N-MYC DOWNSTREAM-REGULATED GENE 1 PROTEIN was indexed under INTRACELLULAR SIGNALING PEPTIDES AND PROTEINS 2005-2025 and under CELL CYCLE PROTEINS 1998-2025 and under PROTEINS 1997-1998
+notes	+	D000099260	HistoryNote	2026 (1996)
+notes	+	D000099260	PublicMeSHNote	2026; EMPTY SPIRACLES HOMEOBOX PROTEINS was indexed under HOMEODOMAIN PROTEINS and TRANSCRIPTION FACTORS 1996-2025
+notes	+	D000099261	HistoryNote	2026 (1995)
+notes	+	D000099261	PublicMeSHNote	2026; HOMEOBOX A1 PROTEIN was indexed under HOMEODOMAIN PROTEINS and TRANSCRIPTION FACTORS 1995-2025
+notes	+	D000099262	HistoryNote	2026 (1997)
+notes	+	D000099262	PublicMeSHNote	2026; THROMBOSPONDIN-2 was indexed under THROMBOSPONDINS1997-2025
+notes	+	D000099264	HistoryNote	2026 (1987)
+notes	+	D000099264	PublicMeSHNote	2026; CONNEXIN 50 was indexed under CONNEXINS 1987-2025
+notes	+	D000099266	HistoryNote	2026 (1994)
+notes	+	D000099266	PublicMeSHNote	2026; ENGRAILED 2 PROTEIN was indexed under HOMEODOMAIN PROTEINS and NERVE TISSUE PROTEINS 2005-2025 and under GENES, HOMEOBOX 1994-2005
+notes	+	D000099267	HistoryNote	2026
+notes	+	D000099267	PublicMeSHNote	2026
+notes	+	D000099268	HistoryNote	2026
+notes	+	D000099268	PreviousIndexing	DNA (1970-2025)
+notes	+	D000099268	PublicMeSHNote	2026
+notes	+	D000099270	HistoryNote	2026
+notes	+	D000099270	PreviousIndexing	DNA-Directed DNA Polymerase (2001-2025)
+notes	+	D000099270	PublicMeSHNote	2026
+notes	+	D000099271	HistoryNote	2026 (1994)
+notes	+	D000099271	PublicMeSHNote	2026; PROSTASIN was indexed under SERINE ENDOPEPTIDASES 1994-2025
+notes	+	D000099272	HistoryNote	2026 (1997); use DNA SYNTHESOME (NM)1997-2025
+notes	+	D000099272	PublicMeSHNote	2026; see DNA SYNTHESOME (NM)1997-2025; DNA SYNTHESOME was indexed under DNA-DIRECTED DNA POLYMERASES and MULTIENZYME COMPLEXES 1997-2025
+notes	+	D000099273	HistoryNote	2026 (1997); use NEURABIN (NM) 1997-2025
+notes	+	D000099273	PublicMeSHNote	2026; see NEURABIN (NM) 1997-2025; NEURABIN was indexed under MICROFILAMENT PROTEINS and NERVE TISSUE PROTEINS 1997-2025
+notes	+	D000099274	HistoryNote	2026
+notes	+	D000099274	PreviousIndexing	Membrane Proteins (1997-2025)
+notes	+	D000099274	PublicMeSHNote	2026
+notes	+	D000099285	HistoryNote	2026
+notes	+	D000099285	PreviousIndexing	Gene Expression Profiling (2016-2025)
+notes	+	D000099285	PublicMeSHNote	2026
+notes	+	D000099289	HistoryNote	2026 (2020)
+notes	+	D000099289	PublicMeSHNote	2026; AVAPRITINIB was indexed under PYRAZOLES; PYRROLES; TRIAZINES 2020-2025
+notes	+	D000099290	HistoryNote	2026
+notes	+	D000099290	PublicMeSHNote	2026
+notes	+	D000099291	HistoryNote	2026 (1987)
+notes	+	D000099291	PublicMeSHNote	2026; see ADDUCIN (NM) 1987-2025; ADDUCIN (NM) was indexed under CALMODULIN-BINDING PROTEINS 1987-2025
+notes	+	D000099293	HistoryNote	2026 (1994)
+notes	+	D000099293	PublicMeSHNote	2026; PROTEIN KINASE C LAMBDA was indexed under PROTEIN KINASE C and ISOENZYMES 1994-2025
+notes	+	D000099294	HistoryNote	2026 (2021); see POLYOXOMETALATE 2021-2025
+notes	+	D000099294	PublicMeSHNote	2026; POLYOXOMETALATES was indexed under POLYELECTROLYTES and ANIONS 2021-2025
+notes	+	D000099295	HistoryNote	2026 (1979)
+notes	+	D000099295	PublicMeSHNote	2026; FORMYLTETRAHYDROFOLATE DEHYDROGENASE was indexed under OXIDOREDUCTASES ACTING ON CH-NH GROUP DONORS 1982-2025 and under FORMYLTETRAHYDROFOLATES 1979-1982
+notes	+	D000099298	HistoryNote	2026
+notes	+	D000099298	PreviousIndexing	Tuberculosis (1960-2025)
+notes	+	D000099298	PublicMeSHNote	2026
+notes	+	D000099300	HistoryNote	2026 (1999)
+notes	+	D000099300	PublicMeSHNote	2026; SERINE RACEMASE was indexed under RACEMASES AND EPIMERASES 1999-2025
+notes	+	D000099301	HistoryNote	2026 (1973)
+notes	+	D000099301	PublicMeSHNote	2026; HYDROXYACYLGLUTATHIONE HYDROLASE was indexed under THIOLESTER HYDROLASES 1981-2025, under GLUTATHIONE/analogs 1977-1980, and under GLUTATHIONE 1973-1977
+notes	+	D000099302	HistoryNote	2026(1996)
+notes	+	D000099302	PublicMeSHNote	2026; see MIND-BODY THERAPIES 1996-2025
+notes	+	D000099303	HistoryNote	2026
+notes	+	D000099303	PreviousIndexing	Cardiac Surgical Procedures (2007-2025)
+notes	+	D000099303	PublicMeSHNote	2026
+notes	+	D000099308	Annotation	nursing home residents as people or as a social, sociol, psychol, etc., group; for residents of nursing homes for the aged, coord IM with HOMES FOR THE AGED (IM) and check also tag AGED
+notes	+	D000099308	HistoryNote	2026
+notes	+	D000099308	PublicMeSHNote	2026
+notes	+	D000099311	HistoryNote	2026 (2000)
+notes	+	D000099311	PublicMeSHNote	2026; DENTIN SIALOPHOSPHOPROTEIN was indexed under EXTRACELLULAR MATRIX PROTEINS; PHOSPHOPROTEINS; SIALOGLYCOPROTEINS 2000-2025
+notes	+	D000099312	HistoryNote	2026
+notes	+	D000099312	PreviousIndexing	Cognition (1986-2025)
+notes	+	D000099312	PublicMeSHNote	2026
+notes	+	D000099313	HistoryNote	2026
+notes	+	D000099313	PreviousIndexing	Skin Neoplasms (1974-2025)
+notes	+	D000099313	PublicMeSHNote	2026
+notes	+	D000099314	HistoryNote	2026
+notes	+	D000099314	PreviousIndexing	Carcinoma, Squamous Cell (1974-2025)
+notes	+	D000099314	PreviousIndexing	Skin Neoplasms (1974-2025)
+notes	+	D000099314	PublicMeSHNote	2026
+notes	+	D000099316	HistoryNote	2026
+notes	+	D000099316	PreviousIndexing	Heart Valve Prosthesis Implantation (2011-2025)
+notes	+	D000099316	PublicMeSHNote	2026
+notes	+	D000099317	HistoryNote	2026
+notes	+	D000099317	PublicMeSHNote	2026
+notes	+	D000348	HistoryNote	1975; was AFLATOXIN 1965-1974 (Prov 1965-1966)
+notes	+	D000348	PublicMeSHNote	1975; was AFLATOXIN 1967-1974
+notes	+	D000806	HistoryNote	1988; ANGIOTENSIN I-CONVERTING ENZYME INHIBITOR was see TEPROTIDE 1991-1993
+notes	+	D000806	PublicMeSHNote	1988; ANGIOTENSIN I-CONVERTING ENZYME INHIBITOR was see TEPROTIDE 1991-1993
+notes	+	D000856	HistoryNote	1966
+notes	+	D000856	PublicMeSHNote	1966
+notes	+	D000995	HistoryNote	1966
+notes	+	D000995	PublicMeSHNote	1966
+notes	+	D001241	HistoryNote	1965; was ACETYLSALICYLIC ACID 1963-1964
+notes	+	D001241	PublicMeSHNote	1965; was ACETYLSALICYLIC ACID 1963-1964
+notes	+	D001430	PublicMeSHNote	68(65)
+notes	+	D001578	HistoryNote	1966
+notes	+	D001578	PublicMeSHNote	1966
+notes	+	D001913	HistoryNote	1991(1975); was see under CARCINOMA, SQUAMOUS CELL 1981-1990; was see under CARCINOMA, EPIDERMOID 1969-1980
+notes	+	D001913	PublicMeSHNote	1991; was see under CARCINOMA, SQUAMOUS CELL 1981-1990; was see under CARCINOMA, EPIDERMOID 1969-1980
+notes	+	D001942	Annotation	human only; /adv eff or /drug eff: refers to effect on infant or mother
+notes	+	D002280	HistoryNote	2026 (1966); was CARCINOMA, BASAL CELL 1966-2025
+notes	+	D002280	PublicMeSHNote	2026; see CARCINOMA, BASAL CELL 1966-2025
+notes	+	D002654	HistoryNote	1993
+notes	+	D002654	PublicMeSHNote	1993
+notes	+	D003143	HistoryNote	2026(1993); was COMMUNICATION AIDS FOR HANDICAPPED 1980-1992 (see under SELF-HELP DEVICES 1980-1990), and COMMUNICATION AIDS FOR DISABLED 1993-2025
+notes	+	D003143	PublicMeSHNote	2026(1993); see COMMUNICATION AIDS FOR HANDICAPPED 1980-1992 (see under SELF-HELP DEVICES 1980-1990), and COMMUNICATION AIDS FOR DISABLED 1993-2025
+notes	+	D003226	Annotation	used for general articles about Conference Proceedingses, conferences, or meetings as a means of communication; do not add INTERNATIONAL COOPERATION for international Conference Proceedingses; do not confuse with Publication Type Conference Proceedings
+notes	+	D003245	Annotation	IM; for general design of consensus statements as a subject or means of scientific communication; specify geographic term only if pertinent; a different main heading CONSENSUS STATEMENT is used for original report of a specific Consensus Statement
+notes	+	D003245	HistoryNote	2026(1987); use CONSENSUS DEVELOPMENT CONFERENCES AS TOPIC 2008-2025
+notes	+	D003245	PublicMeSHNote	see CONSENSUS DEVELOPMENT CONFERENCES AS TOPIC 2008-2025
+notes	+	D003266	HistoryNote	1991(1975); was see under PRIMARY HEALTH CARE 1979-90; was see under COMPREHENSIVE HEALTH CARE 1968-78
+notes	+	D003266	PublicMeSHNote	1991; was see under PRIMARY HEALTH CARE 1979-1990; was see under COMPREHENSIVE HEALTH CARE 1968-1978
+notes	+	D004032	HistoryNote	2026 (1966); for DIETARY PATTERNS use DIETARY PATTERNS 2024-2025
+notes	+	D004032	PublicMeSHNote	2026; for DIETARY PATTERNS see DIETARY PATTERNS 2024-2025
+notes	+	D004221	HistoryNote	1966
+notes	+	D004221	PublicMeSHNote	1966
+notes	+	D004416	HistoryNote	1987
+notes	+	D004416	PublicMeSHNote	1987
+notes	+	D005081	HistoryNote	2026 (1966)
+notes	+	D005081	PublicMeSHNote	1966
+notes	+	D005095	HistoryNote	2026(1983)
+notes	+	D005095	PublicMeSHNote	2026; POLY(A)-SPECIFIC RIBONUCLEASE (NM) was indexed under EXORIBONUCLEASES 1990-2025
+notes	+	D005142	HistoryNote	1970
+notes	+	D005142	PublicMeSHNote	1970
+notes	+	D005234	HistoryNote	2026 (1966)
+notes	+	D005234	PublicMeSHNote	2026
+notes	+	D005260	Annotation	check tag only for female organs, diseases, physiologic processes, genetics, etc.; do not confuse with WOMEN as a social, cultural, political, economic force; INDEXER: use only for humans and multicellular animals
+notes	+	D005321	Annotation	induced rupture = LABOR, INDUCED; premature rupture = Premature Rupture of Fetal Membranes; rupture in normal labor = EXTRAEMBRYONIC MEMBRANES (IM) + LABOR, OBSTETRIC (IM)
+notes	+	D005789	HistoryNote	1966
+notes	+	D005789	PublicMeSHNote	1966
+notes	+	D005944	HistoryNote	1966
+notes	+	D005944	PublicMeSHNote	1966
+notes	+	D005982	HistoryNote	2026 (1977); use CARRIER PROTEINS & TRANSFERASES 1975-1976
+notes	+	D005982	PublicMeSHNote	2026; GLUTATHIONE S-TRANSFERASE M1 was indexed under GLUTATHIONE TRANSFERASES 1999-2026; see CARRIER PROTEINS & TRANSFERASES 1975-1976
+notes	+	D006178	HistoryNote	2026(1979); use ROMA 2016-2025; use GYPSIES 1991-2015, use ETHNIC GROUPS 1979-1990
+notes	+	D006178	PublicMeSHNote	2026; see ROMA 2016-2025; see GYPSIES 1991-2015, see ETHNIC GROUPS 1979-1990
+notes	+	D006266	HistoryNote	1966
+notes	+	D006266	PublicMeSHNote	1966
+notes	+	D006334	HistoryNote	2026 (1966)
+notes	+	D006334	PublicMeSHNote	2026
+notes	+	D006618	HistoryNote	2026 (1966)
+notes	+	D006618	PublicMeSHNote	1966
+notes	+	D007328	HistoryNote	1966 (2026)
+notes	+	D007328	PublicMeSHNote	1966
+notes	+	D007391	Annotation	"specify geog for cooperating nations; do not index here for ""international Conference Proceedingses"": Conference Proceedings is adequate"
+notes	+	D008293	HistoryNote	2026 (1966)
+notes	+	D008293	PublicMeSHNote	1966
+notes	+	D008297	Annotation	check tag only for male organs, diseases, physiol processes, genetics, etc.; do not confuse with MEN as a social, cultural, political, economic force; INDEXER: use only for humans and multicellular animals
+notes	+	D008362	HistoryNote	1991(1975); was see under GLYCOSIDES 1975-1990
+notes	+	D008362	PublicMeSHNote	1991; was see under GLYCOSIDES 1975-1990
+notes	+	D009437	HistoryNote	1966
+notes	+	D009437	PublicMeSHNote	1966
+notes	+	D009853	HistoryNote	1987
+notes	+	D009853	PublicMeSHNote	1987
+notes	+	D010406	HistoryNote	1975; was PENICILLIN 1963-74; /adv eff-pois-tox was PENICILLIN TOXICOLOGY 1963-65; HETACILLIN was heading 1974-84
+notes	+	D010406	PublicMeSHNote	1975; was PENICILLIN 1963-74; /adverse effects /poisoning /toxicity were PENICILLIN TOXICOLOGY 1963-65; HETACILLIN was heading 1974-84
+notes	+	D010643	HistoryNote	1966
+notes	+	D010643	PublicMeSHNote	1966
+notes	+	D010778	Annotation	IM; coord with disease /drug ther (IM)
+notes	+	D010849	HistoryNote	1981; was PICORNAVIRUSES 1975-1980, was PICORNAVIRUS 1964-1974
+notes	+	D010849	PublicMeSHNote	1981; was PICORNAVIRUSES 1975-80, was PICORNAVIRUS 1964-1974
+notes	+	D011978	HistoryNote	2026(1977); see RECEPTORS, CHOLINERGIC 1977-1983
+notes	+	D011978	PublicMeSHNote	2026; use RECEPTORS, CHOLINERGIC 1977-1983; for NICOTINIC RECEPTOR ALPHA3 see NICOTINIC RECEPTOR SUBUNIT ALPHA3(NM) 1997-2025; for NICOTINIC RECEPTOR ALPHA4 see NICOTINIC RECEPTOR ALPHA4 SUBUNIT(NM) 1997-2025; for NICOTINIC RECEPTOR BETA2 see NICOTINIC RECEPTOR BETA2 (NM) 2001-2025
+notes	+	D012210	HistoryNote	1966(1963)
+notes	+	D012210	PublicMeSHNote	1966
+notes	+	D012890	HistoryNote	2026
+notes	+	D012890	PublicMeSHNote	2026
+notes	+	D013002	HistoryNote	1982; was SOMATOMEDIN 1973-1981, was SULFATION FACTOR 1971-1972 (Prov)
+notes	+	D013002	PublicMeSHNote	1982; was SOMATOMEDIN 1973-1981
+notes	+	D013049	HistoryNote	2026 (1977); was see under MEMBRANE PROTEINS 1978-83, was see under BLOOD PROTEINS 1977
+notes	+	D013049	PublicMeSHNote	2026; FODRIN was indexed under CARRIER PROTEINS 1981-2026 and MICROFILAMENT PROTEINS 1985-2026; SPECTRIN was see under MEMBRANE PROTEINS 1978-83, was see under BLOOD PROTEINS 1977
+notes	+	D013533	HistoryNote	2025 (1990); for SURROGATE MOTHERS use MOTHERS 1986-1989
+notes	+	D013533	PublicMeSHNote	2025; see SURROGATE MOTHERS 1990-2024; for SURROGATE MOTHERS see MOTHERS 1986-1989
+notes	+	D014376	HistoryNote	TUBERCULOSIS IMMUNITY was heading 1963-1966
+notes	+	D014376	PublicMeSHNote	TUBERCULOSIS IMMUNITY was heading 1963-1966
+notes	+	D014391	HistoryNote	2026(1966)
+notes	+	D014391	PublicMeSHNote	2026 (1966)
+notes	+	D014408	Annotation	For clinical or diagnostic use only, or as general topic; NEOPLASM PROTEINS and ANTIGENS, NEOPLASM are also available
+notes	+	D014456	Annotation	coord IM with organ/dis precoord (IM) but note specific precoord ulcer terms; RODENT ULCER see Basal Cell Carcinoma is available; stress ulcer: index under PEPTIC ULCER or specific (IM) + STRESS, PHYSIOLOGICAL or STRESS, PSYCHOLOGICAL (IM)
+notes	+	D014859	HistoryNote	1966
+notes	+	D014859	PublicMeSHNote	1966
+notes	+	D014894	HistoryNote	2026 (1966)
+notes	+	D014894	PublicMeSHNote	1966
+notes	+	D015975	Annotation	IM for general design of NIH Consensus Statements as a subject or means of scientific communication; add NIH; a different main heading Consensus StatementS, NIH is used for original report of a specific NIH Consensus Statement
+notes	+	D016292	HistoryNote	2026 (1991); use CONSCIOUS SEDATION 1991-2025; DENTAL SEDATION was see CONSCIOUS SEDATION 1991-1992
+notes	+	D016292	PublicMeSHNote	2026; see CONSCIOUS SEDATION 1991-2025; DENTAL SEDATION was see CONSCIOUS SEDATION 1991-1992
+notes	+	D016416	Annotation	This heading is used as a Publication Type. used for abstracts of presentations at various types of meetings: not for designating abstracts accompanying journal articles; Abstracts as a subject are indexed under the main heading ABSTRACTING AND INDEXING. INDEXER: Do not use; CATALOGER: Do not use, use publication type Conference Proceedings
+notes	+	D016419	Annotation	this heading is used as a Publication Type; CATALOGER: Do not use; INDEXER: Do not use
+notes	+	D016419	HistoryNote	2026 (1995); was CLASSICAL ARTICLE 1995-2025
+notes	+	D016423	HistoryNote	2026 (2008); was CONGRESS 2008-2025
+notes	+	D016431	HistoryNote	2026(1991) was GUIDLINE 1991-2025
+notes	+	D016446	Annotation	this heading is used as a Publication Type; for original report of a specific Consensus Statement; a different heading CONSENSUS STATEMENTS AS TOPIC is used for general design of Consensus Statements as a subject or means of scientific communication
+notes	+	D016446	HistoryNote	2026 (1991); use CONSENSUS DEVELOPMENT CONFERENCE 1991-2025
+notes	+	D016447	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; this heading is used as a Publication Type; used for any article in any publication of the NIH Office of Medical Applications of Research (OMAR); considered as a type of review; a different main heading Consensus StatementS, NIH AS TOPIC is used for NIH consensus conferences as a subject or means of scientific communication; add United States; the Publication Type Consensus Statement is also available
+notes	+	D016903	HistoryNote	1992
+notes	+	D016903	PublicMeSHNote	1992
+notes	+	D017408	Annotation	for general design, methodology, economics, etc. of Guideliness unrelated to healthcare; do not confuse with the Publication Type Guidelines
+notes	+	D017410	Annotation	for general design, methodology, economics, etc. of Guideliness related to healthcare; do not confuse with the Publication Type PRACTICE Guidelines
+notes	+	D018091	HistoryNote	2026 (1994); was AMPA RECEPTOR (NM) 1981-1993
+notes	+	D018091	PublicMeSHNote	2026; GLUTAMATE RECEPTOR IONOTROPIC, AMPA 1 was indexed under RECEPTORS, AMPA 2996-2025; AMPA RECEPTOR was indexed under RECEPTORS, GLUTAMATE 1993, RECEPTORS, SYNAPTIC 1990-1992, & RECEPTORS, DRUG 1981-1989
+notes	+	D018092	HistoryNote	2026 (1994) was KAINIC ACID RECEPTOR (NM) 1981-1993; for GLUK1 KAINATE RECEPTOR and GLUK5 RECEPTOR use GLUK1 KAINATE RECEPTOR (NM) 1997-2025
+notes	+	D018092	PublicMeSHNote	2026; see KAINIC ACID RECEPTOR (NM) 1981-1993; for GLUK1 KAINATE RECEPTOR and GLUK5 RECEPTOR see GLUK1 KAINATE RECEPTOR (NM) 1997-2025; KAINIC ACID RECEPTOR was indexed under RECEPTORS, GLUTAMATE 1993, RECEPTORS, SYNAPTIC 1985-1992, and RECEPTORS, ENDOGENOUS SUBSTANCES 1981-1984
+notes	+	D019124	HistoryNote	1996
+notes	+	D019124	PublicMeSHNote	1996
+notes	+	D019191	HistoryNote	1997
+notes	+	D019191	PublicMeSHNote	1997
+notes	+	D019812	Annotation	do not confuse with HEPARAN SULFATE see Heparan Sulfate
+notes	+	D020504	Annotation	This heading is used as a Publication Type. INDEXER: Do not use; CATALOGER: Use for annotated bibliographies. Do not also use Publication Type BIBLIOGRAPHY. Do not use for meeting abstracts. Use instead Publication Type Conference Proceedings. Abstracts as a subject are indexed under the main heading ABSTRACTING AND INDEXING
+notes	+	D027425	HistoryNote	2026(2002); use MULTIDRUG RESISTANCE-ASSOCIATED PROTEINS (NM) 1994-2001; for MOAT PROTEIN & MULTISPECIFIC ORGANIC ANION TRANSPORTER use ANION TRANSPORT PROTEINS 1995-2001
+notes	+	D027425	PublicMeSHNote	2026; SEE MULTIDRUG RESISTANCE-ASSOCIATED PROTEIN 1995 - 2025, SEE ABC TRANSPORTERS 1994-2001; MOAT PROTEIN & MULTISPECIFIC ORGANIC ANION TRANSPORTER were indexed under CARRIER PROTEINS 1995-2001
+notes	+	D031310	HistoryNote	2026 (2003); use FUMARIACEAE 2003-2025
+notes	+	D031310	PublicMeSHNote	2026; see FUMARIACEAE 2003-2025
+notes	+	D032781	Annotation	if text of code and issuing organization are present, index also Guidelines (PT)
+notes	+	D046971	HistoryNote	2026(2005)
+notes	+	D046971	PublicMeSHNote	2026(2005)
+notes	+	D046973	HistoryNote	2026(2005)
+notes	+	D046973	PublicMeSHNote	2026(2005)
+notes	+	D047009	HistoryNote	2026(2005)
+notes	+	D047009	PublicMeSHNote	2026(2005)
+notes	+	D047989	HistoryNote	2026(2005)
+notes	+	D047989	PublicMeSHNote	2026(2005)
+notes	+	D047991	HistoryNote	2026(2005)
+notes	+	D047991	PublicMeSHNote	2026(2005)
+notes	+	D048013	HistoryNote	2026(2005)
+notes	+	D048013	PublicMeSHNote	2026(2005)
+notes	+	D048191	HistoryNote	2026(2005)
+notes	+	D048191	PublicMeSHNote	2026; was Lactobacillus plantarum 2005-2025
+notes	+	D050396	HistoryNote	2026 (2006)
+notes	+	D050396	PublicMeSHNote	2026; POLYCYSTIC KIDNEY DISEASE 1 PROTEIN was indexed under TRPP CATION CHANNELS 2006-2025, and under PROTEINS 1994-2006; POLYCYSTIC KIDNEY DISEASE 2 PROTEIN was indexed under TRPP CATION CHANNELS 2006-2025, and under MEMBRANE PROTEINS 1996-2006
+notes	+	D050826	HistoryNote	2026 (2006)
+notes	+	D050826	PublicMeSHNote	2026; CYTOKINE INDUCINBLE SH2-CONTAINING PROTEIN (NM) was indexed under SUPPRESSOR OF CYTOKINE SIGNALING PROTEINS 2007-2025, and under IMMEDIATE EARLY PROTEINS 1995-2006
+notes	+	D050862	HistoryNote	2026(1975)
+notes	+	D050862	PublicMeSHNote	2026; for SULFHYDRYL OXIDASES see SULFHYDRYL OXIDASE (NM) 1975-2025; for SULFITE REDUCTASES see SULFITE REDUCTASES 1980-2005; for SULFITE OXIDASES see SULFITE OXIDASES 1980-2005; for SULFITE DEHYDROGENASES see SULFITE OXIDASES 1980-2005
+notes	+	D051792	HistoryNote	2026(2006)
+notes	+	D051792	PublicMeSHNote	2026; See BASIC HELIX-LOOP-HELIX TRANSCRIPTION FACTORS 2006-2025
+notes	+	D053566	HistoryNote	2026 (2007)
+notes	+	D053566	PublicMeSHNote	2026; see FEMININE HYGIENE PRODUCTS 2007-2025
+notes	+	D059350	Annotation	differentiate from Intractable Pain
+notes	+	D060851	HistoryNote	2026 (2012); use GULF OF MEXICO 2012-2025
+notes	-	D000068016	HistoryNote	2016
+notes	-	D000068016	PublicMeSHNote	2016
+notes	-	D000068536	HistoryNote	2016
+notes	-	D000068536	PublicMeSHNote	2016
+notes	-	D000070018	HistoryNote	2017
+notes	-	D000070018	PublicMeSHNote	2017
+notes	-	D000071228	HistoryNote	2017
+notes	-	D000071228	PublicMeSHNote	2017
+notes	-	D000079404	HistoryNote	2020
+notes	-	D000079404	PublicMeSHNote	2020
+notes	-	D000085943	HistoryNote	2021
+notes	-	D000085943	PublicMeSHNote	2021
+notes	-	D000094742	HistoryNote	2023
+notes	-	D000094742	PublicMeSHNote	2023
+notes	-	D000095362	Annotation	Indexers: Do not use. Use DIET or specifics instead.
+notes	-	D000095362	HistoryNote	2024
+notes	-	D000095362	NLMClassificationNumber	QT 235
+notes	-	D000095362	PreviousIndexing	Diet (1963-2023)
+notes	-	D000095362	PublicMeSHNote	2024
+notes	-	D000095383	HistoryNote	2024
+notes	-	D000095383	PublicMeSHNote	2024
+notes	-	D000097664	HistoryNote	2024
+notes	-	D000097664	PublicMeSHNote	2024
+notes	-	D000098322	HistoryNote	2025
+notes	-	D000098322	PublicMeSHNote	2025
+notes	-	D000098346	HistoryNote	2025
+notes	-	D000098346	PublicMeSHNote	2025
+notes	-	D000098382	HistoryNote	2025
+notes	-	D000098382	PublicMeSHNote	2025
+notes	-	D000099059	HistoryNote	2025
+notes	-	D000099059	PreviousIndexing	Measurement of Adherence (2009-2024)
+notes	-	D000099059	PublicMeSHNote	2025
+notes	-	D000348	HistoryNote	75; was AFLATOXIN 1965-74 (Prov 1965-66)
+notes	-	D000348	PublicMeSHNote	75; was AFLATOXIN 1967-74
+notes	-	D000806	HistoryNote	88; ANGIOTENSIN I-CONVERTING ENZYME INHIBITOR was see TEPROTIDE 1991-93
+notes	-	D000806	OnlineNote	use TEPROTIDE to search ANGIOTENSIN I-CONVERTING ENZYME INHIBITOR 1991-93
+notes	-	D000806	PublicMeSHNote	88; ANGIOTENSIN I-CONVERTING ENZYME INHIBITOR was see TEPROTIDE 1991-93
+notes	-	D001241	HistoryNote	65; was ACETYLSALICYLIC ACID 1963-64
+notes	-	D001241	PublicMeSHNote	65; was ACETYLSALICYLIC ACID 1963-64
+notes	-	D001578	HistoryNote	66
+notes	-	D001578	PublicMeSHNote	66
+notes	-	D001913	HistoryNote	91(75); was see under CARCINOMA, SQUAMOUS CELL 1981-90; was see under CARCINOMA, EPIDERMOID 1969-80
+notes	-	D001913	PublicMeSHNote	91; was see under CARCINOMA, SQUAMOUS CELL 1981-90; was see under CARCINOMA, EPIDERMOID 1969-80
+notes	-	D001942	Annotation	human only; /adv eff: refers to effect on infant or mother
+notes	-	D003143	HistoryNote	93; was COMMUNICATION AIDS FOR HANDICAPPED 1980-92 (see under SELF-HELP DEVICES 1980-90)
+notes	-	D003143	OnlineNote	use COMMUNICATION AIDS FOR DISABLED to search COMMUNICATION AIDS FOR HANDICAPPED 1980-92
+notes	-	D003143	PublicMeSHNote	93; was COMMUNICATION AIDS FOR HANDICAPPED 1980-92 (see under SELF-HELP DEVICES 1980-90)
+notes	-	D003226	Annotation	used for general articles about congresses, conferences, or meetings as a means of communication; do not add INTERNATIONAL COOPERATION for international congresses; do not confuse with Publication Type CONGRESS
+notes	-	D003245	Annotation	IM; for general design of consensus development conferences as a subject or means of scientific communication; specify geographic term only if pertinent; a different main heading CONSENSUS DEVELOPMENT CONFERENCE is used for original report of a specific consensus development conference
+notes	-	D003245	HistoryNote	2008(1987)
+notes	-	D003245	PublicMeSHNote	2008; see CONSENSUS DEVELOPMENT CONFERENCES 1987-2007
+notes	-	D003266	HistoryNote	91(75); was see under PRIMARY HEALTH CARE 1979-90; was see under COMPREHENSIVE HEALTH CARE 1968-78
+notes	-	D003266	OnlineNote	search COMPREHENSIVE HEALTH CARE 1968-74
+notes	-	D003266	PublicMeSHNote	91; was see under PRIMARY HEALTH CARE 1979-90; was see under COMPREHENSIVE HEALTH CARE 1968-78
+notes	-	D004416	HistoryNote	87
+notes	-	D004416	PublicMeSHNote	87
+notes	-	D005095	HistoryNote	83
+notes	-	D005095	PublicMeSHNote	83
+notes	-	D005142	HistoryNote	70
+notes	-	D005142	PublicMeSHNote	70
+notes	-	D005260	Annotation	check tag only for female organs, diseases, physiologic processes, genetics, etc.; do not confuse with WOMEN as a social, cultural, political, economic force
+notes	-	D005321	Annotation	induced rupture = LABOR, INDUCED; premature rupture = FETAL MEMBRANES, PREMATURE RUPTURE; rupture in normal labor = EXTRAEMBRYONIC MEMBRANES (IM) + LABOR, OBSTETRIC (IM)
+notes	-	D005982	HistoryNote	1977; use CARRIER PROTEINS & TRANSFERASES 1975-1976
+notes	-	D005982	PublicMeSHNote	1977; see CARRIER PROTEINS & TRANSFERASES 1975-1976
+notes	-	D006178	HistoryNote	2016(1979); use GYPSIES 1991-2015, use ETHNIC GROUPS 1979-1990
+notes	-	D006178	PublicMeSHNote	2016; see GYPSIES 1991-2015, see ETHNIC GROUPS 1979-90
+notes	-	D007391	Annotation	"specify geog for cooperating nations; do not index here for ""international congresses"": CONGRESS is adequate"
+notes	-	D008297	Annotation	check tag only for male organs, diseases, physiol processes, genetics, etc.; do not confuse with MEN as a social, cultural, political, economic force
+notes	-	D008362	HistoryNote	91(75); was see under GLYCOSIDES 1975-90
+notes	-	D008362	PublicMeSHNote	91; was see under GLYCOSIDES 1975-90
+notes	-	D008542	Annotation	a group of islands northeast of Australia; includes, in addition to indentions & X refs, Norfolk Island
+notes	-	D009632	Annotation	note category; a blood protein mimicking blood insulin
+notes	-	D009632	HistoryNote	77
+notes	-	D009632	PreviousIndexing	Blood Proteins (1966-1976)
+notes	-	D009632	PreviousIndexing	Insulin (1966-1976)
+notes	-	D009632	PublicMeSHNote	77
+notes	-	D009853	HistoryNote	87
+notes	-	D009853	PublicMeSHNote	87
+notes	-	D010406	HistoryNote	75; was PENICILLIN 1963-74; /adv eff-pois-tox was PENICILLIN TOXICOLOGY 1963-65; HETACILLIN was heading 1974-84
+notes	-	D010406	PublicMeSHNote	75; was PENICILLIN 1963-74; /adverse effects /poisoning /toxicity were PENICILLIN TOXICOLOGY 1963-65; HETACILLIN was heading 1974-84
+notes	-	D010778	Annotation	"""therapy using oral or topical photosensitizing agents with subsequent exposure to light""; IM; coord with disease /drug ther (IM)"
+notes	-	D010849	HistoryNote	81; was PICORNAVIRUSES 1975-80, was PICORNAVIRUS 1964-74
+notes	-	D010849	PublicMeSHNote	81; was PICORNAVIRUSES 1975-80, was PICORNAVIRUS 1964-74
+notes	-	D011978	HistoryNote	84(77); was see under RECEPTORS, CHOLINERGIC 1977-83
+notes	-	D011978	PublicMeSHNote	84; was see under RECEPTORS, CHOLINERGIC 1977-83
+notes	-	D012210	HistoryNote	66(63)
+notes	-	D012210	PublicMeSHNote	66
+notes	-	D013002	HistoryNote	82; was SOMATOMEDIN 1973-81, was SULFATION FACTOR 1971-72 (Prov)
+notes	-	D013002	PublicMeSHNote	82; was SOMATOMEDIN 1973-81
+notes	-	D013049	HistoryNote	84(77); was see under MEMBRANE PROTEINS 1978-83, was see under BLOOD PROTEINS 1977
+notes	-	D013049	PublicMeSHNote	84; was see under MEMBRANE PROTEINS 1978-83, was see under BLOOD PROTEINS 1977
+notes	-	D013533	HistoryNote	2024; see MOTHERS 1986-1989
+notes	-	D013533	PublicMeSHNote	2024; use MOTHERS 1986-1989
+notes	-	D014376	HistoryNote	TUBERCULOSIS IMMUNITY was heading 1963-66
+notes	-	D014376	OnlineNote	use TUBERCULOSIS to search TUBERCULOSIS IMMUNITY 1966
+notes	-	D014376	PublicMeSHNote	TUBERCULOSIS IMMUNITY was heading 1963-66
+notes	-	D014456	Annotation	coord IM with organ/dis precoord (IM) but note specific precoord ulcer terms; RODENT ULCER see CARCINOMA, BASAL CELL is available; stress ulcer: index under PEPTIC ULCER or specific (IM) + STRESS, PHYSIOLOGICAL or STRESS, PSYCHOLOGICAL (IM)
+notes	-	D015975	Annotation	IM for general design of NIH consensus development conferences as a subject or means of scientific communication; add NIH; a different main heading CONSENSUS DEVELOPMENT CONFERENCES, NIH is used for original report of a specific NIH consensus development conference
+notes	-	D016292	HistoryNote	91; DENTAL SEDATION was see CONSCIOUS SEDATION 1991-92
+notes	-	D016292	OnlineNote	use CONSCIOUS SEDATION to search DENTAL SEDATION 1991-92
+notes	-	D016292	PublicMeSHNote	91; DENTAL SEDATION was see CONSCIOUS SEDATION 1991-92
+notes	-	D016416	Annotation	This heading is used as a Publication Type. used for abstracts of presentations at various types of meetings: not for designating abstracts accompanying journal articles; Abstracts as a subject are indexed under the main heading ABSTRACTING AND INDEXING. INDEXER: Do not use; CATALOGER: Do not use, use publication type CONGRESS
+notes	-	D016419	Annotation	this heading is used as a Publication Type; CATALOGER: Do not use
+notes	-	D016419	HistoryNote	2008(1991)
+notes	-	D016423	HistoryNote	2019(2008)
+notes	-	D016431	HistoryNote	2008(1991)
+notes	-	D016446	Annotation	this heading is used as a Publication Type; for original report of a specific consensus development conference; a different heading CONSENSUS DEVELOPMENT CONFERENCES AS TOPIC is used for general design of consensus development conferences as a subject or means of scientific communication; the Publication Type CONSENSUS DEVELOPMENT CONFERENCE, NIH is also available
+notes	-	D016446	HistoryNote	2008(1991)
+notes	-	D016447	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; this heading is used as a Publication Type; used for any article in any publication of the NIH Office of Medical Applications of Research (OMAR); considered as a type of review; a different main heading CONSENSUS DEVELOPMENT CONFERENCES, NIH AS TOPIC is used for NIH consensus conferences as a subject or means of scientific communication; add United States; the Publication Type CONSENSUS DEVELOPMENT CONFERENCE is also available
+notes	-	D016903	HistoryNote	92
+notes	-	D016903	PublicMeSHNote	92
+notes	-	D017408	Annotation	for general design, methodology, economics, etc. of guidelines unrelated to healthcare; do not confuse with the Publication Type GUIDELINE
+notes	-	D017410	Annotation	for general design, methodology, economics, etc. of guidelines related to healthcare; do not confuse with the Publication Type PRACTICE GUIDELINE
+notes	-	D018091	HistoryNote	94; was AMPA RECEPTOR (NM) 1981-93
+notes	-	D018091	PublicMeSHNote	94; AMPA RECEPTOR was indexed under RECEPTORS, GLUTAMATE 1993, RECEPTORS, SYNAPTIC 1990-92, & RECEPTORS, DRUG 1981-89
+notes	-	D018092	HistoryNote	94; was KAINIC ACID RECEPTOR (NM) 1981-93
+notes	-	D018092	PublicMeSHNote	94; KAINIC ACID RECEPTOR was indexed under RECEPTORS, GLUTAMATE 1993, RECEPTORS, SYNAPTIC 1985-92, & RECEPTORS, ENDOGENOUS SUBSTANCES 1981-84
+notes	-	D019124	HistoryNote	96
+notes	-	D019124	PublicMeSHNote	96
+notes	-	D019191	HistoryNote	97
+notes	-	D019191	PublicMeSHNote	97
+notes	-	D019708	HistoryNote	98
+notes	-	D019708	PublicMeSHNote	98
+notes	-	D019812	Annotation	do not confuse with HEPARAN SULFATE see HEPARITIN SULFATE
+notes	-	D020504	Annotation	This heading is used as a Publication Type. INDEXER: Do not use; CATALOGER: Use for annotated bibliographies. Do not also use Publication Type BIBLIOGRAPHY. Do not use for meeting abstracts. Use instead Publication Type CONGRESS. Abstracts as a subject are indexed under the main heading ABSTRACTING AND INDEXING
+notes	-	D027425	HistoryNote	2002; use MULTIDRUG RESISTANCE-ASSOCIATED PROTEINS (NM) 1994-2001; for MOAT PROTEIN & MULTISPECIFIC ORGANIC ANION TRANSPORTER use ANION TRANSPORT PROTEINS 1995-2001
+notes	-	D027425	PublicMeSHNote	2002; MULTIDRUG RESISTANCE-ASSOCIATED PROTEIN was indexed under ABC TRANSPORTERS 1994-2001; MOAT PROTEIN & MULTISPECIFIC ORGANIC ANION TRANSPORTER were indexed under CARRIER PROTEINS 1995-2001
+notes	-	D031310	HistoryNote	2003
+notes	-	D031310	PublicMeSHNote	2003
+notes	-	D032781	Annotation	if text of code and issuing organization are present, index also GUIDELINE (PT)
+notes	-	D046971	HistoryNote	2005
+notes	-	D046971	PublicMeSHNote	2005
+notes	-	D046973	HistoryNote	2005
+notes	-	D046973	PublicMeSHNote	2005
+notes	-	D047009	HistoryNote	2005
+notes	-	D047009	PublicMeSHNote	2005
+notes	-	D047989	HistoryNote	2005
+notes	-	D047989	PublicMeSHNote	2005
+notes	-	D047991	HistoryNote	2005
+notes	-	D047991	PublicMeSHNote	2005
+notes	-	D048013	HistoryNote	2005
+notes	-	D048013	PublicMeSHNote	2005
+notes	-	D048191	HistoryNote	2005
+notes	-	D048191	PublicMeSHNote	2005
+notes	-	D050396	HistoryNote	2006
+notes	-	D050396	PublicMeSHNote	2006
+notes	-	D050826	HistoryNote	2006
+notes	-	D050826	PublicMeSHNote	2006
+notes	-	D050862	HistoryNote	2006(1980)
+notes	-	D050862	PublicMeSHNote	2006; for SULFITE REDUCTASES see SULFITE REDUCTASES 1980-2005; for SULFITE OXIDASES see SULFITE OXIDASES 1980-2005; for SULFITE DEHYDROGENASES see SULFITE OXIDASES 1980-2005
+notes	-	D051792	HistoryNote	2006
+notes	-	D051792	PublicMeSHNote	2006
+notes	-	D053566	HistoryNote	2007
+notes	-	D053566	PublicMeSHNote	2007
+notes	-	D059350	Annotation	differentiate from PAIN, INTRACTABLE
+notes	-	D060851	HistoryNote	2012
+registry_numbers	+	D000068816	M0175560	RelatedRegistryNumber	106685-40-9
+registry_numbers	+	D000071228	M0054792	RegistryNumber	0
+registry_numbers	+	D000071228	M0054794	RegistryNumber	0
+registry_numbers	+	D000074039	M000625290	RelatedRegistryNumber	txid72758
+registry_numbers	+	D000074039	M000659969	RelatedRegistryNumber	txid74703
+registry_numbers	+	D000077341	M0473529	RelatedRegistryNumber	G873GX646R
+registry_numbers	+	D000077443	M0128672	RelatedRegistryNumber	59375N1D0U
+registry_numbers	+	D000077443	M0128674	RelatedRegistryNumber	77337-70-3
+registry_numbers	+	D000077443	M0128674	RelatedRegistryNumber	77337-71-4
+registry_numbers	+	D000077443	M0128674	RelatedRegistryNumber	77337-72-5
+registry_numbers	+	D000077443	M0128674	RelatedRegistryNumber	77337-74-7
+registry_numbers	+	D000077443	M0128674	RelatedRegistryNumber	77337-75-8
+registry_numbers	+	D000077716	M000623445	RelatedRegistryNumber	V1T5K7RZ0B
+registry_numbers	+	D000094742	M000601810	RegistryNumber	0
+registry_numbers	+	D000095383	M0398371	RegistryNumber	0
+registry_numbers	+	D000097664	M000764308	RelatedRegistryNumber	txid871304
+registry_numbers	+	D000097664	M000764309	RelatedRegistryNumber	txid871305
+registry_numbers	+	D000097664	M000764311	RelatedRegistryNumber	txid871934
+registry_numbers	+	D000097664	M000764312	RelatedRegistryNumber	txid871933
+registry_numbers	+	D000097664	M000764313	RelatedRegistryNumber	txid1369825
+registry_numbers	+	D000097664	M000764321	RegistryNumber	txid690910
+registry_numbers	+	D000097664	M000764321	RelatedRegistryNumber	txid690910
+registry_numbers	+	D000097797	M0311308	RelatedRegistryNumber	34494-03-6
+registry_numbers	+	D000097797	M0311311	RelatedRegistryNumber	39600-56-1
+registry_numbers	+	D000097797	M0311313	RelatedRegistryNumber	40465-59-6
+registry_numbers	+	D000097797	M0311319	RelatedRegistryNumber	40465-91-6
+registry_numbers	+	D000097797	M0311320	RelatedRegistryNumber	70393-85-0
+registry_numbers	+	D000099096	M000768155	RegistryNumber	0
+registry_numbers	+	D000099097	M000768157	RegistryNumber	0
+registry_numbers	+	D000099148	M000768753	RegistryNumber	EC 2.4.1.17
+registry_numbers	+	D000099149	M000768754	RegistryNumber	0
+registry_numbers	+	D000099150	M000768755	RegistryNumber	0
+registry_numbers	+	D000099151	M000768757	RegistryNumber	EC 2.7.11.25
+registry_numbers	+	D000099152	M000768758	RegistryNumber	0
+registry_numbers	+	D000099152	M0250094	RegistryNumber	0
+registry_numbers	+	D000099153	M000768759	RegistryNumber	0
+registry_numbers	+	D000099153	M0208443	RegistryNumber	0
+registry_numbers	+	D000099153	M0244833	RegistryNumber	0
+registry_numbers	+	D000099156	M000768822	RegistryNumber	EC 1.15.1.1
+registry_numbers	+	D000099157	M000768823	RegistryNumber	EC 2.7.1.91
+registry_numbers	+	D000099157	M0363535	RegistryNumber	EC 2.7.1.91
+registry_numbers	+	D000099157	M0457839	RegistryNumber	EC 2.7.1.91
+registry_numbers	+	D000099158	M000768825	RegistryNumber	0
+registry_numbers	+	D000099159	M000768826	RegistryNumber	EC 5.2.1.-
+registry_numbers	+	D000099160	M000768832	RegistryNumber	0
+registry_numbers	+	D000099161	M000768835	RegistryNumber	0
+registry_numbers	+	D000099162	M000768836	RegistryNumber	0
+registry_numbers	+	D000099163	M000768839	RegistryNumber	0
+registry_numbers	+	D000099166	M000768843	RegistryNumber	9003-05-8
+registry_numbers	+	D000099166	M000768997	RegistryNumber	0
+registry_numbers	+	D000099167	M000768845	RegistryNumber	EC 3.4.21.-
+registry_numbers	+	D000099169	M000768847	RegistryNumber	0
+registry_numbers	+	D000099169	M0231190	RegistryNumber	0
+registry_numbers	+	D000099170	M000768848	RegistryNumber	EC 3.6.1.29
+registry_numbers	+	D000099173	M000768852	RegistryNumber	0
+registry_numbers	+	D000099174	M000768853	RegistryNumber	KVT56XP92G
+registry_numbers	+	D000099175	M000768856	RegistryNumber	EC 3.2.1.-
+registry_numbers	+	D000099176	M000768858	RegistryNumber	0
+registry_numbers	+	D000099177	M000768859	RegistryNumber	0
+registry_numbers	+	D000099178	M000768867	RegistryNumber	EC 3.1.1.64
+registry_numbers	+	D000099179	M000768868	RegistryNumber	0
+registry_numbers	+	D000099180	M000768869	RegistryNumber	0
+registry_numbers	+	D000099181	M000768870	RegistryNumber	0
+registry_numbers	+	D000099182	M000768871	RegistryNumber	EC 3.1.3.36
+registry_numbers	+	D000099183	M000768872	RegistryNumber	0
+registry_numbers	+	D000099183	M0528239	RegistryNumber	0
+registry_numbers	+	D000099184	M000768876	RegistryNumber	EC 2.7.11.1
+registry_numbers	+	D000099185	M000768881	RegistryNumber	0
+registry_numbers	+	D000099186	M000768882	RegistryNumber	EC 3.5.1.98
+registry_numbers	+	D000099187	M000768888	RegistryNumber	0
+registry_numbers	+	D000099188	M000768895	RegistryNumber	EC 1.10.3.11
+registry_numbers	+	D000099189	M000768896	RegistryNumber	EC 3.1.4.-
+registry_numbers	+	D000099189	M000768897	RegistryNumber	EC 3.1.4.39
+registry_numbers	+	D000099190	M000768898	RegistryNumber	EC 2.7.1.-
+registry_numbers	+	D000099192	M000768900	RegistryNumber	0
+registry_numbers	+	D000099193	M000768901	RegistryNumber	EC 3.6.5.2
+registry_numbers	+	D000099193	M0235360	RegistryNumber	0
+registry_numbers	+	D000099193	M0235361	RegistryNumber	0
+registry_numbers	+	D000099194	M000675457	RegistryNumber	0
+registry_numbers	+	D000099194	M000768902	RegistryNumber	53AXN4NNHX
+registry_numbers	+	D000099197	M000768906	RegistryNumber	0
+registry_numbers	+	D000099200	M000768920	RegistryNumber	0
+registry_numbers	+	D000099201	M000744192	RegistryNumber	2D5MRE3SSY
+registry_numbers	+	D000099201	M000768934	RegistryNumber	0
+registry_numbers	+	D000099201	M000768934	RelatedRegistryNumber	2D5MRE3SSY
+registry_numbers	+	D000099202	M000768947	RegistryNumber	EC 2.7.11.1
+registry_numbers	+	D000099207	M000768953	RegistryNumber	0
+registry_numbers	+	D000099208	M000768954	RegistryNumber	EC 2.3.2.27
+registry_numbers	+	D000099209	M000768956	RegistryNumber	4XE5NDT4K1
+registry_numbers	+	D000099210	M000768957	RegistryNumber	0
+registry_numbers	+	D000099211	M000768958	RegistryNumber	0
+registry_numbers	+	D000099214	M000768967	RegistryNumber	0
+registry_numbers	+	D000099215	M000768968	RegistryNumber	0
+registry_numbers	+	D000099216	M000768969	RegistryNumber	0
+registry_numbers	+	D000099218	M000768972	RegistryNumber	0
+registry_numbers	+	D000099219	M000768973	RegistryNumber	L497I37F0C
+registry_numbers	+	D000099221	M000768975	RegistryNumber	EC 2.7.11.13
+registry_numbers	+	D000099222	M000768984	RegistryNumber	0
+registry_numbers	+	D000099224	M000768988	RegistryNumber	EC 2.3.1.48
+registry_numbers	+	D000099226	M000758029	RegistryNumber	S3BN9Q9EHW
+registry_numbers	+	D000099226	M000758030	RegistryNumber	FGD6SPP2VH
+registry_numbers	+	D000099226	M000768992	RegistryNumber	DKO1W9H7M1
+registry_numbers	+	D000099226	M000768992	RelatedRegistryNumber	0E1T06685X
+registry_numbers	+	D000099226	M000768992	RelatedRegistryNumber	1Q1V9V5WYQ
+registry_numbers	+	D000099226	M000768992	RelatedRegistryNumber	FGD6SPP2VH
+registry_numbers	+	D000099226	M000768992	RelatedRegistryNumber	S3BN9Q9EHW
+registry_numbers	+	D000099226	M0562622	RegistryNumber	0
+registry_numbers	+	D000099226	M0586939	RegistryNumber	0
+registry_numbers	+	D000099226	M0586940	RegistryNumber	1Q1V9V5WYQ
+registry_numbers	+	D000099226	M0586941	RegistryNumber	0
+registry_numbers	+	D000099226	M0586942	RegistryNumber	0E1T06685X
+registry_numbers	+	D000099227	M000758038	RegistryNumber	GZP7A66C3C
+registry_numbers	+	D000099227	M000758039	RegistryNumber	PMA9EH08PM
+registry_numbers	+	D000099227	M000758045	RegistryNumber	0
+registry_numbers	+	D000099227	M000758046	RegistryNumber	0
+registry_numbers	+	D000099227	M000758049	RegistryNumber	0903H757IU
+registry_numbers	+	D000099227	M000758050	RegistryNumber	1PPL256S5A
+registry_numbers	+	D000099227	M000758052	RegistryNumber	X9A7099R51
+registry_numbers	+	D000099227	M000758053	RegistryNumber	6BVN3YCO99
+registry_numbers	+	D000099227	M000768993	RegistryNumber	WR2TIP26VS
+registry_numbers	+	D000099227	M000768993	RelatedRegistryNumber	0903H757IU
+registry_numbers	+	D000099227	M000768993	RelatedRegistryNumber	1PPL256S5A
+registry_numbers	+	D000099227	M000768993	RelatedRegistryNumber	40FH6D8CHK
+registry_numbers	+	D000099227	M000768993	RelatedRegistryNumber	6BVN3YCO99
+registry_numbers	+	D000099227	M000768993	RelatedRegistryNumber	GZP7A66C3C
+registry_numbers	+	D000099227	M000768993	RelatedRegistryNumber	J220T4J9Q2
+registry_numbers	+	D000099227	M000768993	RelatedRegistryNumber	PMA9EH08PM
+registry_numbers	+	D000099227	M000768993	RelatedRegistryNumber	X9A7099R51
+registry_numbers	+	D000099227	M0277558	RegistryNumber	0
+registry_numbers	+	D000099227	M0366721	RegistryNumber	0
+registry_numbers	+	D000099227	M0398226	RegistryNumber	J220T4J9Q2
+registry_numbers	+	D000099227	M0547817	RegistryNumber	40FH6D8CHK
+registry_numbers	+	D000099228	M000768994	RegistryNumber	EC 2.3.1.57
+registry_numbers	+	D000099228	M0307306	RegistryNumber	EC 2.3.1.-
+registry_numbers	+	D000099229	M000768995	RegistryNumber	0
+registry_numbers	+	D000099231	M000768999	RegistryNumber	0
+registry_numbers	+	D000099232	M000769000	RegistryNumber	0
+registry_numbers	+	D000099233	M000769001	RegistryNumber	0
+registry_numbers	+	D000099235	M000769004	RegistryNumber	EC 2.7.7.86
+registry_numbers	+	D000099236	M000769005	RegistryNumber	0
+registry_numbers	+	D000099237	M000769007	RegistryNumber	0
+registry_numbers	+	D000099240	M000769010	RegistryNumber	EC 3.4.22.34
+registry_numbers	+	D000099242	M000769012	RegistryNumber	EC 4.6.1.2
+registry_numbers	+	D000099246	M000769019	RegistryNumber	0
+registry_numbers	+	D000099247	M000769020	RegistryNumber	0
+registry_numbers	+	D000099248	M000769021	RegistryNumber	0
+registry_numbers	+	D000099249	M000769022	RegistryNumber	0
+registry_numbers	+	D000099250	M000769023	RegistryNumber	EC 3.1.-
+registry_numbers	+	D000099251	M000769024	RegistryNumber	0
+registry_numbers	+	D000099252	M000769025	RegistryNumber	EC 3.5.1.-
+registry_numbers	+	D000099253	M000769026	RegistryNumber	0
+registry_numbers	+	D000099254	M000769027	RegistryNumber	0
+registry_numbers	+	D000099255	M000769028	RegistryNumber	0
+registry_numbers	+	D000099257	M000769042	RegistryNumber	0
+registry_numbers	+	D000099259	M000769056	RegistryNumber	EC 2.7.11.1
+registry_numbers	+	D000099260	M000769060	RegistryNumber	0
+registry_numbers	+	D000099261	M000769061	RegistryNumber	0
+registry_numbers	+	D000099262	M000769062	RegistryNumber	0
+registry_numbers	+	D000099264	M000769069	RegistryNumber	0
+registry_numbers	+	D000099266	M000769073	RegistryNumber	0
+registry_numbers	+	D000099268	M000769076	RegistryNumber	0
+registry_numbers	+	D000099270	M000769080	RegistryNumber	EC 2.7.7.7
+registry_numbers	+	D000099271	M000769081	RegistryNumber	EC 3.4.21.-
+registry_numbers	+	D000099272	M000769082	RegistryNumber	0
+registry_numbers	+	D000099273	M000769083	RegistryNumber	0
+registry_numbers	+	D000099273	M0283458	RegistryNumber	0
+registry_numbers	+	D000099273	M0283459	RegistryNumber	0
+registry_numbers	+	D000099274	M000769085	RegistryNumber	0
+registry_numbers	+	D000099274	M000769087	RegistryNumber	0
+registry_numbers	+	D000099289	M000734106	RegistryNumber	0
+registry_numbers	+	D000099289	M000734107	RegistryNumber	0
+registry_numbers	+	D000099289	M000750845	RegistryNumber	0
+registry_numbers	+	D000099289	M000769159	RegistryNumber	513P80B4YJ
+registry_numbers	+	D000099291	M000769166	RegistryNumber	0
+registry_numbers	+	D000099291	M0150246	RegistryNumber	0
+registry_numbers	+	D000099291	M0150247	RegistryNumber	0
+registry_numbers	+	D000099291	M0150248	RegistryNumber	0
+registry_numbers	+	D000099291	M0150250	RegistryNumber	0
+registry_numbers	+	D000099291	M0150251	RegistryNumber	0
+registry_numbers	+	D000099291	M0150252	RegistryNumber	0
+registry_numbers	+	D000099291	M0150253	RegistryNumber	0
+registry_numbers	+	D000099293	M000769169	RegistryNumber	EC 2.7.11.13
+registry_numbers	+	D000099293	M0283245	RegistryNumber	EC 2.7.11.13
+registry_numbers	+	D000099294	M000769170	RegistryNumber	0
+registry_numbers	+	D000099295	M000769171	RegistryNumber	EC 1.5.1.6
+registry_numbers	+	D000099300	M000769182	RegistryNumber	EC 5.1.1.18
+registry_numbers	+	D000099301	M000769183	RegistryNumber	0
+registry_numbers	+	D000099311	M000769215	RegistryNumber	0
+registry_numbers	+	D000099317	M000769248	RegistryNumber	EC 2.7.11.1
+registry_numbers	+	D001407	M000683839	RelatedRegistryNumber	txid1409
+registry_numbers	+	D002188	M0383876	RelatedRegistryNumber	txid3483
+registry_numbers	+	D002188	M0383877	RelatedRegistryNumber	txid1302822
+registry_numbers	+	D002519	M0003840	RelatedRegistryNumber	txid41820
+registry_numbers	+	D002519	M0003841	RelatedRegistryNumber	txid209698
+registry_numbers	+	D004888	M0460785	RelatedRegistryNumber	txid1648
+registry_numbers	+	D005095	M0172742	RegistryNumber	EC 3.1.13.4
+registry_numbers	+	D005944	M0009333	RelatedRegistryNumber	1FW7WLR731
+registry_numbers	+	D005982	M0009402	RelatedRegistryNumber	50812-37-8
+registry_numbers	+	D007779	M0012163	RelatedRegistryNumber	txid1604
+registry_numbers	+	D008925	M000768677	RegistryNumber	txid188544
+registry_numbers	+	D008925	M0013933	RelatedRegistryNumber	txid66545
+registry_numbers	+	D008925	M0013934	RelatedRegistryNumber	txid188544
+registry_numbers	+	D009853	M0583257	RelatedRegistryNumber	KV03YZ6QLW
+registry_numbers	+	D009853	M0583258	RelatedRegistryNumber	426QFE7XLK
+registry_numbers	+	D010401	M0585633	RelatedRegistryNumber	SSZ1S4I0US
+registry_numbers	+	D010643	M0016530	RelatedRegistryNumber	X1IEG24OHL
+registry_numbers	+	D010849	M000622706	RelatedRegistryNumber	txid586425
+registry_numbers	+	D010849	M000622707	RelatedRegistryNumber	txid686982
+registry_numbers	+	D010849	M000622708	RelatedRegistryNumber	txid691955
+registry_numbers	+	D010849	M000622709	RelatedRegistryNumber	txid1511782
+registry_numbers	+	D010849	M000622710	RelatedRegistryNumber	txid1511804
+registry_numbers	+	D010849	M000622711	RelatedRegistryNumber	txid1755587
+registry_numbers	+	D010849	M000623199	RelatedRegistryNumber	txid689759
+registry_numbers	+	D011374	M0017672	RelatedRegistryNumber	2000-66-0
+registry_numbers	+	D011374	M0017672	RelatedRegistryNumber	2755-10-4
+registry_numbers	+	D011374	M0017672	RelatedRegistryNumber	59952-90-8
+registry_numbers	+	D011978	M0275903	RegistryNumber	0
+registry_numbers	+	D011978	M0283998	RegistryNumber	0
+registry_numbers	+	D011978	M0377791	RegistryNumber	0
+registry_numbers	+	D013002	M0014953	RegistryNumber	0
+registry_numbers	+	D013002	M0014954	RegistryNumber	0
+registry_numbers	+	D013002	M0014955	RegistryNumber	0
+registry_numbers	+	D013002	M0020150	RegistryNumber	0
+registry_numbers	+	D013049	M0100774	RegistryNumber	0
+registry_numbers	+	D013049	M0100775	RegistryNumber	0
+registry_numbers	+	D013049	M0100778	RegistryNumber	0
+registry_numbers	+	D013289	M0020566	RelatedRegistryNumber	txid1377
+registry_numbers	+	D013294	M0461524	RelatedRegistryNumber	txid1360
+registry_numbers	+	D014859	M0022872	RelatedRegistryNumber	I47IU4FOCO
+registry_numbers	+	D014859	M0022873	RelatedRegistryNumber	6153CWM0CL
+registry_numbers	+	D016194	M0024713	RelatedRegistryNumber	VH92ICR8HX
+registry_numbers	+	D016194	M0267020	RegistryNumber	0
+registry_numbers	+	D016194	M0406701	RegistryNumber	VH92ICR8HX
+registry_numbers	+	D017038	M0025884	RelatedRegistryNumber	EC 3.2.1.96
+registry_numbers	+	D017308	M0329286	RelatedRegistryNumber	110781-63-0
+registry_numbers	+	D017308	M0329287	RelatedRegistryNumber	136067-30-6
+registry_numbers	+	D017308	M0329288	RelatedRegistryNumber	136172-37-7
+registry_numbers	+	D017308	M0329289	RelatedRegistryNumber	87226-38-8
+registry_numbers	+	D017308	M0329290	RelatedRegistryNumber	87226-41-3
+registry_numbers	+	D017308	M0329291	RelatedRegistryNumber	87249-11-4
+registry_numbers	+	D017798	M0026892	RelatedRegistryNumber	txid12264
+registry_numbers	+	D017860	M0026986	RelatedRegistryNumber	txid12282
+registry_numbers	+	D017871	M0148076	RegistryNumber	EC 2.7.1.-
+registry_numbers	+	D017871	M0507346	RelatedRegistryNumber	EC 2.7.11.17
+registry_numbers	+	D018091	M0255598	RegistryNumber	TFZ3H25BS1
+registry_numbers	+	D018092	M0272969	RegistryNumber	0
+registry_numbers	+	D018502	M0027744	RelatedRegistryNumber	txid40041
+registry_numbers	+	D019180	M000623210	RelatedRegistryNumber	txid675075
+registry_numbers	+	D019192	M0386903	RelatedRegistryNumber	txid12777
+registry_numbers	+	D019193	M0028595	RelatedRegistryNumber	txid35287
+registry_numbers	+	D019193	M0386906	RelatedRegistryNumber	txid51354
+registry_numbers	+	D019805	M0029394	RelatedRegistryNumber	620-30-4
+registry_numbers	+	D019805	M0029394	RelatedRegistryNumber	672-87-7
+registry_numbers	+	D019805	M0329126	RelatedRegistryNumber	30625-05-9
+registry_numbers	+	D019805	M0329127	RelatedRegistryNumber	DOQ0J0TPF7
+registry_numbers	+	D019805	M0373730	RelatedRegistryNumber	X88TTO174Z
+registry_numbers	+	D019892	M0300602	RegistryNumber	EC 2.7.11.1
+registry_numbers	+	D020252	M0533126	RegistryNumber	0
+registry_numbers	+	D020864	M0282590	RegistryNumber	0
+registry_numbers	+	D029121	M0027312	RelatedRegistryNumber	txid38525
+registry_numbers	+	D029121	M0448066	RelatedRegistryNumber	txid162145
+registry_numbers	+	D029626	M0418754	RelatedRegistryNumber	txid78477
+registry_numbers	+	D029626	M0418755	RelatedRegistryNumber	txid37493
+registry_numbers	+	D029626	M0418771	RelatedRegistryNumber	txid46979
+registry_numbers	+	D029626	M0418772	RelatedRegistryNumber	txid171907
+registry_numbers	+	D031312	M000603520	RelatedRegistryNumber	txid200993
+registry_numbers	+	D031561	M000754700	RelatedRegistryNumber	txid13129
+registry_numbers	+	D031561	M0448338	RelatedRegistryNumber	txid907234
+registry_numbers	+	D034363	M0405413	RelatedRegistryNumber	txid78535
+registry_numbers	+	D034364	M0405415	RelatedRegistryNumber	txid33040
+registry_numbers	+	D048668	M000609731	RelatedRegistryNumber	txid1585
+registry_numbers	+	D048691	M0462202	RelatedRegistryNumber	txid5627
+registry_numbers	+	D050396	M0232666	RegistryNumber	0
+registry_numbers	+	D050396	M0261687	RegistryNumber	0
+registry_numbers	+	D050826	M0248723	RegistryNumber	0
+registry_numbers	+	D050862	M0020783	RelatedRegistryNumber	EC 1.8.-
+registry_numbers	+	D050862	M0079169	RegistryNumber	EC 1.8.3.-
+registry_numbers	+	D051792	M000768452	CASN1Name	Basic Helix-loop-helix Protein
+registry_numbers	+	D051792	M000768452	RegistryNumber	0
+registry_numbers	+	D053422	M0493000	RelatedRegistryNumber	EC 2.7.11.1
+registry_numbers	+	D053566	M0494723	RegistryNumber	0
+registry_numbers	+	D056569	M0527803	RelatedRegistryNumber	txid51668
+registry_numbers	+	D058641	M0543917	RelatedRegistryNumber	txid33976
+registry_numbers	-	D000068816	M0175557	RegistryNumber	0
+registry_numbers	-	D000068816	M0175560	RelatedRegistryNumber	106685-40-9 (adapalene)
+registry_numbers	-	D000074039	M000625288	RelatedRegistryNumber	txid72758
+registry_numbers	-	D000074039	M000625288	RelatedRegistryNumber	txid74703
+registry_numbers	-	D000077341	M0473129	RelatedRegistryNumber	G873GX646R
+registry_numbers	-	D000077443	M0128674	RelatedRegistryNumber	59375N1D0U
+registry_numbers	-	D000077443	M0128674	RelatedRegistryNumber	77337-70-3 (mono-Na salt)
+registry_numbers	-	D000077443	M0128674	RelatedRegistryNumber	77337-71-4 (mono-K salt)
+registry_numbers	-	D000077443	M0128674	RelatedRegistryNumber	77337-72-5 (mono-Li salt)
+registry_numbers	-	D000077443	M0128674	RelatedRegistryNumber	77337-74-7 (Mg[2:1] salt)
+registry_numbers	-	D000077443	M0128674	RelatedRegistryNumber	77337-75-8 (Zn[2:1] salt)
+registry_numbers	-	D000077443	M0128674	RelatedRegistryNumber	77337-76-9 (Acamprosate)
+registry_numbers	-	D000077716	M0561143	RelatedRegistryNumber	V1T5K7RZ0B
+registry_numbers	-	D000097664	M000764306	RelatedRegistryNumber	txid1369825
+registry_numbers	-	D000097664	M000764306	RelatedRegistryNumber	txid871304
+registry_numbers	-	D000097664	M000764306	RelatedRegistryNumber	txid871305
+registry_numbers	-	D000097664	M000764306	RelatedRegistryNumber	txid871933
+registry_numbers	-	D000097664	M000764306	RelatedRegistryNumber	txid871934
+registry_numbers	-	D000097664	M000764307	RegistryNumber	txid13123
+registry_numbers	-	D000097797	M000731848	RegistryNumber	0
+registry_numbers	-	D000097797	M0056910	RegistryNumber	0
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	34494-03-6
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	39600-56-1
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	40465-59-6
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	40465-91-6
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	70393-85-0
+registry_numbers	-	D000097797	M0311317	RegistryNumber	0
+registry_numbers	-	D000097797	M0571269	RegistryNumber	0
+registry_numbers	-	D000098860	M000646993	RegistryNumber	0
+registry_numbers	-	D000098860	M000766691	RegistryNumber	0
+registry_numbers	-	D000098860	M000767450	RegistryNumber	0
+registry_numbers	-	D001407	M0002102	RelatedRegistryNumber	txid1409
+registry_numbers	-	D002188	M0003270	RelatedRegistryNumber	txid1302822
+registry_numbers	-	D002188	M0003270	RelatedRegistryNumber	txid3483
+registry_numbers	-	D002519	M0003839	RelatedRegistryNumber	txid209698
+registry_numbers	-	D002519	M0003839	RelatedRegistryNumber	txid41820
+registry_numbers	-	D002635	M0004029	RelatedRegistryNumber	474-25-9 (Chenodeoxycholic Acid)
+registry_numbers	-	D003358	M000648319	RegistryNumber	0
+registry_numbers	-	D004371	M0006874	RelatedRegistryNumber	txid1006062
+registry_numbers	-	D004371	M0006874	RelatedRegistryNumber	txid1006063
+registry_numbers	-	D004371	M0006874	RelatedRegistryNumber	txid691956
+registry_numbers	-	D004771	M0007492	RelatedRegistryNumber	txid106966
+registry_numbers	-	D004771	M0007492	RelatedRegistryNumber	txid686984
+registry_numbers	-	D004888	M0007677	RelatedRegistryNumber	txid1648
+registry_numbers	-	D005537	M0008726	RelatedRegistryNumber	txid47000
+registry_numbers	-	D005944	M0009332	RelatedRegistryNumber	1FW7WLR731
+registry_numbers	-	D005944	M0009332	RelatedRegistryNumber	3416-24-8 (Glucosamine)
+registry_numbers	-	D005944	M0483109	RegistryNumber	0
+registry_numbers	-	D005944	M0483111	RegistryNumber	0
+registry_numbers	-	D005982	M0009402	RelatedRegistryNumber	50812-37-8 (CAS RN)
+registry_numbers	-	D007779	M0012162	RelatedRegistryNumber	txid1604
+registry_numbers	-	D008293	M0012916	RegistryNumber	0
+registry_numbers	-	D008925	M0013934	RelatedRegistryNumber	txid66545
+registry_numbers	-	D009632	M0014953	RegistryNumber	0
+registry_numbers	-	D009632	M0014954	RegistryNumber	0
+registry_numbers	-	D009632	M0014955	RegistryNumber	0
+registry_numbers	-	D009853	M0015293	RelatedRegistryNumber	426QFE7XLK
+registry_numbers	-	D009853	M0015293	RelatedRegistryNumber	KV03YZ6QLW
+registry_numbers	-	D010401	M0016138	RelatedRegistryNumber	SSZ1S4I0US
+registry_numbers	-	D010643	M0016529	RelatedRegistryNumber	X1IEG24OHL
+registry_numbers	-	D010849	M0016840	RelatedRegistryNumber	txid1511782
+registry_numbers	-	D010849	M0016840	RelatedRegistryNumber	txid1511804
+registry_numbers	-	D010849	M0016840	RelatedRegistryNumber	txid1755587
+registry_numbers	-	D010849	M0016840	RelatedRegistryNumber	txid586425
+registry_numbers	-	D010849	M0016840	RelatedRegistryNumber	txid686982
+registry_numbers	-	D010849	M0016840	RelatedRegistryNumber	txid689759
+registry_numbers	-	D010849	M0016840	RelatedRegistryNumber	txid691955
+registry_numbers	-	D011374	M0017672	RelatedRegistryNumber	2000-66-0 ((17 alpha)-isomer)
+registry_numbers	-	D011374	M0017672	RelatedRegistryNumber	2755-10-4 ((9 beta,10 alpha)-isomer)
+registry_numbers	-	D011374	M0017672	RelatedRegistryNumber	57-83-0 (Progesterone)
+registry_numbers	-	D011374	M0017672	RelatedRegistryNumber	59952-90-8 ((13 alpha,17 alpha)-(+-)-isomer)
+registry_numbers	-	D012083	M0018776	RelatedRegistryNumber	80965-96-4 (CRN)
+registry_numbers	-	D013289	M0020567	RelatedRegistryNumber	txid1377
+registry_numbers	-	D013294	M0020572	RelatedRegistryNumber	txid1360
+registry_numbers	-	D014859	M0022871	RelatedRegistryNumber	6153CWM0CL
+registry_numbers	-	D014859	M0022871	RelatedRegistryNumber	I47IU4FOCO
+registry_numbers	-	D017038	M0025885	RelatedRegistryNumber	EC 3.2.1.96
+registry_numbers	-	D017308	M0026281	RelatedRegistryNumber	110781-63-0
+registry_numbers	-	D017308	M0026281	RelatedRegistryNumber	136067-30-6
+registry_numbers	-	D017308	M0026281	RelatedRegistryNumber	136172-37-7
+registry_numbers	-	D017308	M0026281	RelatedRegistryNumber	87226-38-8
+registry_numbers	-	D017308	M0026281	RelatedRegistryNumber	87226-41-3
+registry_numbers	-	D017308	M0026281	RelatedRegistryNumber	87249-11-4
+registry_numbers	-	D017798	M0026891	RelatedRegistryNumber	txid12264
+registry_numbers	-	D017860	M0026985	RelatedRegistryNumber	txid12282
+registry_numbers	-	D017871	M0027001	RelatedRegistryNumber	EC 2.7.11.17
+registry_numbers	-	D017945	M0027107	RelatedRegistryNumber	txid12571
+registry_numbers	-	D017955	M0027120	RelatedRegistryNumber	txid12080
+registry_numbers	-	D017955	M0027120	RelatedRegistryNumber	txid12083
+registry_numbers	-	D017955	M0027120	RelatedRegistryNumber	txid12086
+registry_numbers	-	D018502	M0027745	RelatedRegistryNumber	txid40041
+registry_numbers	-	D019003	M0028380	RegistryNumber	0
+registry_numbers	-	D019180	M000623209	RelatedRegistryNumber	txid675075
+registry_numbers	-	D019192	M0028594	RelatedRegistryNumber	txid12777
+registry_numbers	-	D019193	M0028596	RelatedRegistryNumber	txid35287
+registry_numbers	-	D019193	M0028596	RelatedRegistryNumber	txid51354
+registry_numbers	-	D019274	M0538304	RegistryNumber	E211KPY694
+registry_numbers	-	D019708	M0029263	RegistryNumber	txid51967
+registry_numbers	-	D019805	M0029394	RelatedRegistryNumber	30625-05-9 (HCl)
+registry_numbers	-	D019805	M0029394	RelatedRegistryNumber	620-30-4 (Racemetirosine)
+registry_numbers	-	D019805	M0029394	RelatedRegistryNumber	672-87-7 ((L)-isomer)
+registry_numbers	-	D019805	M0029394	RelatedRegistryNumber	DOQ0J0TPF7
+registry_numbers	-	D019805	M0029394	RelatedRegistryNumber	X88TTO174Z
+registry_numbers	-	D029121	M0383916	RelatedRegistryNumber	txid162145
+registry_numbers	-	D029121	M0383916	RelatedRegistryNumber	txid38525
+registry_numbers	-	D029626	M0385065	RelatedRegistryNumber	txid171907
+registry_numbers	-	D029626	M0385065	RelatedRegistryNumber	txid37493
+registry_numbers	-	D029626	M0385065	RelatedRegistryNumber	txid46979
+registry_numbers	-	D029626	M0385065	RelatedRegistryNumber	txid78477
+registry_numbers	-	D029821	M0385393	RelatedRegistryNumber	txid39054
+registry_numbers	-	D029822	M0385394	RelatedRegistryNumber	txid12067
+registry_numbers	-	D029822	M0385394	RelatedRegistryNumber	txid12075
+registry_numbers	-	D030015	M0385626	RelatedRegistryNumber	txid12089
+registry_numbers	-	D030016	M000598546	RelatedRegistryNumber	txid42789
+registry_numbers	-	D030016	M0007490	RelatedRegistryNumber	txid12090
+registry_numbers	-	D030016	M000751146	RelatedRegistryNumber	txid2015550
+registry_numbers	-	D030061	M0385793	RelatedRegistryNumber	txid12063
+registry_numbers	-	D030061	M0385793	RelatedRegistryNumber	txid172314
+registry_numbers	-	D030061	M0385793	RelatedRegistryNumber	txid1803956
+registry_numbers	-	D030061	M0385793	RelatedRegistryNumber	txid39085
+registry_numbers	-	D031312	M0397112	RelatedRegistryNumber	txid200993
+registry_numbers	-	D031561	M0398348	RelatedRegistryNumber	txid13129
+registry_numbers	-	D031561	M0398348	RelatedRegistryNumber	txid907234
+registry_numbers	-	D034363	M0405412	RelatedRegistryNumber	txid78535
+registry_numbers	-	D034364	M0405414	RelatedRegistryNumber	txid33040
+registry_numbers	-	D048668	M0462087	RelatedRegistryNumber	txid1585
+registry_numbers	-	D048691	M0462201	RelatedRegistryNumber	txid5627
+registry_numbers	-	D050862	M0478367	RelatedRegistryNumber	EC 1.8.-
+registry_numbers	-	D052698	M0488773	RelatedRegistryNumber	txid312185
+registry_numbers	-	D052699	M0488776	RelatedRegistryNumber	txid1313215
+registry_numbers	-	D052700	M0488778	RelatedRegistryNumber	txid118140
+registry_numbers	-	D053422	M0492994	RelatedRegistryNumber	EC 2.7.11.1
+registry_numbers	-	D056569	M0527802	RelatedRegistryNumber	txid51668
+registry_numbers	-	D058641	M0543904	RelatedRegistryNumber	txid33976
+registry_numbers	-	D066246	M000639368	RegistryNumber	0
+registry_numbers	-	D066246	M000640721	RegistryNumber	0

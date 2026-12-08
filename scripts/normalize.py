@@ -90,7 +90,9 @@ def normalize(xml_path):
         for c in el.findall("ConceptList/Concept"):
             cu = c.findtext("ConceptUI")
             rows["concepts"].append([ui, cu, c.get("PreferredConceptYN", ""), clean(c.findtext("ConceptName/String"))])
-            for f, path in (("CASN1Name", "CASN1Name"), ("RegistryNumber", "RegistryNumberList/RegistryNumber"),
+            # RegistryNumber は 2023年版まで Concept の直下、2024年版から RegistryNumberList の中にある
+            for f, path in (("CASN1Name", "CASN1Name"), ("RegistryNumber", "RegistryNumber"),
+                            ("RegistryNumber", "RegistryNumberList/RegistryNumber"),
                             ("RelatedRegistryNumber", "RelatedRegistryNumberList/RelatedRegistryNumber")):
                 for v in c.findall(path):
                     if clean(v.text):

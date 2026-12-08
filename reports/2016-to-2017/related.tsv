@@ -1,0 +1,149 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000067776	RNA Recognition Motif Proteins	D12	RNA Recognition Motif	
+D000396	Air Pollutants, Radioactive	D20, D27	Air Pollution, Radioactive	
+D000398	Air Pollution, Radioactive	N06	Air Pollutants, Radioactive	
+D000830	Animals, Laboratory	B01	Biomedical Research	
+D000931	Antidotes	D27	Antitoxins	
+D000975	Antioxidants	D27	Oxygen Radical Absorbance Capacity	
+D000992	Antitoxins	D12, D20	Antidotes	
+D001777	Blood Coagulation	G09	Thrombosis	
+D001822	Body Burden	E05, N06	In Vivo Dosimetry	
+D001943	Breast Neoplasms	C04, C17	Breast Cancer Lymphedema	
+D001952	Bridged-Ring Compounds	D02, D04	Fused-Ring Compounds; Heterocyclic Compounds, Bridged-Ring; Macrocyclic Compounds; Polycyclic Aromatic Hydrocarbons	
+D002073	Butanes	D02	Cyclobutanes	
+D002481	Cellulitis	C01, C17, C23	Cellulite	
+D002535	Cerebral Aqueduct	A08	Cerebral Ventriculography	
+D002626	Chemistry, Pharmaceutical	H01	Technology, Pharmaceutical	
+D002805	Chondrocalcinosis	C05	Gout	
+D002831	Choroid Plexus	A08	Cerebral Ventriculography	
+D003161	Compartment Syndromes	C05, C14	Crush Injuries	
+D003456	Cryptorchidism	C12, C16, C19	Gubernaculum	
+D003503	Cyclobutanes	D02	Butanes	
+D003508	Cycloheptanes	D02	Heptanes	
+D003521	Cyclopropanes	D02	Propane	
+D003638	Deafness	C09, C10, C23	Hearing Loss, Bilateral	
+D004040	Dietary Carbohydrates	D09, G07, J02	Diet, Carbohydrate Loading	
+D004805	Ependyma	A08, A10	Cerebral Ventriculography	
+D004930	Inuits	M01	Alaska Natives	
+D005205	Fascia	A02, A10	Fasciotomy	
+D005527	Food, Fortified	G07, J02	Biofortification	
+D005596	Fractures, Closed	C26	Closed Fracture Reduction	
+D005597	Fractures, Open	C26	Open Fracture Reduction	
+D005744	Gastric Acid	A12		Hydrochloric Acid
+D005804	Genes, Lethal	G05	Synthetic Lethal Mutations	
+D005823	Genetics	H01		Genetic Phenomena; Genetic Processes
+D005895	Gizzard, Avian	A13	Gizzard, Non-avian	
+D006073	Gout	C05, C16, C18	Chondrocalcinosis	
+D006294	Health Resorts	N02	Sports and Recreational Facilities	
+D006312	Hearing Loss, Bilateral	C09, C10, C23	Deafness	
+D006352	Heart Ventricles	A07	Radionuclide Ventriculography	
+D006536	Heptanes	D02	Cycloheptanes	
+D006694	Holistic Health	E02, K01, N01	Integrative Medicine	
+D006811	Humerus	A02	Olecranon Process	
+D006844	Hydrocarbons, Cyclic	D02		Cycloparaffins
+D007127	Immunoglobulin Constant Regions	D12	Immunoglobulin Domains	
+D007135	Immunoglobulin Variable Region	D12, G02	Immunoglobulin Domains	
+D007593	Joint Instability	C05	Joint Dislocations	
+D007668	Kidney	A05	Radioisotope Renography	
+D008018	Life Cycle Stages	B05, G07	Life History Traits	
+D008207	Lymphatic Metastasis	C04, C23	Sentinel Lymph Node	
+D008221	Lymphoid Tissue	A10, A15	Lymphography	
+D008519	Medicine, Traditional	E02, I01	Traditional Pulse Diagnosis	
+D008967	Molecular Biology	H01	Genetic Phenomena	Genetic Processes
+D009369	Neoplasms	C04		Antibodies, Neoplasm; Anticarcinogenic Agents; Antigens, Neoplasm; Antineoplastic Agents; Carcinogens; DNA, Neoplasm; Genes, Tumor Suppressor; Oncogenic Viruses; Pleural Effusion, Malignant; Precancerous Conditions; RNA, Neoplasm
+D010012	Osteogenesis	G07, G11	Osteoclasts	
+D010597	Pharmacogenetics	H01, H02	Pharmacogenomic Variants	
+D011083	Polycyclic Compounds	D04	Heterocyclic Compounds	
+D011084	Polycyclic Aromatic Hydrocarbons	D02, D04	Fused-Ring Compounds	
+D011157	Population Dynamics	I01, N01, N06	Life History Traits	
+D011407	Propane	D02	Cyclopropanes	
+D011674	Pulse	E01, G09	Traditional Pulse Diagnosis	
+D011677	Punctures	E02, E04	Wounds, Stab	
+D012090	Cumulative Trauma Disorders	C26	Microtrauma, Physical	
+D013927	Thrombosis	C14	Blood Coagulation	
+D014014	Tissue Adhesives	D25, D27, E07, J01	Sutureless Surgical Procedures	
+D014038	Toilet Facilities	J03, N06	Bathroom Equipment	
+D014951	Wounds, Stab	C26	Punctures	
+D015438	Health Behavior	F01	Healthy Lifestyle	
+D015740	Calcitonin Gene-Related Peptide	D12	Calcitonin	
+D015742	Propofol	D02	Propofol Infusion Syndrome	
+D016032	Randomized Controlled Trials as Topic	E05, N05, N06	Non-Randomized Controlled Trials as Topic	
+D016166	Free Radical Scavengers	D27	Oxygen Radical Absorbance Capacity	
+D016297	Mutagenesis, Site-Directed	E05	Gene Editing	
+D017381	Spliceosomes	A11	RNA Splicing Factors	
+D017382	Reactive Oxygen Species	D01	Oxygen Radical Absorbance Capacity	
+D017452	Receptors, IgG	D12, D23	Immunoglobulin Domains	
+D018035	Receptors, Odorant	D12	Olfactory Pathways	
+D018241	Neuroectodermal Tumors, Primitive, Peripheral	C04		Sarcoma, Ewing
+D018275	Carcinoma, Lobular	C04, C17	Breast Carcinoma In Situ	
+D018523	Tropism	G07, G15	Viral Tropism	
+D018524	Phototropism	G07, G15	Phototaxis	
+D018847	Opioid Peptides	D12	Opiate Alkaloids	
+D018869	Heat-Shock Response	G07	Thermotolerance	
+D018960	Antigens, CD44	D09, D12, D23	Blood Group Antigens	
+D019086	Bridged Bicyclo Compounds, Heterocyclic	D03	Bridged Bicyclo Compounds	
+D019585	Intracranial Hypotension	C10	Hypovolemia	
+D020127	Recovery of Function	G16	Cardiac Rehabilitation	
+D020201	Brain Hemorrhage, Traumatic	C10, C14, C26	Brain Contusion	
+D020439	Growth Cones	A11	Axon Guidance	
+D020542	Third Ventricle	A08	Cerebral Ventriculography	
+D020546	Fourth Ventricle	A08	Cerebral Ventriculography	
+D020547	Lateral Ventricles	A08	Cerebral Ventriculography	
+D020896	Hypovolemia	C23	Intracranial Hypotension	
+D021701	Sentinel Lymph Node Biopsy	E01, E04, E05	Sentinel Lymph Node	
+D026741	Physical Therapy Modalities	E02		Exercise Movement Techniques; Musculoskeletal Manipulations; Physical Therapists; Physical Therapy Specialty
+D026761	Physical Therapy Specialty	H02		Physical Therapists; Physical Therapy Modalities
+D035843	Biomedical Research	H01	Animals, Laboratory	
+D038861	Medicine, Tibetan Traditional	E02, I01		Medicine, Chinese Traditional
+D040262	Receptors, Vascular Endothelial Growth Factor	D08, D12	Immunoglobulin Domains	
+D040342	Genetic Structures	G05		Genetic Processes
+D041943	Infant Formula	G07, J02		Infant Food
+D042822	Genomic Instability	C23, G05	Chromothripsis	
+D048728	MAP Kinase Kinase Kinase 1	D08, D12	Zinc Fingers	
+D050721	Proto-Oncogene Proteins c-cbl	D08, D12	RING Finger Domains	
+D050784	Proto-Oncogene Protein c-ets-1	D12	ETS Motif	
+D050794	STAT1 Transcription Factor	D12	src Homology Domains	
+D050796	STAT3 Transcription Factor	D12	src Homology Domains	
+D050882	CREB-Binding Protein	D08, D12	Zinc Fingers	
+D050916	TRPV Cation Channels	D12	Ankyrin Repeat	
+D050986	YY1 Transcription Factor	D12	CYS2-HIS2 Zinc Fingers	
+D051567	Proto-Oncogene Proteins c-vav	D12	Pleckstrin Homology Domains; src Homology Domains	
+D051746	ZAP-70 Protein-Tyrosine Kinase	D08, D12	src Homology Domains	
+D051766	Early Growth Response Protein 1	D12	CYS2-HIS2 Zinc Fingers	
+D051783	Methyl-CpG-Binding Protein 2	D12	Methyl CpG Binding Domain	
+D051918	Sialic Acid Binding Ig-like Lectin 2	D12, D23	Immunoglobulin Domains	
+D051940	Antigens, CD86	D12, D23	Immunoglobulin Domains	
+D051941	fms-Like Tyrosine Kinase 3	D08, D12, D23	Immunoglobulin Domains	
+D052817	Phototrophic Processes	G02, G03	Nutritional Physiological Phenomena	Nutrition Processes
+D052818	Autotrophic Processes	G02, G03	Nutritional Physiological Phenomena	Nutrition Processes
+D052836	Heterotrophic Processes	G02, G03	Nutritional Physiological Phenomena	Nutrition Processes
+D052837	Chemoautotrophic Growth	G02, G03	Nutritional Physiological Phenomena	Nutrition Processes
+D053418	Death Domain Receptor Signaling Adaptor Proteins	D12	Death Effector Domain	
+D053468	CARD Signaling Adaptor Proteins	D12	Caspase Activation and Recruitment Domain	
+D053610	Opiate Alkaloids	D03	Opioid Peptides	
+D053612	Janus Kinases	D08, D12	src Homology Domains	
+D053613	Janus Kinase 1	D08, D12	src Homology Domains	
+D053614	Janus Kinase 2	D08, D12	src Homology Domains	
+D053616	Janus Kinase 3	D08, D12	src Homology Domains	
+D053634	TYK2 Kinase	D08, D12	src Homology Domains	
+D053824	Protein Tyrosine Phosphatase, Non-Receptor Type 6	D08, D12	src Homology Domains	
+D054794	Glycomics	H01		Metabolism
+D055048	Integrative Medicine	H02	Holistic Health	
+D055442	Metabolome	G03		Metabolism
+D055517	snRNP Core Proteins	D12, D23	RNA Splicing Factors	
+D055540	Survival of Motor Neuron 2 Protein	D12	Tudor Domain	
+D055610	Antigens, CD1d	D23	Histocompatibility Antigens Class I	
+D055614	Genetic Phenomena	G05	Genetic Techniques; Molecular Biology	
+D055966	Nipple Aspirate Fluid	A12	Nipple Discharge	
+D056189	Viral Tropism	G06	Tropism	
+D057170	Translational Medical Research	H01	National Center for Advancing Translational Sciences (U.S.)	
+D057285	Precision Medicine	E02, H02	Pharmacogenomic Variants	
+D059329	Cholinergic Neurons	A08, A11	Non-Neuronal Cholinergic System	Cholinergic Fibers
+D059825	Physical Therapists	M01, N02		Physical Therapy Modalities; Physical Therapy Specialty
+D060048	Slipped Capital Femoral Epiphyses	C05	Coxa Magna	
+D060890	Antigens, CD274	D12, D23	Immunoglobulin Domains	
+D061026	Programmed Cell Death 1 Receptor	D12, D23	Immunoglobulin Domains	
+D062727	Coxsackie and Adenovirus Receptor-Like Membrane Protein	D12, D23	Immunoglobulin Domains	
+D064113	CRISPR-Cas Systems	G05	Gene Editing	
+D065228	Non-Randomized Controlled Trials as Topic	E05, N05, N06	Randomized Controlled Trials as Topic	
+D066167	Slit Lamp	E07	Slit Lamp Microscopy	

@@ -1,0 +1,40 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000066491	Clinical Decision-Making	E01	Relational Autonomy	
+D000076302	Citrullination	G02, G03, G05	Protein-Arginine Deiminase Type 1; Protein-Arginine Deiminase Type 2; Protein-Arginine Deiminase Type 3; Protein-Arginine Deiminase Type 4; Protein-Arginine Deiminase Type 6; Protein-Arginine Deiminases	
+D000076342	Protein-Arginine Deiminases	D08	Citrullination	
+D000078064	Gestational Weight Gain	C23, G07, G08	Obesity, Maternal	
+D001851	Bone Diseases, Metabolic	C05, C18	Bone Density	
+D002921	Cicatrix	A10, C23, G16	Corneal Injuries	
+D003134	Commitment of Mentally Ill	F04, N03	Involuntary Commitment	
+D003888	Desensitization, Immunologic	E02, E05	Allergoids	
+D004396	Coloring Agents	D27	Water Decolorization	
+D006197	Hair	A17	Hair Analysis	
+D007113	Immunity, Innate	G12	Inflammation	
+D007249	Inflammation	C23	Immunity, Innate	
+D008379	Marburg Virus Disease	C01, C22	Hemorrhagic Fever, Ebola	
+D008863	Microspheres	E07	Microplastics	
+D008889	Military Personnel	M01	Military Health	
+D009724	Nurseries, Infant	J03, N02		Child Day Care Centers
+D010641	Phenotype	G05	Phenomics	
+D010975	Platelet Aggregation Inhibitors	D27	Dual Anti-Platelet Therapy	
+D013029	Space-Time Clustering	E05, N05, N06		Disease Outbreaks; Spatio-Temporal Analysis
+D013267	Stilbenes	D02	Allylbenzene Derivatives	
+D015195	Drug Design	E05, H01	Computer-Aided Design	
+D016631	Lewy Bodies	A11	Synucleinopathies	
+D018796	Immunoconjugates	D12, D27		Molecular Targeted Therapy
+D019142	Hemorrhagic Fever, Ebola	C01	Marburg Virus Disease	
+D019984	Quality Indicators, Health Care	N04, N05	Benchmarking	
+D019985	Benchmarking	N04, N05	Quality Indicators, Health Care	
+D035583	Rare Diseases	C23	Delayed Diagnosis; Undiagnosed Diseases	
+D044127	Epigenesis, Genetic	G05	Epigenome	
+D051844	alpha-Synuclein	D12	Synucleinopathies	
+D053580	Muscle Strength	E01, G11	Muscle Hypotonia	
+D056186	Metagenomics	H01	Environmental DNA	
+D056447	Animal Assisted Therapy	E02, F04	Human Activities	
+D057210	Delayed Diagnosis	E01, E02, N02	Rare Diseases; Undiagnosed Diseases	
+D058014	Veterans Health	N01	United States Department of Veterans Affairs; Veterans Health Services	
+D062211	Spatio-Temporal Analysis	E05, N05, N06		Space-Time Clustering
+D064419	Chemically-Induced Disorders	C25	Bioaccumulation	
+D065287	Robotic Surgical Procedures	E02, E04, H01, L01		Robotics
+D065306	Corneal Injuries	C10, C11, C26	Cicatrix	
+D066067	Military Family	F01, I01	Military Health	

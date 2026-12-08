@@ -1,0 +1,111 @@
+DescriptorUI	OldName	NewName	Categories	TreeNumbers
+D000043	Abstracting and Indexing as Topic	Abstracting and Indexing	L01	L01.453.245.100
+D000068036	Graphic Novels	Graphic Novel	V02	V02.700.415
+D000072001	Healthy Diet	Diet, Healthy	F01, G07	F01.829.458.205.500, G07.203.650.240.629
+D000072644	Study Guide as Topic	Study Guides as Topic	I02	I02.903.923
+D000073840	Copper-transporting ATPases	Copper-Transporting ATPases	D08, D12	D08.811.277.040.025.314.500, D12.776.157.530.450.250.578.750, D12.776.157.530.813.500, D12.776.543.585.450.250.578.750, D12.776.543.585.813.500
+D000074421	Fermented Foods	Fermented Foods and Beverages	G07, J02	G07.203.200, J02.350
+D000076242	MTOR Associated Protein, LST8 Homolog	mTOR Associated Protein, LST8 Homolog	D05, D08, D12	D05.500.337.250, D08.811.913.696.620.682.700.931.500.250, D12.644.360.024.310, D12.776.157.057.073, D12.776.476.024.389, D12.776.476.925.500.250
+D000077564	Focused Assessment with Sonography of Trauma	Focused Assessment with Sonography for Trauma	E01, N04	E01.370.350.850.423, N04.590.874.500.500
+D000078646	Diary as Topic	Diaries as Topic	K01	K01.517.211.361
+D000078929	Formularies, Hospital	Formulary, Hospital	V02	V02.480.750
+D000078984	Formularies, Dental	Formulary, Dental	V02	V02.480.375
+D000329	Advertising as Topic	Advertising	J01, L01	J01.219.687.274, L01.143.050
+D000487	Allethrin	Allethrins	D02	D02.455.849.575.188.750.272
+D001240	Aspirations (Psychology)	Aspirations, Psychological	F01, F02	F01.658.100, F02.784.629.155
+D001325	Autobiography as Topic	Autobiographies as Topic	K01	K01.517.211.215
+D001634	Bibliography as Topic	Bibliographies as Topic	L01	L01.178.682.099, L01.453.183
+D001680	Biography as Topic	Biographies as Topic	K01	K01.517.211
+D001892	Bornanes	Camphanes	D02, D04	D02.455.426.100.080.050.500, D02.455.426.100.080.550.234, D02.455.849.575.141.500, D04.075.080.500.234
+D001936	Moraxella (Branhamella) catarrhalis	Moraxella catarrhalis	B03	B03.440.400.425.537.525.200, B03.660.250.530.525.200
+D002391	Catchment Area (Health)	Catchment Area, Health	N01, N03, N06	N01.224.791.200, N03.349.650.095, N06.850.505.400.800.200
+D002487	Centers for Disease Control and Prevention (U.S.)	Centers for Disease Control and Prevention, U.S.	I01, N03	I01.409.418.750.600.650.200, N03.540.348.500.500.600.650.225
+D002522	Cercopithecus aethiops	Chlorocebus aethiops	B01	B01.050.150.900.649.313.988.400.112.199.120.126.110
+D003213	Conditioning (Psychology)	Conditioning, Psychological	F02	F02.463.425.179
+D003220	Conflict (Psychology)	Conflict, Psychological	F01	F01.658.209
+D003379	Countertransference (Psychology)	Countertransference	F04	F04.754.720.864.363
+D003423	Critical Period (Psychology)	Critical Period, Psychological	F02	F02.463.425.209
+D003717	Denial (Psychology)	Denial, Psychological	F01	F01.393.200
+D003858	Dependency (Psychology)	Dependency, Psychological	F01	F01.752.330
+D004192	Discrimination (Psychology)	Discrimination, Psychological	F02	F02.463.593.257
+D004208	Displacement (Psychology)	Displacement, Psychological	F01	F01.393.246
+D004286	Dolichol	Dolichols	D02, D10	D02.033.318, D02.033.415.230, D02.455.849.366, D10.289.230
+D004490	Xenarthra	Cingulata	B01	B01.050.150.900.649.313.999
+D005085	Exhibits as Topic	Exhibitions as Topic	J01, L01	J01.897.280.500.269, L01.178.820.090.269
+D005120	Extraversion (Psychology)	Extraversion, Psychological	F01, F02	F01.752.747.246, F02.739.794.253
+D005329	Fetishism (Psychiatric)	Fetishism, Psychiatric	F03	F03.657.350
+D005793	Generalization (Psychology)	Generalization, Psychological	F02	F02.463.425.357
+D006021	Glycophorin	Glycophorins	D12	D12.644.233.800.350, D12.776.395.700.350
+D006234	Handling (Psychology)	Handling, Psychological	F01	F01.658.556
+D006372	Helix (Snails)	Helix, Snails	B01	B01.050.500.644.400.750.450
+D007062	Identification (Psychology)	Identification, Psychological	F01	F01.393.446, F01.752.747.385
+D007173	Imprinting (Psychology)	Imprinting, Psychological	F02	F02.463.425.448
+D007239	Infection	Infections	C01	C01
+D007266	Inhibition (Psychology)	Inhibition, Psychological	F01, F02	F01.145.544, F02.463.425.475, F02.739.794.405
+D007439	Introversion (Psychology)	Introversion, Psychological	F01, F02	F01.752.747.511, F02.739.794.438
+D007721	Knowledge of Results (Psychology)	Knowledge of Results, Psychological	F02	F02.463.425.770.379
+D007739	L Cells (Cell Line)	L Cells	A11	A11.251.210.505, A11.329.228.505
+D007837	Latency Period (Psychology)	Latency Period, Psychological	F01, F02	F01.752.747.722.458, F02.739.794.793.458
+D007859	Learning Disorders	Learning Disabilities	C10, C23, F03	C10.597.606.150.550, C23.888.592.604.150.550, F03.625.562
+D007983	Lewis Blood-Group System	Lewis Blood Group Antigens	D23	D23.050.301.290.544, D23.050.705.230.544
+D008282	Mainstreaming (Education)	Mainstreaming, Education	I02	I02.158.600, I02.233.213.600
+D009307	National Academy of Sciences (U.S.)	National Academy of Sciences, U.S.	N03	N03.540.052.500
+D009308	National Center for Health Care Technology (U.S.)	National Center for Health Care Technology, U.S.	I01, N03	I01.409.418.750.600.650.400, N03.540.348.500.500.600.650.400
+D009309	National Center for Health Statistics (U.S.)	National Center for Health Statistics, U.S.	I01, N03	I01.409.418.750.600.650.200.260, N03.540.348.500.500.600.650.225.260
+D009312	National Health Planning Information Center (U.S.)	National Health Planning Information Center, U.S.	I01, N03	I01.409.418.750.600.650.790.525, N03.540.348.500.500.600.650.790.525
+D009314	National Institute for Occupational Safety and Health (U.S.)	National Institute for Occupational Safety and Health, U.S.	I01, N03	I01.409.418.750.600.650.200.520, N03.540.348.500.500.600.650.225.520
+D009724	Nurseries	Nurseries, Infant	J03, N02	J03.160.500, N02.278.617, N02.421.143.098.500
+D010043	Outcome and Process Assessment (Health Care)	Outcome and Process Assessment, Health Care	N04, N05	N04.761.559, N05.715.360.575
+D011209	Power (Psychology)	Power, Psychological	F01	F01.658.780
+D011214	Practice (Psychology)	Practice, Psychological	F02	F02.463.425.674
+D011380	Programmed Instruction as Topic	Programmed Instructions as Topic	F02, I02	F02.463.425.818.500, I02.903.771.500
+D012043	Regression (Psychology)	Regression, Psychology	F01	F01.393.784
+D012054	Reinforcement (Psychology)	Reinforcement, Psychology	F02	F02.463.425.770
+D012059	Rejection (Psychology)	Rejection, Psychology	F01	F01.145.813.565
+D012153	Retention (Psychology)	Retention, Psychology	F02	F02.463.425.540.772
+D012718	Set (Psychology)	Set, Psychology	F02	F02.463.425.838
+D012860	Skates (Fish)	Skates, Fish	B01	B01.050.150.900.493.370.870, B01.050.150.900.493.378.682
+D013014	SOS Response (Genetics)	SOS Response, Genetics	G02, G05	G02.111.222.830, G05.219.830
+D013287	Street Drugs	Illicit Drugs	D26	D26.878
+D013541	Swaziland	Eswatini	Z01	Z01.058.290.175.300
+D014163	Transfer (Psychology)	Transfer, Psychology	F02	F02.463.425.910
+D014167	Transference (Psychology)	Transference, Psychology	F04	F04.754.720.864
+D014473	Unconscious (Psychology)	Unconscious, Psychology	F01, F02	F01.752.747.930, F02.739.794.942
+D014487	Centers for Medicare and Medicaid Services (U.S.)	Centers for Medicare and Medicaid Services, U.S.	I01, N03	I01.409.418.750.600.310, N03.540.348.500.500.600.550
+D015713	Duplicate Publication as Topic	Duplicate Publications as Topic	L01	L01.737.471
+D015969	National Academies of Science, Engineering, and Medicine (U.S.) Health and Medicine Division	National Academies of Science, Engineering, and Medicine, U.S., Health and Medicine Division	N03	N03.540.052.500.500
+D015986	Confounding Factors (Epidemiology)	Confounding Factors, Epidemiologic	N05, N06	N05.715.350.240, N06.850.490.718
+D016571	Neural Networks (Computer)	Neural Networks, Computer	G17, L01	G17.485, L01.224.050.375.605
+D016626	Shadowing (Histology)	Shadowing Technique, Histology	E01, E05	E01.370.225.500.620.670.770, E01.370.225.750.600.670.770, E05.200.500.620.670.770, E05.200.750.600.670.770
+D016955	Moraxella (Moraxella) bovis	Moraxella bovis	B03	B03.440.400.425.537.525.500, B03.660.250.530.525.500
+D017004	Codependency (Psychology)	Codependency, Psychological	F01	F01.145.194
+D017063	Outcome Assessment (Health Care)	Outcome Assessment, Health Care	H01, N04, N05	H01.770.644.145.431, N04.761.559.590, N05.715.360.575.575
+D017064	Process Assessment (Health Care)	Process Assessment, Health Care	N04, N05	N04.761.559.650, N05.715.360.575.625
+D017924	Nucleopolyhedrovirus	Nucleopolyhedroviruses	B04	B04.280.065.500, B04.525.100.500
+D018479	Early Intervention (Education)	Early Intervention, Educational	N02	N02.421.143.130.320, N02.421.726.320
+D018534	Earth (Planet)	Earth, Planet	G01	G01.060.075.730.700.200
+D018537	Mercury (Planet)	Mercury, Planet	G01	G01.060.075.730.700.762
+D018843	Macedonia (Republic)	Republic of North Macedonia	Z01	Z01.542.248.517
+D019018	Imagery (Psychotherapy)	Imagery, Psychotherapy	E02, F04	E02.190.525.249, F04.754.462
+D019491	Bookplates	Bookplate	V01	V01.195
+D019514	Instructional Films and Videos	Instructional Film and Video	V01, V02	V01.255.500.500, V02.575
+D019527	Prospectuses	Prospectus	V02	V02.355.775
+D019532	Maps	Map	V01, V02	V01.185.687, V02.700.450
+D019542	Programs	Program	V02	V02.355.750
+D020177	Hypersomnolence, Idiopathic	Idiopathic Hypersomnia	C10, F03	C10.886.425.800.200.400, F03.870.400.800.200.400
+D020474	Essays	Essay	V02	V02.365
+D020475	Examination Question	Examination Questions	V02	V02.395
+D020494	Phrase	Phrases	V02	V02.699
+D020501	Table	Tables	V02	V02.930
+D020503	Union Lists	Union List	V02	V02.945
+D021641	Recognition (Psychology)	Recognition, Psychology	F02	F02.463.425.540.706
+D022903	Government Document	Government Publication	V02	V02.500
+D023361	Validation Studies	Validation Study	V03	V03.950
+D023362	Evaluation Studies	Evaluation Study	V03	V03.400
+D033364	Decapoda (Crustacea)	Decapoda	B01	B01.050.500.131.365.190
+D045784	Diterpenes, Abietane	Abietanes	D02, D04	D02.455.426.559.847.723.590, D02.455.849.291.206, D04.615.723.590
+D055873	Extreme Cold	Extreme Cold Weather	G16, N06	G16.500.750.775.291.250, N06.230.300.100.725.154.500, N06.230.300.100.725.710.300.500
+D057405	Webcasts	Webcast	V01, V02	V01.255.500.750, V02.990
+D063306	Mitochondrial Degradation	Mitophagy	G04	G04.011.937, G04.599.500
+D063369	Literature Based Discovery	Knowledge Discovery	H01, L01	H01.770.644.310, L01.178.682.099.325.750
+D066240	Anterior Cerebellar Commissure	Anterior Commissure, Brain	A08	A08.186.211.200.885.800.500

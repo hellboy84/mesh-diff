@@ -1,0 +1,26 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000071219	Global Burden of Disease	N03, N05, N06	EH	CL,EC,ES,LJ,MT,OG,SD,SN,ST
+D000071449	Proprotein Convertase 9	D08		AI
+D000077260	Sleepiness	C23, G11	DE,GE,IM,PH,RE	
+D000080146	Avoidant Restrictive Food Intake Disorder	F03	BL,CF,CI,CL,CO,DG,DH,DI,DT,EC,EH,EN,EP,ET,GE,HI,IM,ME,MI,MO,NU,PA,PC,PP,PS,PX,RH,SU,TH,UR,VI	
+D000084803	Gender Equity	F01, I01	CL,EC,EH,ES,HI,LJ,PC,PX,SN,TD	
+D001452	Balneology	E02	AE,MO,NU,PX,VE	ED,LJ,OG
+D001799	Blood Sedimentation	E01, E05	CL,EC,ES,HI,IS,MT,SN,ST,TD,VE	
+D001944	Breath Tests	E01	AE,CL,EC,ES,HI,MO,NU,PX,SN,ST,TD,VE	
+D002908	Chronic Disease	C23	HI	
+D007422	Intestines	A03	ME	
+D007501	Iron	D01		DF
+D012785	Shoulder Joint	A02		IN
+D012900	Smallpox Vaccine	D20		AD,AE,AG,AI,AN,BI,BL,CF,CH,CL,CS,EC,GE,HI,IM,IP,ME,PD,PK,PO,RE,SD,ST,TO,TU,UR
+D012944	Social Support	I01	EC,HI,LJ,MT,PX,SN,TD	
+D013270	Stomach	A03	ME	
+D014150	Antipsychotic Agents	D27		AG,AN
+D015195	Drug Design	E05	CL,EC,ES,HI,IS,MT,SN,ST,TD,VE	
+D015444	Exercise	G11, I03	AE,CL,GE,HI,IM,SN,ST,TD	
+D019338	Polypharmacy	E02, N02, N05	EC,HI,LJ,PC,SN,TD	
+D019444	Vaccines, DNA	D12, D20, D23		MI,VI
+D035862	Vulnerable Populations	M01	ED,HI	EH
+D055500	Resilience, Psychological	F02	PH	
+D055531	Gemini of Coiled Bodies	A11	GE	
+D058872	Epidemics	N06	PX	
+D064798	Polypharmacology	E05	CL,EC,ED,ES,HI,IS,LJ,MT,OG,SN,ST,TD	

@@ -1,0 +1,51 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000066499	Facial Recognition	F02	Biometric Identification; Prosopagnosia	
+D000068997	Smartphone	L01		Computers, Handheld
+D000069537	Adult Day Care Centers	J03, N02		Senior Centers
+D000079524	Narcotic-Related Disorders	C25, F03	Narcotics	
+D000703	Analog-Digital Conversion	L01	Digital Technology	
+D000796	Angiolymphoid Hyperplasia with Eosinophilia	C15, C17	Kimura Disease	
+D001500	BCG Vaccine	D20	Mycobacterium bovis	
+D002353	Carrier State	N06		Disease Reservoirs
+D003050	Coccyx	A02	Tail	
+D003453	Cryptococcosis	C01	Cryptococcus	
+D003454	Cryptococcus	B01	Cryptococcosis	
+D004197	Disease Reservoirs	N06		Carrier State
+D004337	Drug Carriers	D26, E02	Magnetic Iron Oxide Nanoparticles	
+D004930	Inuits	M01		Alaska Natives
+D006244	Hardness	G01	Hardness Tests	
+D006245	Hardness Tests	E05, G01	Hardness	
+D006979	Hyperthermia, Induced	E02	Hyperthermia	
+D008235	Lyngbya Toxins	D03, D23	Lyngbya	
+D008290	Malassezia	B01	Dermatomyositis; Tinea Versicolor	
+D008305	Malignant Hyperthermia	C23	Hyperthermia	
+D009090	Mucorales	B01	Mucormycosis	
+D009091	Mucormycosis	C01	Mucorales	
+D009294	Narcotics	D27	Narcotic-Related Disorders	Opioid-Related Disorders
+D009751	Nutritional Requirements	G07	Sustenance	
+D010533	Peritoneal Lavage	E05	Hyperthermic Intraperitoneal Chemotherapy	
+D011991	Receptors, Virus	D12	Bacteriophage Receptors; Virus Attachment	
+D012306	Risk	E05, G17, N05, N06	Incidence	
+D012727	Sex Characteristics	G08	Sexual Selection	
+D012919	Social Behavior	F01	Interpersonal Relations	
+D012987	Soil	D20, G01, G16, N06	Soil Erosion	
+D013067	Speech Perception	F02, G07	Speech Recognition Software; Voice Recognition	
+D013623	Tail	A13	Coccyx	
+D014010	Tinea Versicolor	C01, C17	Malassezia	
+D014142	Track and Field	I03	Marathon Running	
+D014158	Transcription, Genetic	G02, G05		Gene Products, rev; Gene Products, tat; Gene Products, tax; Genes, pX; Genes, rev; Genes, tat
+D014775	Virus Activation	G06	Latent Infection	
+D014779	Virus Replication	G06	Viral Replication Compartments	
+D015492	AIDS Serodiagnosis	E01, E05	HIV Seronegativity; HIV Seropositivity	
+D015984	Causality	N05, N06	Mediation Analysis	
+D015994	Incidence	E05, N01, N06	Risk	
+D017735	Virus Latency	G06	Latent Infection	
+D017848	Blood-Borne Pathogens	B05	Blood-Borne Infections	
+D018482	Muscle, Skeletal	A02, A10	Skeletal Muscle Enlargement	
+D018562	Disease Transmission, Infectious	N06	Carrier State	
+D020238	Prosopagnosia	C10, C23, F01	Facial Recognition	
+D024821	Metabolic Syndrome	C18	Cardiometabolic Risk Factors	
+D025321	Surgery, Computer-Assisted	E04	Therapy, Computer-Assisted	Neuronavigation
+D038361	Neuronavigation	E04, E05		Surgery, Computer-Assisted
+D052586	Mating Preference, Animal	F01	Sexual Selection	
+D056667	Biometric Identification	E05, N04	Speech Recognition Software	Dermatoglyphics

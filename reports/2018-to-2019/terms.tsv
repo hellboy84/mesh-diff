@@ -1,0 +1,2739 @@
+DescriptorUI	Name	Categories	Change	Term
+D000022	Abortion, Spontaneous	C13, G08	+	Loss, Early Pregnancy
+D000022	Abortion, Spontaneous	C13, G08	+	Losses, Early Pregnancy
+D000066949	Biobehavioral Sciences	H01	+	Transtheoretical Model of Behavior Change
+D000067759	Receptor for Advanced Glycation End Products	D12	-	Protein, AGER
+D000067759	Receptor for Advanced Glycation End Products	D12	-	Receptor, AGE
+D000068180	Aripiprazole	D03	-	14597, OPC
+D000068258	Bevacizumab	D12	+	Bevacizumab awwb
+D000068258	Bevacizumab	D12	+	Bevacizumab-awwb
+D000068258	Bevacizumab	D12	+	Mvasi
+D000068296	Risedronic Acid	D02, D03	+	Bisphosphonate Risedronate Sodium
+D000068296	Risedronic Acid	D02, D03	+	Risedronate Sodium, Bisphosphonate
+D000068296	Risedronic Acid	D02, D03	+	Sodium, Bisphosphonate Risedronate
+D000068296	Risedronic Acid	D02, D03	-	Acid, Risedronic
+D000068296	Risedronic Acid	D02, D03	-	Bisphosphate Risedronate Sodium
+D000068296	Risedronic Acid	D02, D03	-	Risedronate Sodium, Bisphosphate
+D000068296	Risedronic Acid	D02, D03	-	Sodium, Bisphosphate Risedronate
+D000068296	Risedronic Acid	D02, D03	-	Sodium, Risedronate
+D000068337	Armed Conflicts	I01	+	War
+D000068337	Armed Conflicts	I01	+	Wars
+D000068438	Brimonidine Tartrate	D03	-	190342, AGN
+D000068438	Brimonidine Tartrate	D03	-	Purite, Brimonidine
+D000068438	Brimonidine Tartrate	D03	-	Tartrate, Brimonidine
+D000068556	Interferon beta-1a	D12, D23	-	1a, Interferon beta
+D000068556	Interferon beta-1a	D12, D23	-	Pen, Avonex
+D000068557	Olmesartan Medoxomil	D03	+	CS866
+D000068557	Olmesartan Medoxomil	D03	-	866, CS
+D000068576	Interferon beta-1b	D12, D23	-	1b, Interferon beta
+D000068576	Interferon beta-1b	D12, D23	-	beta 1b, Interferon
+D000068576	Interferon beta-1b	D12, D23	-	beta-1b, Interferon
+D000068579	Celecoxib	D02, D03	-	58635, SC
+D000068580	Varenicline	D03	-	Tartrate, Varenicline
+D000068776	Sleep Aids, Pharmaceutical	D27	+	Pills, Sleeping
+D000068776	Sleep Aids, Pharmaceutical	D27	+	Sleeping Pills
+D000068776	Sleep Aids, Pharmaceutical	D27	-	Agents, Sleep Promoting
+D000068796	Orexin Receptor Antagonists	D27	-	Antagonists, Orexin Receptor
+D000068796	Orexin Receptor Antagonists	D27	-	Blockers, Orexin Receptor
+D000068796	Orexin Receptor Antagonists	D27	-	Receptor Antagonists, Orexin
+D000068796	Orexin Receptor Antagonists	D27	-	Receptor Blockers, Orexin
+D000068800	Etanercept	D12	+	Erelzi
+D000068800	Etanercept	D12	+	Etanercept-szzs
+D000068800	Etanercept	D12	-	001, TNR
+D000068800	Etanercept	D12	-	Protein, TNFR-Fc Fusion
+D000068879	Adalimumab	D12	+	Adalimumab-adbm
+D000068879	Adalimumab	D12	+	Adalimumab-atto
+D000068879	Adalimumab	D12	+	Amjevita
+D000068879	Adalimumab	D12	+	Cyltezo
+D000068896	Canagliflozin	D02, D03, D09	-	Anhydrous Canagliflozin
+D000068896	Canagliflozin	D02, D03, D09	-	Hemihydrate, Canagliflozin
+D000069059	Atorvastatin	D03, D10	+	(3R,5R)-7-(2-(4-Fluorophenyl)-5-isopropyl-3-phenyl-4-(phenylcarbamoyl)-1H-pyrrol-1-yl)-3,5-dihydroxyheptanoic acid
+D000069059	Atorvastatin	D03, D10	-	Anhydrous, Atorvastatin Calcium
+D000069059	Atorvastatin	D03, D10	-	Calcium Anhydrous, Atorvastatin
+D000069059	Atorvastatin	D03, D10	-	Calcium Hydrate, Atorvastatin
+D000069059	Atorvastatin	D03, D10	-	Calcium Salt Atorvastatin
+D000069059	Atorvastatin	D03, D10	-	Calcium Trihydrate, Atorvastatin
+D000069059	Atorvastatin	D03, D10	-	Calcium, Atorvastatin
+D000069059	Atorvastatin	D03, D10	-	Hydrate, Atorvastatin Calcium
+D000069059	Atorvastatin	D03, D10	-	Trihydrate, Atorvastatin Calcium
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Gastric Microbiome
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Gastric Microbiomes
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Gastrointestinal Microbial Communities
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Gastrointestinal Microbial Community
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microbial Community, Gastrointestinal
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microbiome, Gastric
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	-	Microbiomes, Gastrointestinal
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	-	Microbiomes, Gut
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	-	Microbiomes, Intestinal
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	-	Microbiotas, Gastrointestinal
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	-	Microbiotas, Gut
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	-	Microbiotas, Intestinal
+D000069285	Infliximab	D12	+	Inflectra
+D000069285	Infliximab	D12	+	Infliximab-abda
+D000069285	Infliximab	D12	+	Infliximab-dyyb
+D000069285	Infliximab	D12	+	Renflexis
+D000069348	Quetiapine Fumarate	D02, D03	-	204,636, ICI
+D000069348	Quetiapine Fumarate	D02, D03	-	204636, ICI
+D000069348	Quetiapine Fumarate	D02, D03	-	Fumarate, Quetiapine
+D000069449	Cinacalcet	D02, D04	-	073, AMG
+D000069449	Cinacalcet	D02, D04	-	1493, KRN
+D000069449	Cinacalcet	D02, D04	-	Hydrochloride, Cinacalcet
+D000069473	Radiation Dose Hypofractionation	E02	+	Dose Hypofractionation, Radiation
+D000069473	Radiation Dose Hypofractionation	E02	+	Dose Hypofractionation, Radiotherapy
+D000069473	Radiation Dose Hypofractionation	E02	+	Hypofractionated Dose, Radiation
+D000069473	Radiation Dose Hypofractionation	E02	+	Hypofractionation, Radiation Dose
+D000069473	Radiation Dose Hypofractionation	E02	+	Hypofractionation, Radiotherapy Dose
+D000069473	Radiation Dose Hypofractionation	E02	+	Hypofractionations, Radiotherapy Dose
+D000069473	Radiation Dose Hypofractionation	E02	+	Radiation Dose Hypofractionation
+D000069473	Radiation Dose Hypofractionation	E02	+	Radiation Hypofractionated Dose
+D000069473	Radiation Dose Hypofractionation	E02	+	Radiotherapy Dose Hypofractionation
+D000069473	Radiation Dose Hypofractionation	E02	-	Dose Hypofractionation
+D000069473	Radiation Dose Hypofractionation	E02	-	Dose, Hypofractionated
+D000069473	Radiation Dose Hypofractionation	E02	-	Doses, Hypofractionated
+D000069473	Radiation Dose Hypofractionation	E02	-	Hypofractionated Dose
+D000069473	Radiation Dose Hypofractionation	E02	-	Hypofractionated Doses
+D000069473	Radiation Dose Hypofractionation	E02	-	Hypofractionation, Dose
+D000069473	Radiation Dose Hypofractionation	E02	-	Minibeams, Radiotherapy
+D000069520	Blog	V01, V02	+	Blog
+D000069585	Filgrastim	D12, D23	+	Filgrastim-sndz
+D000069585	Filgrastim	D12, D23	+	Granix
+D000069585	Filgrastim	D12, D23	+	Tbo Filgrastim
+D000069585	Filgrastim	D12, D23	+	Tbo-Filgrastim
+D000069585	Filgrastim	D12, D23	-	Filgrastim Sandoz
+D000069585	Filgrastim	D12, D23	-	Filgrastim Sndz
+D000069585	Filgrastim	D12, D23	-	Filgrastim-Sandoz
+D000069585	Filgrastim	D12, D23	-	Filgrastim-Sndz
+D000069585	Filgrastim	D12, D23	-	FilgrastimSandoz
+D000069877	Struvite	D01	+	Ammonium Magnesium Phosphate
+D000069877	Struvite	D01	-	Ammonium Phosphate, Magnesium
+D000069877	Struvite	D01	-	Phosphate, Magnesium Ammonium
+D000070116	Lotus	B01	+	Lotus
+D000070116	Lotus	B01	-	arabicus, Lotus
+D000070216	Psacalium	B01	+	Psacalium putlanum
+D000070216	Psacalium	B01	-	Psacalium peltatums
+D000070216	Psacalium	B01	-	peltatum, Psacalium
+D000070216	Psacalium	B01	-	peltatums, Psacalium
+D000070376	Value-Based Health Insurance	N03, N04	+	Design, Insurance
+D000070376	Value-Based Health Insurance	N03, N04	+	Health Insurance, Value-Based
+D000070376	Value-Based Health Insurance	N03, N04	+	Insurance Design
+D000070376	Value-Based Health Insurance	N03, N04	+	Insurance, Value-Based Health
+D000070376	Value-Based Health Insurance	N03, N04	+	Value Based Health Insurance
+D000070376	Value-Based Health Insurance	N03, N04	+	Value-Based Health Insurance
+D000070376	Value-Based Health Insurance	N03, N04	+	Value-Based Health Insurances
+D000070376	Value-Based Health Insurance	N03, N04	-	Insurance Designs, Value-Based
+D000070376	Value-Based Health Insurance	N03, N04	-	Insurance, Value-Based
+D000070376	Value-Based Health Insurance	N03, N04	-	Value Based Insurance
+D000070376	Value-Based Health Insurance	N03, N04	-	Value-Based Insurance
+D000070376	Value-Based Health Insurance	N03, N04	-	Value-Based Insurance Designs
+D000070996	ATP Binding Cassette Transporter, Subfamily G	D12	+	ATP Binding Cassette Transporter, Subfamily G
+D000070997	ATP Binding Cassette Transporter, Subfamily G, Member 2	D12	+	ATP Binding Cassette Transporter, Subfamily G, Member 2
+D000070997	ATP Binding Cassette Transporter, Subfamily G, Member 2	D12	-	Antigen, CD338
+D000070998	ATP Binding Cassette Transporter, Subfamily G, Member 1	D12	+	ATP Binding Cassette Transporter, Subfamily G, Member 1
+D000071018	ATP Binding Cassette Transporter, Subfamily G, Member 5	D10, D12	+	ATP Binding Cassette Transporter, Subfamily G, Member 5
+D000071019	ATP Binding Cassette Transporter, Subfamily G, Member 8	D10, D12	+	ATP Binding Cassette Transporter, Subfamily G, Member 8
+D000071181	ATP Binding Cassette Transporter, Subfamily B, Member 2	D12	+	ATP Binding Cassette Transporter, Sub-Family B, Member 2
+D000071181	ATP Binding Cassette Transporter, Subfamily B, Member 2	D12	+	ATP Binding Cassette Transporter, Subfamily B, Member 2
+D000071450	ATP Binding Cassette Transporter, Subfamily B, Member 3	D12	+	ATP Binding Cassette Transporter, Sub-Family B, Member 3
+D000071450	ATP Binding Cassette Transporter, Subfamily B, Member 3	D12	+	ATP Binding Cassette Transporter, Subfamily B, Member 3
+D000071677	Histidine Kinase	D08	+	Pros-Kinase, Protein-Histidine
+D000071677	Histidine Kinase	D08	+	Protein Kinase (Histidine), Pros-Kinase
+D000071677	Histidine Kinase	D08	+	Protein-Histidine Pros-Kinase
+D000071700	Cone-Rod Dystrophies	C11, C16	+	Rod Cone Dystrophies
+D000071700	Cone-Rod Dystrophies	C11, C16	+	Rod Cone Dystrophy
+D000071700	Cone-Rod Dystrophies	C11, C16	+	Rod-Cone Dystrophies
+D000071700	Cone-Rod Dystrophies	C11, C16	+	Rod-Cone Dystrophy
+D000071820	Emergency Medical Dispatch	N02	+	9-1-1 Dispatch
+D000071820	Emergency Medical Dispatch	N02	+	911 Dispatch
+D000071820	Emergency Medical Dispatch	N02	+	Dispatch, 9-1-1
+D000071820	Emergency Medical Dispatch	N02	+	Dispatch, 911
+D000071820	Emergency Medical Dispatch	N02	-	Dispatch, Emergency Fire
+D000071820	Emergency Medical Dispatch	N02	-	Dispatch, Emergency Police
+D000071820	Emergency Medical Dispatch	N02	-	Dispatchs, Emergency Police
+D000071820	Emergency Medical Dispatch	N02	-	Emergency Fire Dispatch
+D000071820	Emergency Medical Dispatch	N02	-	Emergency Police Dispatch
+D000071820	Emergency Medical Dispatch	N02	-	Emergency Police Dispatchs
+D000071820	Emergency Medical Dispatch	N02	-	Fire Dispatch, Emergency
+D000071820	Emergency Medical Dispatch	N02	-	Police Dispatch, Emergency
+D000071820	Emergency Medical Dispatch	N02	-	Police Dispatchs, Emergency
+D000071822	Emergency Medical Dispatcher	M01	+	9 1 1 Dispatcher
+D000071822	Emergency Medical Dispatcher	M01	+	9-1-1 Dispatcher
+D000071822	Emergency Medical Dispatcher	M01	+	9-1-1 Dispatchers
+D000071822	Emergency Medical Dispatcher	M01	+	911 Dispatcher
+D000071822	Emergency Medical Dispatcher	M01	+	911 Dispatchers
+D000071822	Emergency Medical Dispatcher	M01	+	Dispatcher, 9-1-1
+D000071822	Emergency Medical Dispatcher	M01	+	Dispatcher, 911
+D000071822	Emergency Medical Dispatcher	M01	+	Dispatchers, 9-1-1
+D000071822	Emergency Medical Dispatcher	M01	+	Dispatchers, 911
+D000072078	Positron Emission Tomography Computed Tomography	E01	-	CT PETs
+D000072078	Positron Emission Tomography Computed Tomography	E01	-	PET, CT
+D000072078	Positron Emission Tomography Computed Tomography	E01	-	PETs, CT
+D000072137	Vaping	F01	+	E Cig Use
+D000072137	Vaping	F01	+	E Cigarette Use
+D000072137	Vaping	F01	+	E-Cig Use
+D000072137	Vaping	F01	+	E-Cig Uses
+D000072137	Vaping	F01	+	E-Cigarette Use
+D000072137	Vaping	F01	+	E-Cigarette Uses
+D000072137	Vaping	F01	+	Use, E-Cig
+D000072137	Vaping	F01	+	Use, E-Cigarette
+D000072137	Vaping	F01	+	Uses, E-Cig
+D000072137	Vaping	F01	+	Uses, E-Cigarette
+D000072296	Bathroom Equipment	E07	+	Toilet
+D000072296	Bathroom Equipment	E07	+	Toilets
+D000072296	Bathroom Equipment	E07	-	Bathroom Equipments
+D000072296	Bathroom Equipment	E07	-	Equipments, Bathroom
+D000072438	Calendar	V02	+	Calendar
+D000072761	Mycobiome	G06, G16, N06	+	Communities, Fungal
+D000072761	Mycobiome	G06, G16, N06	+	Community, Fungal
+D000072761	Mycobiome	G06, G16, N06	+	Fungal Communities
+D000072761	Mycobiome	G06, G16, N06	+	Fungal Community
+D000073278	Self-Management	N02	+	Management, Self
+D000073278	Self-Management	N02	-	Care, Self (Rehabilitation)
+D000073278	Self-Management	N02	-	Cares, Self (Rehabilitation)
+D000073278	Self-Management	N02	-	Self Care (Rehabilitation)
+D000073278	Self-Management	N02	-	Self Cares (Rehabilitation)
+D000073397	Occupational Stress	C24, F01, F02	+	Professional Stress
+D000073397	Occupational Stress	C24, F01, F02	+	Professional Stresses
+D000073397	Occupational Stress	C24, F01, F02	+	Stress, Professional
+D000073397	Occupational Stress	C24, F01, F02	+	Stresses, Professional
+D000073597	Stakeholder Participation	I01, I03	+	Engagement, Stakeholder
+D000073597	Stakeholder Participation	I01, I03	+	Engagements, Stakeholder
+D000073597	Stakeholder Participation	I01, I03	+	Stakeholder Engagement
+D000073597	Stakeholder Participation	I01, I03	-	Stakeholder Participations
+D000073843	Equivalence Trial	V03	+	Noninferiority Trial
+D000073874	ATP Binding Cassette Transporter, Subfamily A	D12	+	ATP Binding Cassette Transporter, Subfamily A
+D000073882	ATP Binding Cassette Transporter, Subfamily A, Member 4	D12	+	ATP Binding Cassette Transporter, Subfamily A, Member 4
+D000073892	Health Information Interoperability	L01	-	Information Interoperabilities, Health
+D000073892	Health Information Interoperability	L01	-	Interoperabilities, Health Information
+D000074009	Tubular Sweat Gland Adenomas	C04	-	Adenomatosis, Erosive
+D000074009	Tubular Sweat Gland Adenomas	C04	-	Erosive Adenomatoses
+D000074009	Tubular Sweat Gland Adenomas	C04	-	Erosive Adenomatosis
+D000074009	Tubular Sweat Gland Adenomas	C04	-	Erosive Adenomatosis of the Nipple
+D000074020	ATP Binding Cassette Transporter, Subfamily B, Member 11	D12	+	ATP Binding Cassette Transporter, Sub-Family B, Member 11
+D000074020	ATP Binding Cassette Transporter, Subfamily B, Member 11	D12	+	ATP Binding Cassette Transporter, Subfamily B, Member 11
+D000074061	ATP Binding Cassette Transporter, Subfamily D	D12	+	ATP Binding Cassette Transporter, Subfamily D
+D000074063	ATP Binding Cassette Transporter, Subfamily D, Member 1	D12	+	ATP Binding Cassette Transporter, Subfamily D, Member 1
+D000074063	ATP Binding Cassette Transporter, Subfamily D, Member 1	D12	-	Transporter, ABCD1
+D000074099	Equivalence Trials as Topic	E05, N05, N06	+	NonInferiority Trials as Topic
+D000074164	Nicotine Chewing Gum	D05, D09, E02, G07, J02	-	Chewing Gums, Nicotine
+D000074164	Nicotine Chewing Gum	D05, D09, E02, G07, J02	-	Gum, Nicotine Chewing
+D000074164	Nicotine Chewing Gum	D05, D09, E02, G07, J02	-	Gums, Nicotine Chewing
+D000074262	Rapeseed Oil	D10, D20	+	Canadian Oil
+D000074262	Rapeseed Oil	D10, D20	+	LEAR Oil
+D000074262	Rapeseed Oil	D10, D20	+	Low Erucic Acid Rapeseed Oil
+D000074262	Rapeseed Oil	D10, D20	+	Oil, Canadian
+D000074262	Rapeseed Oil	D10, D20	+	Oil, LEAR
+D000074285	Smokers	M01	-	Products Smoker, Non-Tobacco
+D000074285	Smokers	M01	-	Products Smokers, Non-Tobacco
+D000075485	Population Health	N01	-	Population Health Support
+D000075923	Wildfires	G01, N06	-	Fire, Wildland
+D000075923	Wildfires	G01, N06	-	Fires, Wildland
+D000075923	Wildfires	G01, N06	-	Wildland Fire
+D000076144	Egypt, Ancient	Z01	+	Ancient Egypt
+D000076145	Greece, Ancient	Z01	+	Ancient Greece
+D000076244	Lepisma	B01	-	Lepisma saccharinas
+D000076244	Lepisma	B01	-	Lepismas
+D000076244	Lepisma	B01	-	saccharina, Lepisma
+D000156	Aconitic Acid	D02	-	Acid, Achilleic
+D000156	Aconitic Acid	D02	-	Acid, Aconitic
+D000156	Aconitic Acid	D02	-	Acid, Acontic
+D000156	Aconitic Acid	D02	-	Acid, Adonic
+D000156	Aconitic Acid	D02	-	Acid, Carboxyglutaconic
+D000156	Aconitic Acid	D02	-	Acid, Citridic
+D000156	Aconitic Acid	D02	-	Acid, Citridinic
+D000156	Aconitic Acid	D02	-	Acid, Equisetic
+D000156	Aconitic Acid	D02	-	Acid, Pyrocitric
+D000156	Aconitic Acid	D02	-	Acontic Acid
+D000156	Aconitic Acid	D02	-	Adonic Acid
+D000198	Spectinomycin	D03, D09	-	Anhydrous Spectinomycin Dihydrochloride
+D000222	Adaptation, Physiological	G07, G16	+	Adaptive Plasticity
+D000222	Adaptation, Physiological	G07, G16	+	Phenotypic Plasticity
+D000222	Adaptation, Physiological	G07, G16	+	Plasticity, Adaptive
+D000222	Adaptation, Physiological	G07, G16	+	Plasticity, Phenotypic
+D000317	Adrenergic alpha-Antagonists	D27	+	Antagonists, alpha-Adrenergic
+D000317	Adrenergic alpha-Antagonists	D27	+	alpha Adrenergic Antagonists
+D000317	Adrenergic alpha-Antagonists	D27	+	alpha-Adrenergic Antagonists
+D000319	Adrenergic beta-Antagonists	D27	+	Antagonists, beta-Adrenergic
+D000319	Adrenergic beta-Antagonists	D27	+	Antagonists, beta-Adrenoceptor
+D000319	Adrenergic beta-Antagonists	D27	+	beta Adrenergic Antagonists
+D000319	Adrenergic beta-Antagonists	D27	+	beta Adrenoceptor Antagonists
+D000319	Adrenergic beta-Antagonists	D27	+	beta-Adrenergic Antagonists
+D000319	Adrenergic beta-Antagonists	D27	+	beta-Adrenoceptor Antagonists
+D000352	Africa, Northern	Z01	-	Africa, French-Speaking
+D000352	Africa, Northern	Z01	-	French Speaking Africa
+D000352	Africa, Northern	Z01	-	French-Speaking Africa
+D000460	Chlorophyta	B01	+	Chlorophytina
+D000464	Alginates	D09	+	Alginate
+D000464	Alginates	D09	+	Alginate, Barium
+D000464	Alginates	D09	+	Alginate, Calcium
+D000464	Alginates	D09	+	Alginate, Copper
+D000464	Alginates	D09	+	Alginate, Potassium
+D000464	Alginates	D09	+	Alginate, Sodium
+D000464	Alginates	D09	+	Alginate, Sodium Calcium
+D000464	Alginates	D09	+	Alginic Acid, Barium Salt
+D000464	Alginates	D09	+	Alginic Acid, Calcium Salt
+D000464	Alginates	D09	+	Alginic Acid, Copper Salt
+D000464	Alginates	D09	+	Alginic Acid, Potassium Salt
+D000464	Alginates	D09	+	Alginic Acid, Sodium Salt
+D000464	Alginates	D09	+	Alloid G
+D000464	Alginates	D09	+	Barium Alginate
+D000464	Alginates	D09	+	Calcium Alginate
+D000464	Alginates	D09	+	Calcium Alginate, Sodium
+D000464	Alginates	D09	+	Calginat
+D000464	Alginates	D09	+	Copper Alginate
+D000464	Alginates	D09	+	Kalrostat
+D000464	Alginates	D09	+	Kalrostat 2
+D000464	Alginates	D09	+	Kaltostat
+D000464	Alginates	D09	+	Potassium Alginate
+D000464	Alginates	D09	+	Sodium Alginate
+D000464	Alginates	D09	+	Sodium Calcium Alginate
+D000464	Alginates	D09	+	Vocoloid
+D000464	Alginates	D09	+	Xantalgin
+D000464	Alginates	D09	+	poly(Mannuronic Acid), Sodium Salt
+D000518	Eflornithine	D12	-	Hydrochloride, Eflornithine
+D000518	Eflornithine	D12	-	Monohydrochloride, Monohydrate Eflornithine
+D000519	alpha-Galactosidase	D08	+	alpha D Galactopyranosidase
+D000519	alpha-Galactosidase	D08	+	alpha D Galactosidase
+D000519	alpha-Galactosidase	D08	+	alpha Galactisidase
+D000519	alpha-Galactosidase	D08	+	alpha-D-Galactopyranosidase
+D000519	alpha-Galactosidase	D08	+	alpha-D-Galactosidase
+D000519	alpha-Galactosidase	D08	+	alpha-Galactisidase
+D000658	Amoxicillin	D02, D03	-	Anhydrous, Amoxicillin
+D000658	Amoxicillin	D02, D03	-	G.A., Clamoxyl
+D000658	Amoxicillin	D02, D03	-	Parenteral, Clamoxyl
+D000658	Amoxicillin	D02, D03	-	Sodium, Amoxicillin
+D000658	Amoxicillin	D02, D03	-	Trihydrate, Amoxicillin
+D000835	Animals, Wild	B01	+	Animal, Feral
+D000835	Animals, Wild	B01	+	Animal, Nondomesticate
+D000835	Animals, Wild	B01	+	Animal, Stray
+D000835	Animals, Wild	B01	+	Animals, Feral
+D000835	Animals, Wild	B01	+	Animals, Nondomesticate
+D000835	Animals, Wild	B01	+	Animals, Stray
+D000835	Animals, Wild	B01	+	Feral Animal
+D000835	Animals, Wild	B01	+	Feral Animals
+D000835	Animals, Wild	B01	+	Nondomesticate Animal
+D000835	Animals, Wild	B01	+	Nondomesticate Animals
+D000835	Animals, Wild	B01	+	Stray Animal
+D000835	Animals, Wild	B01	+	Stray Animals
+D000923	Anticestodal Agents	D27	+	Agents, Scolicidal
+D000923	Anticestodal Agents	D27	+	Scolicidal Agents
+D000923	Anticestodal Agents	D27	+	Scolicides
+D000949	Histocompatibility Antigens Class II	D12, D23	+	Class II MHC Proteins
+D000949	Histocompatibility Antigens Class II	D12, D23	+	Class II Major Histocompatibility Molecules
+D000949	Histocompatibility Antigens Class II	D12, D23	+	MHC Class II Molecules
+D000949	Histocompatibility Antigens Class II	D12, D23	+	MHC II Molecules
+D000949	Histocompatibility Antigens Class II	D12, D23	+	MHC II Peptides
+D000949	Histocompatibility Antigens Class II	D12, D23	+	MHC-II Molecules
+D000949	Histocompatibility Antigens Class II	D12, D23	+	Molecules, MHC-II
+D000949	Histocompatibility Antigens Class II	D12, D23	+	Peptides, MHC II
+D000975	Antioxidants	D27	+	Anti Oxidants
+D000975	Antioxidants	D27	+	Anti-Oxidants
+D000975	Antioxidants	D27	-	Effect, Anti-Oxidant
+D000975	Antioxidants	D27	-	Effect, Antioxidant
+D000975	Antioxidants	D27	-	Effects, Anti-Oxidant
+D000975	Antioxidants	D27	-	Effects, Antioxidant
+D001058	Apomorphine	D03	-	Anhydrous Apomorphine Hydrochloride
+D001058	Apomorphine	D03	-	Anhydrous, Apomorphine Hydrochloride
+D001058	Apomorphine	D03	-	ApomorphinTeclapharm
+D001058	Apomorphine	D03	-	Chloride, Apomorphine
+D001058	Apomorphine	D03	-	Hemihydrate Apomorphine Hydrochloride
+D001058	Apomorphine	D03	-	Hydrochloride Anhydrous, Apomorphine
+D001058	Apomorphine	D03	-	Hydrochloride, Anhydrous Apomorphine
+D001058	Apomorphine	D03	-	Hydrochloride, Apomorphine
+D001058	Apomorphine	D03	-	Hydrochloride, Hemihydrate Apomorphine
+D001178	Arthroplasty	E04	+	Bone Tunnel Enlargement
+D001178	Arthroplasty	E04	+	Bone Tunnel Enlargements
+D001178	Arthroplasty	E04	+	Bone Tunnel Widening
+D001178	Arthroplasty	E04	+	Bone Tunnel Widenings
+D001178	Arthroplasty	E04	+	Enlargement, Bone Tunnel
+D001178	Arthroplasty	E04	+	Tunnel Enlargement, Bone
+D001178	Arthroplasty	E04	+	Tunnel Widening, Bone
+D001178	Arthroplasty	E04	+	Widening, Bone Tunnel
+D001224	Aspartic Acid	D12	-	Hydrobromide Aspartic Acid
+D001224	Aspartic Acid	D12	-	Hydrochloride Aspartic Acid
+D001224	Aspartic Acid	D12	-	Hydrochloride, Aspartate Magnesium
+D001224	Aspartic Acid	D12	-	Mg 5 Longoral
+D001224	Aspartic Acid	D12	-	Mg5Longoral
+D001330	Electronic Data Processing	L01	-	Code, Bar
+D001330	Electronic Data Processing	L01	-	Reader, Optical
+D001330	Electronic Data Processing	L01	-	Readers, Optical
+D001335	Vehicle Emissions	D20	+	Emissions, Transportation
+D001335	Vehicle Emissions	D20	+	Pollutants, Traffic-Related
+D001335	Vehicle Emissions	D20	+	Traffic Related Pollutants
+D001335	Vehicle Emissions	D20	+	Traffic-Related Pollutants
+D001335	Vehicle Emissions	D20	+	Transportation Emissions
+D001335	Vehicle Emissions	D20	-	Emission, Vehicle
+D001335	Vehicle Emissions	D20	-	Emission, Vehicular
+D001335	Vehicle Emissions	D20	-	Vehicle Emission
+D001335	Vehicle Emissions	D20	-	Vehicular Emission
+D001383	Azetidinecarboxylic Acid	D02, D03, D12	+	3 azetidinecarboxylic Acid
+D001383	Azetidinecarboxylic Acid	D02, D03, D12	+	3-azetidinecarboxylic Acid
+D001383	Azetidinecarboxylic Acid	D02, D03, D12	+	Azetidine 3 carboxylic Acid
+D001383	Azetidinecarboxylic Acid	D02, D03, D12	+	Azetidine-3-carboxylic Acid
+D001383	Azetidinecarboxylic Acid	D02, D03, D12	-	Acid, Azetidine-2-carboxylic
+D001383	Azetidinecarboxylic Acid	D02, D03, D12	-	Acid, Azetidinecarboxylic
+D001474	Bartonella Infections	C01	-	Carrions Disease
+D001474	Bartonella Infections	C01	-	Peruana, Verruga
+D001474	Bartonella Infections	C01	-	Peruanas, Verruga
+D001474	Bartonella Infections	C01	-	Verruga Peruanas
+D001556	Hexachlorocyclohexane	D02	+	Epsilon hexachlorocyclohexane
+D001556	Hexachlorocyclohexane	D02	+	Epsilon-hexachlorocyclohexane
+D001556	Hexachlorocyclohexane	D02	+	Eta hexachlorocyclohexane
+D001556	Hexachlorocyclohexane	D02	+	Eta-hexachlorocyclohexane
+D001556	Hexachlorocyclohexane	D02	+	Zeta hexachlorocyclohexane
+D001556	Hexachlorocyclohexane	D02	+	Zeta-hexachlorocyclohexane
+D001556	Hexachlorocyclohexane	D02	+	gamma HCH
+D001556	Hexachlorocyclohexane	D02	+	gamma-HCH
+D001556	Hexachlorocyclohexane	D02	-	Gamma666
+D001556	Hexachlorocyclohexane	D02	-	PMSLindane
+D001613	beta 2-Microglobulin	D12, D23	-	2-Microglobulin, beta
+D001656	Biliary Atresia	C06, C16	+	Atresia, Intrahepatic Biliary
+D001656	Biliary Atresia	C06, C16	+	Biliary Atresia, Intrahepatic
+D001656	Biliary Atresia	C06, C16	+	Intrahepatic Biliary Atresia
+D001656	Biliary Atresia	C06, C16	-	Biliary Atresias, Extrahepatic
+D001656	Biliary Atresia	C06, C16	-	Extrahepatic Biliary Atresias
+D001672	Biocompatible Materials	D25, D27, J01	+	Bioartificial Material
+D001672	Biocompatible Materials	D25, D27, J01	+	Bioartificial Materials
+D001672	Biocompatible Materials	D25, D27, J01	+	Biocompatible Material
+D001672	Biocompatible Materials	D25, D27, J01	+	Biomaterial
+D001672	Biocompatible Materials	D25, D27, J01	+	Hemocompatible Material
+D001672	Biocompatible Materials	D25, D27, J01	+	Material, Bioartificial
+D001672	Biocompatible Materials	D25, D27, J01	+	Material, Biocompatible
+D001672	Biocompatible Materials	D25, D27, J01	+	Material, Hemocompatible
+D001672	Biocompatible Materials	D25, D27, J01	-	Materials, Biocompatible
+D001672	Biocompatible Materials	D25, D27, J01	-	Materials, Hemocompatible
+D001688	Biological Products	D20	+	Biologic Drugs
+D001688	Biological Products	D20	+	Biologic Medicines
+D001688	Biological Products	D20	+	Biologic Pharmaceuticals
+D001688	Biological Products	D20	+	Biological Drugs
+D001688	Biological Products	D20	+	Biological Medicines
+D001688	Biological Products	D20	+	Biologicals
+D001688	Biological Products	D20	+	Biopharmaceuticals
+D001688	Biological Products	D20	+	Drugs, Biologic
+D001688	Biological Products	D20	+	Drugs, Biological
+D001688	Biological Products	D20	+	Medicines, Biologic
+D001688	Biological Products	D20	+	Medicines, Biological
+D001688	Biological Products	D20	+	Pharmaceuticals, Biologic
+D001688	Biological Products	D20	-	Products, Biologic
+D001688	Biological Products	D20	-	Products, Natural
+D001741	African Americans	M01	+	African-American
+D001741	African Americans	M01	+	African-Americans
+D001741	African Americans	M01	-	Americans, African
+D001743	Urinary Bladder	A05	+	Bladder Detrusor Muscle
+D001743	Urinary Bladder	A05	+	Bladder Detrusor Muscles
+D001743	Urinary Bladder	A05	+	Detrusor Muscle, Bladder
+D001743	Urinary Bladder	A05	+	Detrusor Muscles, Bladder
+D001743	Urinary Bladder	A05	+	Detrusor Urinae
+D001868	Book Collecting	L01	-	Book Collectings
+D001868	Book Collecting	L01	-	Collectings, Book
+D001869	Book Imprints	L01	-	Imprint, Book
+D001872	Book Prices	L01	-	Book Price
+D001872	Book Prices	L01	-	Price, Book
+D001872	Book Prices	L01	-	Prices, Book
+D001875	Bookbinding	L01	-	Bookbindings
+D001877	Books	L01	-	Chapter, Book
+D001877	Books	L01	-	Chapters, Book
+D001921	Brain	A08	-	Brains
+D001921	Brain	A08	-	Encephalons
+D001943	Breast Neoplasms	C04, C17	+	Carcinoma, Human Mammary
+D001943	Breast Neoplasms	C04, C17	+	Carcinomas, Human Mammary
+D001943	Breast Neoplasms	C04, C17	+	Human Mammary Carcinoma
+D001943	Breast Neoplasms	C04, C17	+	Human Mammary Carcinomas
+D001943	Breast Neoplasms	C04, C17	+	Mammary Carcinoma, Human
+D001943	Breast Neoplasms	C04, C17	+	Mammary Carcinomas, Human
+D002045	Bupivacaine	D02	-	Anhydrous, Bupivacaine
+D002045	Bupivacaine	D02	-	Braun, Bupivacaina
+D002045	Bupivacaine	D02	-	Carbonate, Bupivacaine
+D002045	Bupivacaine	D02	-	Hydrochloride, Bupivacaine
+D002045	Bupivacaine	D02	-	Janapharm, Bupivacain
+D002055	Burnout, Professional	C24, F01, F02	+	Burnout, Career
+D002055	Burnout, Professional	C24, F01, F02	+	Career Burnout
+D002084	Butylated Hydroxytoluene	D02	+	2,6 Di tert butyl 4 methylphenol
+D002084	Butylated Hydroxytoluene	D02	+	2,6-Di-tert-butyl-4-methylphenol
+D002084	Butylated Hydroxytoluene	D02	+	Di tert butyl methylphenol
+D002084	Butylated Hydroxytoluene	D02	+	Di-tert-butyl-methylphenol
+D002099	Cacao	B01	+	Theobroma
+D002099	Cacao	B01	-	Cacaos
+D002099	Cacao	B01	-	Cocoa Plants
+D002099	Cacao	B01	-	Plants, Cocoa
+D002116	Calcitonin	D06, D12	-	Calcitonin 1
+D002116	Calcitonin	D06, D12	-	Calcitonin Precursor Polyprotein
+D002116	Calcitonin	D06, D12	-	Calcitonin Related Polypeptide Alpha
+D002116	Calcitonin	D06, D12	-	Calcitonin-1
+D002116	Calcitonin	D06, D12	-	Pro Calcitonin
+D002116	Calcitonin	D06, D12	-	Pro-Calcitonin
+D002116	Calcitonin	D06, D12	-	Procalcitonin
+D002117	Calcitriol	D04, D10	-	1 alpha, 25 dihydroxy 20 epi Vitamin D3
+D002117	Calcitriol	D04, D10	-	1 alpha,25 Dihydroxycholecalciferol
+D002117	Calcitriol	D04, D10	-	20 epi 1alpha,25 dihydroxycholecaliferol
+D002117	Calcitriol	D04, D10	-	alpha,25-Dihydroxyvitamin D3, 1
+D002122	Calcium Chloride	D01	-	Chloride Dihydrate, Calcium
+D002122	Calcium Chloride	D01	-	Chloride, Calcium
+D002122	Calcium Chloride	D01	-	Dihydrate, Calcium Chloride
+D002133	Calcium Sulfate	D01	-	Anhydrous Calcium Sulfate
+D002133	Calcium Sulfate	D01	-	Dihydrate Calcium Sulfate
+D002133	Calcium Sulfate	D01	-	Hemihydrate Calcium Sulfate
+D002133	Calcium Sulfate	D01	-	Lime Anhydrous Sulfate
+D002181	Candidiasis, Vulvovaginal	C01, C13	-	Candidiases, Genital
+D002181	Candidiasis, Vulvovaginal	C01, C13	-	Candidiases, Genital Vulvovaginal
+D002181	Candidiasis, Vulvovaginal	C01, C13	-	Genital Candidiases
+D002181	Candidiasis, Vulvovaginal	C01, C13	-	Genital Vulvovaginal Candidiases
+D002181	Candidiasis, Vulvovaginal	C01, C13	-	Monilial Vaginitides
+D002181	Candidiasis, Vulvovaginal	C01, C13	-	Vaginitides, Monilial
+D002181	Candidiasis, Vulvovaginal	C01, C13	-	Vulvovaginal Candidiases
+D002181	Candidiasis, Vulvovaginal	C01, C13	-	Vulvovaginal Candidiases, Genital
+D002181	Candidiasis, Vulvovaginal	C01, C13	-	Vulvovaginal Moniliases
+D002182	Candy	G07, J02	+	Candies, Caramel
+D002182	Candy	G07, J02	+	Candy, Caramel
+D002182	Candy	G07, J02	+	Caramel Candies
+D002182	Candy	G07, J02	+	Caramel Candy
+D002282	Adenocarcinoma, Bronchiolo-Alveolar	C04	+	Alveolar Cell Carcinomas
+D002282	Adenocarcinoma, Bronchiolo-Alveolar	C04	+	Carcinoma, Alveolar Cell
+D002282	Adenocarcinoma, Bronchiolo-Alveolar	C04	+	Carcinomas, Alveolar Cell
+D002317	Cardiovascular Agents	D27	+	Agents, Cardioactive
+D002317	Cardiovascular Agents	D27	+	Cardioactive Agents
+D002317	Cardiovascular Agents	D27	+	Cardioactive Drugs
+D002317	Cardiovascular Agents	D27	+	Drugs, Cardioactive
+D002378	Catalog, Bookseller	V02	+	Catalog, Bookseller
+D002378	Catalog, Bookseller	V02	-	Bookseller Catalogs
+D002378	Catalog, Bookseller	V02	-	Booksellers Catalogs
+D002378	Catalog, Bookseller	V02	-	Booksellers' Catalog
+D002378	Catalog, Bookseller	V02	-	Catalog, Booksellers'
+D002378	Catalog, Bookseller	V02	-	Catalogs, Bookseller
+D002378	Catalog, Bookseller	V02	-	Catalogs, Booksellers
+D002379	Catalogs, Commercial as Topic	L01	+	Catalogs, Commercial as Topic
+D002379	Catalogs, Commercial as Topic	L01	+	Commercial Catalogs as Topic
+D002379	Catalogs, Commercial as Topic	L01	-	Catalog, Commercial
+D002379	Catalogs, Commercial as Topic	L01	-	Catalogs, Commercial
+D002379	Catalogs, Commercial as Topic	L01	-	Commercial Catalog
+D002379	Catalogs, Commercial as Topic	L01	-	Commercial Catalogs
+D002380	Catalogs, Drug as Topic	L01	+	Catalogs, Drug as Topic
+D002380	Catalogs, Drug as Topic	L01	+	Drug Catalogs as Topic
+D002380	Catalogs, Drug as Topic	L01	-	Catalog, Drug
+D002380	Catalogs, Drug as Topic	L01	-	Catalogs, Drug
+D002380	Catalogs, Drug as Topic	L01	-	Drug Catalog
+D002380	Catalogs, Drug as Topic	L01	-	Drug Catalogs
+D002382	Catalog, Publisher	V02	+	Catalog, Publisher
+D002382	Catalog, Publisher	V02	-	Catalog, Publishers'
+D002382	Catalog, Publisher	V02	-	Catalogs, Publisher
+D002382	Catalog, Publisher	V02	-	Catalogs, Publishers
+D002382	Catalog, Publisher	V02	-	Publisher Catalogs
+D002382	Catalog, Publisher	V02	-	Publisher's Catalogs
+D002382	Catalog, Publisher	V02	-	Publishers Catalogs
+D002382	Catalog, Publisher	V02	-	Publishers' Catalog
+D002383	Catalogs, Union as Topic	L01	+	Catalogs, Union as Topic
+D002383	Catalogs, Union as Topic	L01	+	Union Catalog as Topic
+D002383	Catalogs, Union as Topic	L01	-	Catalog, Union
+D002383	Catalogs, Union as Topic	L01	-	Catalogs, Union
+D002383	Catalogs, Union as Topic	L01	-	Union Catalog
+D002383	Catalogs, Union as Topic	L01	-	Union Catalogs
+D002392	Catechin	D03	+	(-)-Epicatechin
+D002392	Catechin	D03	+	(2R,3R)-2-(3,4-Dihydroxyphenyl)-3,5,7-chromanetriol
+D002392	Catechin	D03	-	Acid, Catechinic
+D002392	Catechin	D03	-	Acid, Catechuic
+D002433	Cefaclor	D02, D03	+	5-Thia-1-azabicyclo(4.2.0)oct-2-ene-2-carboxylic acid, 7-((aminophenylacetyl)amino)-3-chloro-8-oxo-, (6R-(6alpha,7beta(R*)))-
+D002433	Cefaclor	D02, D03	-	Anhydrous, Cefaclor
+D002433	Cefaclor	D02, D03	-	Monohydrate, Cefaclor
+D002434	Cefadroxil	D02, D03	+	5-Thia-1-azabicyclo(4.2.0)oct-2-ene-2-carboxylic acid, 7-((amino(4-hydroxyphenyl)acetyl)amino)-3-methyl-8-oxo-, (6R-(6alpha,7beta(R*)))-
+D002434	Cefadroxil	D02, D03	-	Anhydrous, Cefadroxil
+D002434	Cefadroxil	D02, D03	-	Monohydrate, Cefadroxil
+D002442	Ceftazidime	D02, D03	+	Pyridinium, 1-((7-(((2-amino-4-thiazolyl)((1-carboxy-1-methylethoxy)imino)acetyl)amino)-2-carboxy-8-oxo-5-thia-1-azabicyclo(4.2.0)oct-2-en-3-yl)methyl)-, inner salt, pentahydrate, (6R-(6alpha,7beta(Z)))-
+D002442	Ceftazidime	D02, D03	-	Anhydrous, Ceftazidime
+D002442	Ceftazidime	D02, D03	-	Pentahydrate, Ceftazidime
+D002443	Ceftriaxone	D02, D03	-	Sodium, Ceftriaxone
+D002485	Cementoma	C04	+	Cementifying Fibroma of Mandible
+D002485	Cementoma	C04	+	Cementifying Fibroma of Maxilla
+D002485	Cementoma	C04	+	Cementifying Fibroma, Mandibular
+D002485	Cementoma	C04	+	Cementifying Fibroma, Maxillary
+D002485	Cementoma	C04	+	Cementifying Fibromas, Mandibular
+D002485	Cementoma	C04	+	Cementifying Fibromas, Maxillary
+D002485	Cementoma	C04	+	Cemento Ossifying Fibroma
+D002485	Cementoma	C04	+	Cemento-Ossifying Fibroma
+D002485	Cementoma	C04	+	Cemento-Ossifying Fibromas
+D002485	Cementoma	C04	+	Dysplasia, Periapical Fibrous
+D002485	Cementoma	C04	+	Fibroma, Cemento-Ossifying
+D002485	Cementoma	C04	+	Fibroma, Mandibular Cementifying
+D002485	Cementoma	C04	+	Fibroma, Maxillary Cementifying
+D002485	Cementoma	C04	+	Fibrous Dysplasia, Periapical
+D002485	Cementoma	C04	+	Fibrous Dysplasias, Periapical
+D002485	Cementoma	C04	+	Mandible Cementifying Fibroma
+D002485	Cementoma	C04	+	Mandible Cementifying Fibromas
+D002485	Cementoma	C04	+	Mandible Ossifying Fibroma
+D002485	Cementoma	C04	+	Mandible Ossifying Fibromas
+D002485	Cementoma	C04	+	Mandibular Cementifying Fibroma
+D002485	Cementoma	C04	+	Mandibular Cementifying Fibromas
+D002485	Cementoma	C04	+	Maxilla Cementifying Fibroma
+D002485	Cementoma	C04	+	Maxilla Cementifying Fibromas
+D002485	Cementoma	C04	+	Maxilla Ossifying Fibroma
+D002485	Cementoma	C04	+	Maxilla Ossifying Fibromas
+D002485	Cementoma	C04	+	Maxillary Cementifying Fibroma
+D002485	Cementoma	C04	+	Maxillary Cementifying Fibromas
+D002485	Cementoma	C04	+	Ossifying Fibroma of Mandible
+D002485	Cementoma	C04	+	Ossifying Fibroma of Maxilla
+D002485	Cementoma	C04	+	Periapical Fibrous Dysplasia
+D002485	Cementoma	C04	+	Periapical Fibrous Dysplasias
+D002490	Central Nervous System	A08	-	System, Central Nervous
+D002506	Cephalexin	D02, D03	+	5-Thia-1-azabicyclo(4.2.0)oct-2-ene-2-carboxylic acid, 7-((aminophenylacetyl)amino)-3-methyl-8-oxo-, (6R-(6alpha,7beta(R*)))-
+D002506	Cephalexin	D02, D03	-	Dihydride, Cephalexin
+D002506	Cephalexin	D02, D03	-	Hemihydrate, Cephalexin
+D002506	Cephalexin	D02, D03	-	Hydrochloride, Cephalexin
+D002506	Cephalexin	D02, D03	-	Monohydrate Cephalexin Monohydrochloride
+D002506	Cephalexin	D02, D03	-	Monohydrate, Cephalexin
+D002506	Cephalexin	D02, D03	-	Monohydrochloride, Cephalexin
+D002506	Cephalexin	D02, D03	-	Monohydrochloride, Monohydrate Cephalexin
+D002506	Cephalexin	D02, D03	-	Monosodium Salt Cephalexin
+D002609	Chediak-Higashi Syndrome	C11, C15, C20	+	Chediak Steinbrinck Higashi Syndrome
+D002609	Chediak-Higashi Syndrome	C11, C15, C20	+	Chediak-Steinbrinck-Higashi Syndromes
+D002609	Chediak-Higashi Syndrome	C11, C15, C20	+	Syndrome, Chediak-Steinbrinck-Higashi
+D002609	Chediak-Higashi Syndrome	C11, C15, C20	+	Syndromes, Chediak-Steinbrinck-Higashi
+D002701	Chloramphenicol	D02	+	Amphenicol
+D002701	Chloramphenicol	D02	+	Amphenicols
+D002713	Chlorine	D01	+	Chlorine Gas
+D002713	Chlorine	D01	+	Cl2 Gas
+D002713	Chlorine	D01	+	Gas, Chlorine
+D002713	Chlorine	D01	+	Gas, Cl2
+D002846	Chromatography, Affinity	E05	+	Immunochromatography
+D002925	Ciliary Motility Disorders	C08, C09, C16	+	Ciliary Dyskinesia, Primary
+D002925	Ciliary Motility Disorders	C08, C09, C16	+	Dyskinesia, Primary Ciliary
+D002925	Ciliary Motility Disorders	C08, C09, C16	+	Primary Ciliary Dyskinesia
+D002925	Ciliary Motility Disorders	C08, C09, C16	-	Cilia Syndrome, Immotile
+D002925	Ciliary Motility Disorders	C08, C09, C16	-	Cilia Syndromes, Immotile
+D002925	Ciliary Motility Disorders	C08, C09, C16	-	Disorders, Ciliary Motility
+D002925	Ciliary Motility Disorders	C08, C09, C16	-	Dyskinesias, Ciliary
+D002925	Ciliary Motility Disorders	C08, C09, C16	-	Syndrome, Immotile Cilia
+D002925	Ciliary Motility Disorders	C08, C09, C16	-	Syndromes, Immotile Cilia
+D002938	Ciona intestinalis	B01	+	Ciona robusta
+D002938	Ciona intestinalis	B01	+	Sea Squirt, Yellow
+D002938	Ciona intestinalis	B01	+	Sea Squirts, Yellow
+D002938	Ciona intestinalis	B01	+	Vase Tunicate
+D002938	Ciona intestinalis	B01	+	Vase Tunicates
+D002938	Ciona intestinalis	B01	+	Yellow Sea Squirt
+D002938	Ciona intestinalis	B01	+	Yellow Sea Squirts
+D002938	Ciona intestinalis	B01	-	Ciona intestinali
+D002938	Ciona intestinalis	B01	-	intestinali, Ciona
+D002947	Cities	G16, N06, Z01	+	Towns
+D002985	Clinical Protocols	E02, N05	-	Trial Protocol
+D002985	Clinical Protocols	E02, N05	-	Trial Protocols
+D003009	Clorazepate Dipotassium	D03	+	Clorazepate
+D003009	Clorazepate Dipotassium	D03	+	Clorazepic Acid
+D003009	Clorazepate Dipotassium	D03	-	Chlorazepate, Dipotassium
+D003009	Clorazepate Dipotassium	D03	-	Dipotassium, Clorazepate
+D003009	Clorazepate Dipotassium	D03	-	Monopotassium, Clorazepate
+D003103	Coloboma	C11, C16	+	Colobomas, Ocular
+D003103	Coloboma	C11, C16	+	Colobomas, Uveoretinal
+D003103	Coloboma	C11, C16	+	Ocular Colobomas
+D003103	Coloboma	C11, C16	+	Uveoretinal Colobomas
+D003117	Color Vision Defects	C10, C11, C23	+	Achromatopsias
+D003117	Color Vision Defects	C10, C11, C23	+	Color Vision Deficiencies
+D003117	Color Vision Defects	C10, C11, C23	+	Deficiencies, Color Vision
+D003117	Color Vision Defects	C10, C11, C23	+	Deficiency, Color Vision
+D003117	Color Vision Defects	C10, C11, C23	+	Vision Deficiencies, Color
+D003117	Color Vision Defects	C10, C11, C23	+	Vision Deficiency, Color
+D003213	Conditioning (Psychology)	F02	+	Social Learning Theories
+D003213	Conditioning (Psychology)	F02	+	Social Learning Theory
+D003213	Conditioning (Psychology)	F02	+	Theory, Social Learning
+D003213	Conditioning (Psychology)	F02	-	Conditionings (Psychology)
+D003247	Conservation of Natural Resources	J01, N06	-	Development, Sustainable
+D003247	Conservation of Natural Resources	J01, N06	-	Sustainable Development
+D003348	Cortisone	D04, D06	+	17-Hydroxy-3,11,20-trioxopregn-4-en-21-yl acetate
+D003348	Cortisone	D04, D06	+	Cortisone Acetate
+D003348	Cortisone	D04, D06	+	Cortone Acetate
+D003365	Costs and Cost Analysis	N03	+	Affordabilities
+D003365	Costs and Cost Analysis	N03	+	Affordability
+D003454	Cryptococcus	B01	-	Torulas
+D003520	Cyclophosphamide	D02	+	(+,-)-2-(bis(2-Chloroethyl)amino)tetrahydro-2H-1,3,2-oxazaphosphorine 2-Oxide Monohydrate
+D003520	Cyclophosphamide	D02	-	Anhydrous, Cyclophosphamide
+D003520	Cyclophosphamide	D02	-	Monohydrate, Cyclophosphamide
+D003554	Cystinosis	C16, C18	-	Defect of Cystinosins
+D003561	Cytarabine	D03, D13	+	Ara C
+D003561	Cytarabine	D03, D13	+	beta Ara C
+D003561	Cytarabine	D03, D13	-	CytosarU
+D003561	Cytarabine	D03, D13	-	Hydrochloride, Cytarabine
+D003625	Data Collection	E05, L01, N05, N06	-	Aggregation, Data
+D003625	Data Collection	E05, L01, N05, N06	-	Data Aggregation
+D003628	Database Management Systems	L01, N04	-	System, Database Management
+D003628	Database Management Systems	L01, N04	-	Systems, Database Management
+D003865	Depressive Disorder, Major	F03	-	Disorder, Major Depressive
+D003865	Depressive Disorder, Major	F03	-	Disorders, Major Depressive
+D003882	Dermatomyositis	C05, C10, C17	-	Adult Type Dermatomyositides
+D003882	Dermatomyositis	C05, C10, C17	-	Childhood Type Dermatomyositides
+D003882	Dermatomyositis	C05, C10, C17	-	Dermatomyositides
+D003882	Dermatomyositis	C05, C10, C17	-	Dermatomyositides, Adult Type
+D003882	Dermatomyositis	C05, C10, C17	-	Dermatomyositides, Childhood Type
+D003882	Dermatomyositis	C05, C10, C17	-	Dermatomyositides, Juvenile
+D003882	Dermatomyositis	C05, C10, C17	-	Dermatopolymyositides
+D003882	Dermatomyositis	C05, C10, C17	-	Juvenile Dermatomyositides
+D003882	Dermatomyositis	C05, C10, C17	-	Juvenile Myositides
+D003882	Dermatomyositis	C05, C10, C17	-	Myositides, Juvenile
+D003882	Dermatomyositis	C05, C10, C17	-	Polymyositis-Dermatomyositides
+D003912	Dextrins	D05, D09	+	Dextrin
+D003922	Diabetes Mellitus, Type 1	C18, C19, C20	-	Mellitus, Sudden-Onset Diabetes
+D003961	Dianhydrogalactitol	D02, D09	+	1,2-5,6-Dianhydrogalactitol
+D003966	Camurati-Engelmann Syndrome	C05, C16	+	Diaphyseal Dysplasia 1, Progressive
+D003966	Camurati-Engelmann Syndrome	C05, C16	+	Diaphyseal Hyperostoses
+D003966	Camurati-Engelmann Syndrome	C05, C16	+	Hyperostoses, Diaphyseal
+D003966	Camurati-Engelmann Syndrome	C05, C16	+	Hyperostosis, Diaphyseal
+D003973	Diatrizoate	D02	+	Benzoic acid, 3,5-bis(acetylamino)-2,4,6-triiodo-
+D003973	Diatrizoate	D02	+	Diatrizoic Acid
+D003973	Diatrizoate	D02	+	Urothrast
+D003973	Diatrizoate	D02	+	Urotrast
+D003973	Diatrizoate	D02	-	Acid, Urogranoic
+D003973	Diatrizoate	D02	-	Sodium Magnesium Diatrizoate
+D003973	Diatrizoate	D02	-	Sodium, Diatrizoate
+D004015	Dictionaries, Chemical as Topic	L01	+	Dictionaries, Chemical as Topic
+D004015	Dictionaries, Chemical as Topic	L01	-	Chemical Dictionaries
+D004015	Dictionaries, Chemical as Topic	L01	-	Chemical Dictionary
+D004015	Dictionaries, Chemical as Topic	L01	-	Dictionaries, Chemical
+D004015	Dictionaries, Chemical as Topic	L01	-	Dictionary, Chemical
+D004016	Dictionaries, Classical as Topic	L01	-	Classical Dictionaries
+D004016	Dictionaries, Classical as Topic	L01	-	Dictionaries, Classical
+D004016	Dictionaries, Classical as Topic	L01	-	Dictionary, Classical
+D004017	Dictionaries, Dental as Topic	L01	-	Dental Dictionaries
+D004017	Dictionaries, Dental as Topic	L01	-	Dental Dictionary
+D004017	Dictionaries, Dental as Topic	L01	-	Dictionaries, Dental
+D004017	Dictionaries, Dental as Topic	L01	-	Dictionary, Dental
+D004018	Dictionaries, Medical as Topic	L01	+	Dictionaries, Medical as Topic
+D004018	Dictionaries, Medical as Topic	L01	-	Dictionaries, Medical
+D004018	Dictionaries, Medical as Topic	L01	-	Dictionary, Medical
+D004018	Dictionaries, Medical as Topic	L01	-	Medical Dictionaries
+D004018	Dictionaries, Medical as Topic	L01	-	Medical Dictionary
+D004019	Dictionaries, Pharmaceutic as Topic	L01	+	Dictionaries, Pharmacy as Topic
+D004019	Dictionaries, Pharmaceutic as Topic	L01	-	Dictionaries, Pharmaceutic
+D004019	Dictionaries, Pharmaceutic as Topic	L01	-	Dictionaries, Pharmaceutical
+D004019	Dictionaries, Pharmaceutic as Topic	L01	-	Dictionary, Pharmaceutic
+D004019	Dictionaries, Pharmaceutic as Topic	L01	-	Dictionary, Pharmaceutical
+D004019	Dictionaries, Pharmaceutic as Topic	L01	-	Pharmaceutic Dictionaries
+D004019	Dictionaries, Pharmaceutic as Topic	L01	-	Pharmaceutic Dictionary
+D004020	Dictionary, Polyglot	V02	-	Dictionaries, Polyglot
+D004020	Dictionary, Polyglot	V02	-	Dictionaries, Polyglot as Topic
+D004020	Dictionary, Polyglot	V02	-	Polyglot Dictionaries
+D004020	Dictionary, Polyglot	V02	-	Polyglot Dictionary
+D004177	Dipyrone	D03	+	Metamizole Sodium
+D004177	Dipyrone	D03	-	Methanesulfonate Sodium, Noramidopyrine
+D004177	Dipyrone	D03	-	Methanesulfonate, Noramidopyrine
+D004190	Disasters	N06	-	Disaster
+D004190	Disasters	N06	-	Disaster, Natural
+D004190	Disasters	N06	-	Disasters, Natural
+D004190	Disasters	N06	-	Natural Disaster
+D004190	Disasters	N06	-	Natural Disasters
+D004207	Dispensatories as Topic	L01	+	Dispensatories as Topic
+D004207	Dispensatories as Topic	L01	+	Dispensatories as Topics
+D004207	Dispensatories as Topic	L01	-	Dispensatories
+D004207	Dispensatories as Topic	L01	-	Dispensatory
+D004318	Doxycycline	D02, D04	+	2-Naphthacenecarboxamide, 4-(dimethylamino)-1,4,4a,5,5a,6,11,12a-octahydro-3,5,10,12,12a-pentahydroxy-6-methyl-1,11-dioxo-, (4S-(4alpha,4aalpha,5alpha,5aalpha,6alpha,12aalpha))-
+D004318	Doxycycline	D02, D04	-	Dihydrate Doxycycline Monohydrochloride
+D004318	Doxycycline	D02, D04	-	Hemiethanolate, Doxycycline
+D004318	Doxycycline	D02, D04	-	Hyclate, Doxycycline
+D004318	Doxycycline	D02, D04	-	Monohydrochloride, Dihydrate Doxycycline
+D004318	Doxycycline	D02, D04	-	Novum, Vibramycin
+D004318	Doxycycline	D02, D04	-	VibraTabs
+D004339	Drug Compounding	E05	-	Drug Formulations
+D004339	Drug Compounding	E05	-	Drug Preparations
+D004339	Drug Compounding	E05	-	Formulations, Drug
+D004339	Drug Compounding	E05	-	Formulations, Pharmaceutical
+D004339	Drug Compounding	E05	-	Microencapsulations
+D004339	Drug Compounding	E05	-	Pharmaceutical Formulations
+D004339	Drug Compounding	E05	-	Preparations, Drug
+D004355	Drug Stability	E05	+	Drug Stabilities
+D004355	Drug Stability	E05	+	Drugs Shelf Life
+D004355	Drug Stability	E05	+	Drugs Shelf Live
+D004355	Drug Stability	E05	+	Drugs Shelf Lives
+D004355	Drug Stability	E05	+	Life, Drugs Shelf
+D004355	Drug Stability	E05	+	Shelf Life, Drugs
+D004355	Drug Stability	E05	+	Shelf Live, Drugs
+D004355	Drug Stability	E05	+	Shelf Lives, Drugs
+D004355	Drug Stability	E05	-	Stability, Drug
+D004364	Pharmaceutical Preparations	D26	+	Pharmaceuticals
+D004369	Pentetic Acid	D02	-	Acid, Diethylenetriamine Pentaacetic
+D004369	Pentetic Acid	D02	-	Ca DTPA
+D004369	Pentetic Acid	D02	-	CaNa DTPA
+D004369	Pentetic Acid	D02	-	Calcium Trisodium, Pentetate
+D004369	Pentetic Acid	D02	-	Mn Dtpa
+D004369	Pentetic Acid	D02	-	Sn DTPA
+D004369	Pentetic Acid	D02	-	Trisodium Pentetate, Calcium
+D004369	Pentetic Acid	D02	-	Trisodium, Pentetate Calcium
+D004369	Pentetic Acid	D02	-	Trisodium, Pentetate Zinc
+D004369	Pentetic Acid	D02	-	Zinc Trisodium, Pentetate
+D004371	Hepatitis Virus, Duck	B04	+	Avihepatovirus A
+D004371	Hepatitis Virus, Duck	B04	+	Duck Hepatitis A Virus
+D004371	Hepatitis Virus, Duck	B04	+	Duck Hepatitis A Virus 1
+D004371	Hepatitis Virus, Duck	B04	+	Duck Hepatitis A Virus 2
+D004371	Hepatitis Virus, Duck	B04	+	Duck Hepatitis A Virus 3
+D004371	Hepatitis Virus, Duck	B04	+	Duck Hepatitis Virus 1
+D004371	Hepatitis Virus, Duck	B04	+	Duck Hepatitis Virus 3
+D004371	Hepatitis Virus, Duck	B04	-	Duck hepatitis virus 1
+D004371	Hepatitis Virus, Duck	B04	-	Duck hepatitis virus 3
+D004443	Echinococcosis	C03	+	Cystic Echinocccoses
+D004443	Echinococcosis	C03	+	Cystic Echinocccosis
+D004443	Echinococcosis	C03	+	Echinocccoses, Cystic
+D004443	Echinococcosis	C03	+	Echinocccosis, Cystic
+D004443	Echinococcosis	C03	+	Echinococcus Granulosus Infection
+D004443	Echinococcosis	C03	+	Echinococcus Granulosus Infections
+D004443	Echinococcosis	C03	+	Granulosus Infection, Echinococcus
+D004443	Echinococcosis	C03	+	Granulosus Infections, Echinococcus
+D004443	Echinococcosis	C03	+	Infection, Echinococcus Granulosus
+D004443	Echinococcosis	C03	+	Infections, Echinococcus Granulosus
+D004651	Employment	N01	-	Child Labor
+D004651	Employment	N01	-	Labor, Child
+D004659	Enbucrilate	D02, D05, D25, J01	+	Cyanoacrylate, Polyisobutyl
+D004659	Enbucrilate	D02, D05, D25, J01	+	Cyanoacrylates, Polyisobutyl
+D004659	Enbucrilate	D02, D05, D25, J01	+	N Butyl 2 Cyanoacrylate
+D004659	Enbucrilate	D02, D05, D25, J01	+	N Butyl Cyanoacrylate
+D004659	Enbucrilate	D02, D05, D25, J01	+	N-Butyl-2-Cyanoacrylate
+D004659	Enbucrilate	D02, D05, D25, J01	+	N-Butyl-2-Cyanoacrylates
+D004659	Enbucrilate	D02, D05, D25, J01	+	N-Butyl-Cyanoacrylate
+D004659	Enbucrilate	D02, D05, D25, J01	+	N-Butyl-Cyanoacrylates
+D004659	Enbucrilate	D02, D05, D25, J01	+	Poly(Isobutyl Cyanoacrylate)
+D004659	Enbucrilate	D02, D05, D25, J01	+	Polyisobutyl Cyanoacrylate
+D004659	Enbucrilate	D02, D05, D25, J01	+	Polyisobutyl Cyanoacrylates
+D004659	Enbucrilate	D02, D05, D25, J01	+	Polyisobutylcyanoacrylate
+D004659	Enbucrilate	D02, D05, D25, J01	+	Polyisobutylcyanoacrylates
+D004659	Enbucrilate	D02, D05, D25, J01	-	N butyl 2 cyanoacrylate
+D004659	Enbucrilate	D02, D05, D25, J01	-	N butyl cyanoacrylate
+D004659	Enbucrilate	D02, D05, D25, J01	-	N-butyl-2-cyanoacrylate
+D004659	Enbucrilate	D02, D05, D25, J01	-	N-butyl-2-cyanoacrylates
+D004659	Enbucrilate	D02, D05, D25, J01	-	N-butyl-cyanoacrylate
+D004659	Enbucrilate	D02, D05, D25, J01	-	N-butyl-cyanoacrylates
+D004670	Encephalitis, California	C02, C10	-	California Viral Encephalitides
+D004670	Encephalitis, California	C02, C10	-	Encephalitides, California Viral
+D004670	Encephalitis, California	C02, C10	-	Viral Encephalitides, California
+D004675	Encephalitis, Tick-Borne	C02, C10	+	Disease, Powassan Virus
+D004675	Encephalitis, Tick-Borne	C02, C10	+	Powassan Virus Disease
+D004675	Encephalitis, Tick-Borne	C02, C10	+	Powassan Virus Diseases
+D004675	Encephalitis, Tick-Borne	C02, C10	+	Virus Disease, Powassan
+D004675	Encephalitis, Tick-Borne	C02, C10	+	Virus Diseases, Powassan
+D004675	Encephalitis, Tick-Borne	C02, C10	-	Encephalitides, European Tick-Borne
+D004675	Encephalitis, Tick-Borne	C02, C10	-	Encephalitides, Louping Ill
+D004675	Encephalitis, Tick-Borne	C02, C10	-	Encephalitides, Powassan
+D004675	Encephalitis, Tick-Borne	C02, C10	-	Encephalitides, Tick-Borne
+D004675	Encephalitis, Tick-Borne	C02, C10	-	European Tick-Borne Encephalitides
+D004675	Encephalitis, Tick-Borne	C02, C10	-	Louping Ill Encephalitides
+D004675	Encephalitis, Tick-Borne	C02, C10	-	Tick-Borne Encephalitides
+D004675	Encephalitis, Tick-Borne	C02, C10	-	Tick-Borne Encephalitides, European
+D004779	Environment Design	I01, N06	-	Built Environment
+D004779	Environment Design	I01, N06	-	Built Environments
+D004785	Environmental Pollutants	D27	+	Pollutants
+D004828	Epilepsies, Partial	C10	+	Panayiotopoulos Syndrome
+D004828	Epilepsies, Partial	C10	+	Uncinate Seizure
+D004831	Epilepsies, Myoclonic	C10	-	Absence Epilepsies, Myoclonic
+D004831	Epilepsies, Myoclonic	C10	-	Absence Epilepsy, Myoclonic
+D004832	Epilepsy, Absence	C10	-	Absence Epilepsies, Childhood
+D004832	Epilepsy, Absence	C10	-	Absence Epilepsies, Juvenile
+D004832	Epilepsy, Absence	C10	-	Childhood Absence Epilepsies
+D004832	Epilepsy, Absence	C10	-	Epilepsies, Childhood Absence
+D004832	Epilepsy, Absence	C10	-	Epilepsies, Juvenile Absence
+D004832	Epilepsy, Absence	C10	-	Epilepsy Juvenile Absences
+D004832	Epilepsy, Absence	C10	-	Juvenile Absence Epilepsies
+D004832	Epilepsy, Absence	C10	-	Juvenile Absence, Epilepsy
+D004832	Epilepsy, Absence	C10	-	Juvenile Absences, Epilepsy
+D004832	Epilepsy, Absence	C10	-	Minor Epilepsies
+D004832	Epilepsy, Absence	C10	-	Petit Mal Epilepsies
+D004832	Epilepsy, Absence	C10	-	Pykno-Epilepsies
+D004958	Estradiol	D04, D06	+	Delestrogen
+D004958	Estradiol	D04, D06	+	Estradiol Valerate
+D004958	Estradiol	D04, D06	+	Estradiol Valeriante
+D004958	Estradiol	D04, D06	+	Progynon Depot
+D004958	Estradiol	D04, D06	+	Progynon-Depot
+D004958	Estradiol	D04, D06	+	Progynova
+D004999	Amifostine	D02	+	Ethanethiol, 2-((3-aminopropyl)amino)-, dihydrogen phosphate (ester), trihydrate
+D004999	Amifostine	D02	-	Acid, Aminopropylaminoethylthiophosphoric
+D004999	Amifostine	D02	-	Anhydrous, Amifostine
+D004999	Amifostine	D02	-	Anhydrous, Ethiofos
+D004999	Amifostine	D02	-	Disodium Salt, Amifostine
+D004999	Amifostine	D02	-	Monohydrate, Amifostine
+D004999	Amifostine	D02	-	Monohydrochloride, Amifostine
+D004999	Amifostine	D02	-	Trihydrate, Amifostine
+D005006	Ethnic Groups	M01, N01	+	Ethnicity
+D005006	Ethnic Groups	M01, N01	-	Group, Ethnic
+D005006	Ethnic Groups	M01, N01	-	Groups, Ethnic
+D005006	Ethnic Groups	M01, N01	-	Nationalities
+D005065	Euthanasia	E02, I01, N02	-	Euthanasia, Involuntary
+D005065	Euthanasia	E02, I01, N02	-	Involuntary Euthanasia
+D005080	Exercise Test	E01, E05	+	EuroFit Test
+D005080	Exercise Test	E01, E05	+	EuroFit Tests
+D005080	Exercise Test	E01, E05	+	Eurofit Test Batteries
+D005080	Exercise Test	E01, E05	+	Eurofit Test Battery
+D005080	Exercise Test	E01, E05	+	European Fitness Testing Battery
+D005080	Exercise Test	E01, E05	+	Test Battery, Eurofit
+D005080	Exercise Test	E01, E05	+	Test, EuroFit
+D005080	Exercise Test	E01, E05	+	Tests, EuroFit
+D005080	Exercise Test	E01, E05	-	Fitness Testings, Physical
+D005080	Exercise Test	E01, E05	-	Physical Fitness Testings
+D005080	Exercise Test	E01, E05	-	Testings, Fitness
+D005080	Exercise Test	E01, E05	-	Testings, Physical Fitness
+D005176	Factor XIII	D12, D23	-	Factor XIII A Chain
+D005176	Factor XIII	D12, D23	-	Factor XIII A-Chain
+D005197	Famous Persons	K01, M01	-	Person, Famous
+D005215	Fasting	F01, G07	+	Fasting, Intermittent
+D005215	Fasting	F01, G07	+	Feeding, Time Restricted
+D005215	Fasting	F01, G07	+	Hunger Strike
+D005215	Fasting	F01, G07	+	Hunger Strikes
+D005215	Fasting	F01, G07	+	Intermittent Fasting
+D005215	Fasting	F01, G07	+	Intermittent Fastings
+D005215	Fasting	F01, G07	+	Strike, Hunger
+D005215	Fasting	F01, G07	+	Strikes, Hunger
+D005215	Fasting	F01, G07	+	Time Restricted Feeding
+D005215	Fasting	F01, G07	+	Time Restricted Feedings
+D005242	Fecal Incontinence	C06	+	Bowel Incontinence
+D005242	Fecal Incontinence	C06	+	Fecal Soiling
+D005242	Fecal Incontinence	C06	+	Incontinence, Bowel
+D005242	Fecal Incontinence	C06	+	Soilings, Fecal
+D005242	Fecal Incontinence	C06	-	Fecal Incontinences
+D005242	Fecal Incontinence	C06	-	Incontinences, Fecal
+D005279	Fenoprofen	D02	-	Calcium, Fenoprofen
+D005349	Fibroins	D05, D12	+	Fibroin, Silk
+D005349	Fibroins	D05, D12	+	Fibroins, Silk
+D005349	Fibroins	D05, D12	+	Silk Fibroin
+D005349	Fibroins	D05, D12	+	Silk Fibroins
+D005352	Fibromuscular Dysplasia	C14	+	Arteries Fibromuscular Dysplasia
+D005352	Fibromuscular Dysplasia	C14	+	Arteries Fibromuscular Dysplasias
+D005352	Fibromuscular Dysplasia	C14	+	Fibromuscular Dysplasia of Arteries
+D005352	Fibromuscular Dysplasia	C14	-	Dysplasias, Fibromuscular
+D005357	Fibrous Dysplasia of Bone	C05	+	Bone Fibrocartilaginous Dysplasia
+D005357	Fibrous Dysplasia of Bone	C05	+	Bone Fibrocartilaginous Dysplasias
+D005357	Fibrous Dysplasia of Bone	C05	+	Bone Fibrocystic Dysplasia
+D005357	Fibrous Dysplasia of Bone	C05	+	Bone Fibrocystic Dysplasias
+D005357	Fibrous Dysplasia of Bone	C05	+	Fibrocartilaginous Dysplasia of Bone
+D005357	Fibrous Dysplasia of Bone	C05	+	Fibrocystic Dysplasia of Bone
+D005357	Fibrous Dysplasia of Bone	C05	+	Jaffe Lichtenstein Disease
+D005357	Fibrous Dysplasia of Bone	C05	+	Jaffe-Lichtenstein Disease
+D005424	Flecainide	D03	-	Acetate, Flecainide
+D005457	Fluoridation	E06, N06	+	Fluoridation, Milk
+D005457	Fluoridation	E06, N06	+	Fluoridation, Salt
+D005457	Fluoridation	E06, N06	+	Milk Fluoridation
+D005457	Fluoridation	E06, N06	+	Salt Fluoridation
+D005480	Flurbiprofen	D02	-	Sodium, Flurbiprofen
+D005502	Food	G07, J02	-	Nutrient
+D005502	Food	G07, J02	-	Nutrients
+D005570	Formularies, Dental as Topic	L01	-	Dental Formularies
+D005570	Formularies, Dental as Topic	L01	-	Dental Formulary
+D005570	Formularies, Dental as Topic	L01	-	Formularies, Dental
+D005570	Formularies, Dental as Topic	L01	-	Formulary, Dental
+D005571	Formularies, Homeopathic as Topic	L01	+	Formularies, Homeopathic as Topic
+D005571	Formularies, Homeopathic as Topic	L01	+	Homeopathic Formularies as Topic
+D005571	Formularies, Homeopathic as Topic	L01	-	Formularies, Homeopathic
+D005571	Formularies, Homeopathic as Topic	L01	-	Formulary, Homeopathic
+D005571	Formularies, Homeopathic as Topic	L01	-	Homeopathic Formularies
+D005571	Formularies, Homeopathic as Topic	L01	-	Homeopathic Formulary
+D005572	Formularies, Hospital as Topic	L01	+	Formularies, Hospital as Topic
+D005572	Formularies, Hospital as Topic	L01	+	Hospital Formularies as Topic
+D005572	Formularies, Hospital as Topic	L01	-	Formularies, Hospital
+D005572	Formularies, Hospital as Topic	L01	-	Formulary, Hospital
+D005572	Formularies, Hospital as Topic	L01	-	Hospital Formularies
+D005572	Formularies, Hospital as Topic	L01	-	Hospital Formulary
+D005575	Formyltetrahydrofolates	D03, D08	-	Acids, Formyltetrahydrofolic
+D005607	Fraud	I01	+	Counterfeiting, Drug
+D005607	Fraud	I01	+	Drug Counterfeiting
+D005607	Fraud	I01	+	Fraud, Healthcare
+D005607	Fraud	I01	-	Frauds
+D005607	Fraud	I01	-	Frauds, Health Care
+D005789	Genealogy and Heraldry	K01	-	Genealogies
+D005789	Genealogy and Heraldry	K01	-	Genealogy
+D005789	Genealogy and Heraldry	K01	-	Geneologies
+D005789	Genealogy and Heraldry	K01	-	Geneology
+D005836	Genitalia, Female	A05	+	Female Genital Organ
+D005836	Genitalia, Female	A05	+	Genital Organ, Female
+D005836	Genitalia, Female	A05	-	Organs, Female Genital
+D005836	Genitalia, Female	A05	-	System, Female Reproductive
+D005836	Genitalia, Female	A05	-	Systems, Female Reproductive
+D005837	Genitalia, Male	A05	-	Organs, Male Genital
+D005837	Genitalia, Male	A05	-	System, Male Reproductive
+D005837	Genitalia, Male	A05	-	Systems, Male Reproductive
+D005929	Glossitis, Benign Migratory	C07	-	Erythema Migran, Lingual
+D005929	Glossitis, Benign Migratory	C07	-	Lingual Erythema Migran
+D005929	Glossitis, Benign Migratory	C07	-	Migran, Lingual Erythema
+D005929	Glossitis, Benign Migratory	C07	-	Migrans, Lingual Erythema
+D005983	Glutens	D12	-	Proteins, Gluten
+D006024	Glycopyrrolate	D02, D03	+	Pyrrolidinium, 3-((cyclopentylhydroxyphenylacetyl)oxy)-1,1-dimethyl-, bromide
+D006236	Handwriting	L01	-	Handwritings
+D006262	Health	N01	+	Normalcies
+D006281	Health Occupations	H02	-	Occupation, Health
+D006281	Health Occupations	H02	-	Occupations, Health
+D006296	Health Services	N02	-	Service, Health
+D006476	Hantavirus	B04	+	Andes Hantavirus
+D006476	Hantavirus	B04	+	Andes Hantaviruses
+D006476	Hantavirus	B04	+	Hantavirus, Andes
+D006476	Hantavirus	B04	+	Hantaviruses, Andes
+D006568	Herpesvirus 1, Cercopithecine	B04	+	Herpesvirus 1, Macacine
+D006568	Herpesvirus 1, Cercopithecine	B04	+	Macacine Herpesvirus 1
+D006568	Herpesvirus 1, Cercopithecine	B04	+	Macacine alphaherpesvirus 1
+D006568	Herpesvirus 1, Cercopithecine	B04	+	alphaherpesvirus 1, Macacine
+D006623	von Hippel-Lindau Disease	C10, C14, C16	-	Retinae, Angiomatosis
+D006623	von Hippel-Lindau Disease	C10, C14, C16	-	Syndrome, VHL
+D006623	von Hippel-Lindau Disease	C10, C14, C16	-	Syndrome, von Hippel-Lindau
+D006623	von Hippel-Lindau Disease	C10, C14, C16	-	Syndromes, VHL
+D006631	Amine Oxidase (Copper-Containing)	D08	+	Oxidase, Diamine
+D006632	Histamine	D02, D03, D23	-	Dihydrochloride, Histamine
+D006632	Histamine	D02, D03, D23	-	Hydrochloride, Histamine
+D006665	History of Dentistry	K01	-	Dentistries, History
+D006665	History of Dentistry	K01	-	Dentistry History
+D006665	History of Dentistry	K01	-	History Dentistries
+D006665	History of Dentistry	K01	-	History Dentistry
+D006666	History of Medicine	K01	+	History Medicines
+D006666	History of Medicine	K01	+	Medicine Histories
+D006666	History of Medicine	K01	+	Medicines, History
+D006676	History of Nursing	K01	-	History Nursings
+D006676	History of Nursing	K01	-	Nursing Histories
+D006676	History of Nursing	K01	-	Nursings, History
+D006692	Classical Swine Fever Virus	B04	+	Classical Swine Fever Virus
+D006692	Classical Swine Fever Virus	B04	-	Classical swine fever virus
+D006700	Home Childbirth	G08	+	Birth, Home
+D006700	Home Childbirth	G08	+	Births, Home
+D006700	Home Childbirth	G08	+	Home Birth
+D006700	Home Childbirth	G08	+	Home Births
+D006700	Home Childbirth	G08	-	Home Childbirths
+D006762	Hospitals, Animal	N02, N06	+	Clinic, Veterinary
+D006762	Hospitals, Animal	N02, N06	+	Veterinary Clinic
+D007052	Ibuprofen	D02	-	Aluminum Salt Ibuprofen
+D007052	Ibuprofen	D02	-	Calcium Salt Ibuprofen
+D007052	Ibuprofen	D02	-	I.V. Solution, Ibuprofen
+D007052	Ibuprofen	D02	-	IP 82
+D007052	Ibuprofen	D02	-	IP-82
+D007052	Ibuprofen	D02	-	IP82
+D007052	Ibuprofen	D02	-	Ibuprofen I.V. Solution
+D007052	Ibuprofen	D02	-	Magnesium Salt Ibuprofen
+D007052	Ibuprofen	D02	-	Potassium Salt Ibuprofen
+D007052	Ibuprofen	D02	-	Salt Ibuprofen, Magnesium
+D007052	Ibuprofen	D02	-	Salt Ibuprofen, Sodium
+D007052	Ibuprofen	D02	-	Salt Ibuprofen, Zinc
+D007052	Ibuprofen	D02	-	Sodium Salt Ibuprofen
+D007052	Ibuprofen	D02	-	TraumaDolgit Gel
+D007052	Ibuprofen	D02	-	Zinc Salt Ibuprofen
+D007099	Imipramine	D03	+	4,4'-Methylenebis(3-hydroxy-2-naphthoic acid)-3-(10,11-dihydro-5H-dibenzo(b,f)azepin-5-yl)-N,N-dimethyl-1-propanamine (1:2)
+D007099	Imipramine	D03	+	Imipramine Pamoate
+D007118	Immunoassay	E05	+	Assay, Immunochromatographic
+D007118	Immunoassay	E05	+	Assays, Immunochromatographic
+D007118	Immunoassay	E05	+	Immunochromatographic Assay
+D007118	Immunoassay	E05	+	Immunochromatographic Assays
+D007178	Inbreeding	E05, G05	+	Genetic Inbreeding
+D007178	Inbreeding	E05, G05	+	Genetic Inbreedings
+D007178	Inbreeding	E05, G05	+	Inbreeding, Genetic
+D007203	Indigo Carmine	D03	-	Disulfonate, Indigo
+D007213	Indomethacin	D03	-	Hydrochloride, Indomethacin
+D007240	Equartevirus	B04	+	Equartevirus
+D007240	Equartevirus	B04	+	Equarteviruses
+D007240	Equartevirus	B04	-	Virus, Equine Arteritis
+D007240	Equartevirus	B04	-	Viruses, Equine Arteritis
+D007256	Information Systems	L01	-	Data System
+D007256	Information Systems	L01	-	Data Systems
+D007256	Information Systems	L01	-	System, Data
+D007256	Information Systems	L01	-	Systems, Data
+D007345	Insurance Claim Review	N03	+	Analyses, Insurance Claims
+D007345	Insurance Claim Review	N03	+	Analysis, Insurance Claims
+D007345	Insurance Claim Review	N03	+	Claims Analyses, Insurance
+D007345	Insurance Claim Review	N03	+	Claims Analysis, Insurance
+D007345	Insurance Claim Review	N03	+	Insurance Claims Analyses
+D007345	Insurance Claim Review	N03	+	Insurance Claims Analysis
+D007389	Internal-External Control	F01	+	Control, External-Internal
+D007389	Internal-External Control	F01	+	Controls, External-Internal
+D007389	Internal-External Control	F01	+	External-Internal Control
+D007389	Internal-External Control	F01	+	Sense of Control
+D007389	Internal-External Control	F01	-	Control, Internal-External
+D007389	Internal-External Control	F01	-	Internal External Control
+D007487	Ipodate	D02	+	3-(3-(Dimethylaminomethylideneamino)-2,4,6-triiodophenyl)propanoic acid
+D007487	Ipodate	D02	+	Benzenepropanoic acid, 3-(((dimethylamino)methylene)amino)-2,4,6-triiodo-
+D007487	Ipodate	D02	-	Sodium, Ipodate
+D007487	Ipodate	D02	-	SoluBiloptin
+D007564	Japan	Z01	+	Bonin Islands
+D007599	Judaism	K01	-	Ethic, Jewish
+D007599	Judaism	K01	-	Jewish Ethic
+D007619	Kartagener Syndrome	C08, C09, C14, C16	-	Ciliary Dyskinesia, Primary
+D007619	Kartagener Syndrome	C08, C09, C14, C16	-	Dyskinesia, Primary Ciliary
+D007619	Kartagener Syndrome	C08, C09, C14, C16	-	Primary Ciliary Dyskinesia
+D007656	Ketoglutaric Acids	D02	+	2 Ketoglutarate
+D007656	Ketoglutaric Acids	D02	+	2 Ketoglutaric Acid
+D007656	Ketoglutaric Acids	D02	+	2 Oxoglutarate
+D007656	Ketoglutaric Acids	D02	+	2 Oxoglutaric Acid
+D007656	Ketoglutaric Acids	D02	+	2-Ketoglutarate
+D007656	Ketoglutaric Acids	D02	+	2-Ketoglutaric Acid
+D007656	Ketoglutaric Acids	D02	+	2-Oxoglutarate
+D007656	Ketoglutaric Acids	D02	+	2-Oxoglutaric Acid
+D007656	Ketoglutaric Acids	D02	+	Calcium Ketoglutarate
+D007656	Ketoglutaric Acids	D02	+	Calcium alpha Ketoglutarate
+D007656	Ketoglutaric Acids	D02	+	Calcium alpha-Ketoglutarate
+D007656	Ketoglutaric Acids	D02	+	Oxogluric Acid
+D007656	Ketoglutaric Acids	D02	+	alpha Ketoglutarate
+D007656	Ketoglutaric Acids	D02	+	alpha Ketoglutaric Acid
+D007656	Ketoglutaric Acids	D02	+	alpha Ketoglutaric Acid, Diammonium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha Ketoglutaric Acid, Dipotassium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha Ketoglutaric Acid, Disodium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha Ketoglutaric Acid, Monopotassium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha Ketoglutaric Acid, Monosodium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha Ketoglutaric Acid, Potassium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha Ketoglutaric Acid, Sodium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha Oxoglutarate
+D007656	Ketoglutaric Acids	D02	+	alpha-Ketoglutarate
+D007656	Ketoglutaric Acids	D02	+	alpha-Ketoglutarate, Calcium
+D007656	Ketoglutaric Acids	D02	+	alpha-Ketoglutaric Acid
+D007656	Ketoglutaric Acids	D02	+	alpha-Ketoglutaric Acid, Calcium Salt (2:1)
+D007656	Ketoglutaric Acids	D02	+	alpha-Ketoglutaric Acid, Diammonium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha-Ketoglutaric Acid, Dipotassium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha-Ketoglutaric Acid, Disodium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha-Ketoglutaric Acid, Monopotassium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha-Ketoglutaric Acid, Monosodium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha-Ketoglutaric Acid, Potassium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha-Ketoglutaric Acid, Sodium Salt
+D007656	Ketoglutaric Acids	D02	+	alpha-Oxoglutarate
+D007656	Ketoglutaric Acids	D02	-	Acid, Ketoglutaric
+D007656	Ketoglutaric Acids	D02	-	Acids, Ketoglutaric
+D007774	Lactation	G08	+	Milk Secretion
+D007774	Lactation	G08	+	Milk Secretions
+D007845	Laughter	F01	-	Laughters
+D007972	Leukoplakia, Oral	C04, C07, C23	+	Keratoses, Oral
+D007972	Leukoplakia, Oral	C04, C07, C23	+	Oral Keratoses
+D007972	Leukoplakia, Oral	C04, C07, C23	+	Oral Keratosis
+D007993	Libraries, Medical	J03, L01	+	Biomedical Libraries
+D007993	Libraries, Medical	J03, L01	+	Biomedical Library
+D007993	Libraries, Medical	J03, L01	+	Libraries, Biomedical
+D007993	Libraries, Medical	J03, L01	+	Library, Biomedical
+D007996	Library Associations	L01	-	Association, Library
+D008016	Life Change Events	F01	-	Adverse Childhood Experience
+D008016	Life Change Events	F01	-	Adverse Childhood Experiences
+D008016	Life Change Events	F01	-	Childhood Experience, Adverse
+D008016	Life Change Events	F01	-	Childhood Experiences, Adverse
+D008080	Liposarcoma	C04	+	Atypical Lipomatous Tumor
+D008080	Liposarcoma	C04	+	Atypical Lipomatous Tumors
+D008080	Liposarcoma	C04	+	Lipomatous Tumor, Atypical
+D008080	Liposarcoma	C04	+	Liposarcoma, Well Differentiated
+D008080	Liposarcoma	C04	+	Well Differentiated Liposarcoma
+D008080	Liposarcoma	C04	+	Well Differentiated Liposarcomas
+D008080	Liposarcoma	C04	-	Liposarcomas, Dedifferentiated
+D008080	Liposarcoma	C04	-	Liposarcomas, Pleomorphic
+D008092	Literature, Medieval	K01	+	Literatures, Medieval
+D008092	Literature, Medieval	K01	+	Medieval Literatures
+D008105	Liver Cirrhosis, Biliary	C06	+	Biliary Cholangitis, Secondary
+D008105	Liver Cirrhosis, Biliary	C06	+	Billiary Cholangitis, Primary
+D008105	Liver Cirrhosis, Biliary	C06	+	Cholangitis, Primary Billiary
+D008105	Liver Cirrhosis, Biliary	C06	+	Cholangitis, Secondary Biliary
+D008105	Liver Cirrhosis, Biliary	C06	+	Primary Billiary Cholangitides
+D008105	Liver Cirrhosis, Biliary	C06	+	Primary Billiary Cholangitis
+D008105	Liver Cirrhosis, Biliary	C06	+	Secondary Biliary Cholangitides
+D008105	Liver Cirrhosis, Biliary	C06	+	Secondary Biliary Cholangitis
+D008136	Longevity	G07	+	Life Span
+D008136	Longevity	G07	+	Life Spans
+D008136	Longevity	G07	+	Lifespan
+D008136	Longevity	G07	+	Lifespans
+D008137	Longitudinal Studies	E05, N05, N06	+	Bogalusa Heart Studies
+D008137	Longitudinal Studies	E05, N05, N06	+	Bogalusa Heart Study
+D008137	Longitudinal Studies	E05, N05, N06	+	California Teachers Studies
+D008137	Longitudinal Studies	E05, N05, N06	+	California Teachers Study
+D008137	Longitudinal Studies	E05, N05, N06	+	Framingham Heart Studies
+D008137	Longitudinal Studies	E05, N05, N06	+	Framingham Heart Study
+D008137	Longitudinal Studies	E05, N05, N06	+	Heart Studies, Bogalusa
+D008137	Longitudinal Studies	E05, N05, N06	+	Heart Studies, Framingham
+D008137	Longitudinal Studies	E05, N05, N06	+	Heart Studies, Jackson
+D008137	Longitudinal Studies	E05, N05, N06	+	Heart Study, Bogalusa
+D008137	Longitudinal Studies	E05, N05, N06	+	Heart Study, Framingham
+D008137	Longitudinal Studies	E05, N05, N06	+	Heart Study, Jackson
+D008137	Longitudinal Studies	E05, N05, N06	+	Jackson Heart Studies
+D008137	Longitudinal Studies	E05, N05, N06	+	Jackson Heart Study
+D008137	Longitudinal Studies	E05, N05, N06	+	Studies, Bogalusa Heart
+D008137	Longitudinal Studies	E05, N05, N06	+	Studies, California Teachers
+D008137	Longitudinal Studies	E05, N05, N06	+	Studies, Jackson Heart
+D008137	Longitudinal Studies	E05, N05, N06	+	Study, Bogalusa Heart
+D008137	Longitudinal Studies	E05, N05, N06	+	Study, California Teachers
+D008137	Longitudinal Studies	E05, N05, N06	+	Syphilis Studies, Tuskegee
+D008137	Longitudinal Studies	E05, N05, N06	+	Syphilis Study, Tuskegee
+D008137	Longitudinal Studies	E05, N05, N06	+	Teachers Studies, California
+D008137	Longitudinal Studies	E05, N05, N06	+	Teachers Study, California
+D008137	Longitudinal Studies	E05, N05, N06	+	Tuskegee Syphilis Studies
+D008137	Longitudinal Studies	E05, N05, N06	+	Tuskegee Syphilis Study
+D008272	Mafenide	D02	-	Acetate, Mafenide
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Dysostoses, Mandibulofacial (MFD1)
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Dysostosis, Mandibulofacial (MFD1)
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Franceschetti Zwahlen Klein Syndrome
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Franceschetti-Zwahlen-Klein Syndromes
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Mandibulofacial Dysostoses (MFD1)
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Syndrome, Franceschetti-Zwahlen-Klein
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Syndrome, Treacher Collins-Franceschetti
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Syndromes, Franceschetti-Zwahlen-Klein
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Syndromes, Treacher Collins-Franceschetti
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Treacher Collins Franceschetti Syndrome
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Treacher Collins-Franceschetti Syndromes
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	-	Collins Syndrome, Treacher
+D008374	Manuscripts, Medical as Topic	L01	-	Manuscript, Medical
+D008374	Manuscripts, Medical as Topic	L01	-	Manuscripts, Medical
+D008374	Manuscripts, Medical as Topic	L01	-	Medical Manuscript
+D008374	Manuscripts, Medical as Topic	L01	-	Medical Manuscripts
+D008380	Marek Disease	C02, C15, C20, C22	-	Neurolymphomatoses
+D008380	Marek Disease	C02, C15, C20, C22	-	Neurolymphomatosis
+D008422	Materials Testing	E05	-	Testings, Hemocompatibility
+D008453	Maytansine	D02, D04	+	DMMO Maytansine
+D008453	Maytansine	D02, D04	+	DMMO-Maytansine
+D008453	Maytansine	D02, D04	+	N2'-Deacetyl-N2'-(4-mercapto-4-methyl-1-oxopentyl)maytansine
+D008463	Mebendazole	D02, D03	-	Vermin
+D008469	Meclofenamic Acid	D02	-	Anhydrous, Meclofenamate Sodium
+D008493	Medical Missions	I01	+	Medical Mission
+D008493	Medical Missions	I01	+	Medical Missions
+D008493	Medical Missions	I01	+	Mission, Medical
+D008493	Medical Missions	I01	+	Missions, Medical
+D008507	Medically Underserved Area	N03, N05	+	Medically Underserved Population
+D008507	Medically Underserved Area	N03, N05	+	Medically Underserved Populations
+D008507	Medically Underserved Area	N03, N05	+	Population, Medically Underserved
+D008507	Medically Underserved Area	N03, N05	+	Populations, Medically Underserved
+D008507	Medically Underserved Area	N03, N05	+	Underserved Population, Medically
+D008507	Medically Underserved Area	N03, N05	+	Underserved Populations, Medically
+D008508	Medication Errors	E02, N02	+	Drug Error, High-Alert
+D008508	Medication Errors	E02, N02	+	Error, LASA Medication
+D008508	Medication Errors	E02, N02	+	High Alert Drug Error
+D008508	Medication Errors	E02, N02	+	High Alert Medication Error
+D008508	Medication Errors	E02, N02	+	High-Alert Drug Error
+D008508	Medication Errors	E02, N02	+	High-Alert Drug Errors
+D008508	Medication Errors	E02, N02	+	High-Alert Medication Error
+D008508	Medication Errors	E02, N02	+	High-Alert Medication Errors
+D008508	Medication Errors	E02, N02	+	LASA Medication Error
+D008508	Medication Errors	E02, N02	+	LASA Medication Errors
+D008508	Medication Errors	E02, N02	+	Look Alike Drug Name Errors
+D008508	Medication Errors	E02, N02	+	Look Alike Sound Alike Drug Errors
+D008508	Medication Errors	E02, N02	+	Look Alike Sound Alike Drug Substitution Errors
+D008508	Medication Errors	E02, N02	+	Look Alike Sound Alike Medication Errors
+D008508	Medication Errors	E02, N02	+	Look-Alike Drug Name Errors
+D008508	Medication Errors	E02, N02	+	Look-Alike Sound-Alike Drug Errors
+D008508	Medication Errors	E02, N02	+	Look-Alike Sound-Alike Drug Substitution Errors
+D008508	Medication Errors	E02, N02	+	Look-Alike Sound-Alike Medication Errors
+D008508	Medication Errors	E02, N02	+	Lookalike Drug Name Errors
+D008508	Medication Errors	E02, N02	+	Lookalike Soundalike Drug Errors
+D008508	Medication Errors	E02, N02	+	Lookalike Soundalike Drug Substitution Errors
+D008508	Medication Errors	E02, N02	+	Lookalike Soundalike Medication Errors
+D008508	Medication Errors	E02, N02	+	Medication Error, High-Alert
+D008508	Medication Errors	E02, N02	+	Medication Error, LASA
+D008508	Medication Errors	E02, N02	+	Medication Errors, High-Alert
+D008508	Medication Errors	E02, N02	+	Medication Errors, LASA
+D008508	Medication Errors	E02, N02	-	Errors, Drug Use
+D008508	Medication Errors	E02, N02	-	Use Error, Drug
+D008508	Medication Errors	E02, N02	-	Use Errors, Drug
+D008528	Mefenamic Acid	D02	-	Acid, Mefenaminic
+D008528	Mefenamic Acid	D02	-	ApoMefenamic
+D008528	Mefenamic Acid	D02	-	Forte, Ponstan
+D008528	Mefenamic Acid	D02	-	NuMefenamic
+D008595	Menorrhagia	C13, C23	+	Heavy Menstrual Bleeding
+D008595	Menorrhagia	C13, C23	+	Heavy Period
+D008595	Menorrhagia	C13, C23	+	Heavy Periods
+D008595	Menorrhagia	C13, C23	+	Menstrual Bleeding, Heavy
+D008598	Menstruation	G08	-	Menstruations
+D008599	Menstruation Disturbances	C23	+	Irregular Menses
+D008599	Menstruation Disturbances	C23	+	Irregular Menstruation
+D008599	Menstruation Disturbances	C23	+	Irregularity, Menstrual
+D008599	Menstruation Disturbances	C23	+	Menses, Irregular
+D008599	Menstruation Disturbances	C23	+	Menstrual Irregularities
+D008599	Menstruation Disturbances	C23	+	Menstrual Irregularity
+D008599	Menstruation Disturbances	C23	+	Menstruation, Irregular
+D008599	Menstruation Disturbances	C23	-	Hypomenorrheas
+D008599	Menstruation Disturbances	C23	-	Menstruations, Retrograde
+D008599	Menstruation Disturbances	C23	-	Polymenorrheas
+D008599	Menstruation Disturbances	C23	-	Retrograde Menstruations
+D008619	Mepivacaine	D03	-	Braun, Mepivacaina
+D008619	Mepivacaine	D03	-	Hydrochloride, Mepivacaine
+D008619	Mepivacaine	D03	-	Monohydrochloride, Mepivacaine
+D008751	Methylene Blue	D02, D03	+	Basic Blue 9
+D008751	Methylene Blue	D02, D03	+	Blue 9, Basic
+D008751	Methylene Blue	D02, D03	+	Blue, Urolene
+D008777	Methyltestosterone	D04	+	Android (Methyltestoterone)
+D008777	Methyltestosterone	D04	-	Android
+D008790	Metoprolol	D02	-	BelocDuriles
+D008790	Metoprolol	D02	-	BetalocAstra
+D008790	Metoprolol	D02	-	CR-XL, Metoprolol
+D008790	Metoprolol	D02	-	Succinate, Metoprolol
+D008790	Metoprolol	D02	-	Tartrate, Metoprolol
+D008790	Metoprolol	D02	-	ToprolXL
+D008794	Metrizoic Acid	D02	-	Sodium, Metrizoate
+D008795	Metronidazole	D02, D03	-	Hydrochloride, Metronidazole
+D008795	Metronidazole	D02, D03	-	Monohydrochloride, Metronidazole
+D008795	Metronidazole	D02, D03	-	Phosphate, Metronidazole
+D008795	Metronidazole	D02, D03	-	Phosphoester, Metronidazole
+D008889	Military Personnel	M01	+	Deployment, Military
+D008889	Military Personnel	M01	+	Military Deployment
+D008926	Plicamycin	D02, D04, D09	-	Acid, Aureolic
+D009042	Motivation	F01	+	Expectation
+D009042	Motivation	F01	+	Expectations
+D009042	Motivation	F01	+	Motivations
+D009095	Mullerian Ducts	A16	+	Ducts, Muellerian
+D009095	Mullerian Ducts	A16	+	Muellerian Ducts
+D009241	Ipratropium	D02, D03	-	Anhydrous, Ipratropium Bromide
+D009241	Ipratropium	D02, D03	-	Bromide Anhydrous, Ipratropium
+D009241	Ipratropium	D02, D03	-	Bromide Monohydrate, Ipratropium
+D009241	Ipratropium	D02, D03	-	Monohydrate, Ipratropium Bromide
+D009266	Nalbuphine	D03, D04	-	Hydrochloride, Nalbuphine
+D009271	Naltrexone	D03, D04	-	Hydrochloride, Naltrexone
+D009292	Narcotic Antagonists	D27	+	Agents, Opioid Reversal
+D009292	Narcotic Antagonists	D27	+	Opioid Reversal Agents
+D009292	Narcotic Antagonists	D27	+	Reversal Agents, Opioid
+D009293	Opioid-Related Disorders	C25, F03	+	Abuse, Narcotic
+D009293	Opioid-Related Disorders	C25, F03	+	Abuses, Narcotic
+D009293	Opioid-Related Disorders	C25, F03	+	Addiction, Narcotic
+D009293	Opioid-Related Disorders	C25, F03	+	Addiction, Opioid
+D009293	Opioid-Related Disorders	C25, F03	+	Addictions, Narcotic
+D009293	Opioid-Related Disorders	C25, F03	+	Addictions, Opioid
+D009293	Opioid-Related Disorders	C25, F03	+	Dependence, Narcotic
+D009293	Opioid-Related Disorders	C25, F03	+	Dependence, Opioid
+D009293	Opioid-Related Disorders	C25, F03	+	Dependences, Narcotic
+D009293	Opioid-Related Disorders	C25, F03	+	Dependences, Opioid
+D009293	Opioid-Related Disorders	C25, F03	+	Narcotic Abuse
+D009293	Opioid-Related Disorders	C25, F03	+	Narcotic Abuses
+D009293	Opioid-Related Disorders	C25, F03	+	Narcotic Addiction
+D009293	Opioid-Related Disorders	C25, F03	+	Narcotic Addictions
+D009293	Opioid-Related Disorders	C25, F03	+	Narcotic Dependence
+D009293	Opioid-Related Disorders	C25, F03	+	Narcotic Dependences
+D009293	Opioid-Related Disorders	C25, F03	+	Opioid Addiction
+D009293	Opioid-Related Disorders	C25, F03	+	Opioid Addictions
+D009293	Opioid-Related Disorders	C25, F03	+	Opioid Dependence
+D009293	Opioid-Related Disorders	C25, F03	+	Opioid Dependences
+D009293	Opioid-Related Disorders	C25, F03	+	Opioid Related Disorders
+D009293	Opioid-Related Disorders	C25, F03	+	Opioid-Related Disorder
+D009293	Opioid-Related Disorders	C25, F03	-	Disorder, Opioid-Related
+D009294	Narcotics	D27	-	Abuse, Narcotic
+D009294	Narcotics	D27	-	Addiction, Narcotic
+D009294	Narcotics	D27	-	Dependence, Narcotic
+D009294	Narcotics	D27	-	Narcotic Abuse
+D009294	Narcotics	D27	-	Narcotic Addiction
+D009294	Narcotics	D27	-	Narcotic Dependence
+D009297	Nasal Mucosa	A04, A10	-	Membranes, Schneiderian
+D009297	Nasal Mucosa	A04, A10	-	Schneiderian Membranes
+D009321	Natural Childbirth	G08	+	Lamaze Technique
+D009321	Natural Childbirth	G08	+	Technique, Lamaze
+D009321	Natural Childbirth	G08	+	Water Birth
+D009321	Natural Childbirth	G08	+	Water Births
+D009321	Natural Childbirth	G08	+	Waterbirth
+D009355	Neomycin	D09	-	Palmitate, Neomycin
+D009355	Neomycin	D09	-	Sulfate, Fradiomycin
+D009355	Neomycin	D09	-	Sulfate, Neomycin
+D009442	Neurilemmoma	C04	-	MPNST
+D009442	Neurilemmoma	C04	-	MPNSTs
+D009442	Neurilemmoma	C04	-	Malignant Neurilemmoma
+D009442	Neurilemmoma	C04	-	Malignant Neurilemmomas
+D009442	Neurilemmoma	C04	-	Malignant Neurilemoma
+D009442	Neurilemmoma	C04	-	Malignant Neurilemomas
+D009442	Neurilemmoma	C04	-	Malignant Peripheral Nerve Sheath Tumors
+D009442	Neurilemmoma	C04	-	Malignant Schwannoma
+D009442	Neurilemmoma	C04	-	Malignant Schwannomas
+D009442	Neurilemmoma	C04	-	Neurilemmoma, Malignant
+D009442	Neurilemmoma	C04	-	Neurilemmomas, Malignant
+D009442	Neurilemmoma	C04	-	Neurilemmosarcoma
+D009442	Neurilemmoma	C04	-	Neurilemmosarcomas
+D009442	Neurilemmoma	C04	-	Neurilemoma, Malignant
+D009442	Neurilemmoma	C04	-	Neurilemomas, Malignant
+D009442	Neurilemmoma	C04	-	Peripheral Nerve Sheath Tumors, Malignant
+D009442	Neurilemmoma	C04	-	Schwannoma, Malignant
+D009442	Neurilemmoma	C04	-	Schwannomas, Malignant
+D009442	Neurilemmoma	C04	-	Schwannomatoses, Plexiform
+D009494	Neurosyphilis	C01, C10	+	General Paralysis of the Insane
+D009538	Nicotine	D03	-	Bitartrate, Nicotine
+D009538	Nicotine	D03	-	Tartrate, Nicotine
+D009582	Nitrofurantoin	D02, D03	-	Monohydrate Nitrofurantoin
+D009629	Person-Centered Psychotherapy	F04	+	Person Centered Psychotherapy
+D009629	Person-Centered Psychotherapy	F04	+	Person-Centered Psychotherapies
+D009629	Person-Centered Psychotherapy	F04	+	Person-Centered Psychotherapy
+D009629	Person-Centered Psychotherapy	F04	+	Psychotherapies, Person-Centered
+D009629	Person-Centered Psychotherapy	F04	+	Psychotherapy, Person-Centered
+D009629	Person-Centered Psychotherapy	F04	-	Person Centered Therapy
+D009629	Person-Centered Psychotherapy	F04	-	Person-Centered Therapies
+D009629	Person-Centered Psychotherapy	F04	-	Person-Centered Therapy
+D009629	Person-Centered Psychotherapy	F04	-	Therapies, Person-Centered
+D009629	Person-Centered Psychotherapy	F04	-	Therapy, Person-Centered
+D009638	Norepinephrine	D02	-	Bitartrate, Levophed
+D009638	Norepinephrine	D02	-	Bitartrate, Noradrenaline
+D009638	Norepinephrine	D02	-	Bitartrate, Norepinephrine
+D009638	Norepinephrine	D02	-	Hydrochloride, Norepinephrine
+D009638	Norepinephrine	D02	-	renaudin, Noradrénaline tartrate
+D009638	Norepinephrine	D02	-	tartrate renaudin, Noradrénaline
+D009705	Nucleosides	D09, D13	+	Analogs, Nucleoside
+D009705	Nucleosides	D09, D13	+	Nucleoside Analogs
+D009728	Nursing Assistants	M01, N02	+	Assistant, Nursing
+D009728	Nursing Assistants	M01, N02	+	Assistants, Nursing
+D009728	Nursing Assistants	M01, N02	+	Nursing Assistant
+D009728	Nursing Assistants	M01, N02	+	Nursing Assistants
+D009728	Nursing Assistants	M01, N02	-	Aide, Nurses'
+D009757	Nylons	D05, D25, J01	+	Supramids
+D009812	Odorants	G16, N06	+	Aroma
+D009812	Odorants	G16, N06	+	Aromas
+D009812	Odorants	G16, N06	+	Fragrance
+D009812	Odorants	G16, N06	+	Fragrances
+D009812	Odorants	G16, N06	+	Scent
+D009812	Odorants	G16, N06	+	Scents
+D009968	Orthodontic Appliances, Removable	E06	+	Aligner Appliance, Clear
+D009968	Orthodontic Appliances, Removable	E06	+	Aligner Appliances, Clear
+D009968	Orthodontic Appliances, Removable	E06	+	Appliance, Clear Aligner
+D009968	Orthodontic Appliances, Removable	E06	+	Appliances, Clear Aligner
+D009968	Orthodontic Appliances, Removable	E06	+	Brace, Clean Dental
+D009968	Orthodontic Appliances, Removable	E06	+	Brace, Clear Dental
+D009968	Orthodontic Appliances, Removable	E06	+	Braces, Clean Dental
+D009968	Orthodontic Appliances, Removable	E06	+	Braces, Clear Dental
+D009968	Orthodontic Appliances, Removable	E06	+	Clean Dental Brace
+D009968	Orthodontic Appliances, Removable	E06	+	Clean Dental Braces
+D009968	Orthodontic Appliances, Removable	E06	+	Clear Aligner Appliance
+D009968	Orthodontic Appliances, Removable	E06	+	Clear Aligner Appliances
+D009968	Orthodontic Appliances, Removable	E06	+	Clear Dental Brace
+D009968	Orthodontic Appliances, Removable	E06	+	Clear Dental Braces
+D009968	Orthodontic Appliances, Removable	E06	+	Dental Brace, Clean
+D009968	Orthodontic Appliances, Removable	E06	+	Dental Brace, Clear
+D009968	Orthodontic Appliances, Removable	E06	+	Dental Braces, Clean
+D009968	Orthodontic Appliances, Removable	E06	+	Dental Braces, Clear
+D009968	Orthodontic Appliances, Removable	E06	+	Invisalign
+D009968	Orthodontic Appliances, Removable	E06	+	Invisaligns
+D010015	Osteolysis, Essential	C05	+	Gorham Stout Disease
+D010015	Osteolysis, Essential	C05	+	Gorham's Disease
+D010015	Osteolysis, Essential	C05	+	Gorhams Disease
+D010015	Osteolysis, Essential	C05	-	Bone Disease, Disappearing
+D010015	Osteolysis, Essential	C05	-	Osteolyses, Idiopathic Multicentric
+D010015	Osteolysis, Essential	C05	-	Osteolyses, Massive
+D010118	Oxytetracycline	D02, D04	-	Anhydrous Oxytetracycline
+D010118	Oxytetracycline	D02, D04	-	Anhydrous, Oxytetracycline
+D010118	Oxytetracycline	D02, D04	-	Calcium, Oxytetracycline
+D010118	Oxytetracycline	D02, D04	-	Dihydrate, Oxytetracycline
+D010118	Oxytetracycline	D02, D04	-	Hydrochloride, Oxytetracycline
+D010118	Oxytetracycline	D02, D04	-	Monohydrochloride, Oxytetracycline
+D010118	Oxytetracycline	D02, D04	-	Sodium Salt Oxytetracycline
+D010166	Palliative Care	E02, N02	+	Palliative Supportive Care
+D010166	Palliative Care	E02, N02	+	Supportive Care, Palliative
+D010303	Paromomycin	D09	-	Phosphate, Paromomycin
+D010303	Paromomycin	D09	-	Sulfate, Paromomycin
+D010368	Pectins	D05, D09, D20	+	Calcium Pectinate
+D010368	Pectins	D05, D09, D20	+	Methoxy Pectin
+D010368	Pectins	D05, D09, D20	+	Methoxylpectin
+D010368	Pectins	D05, D09, D20	+	Methoxypectin
+D010368	Pectins	D05, D09, D20	+	Pectin
+D010368	Pectins	D05, D09, D20	+	Pectin, Methoxy
+D010368	Pectins	D05, D09, D20	+	Pectinate, Calcium
+D010368	Pectins	D05, D09, D20	+	Pectinate, Zinc
+D010368	Pectins	D05, D09, D20	+	Pectinic Acid
+D010368	Pectins	D05, D09, D20	+	Zinc Pectinate
+D010456	Peptides, Cyclic	D04, D12	+	Circular Peptides
+D010456	Peptides, Cyclic	D04, D12	+	Orbitides
+D010456	Peptides, Cyclic	D04, D12	+	Peptides, Circular
+D010550	Personal Space	F01	+	Peripersonal Space
+D010550	Personal Space	F01	+	Peripersonal Spaces
+D010550	Personal Space	F01	+	Space, Peripersonal
+D010550	Personal Space	F01	+	Spaces, Peripersonal
+D010603	Pharmacopoeias, Homeopathic as Topic	L01	+	Homeopathic Pharmacopoeias as Topic
+D010603	Pharmacopoeias, Homeopathic as Topic	L01	+	Pharmacopoeias, Homeopathic as Topic
+D010603	Pharmacopoeias, Homeopathic as Topic	L01	-	Homeopathic Pharmacopoeia
+D010603	Pharmacopoeias, Homeopathic as Topic	L01	-	Homeopathic Pharmacopoeias
+D010603	Pharmacopoeias, Homeopathic as Topic	L01	-	Pharmacopoeia, Homeopathic
+D010603	Pharmacopoeias, Homeopathic as Topic	L01	-	Pharmacopoeias, Homeopathic
+D010710	Phosphates	D01	+	Phosphate
+D010758	Phosphorus	D01	+	Black Phosphorus
+D010758	Phosphorus	D01	+	Phosphorus, Black
+D010758	Phosphorus	D01	+	Phosphorus, White
+D010758	Phosphorus	D01	+	Phosphorus, Yellow
+D010758	Phosphorus	D01	+	White Phosphorus
+D010758	Phosphorus	D01	+	Yellow Phosphorus
+D010802	Phylogeny	G05, G16, L01	+	Phylogenomic
+D010802	Phylogeny	G05, G16, L01	+	Phylogenomics
+D010807	Physical Endurance	G11, I03	+	Physical Stamina
+D010807	Physical Endurance	G11, I03	+	Stamina, Physical
+D010807	Physical Endurance	G11, I03	-	Endurances, Physical
+D010807	Physical Endurance	G11, I03	-	Physical Endurances
+D010870	Pineal Gland	A06, A08	-	Cerebri, Epiphysis
+D010870	Pineal Gland	A06, A08	-	Corpus Pineales
+D011092	Polyethylene Glycols	D02, D05, D25, J01	+	Carbowax
+D011092	Polyethylene Glycols	D02, D05, D25, J01	+	Polyglycol
+D011092	Polyethylene Glycols	D02, D05, D25, J01	+	Polyglycols
+D011092	Polyethylene Glycols	D02, D05, D25, J01	-	Tritons
+D011112	Polymyxin B	D04, D10, D12	-	Sulfate, Polymyxin B
+D011128	Polyradiculopathy	C10	-	Cauda Equina Syndrome
+D011128	Polyradiculopathy	C10	-	Cauda Equina Syndromes
+D011128	Polyradiculopathy	C10	-	Syndrome, Cauda Equina
+D011128	Polyradiculopathy	C10	-	Syndromes, Cauda Equina
+D011187	Posture	G11	-	Position, Seated
+D011187	Posture	G11	-	Position, Sitting
+D011187	Posture	G11	-	Position, Standing
+D011187	Posture	G11	-	Positions, Seated
+D011187	Posture	G11	-	Positions, Sitting
+D011187	Posture	G11	-	Positions, Standing
+D011187	Posture	G11	-	Seated Position
+D011187	Posture	G11	-	Seated Positions
+D011187	Posture	G11	-	Sitting Position
+D011187	Posture	G11	-	Sitting Positions
+D011187	Posture	G11	-	Standing Position
+D011187	Posture	G11	-	Standing Positions
+D011205	Povidone	D02, D03, D05, D25, J01	-	40s, Bolinan
+D011205	Povidone	D02, D03, D05, D25, J01	-	Arufils
+D011205	Povidone	D02, D03, D05, D25, J01	-	Bolinan 40s
+D011205	Povidone	D02, D03, D05, D25, J01	-	Bolinans
+D011205	Povidone	D02, D03, D05, D25, J01	-	Crospovidones
+D011205	Povidone	D02, D03, D05, D25, J01	-	Duratears Frees
+D011205	Povidone	D02, D03, D05, D25, J01	-	Enterodezs
+D011205	Povidone	D02, D03, D05, D25, J01	-	Frees, Duratears
+D011205	Povidone	D02, D03, D05, D25, J01	-	Kollidons
+D011205	Povidone	D02, D03, D05, D25, J01	-	Lacophtals
+D011205	Povidone	D02, D03, D05, D25, J01	-	Lagrifilms
+D011205	Povidone	D02, D03, D05, D25, J01	-	Lagrima, Liquifilm
+D011205	Povidone	D02, D03, D05, D25, J01	-	Liquifilm Lagrima
+D011205	Povidone	D02, D03, D05, D25, J01	-	Nutriviscs
+D011205	Povidone	D02, D03, D05, D25, J01	-	Oculotects
+D011205	Povidone	D02, D03, D05, D25, J01	-	Ophtioles, Vidisic PVP
+D011205	Povidone	D02, D03, D05, D25, J01	-	PVP Ophtioles, Vidisic
+D011205	Povidone	D02, D03, D05, D25, J01	-	Peristons
+D011205	Povidone	D02, D03, D05, D25, J01	-	Plasdones
+D011205	Povidone	D02, D03, D05, D25, J01	-	Polvidones
+D011205	Povidone	D02, D03, D05, D25, J01	-	Polyplasdone XLs
+D011205	Povidone	D02, D03, D05, D25, J01	-	Polyvinylpyrrolidones
+D011205	Povidone	D02, D03, D05, D25, J01	-	Povidones
+D011205	Povidone	D02, D03, D05, D25, J01	-	Povidones, Unspecified
+D011205	Povidone	D02, D03, D05, D25, J01	-	Protagents
+D011205	Povidone	D02, D03, D05, D25, J01	-	Unifluids
+D011205	Povidone	D02, D03, D05, D25, J01	-	Unspecified Povidones
+D011205	Povidone	D02, D03, D05, D25, J01	-	Vidisic PVP Ophtioles
+D011205	Povidone	D02, D03, D05, D25, J01	-	XLs, Polyplasdone
+D011251	Pregnancy Complications, Infectious	C01, C13	+	Maternal Sepsis
+D011251	Pregnancy Complications, Infectious	C01, C13	+	Sepsis during Pregnancy
+D011251	Pregnancy Complications, Infectious	C01, C13	+	Sepsis in Pregnancies
+D011251	Pregnancy Complications, Infectious	C01, C13	+	Sepsis in Pregnancy
+D011251	Pregnancy Complications, Infectious	C01, C13	+	Sepsis, Maternal
+D011251	Pregnancy Complications, Infectious	C01, C13	-	Complication, Infectious Pregnancy
+D011251	Pregnancy Complications, Infectious	C01, C13	-	Pregnancies, Infectious Complications
+D011464	Epoprostenol	D10, D23	+	Veletri
+D011464	Epoprostenol	D10, D23	-	PGI2
+D011464	Epoprostenol	D10, D23	-	PGX
+D011484	Protein-Arginine N-Methyltransferases	D08	+	Type I Protein Arginine Methyltransferase
+D011484	Protein-Arginine N-Methyltransferases	D08	+	Type I Protein Arginine N Methyltransferase
+D011484	Protein-Arginine N-Methyltransferases	D08	+	Type I Protein Arginine N-Methyltransferase
+D011484	Protein-Arginine N-Methyltransferases	D08	+	Type II Protein Arginine Methyltransferase
+D011484	Protein-Arginine N-Methyltransferases	D08	-	Histone Arginine N Methyltransferase
+D011484	Protein-Arginine N-Methyltransferases	D08	-	Histone-Arginine N-Methyltransferase
+D011484	Protein-Arginine N-Methyltransferases	D08	-	N-Methyltransferase, Histone-Arginine
+D011484	Protein-Arginine N-Methyltransferases	D08	-	N-Methyltransferase, Protein-Arginine
+D011484	Protein-Arginine N-Methyltransferases	D08	-	N-Methyltransferases, Protein-Arginine
+D011593	Psychology, Social	F01, F04	+	Perceptual Psychology
+D011593	Psychology, Social	F01, F04	+	Psychology, Perceptual
+D011593	Psychology, Social	F01, F04	-	Psychologies, Social
+D011593	Psychology, Social	F01, F04	-	Social Psychologies
+D011629	Puberty, Precocious	C19	+	Central Precocious Puberties
+D011629	Puberty, Precocious	C19	+	Central Precocious Puberty
+D011629	Puberty, Precocious	C19	+	Familial Precocious Puberties
+D011629	Puberty, Precocious	C19	+	Familial Precocious Puberty
+D011629	Puberty, Precocious	C19	+	Idiopathic Sexual Precocities
+D011629	Puberty, Precocious	C19	+	Idiopathic Sexual Precocity
+D011629	Puberty, Precocious	C19	+	Male-Limited Precocious Puberties
+D011629	Puberty, Precocious	C19	+	Male-Limited Precocious Puberty
+D011629	Puberty, Precocious	C19	+	Praecox, Pubertas
+D011629	Puberty, Precocious	C19	+	Precocious Puberties
+D011629	Puberty, Precocious	C19	+	Precocious Puberties, Central
+D011629	Puberty, Precocious	C19	+	Precocious Puberties, Familial
+D011629	Puberty, Precocious	C19	+	Precocious Puberties, Male-Limited
+D011629	Puberty, Precocious	C19	+	Precocious Puberty, Central
+D011629	Puberty, Precocious	C19	+	Precocious Puberty, Familial
+D011629	Puberty, Precocious	C19	+	Precocious Puberty, Male Limited
+D011629	Puberty, Precocious	C19	+	Precocious Puberty, Male-Limited
+D011629	Puberty, Precocious	C19	+	Precocities, Idiopathic Sexual
+D011629	Puberty, Precocious	C19	+	Precocities, Sexual
+D011629	Puberty, Precocious	C19	+	Precocity, Idiopathic Sexual
+D011629	Puberty, Precocious	C19	+	Precocity, Sexual
+D011629	Puberty, Precocious	C19	+	Pubertas Praecox
+D011629	Puberty, Precocious	C19	+	Puberties, Central Precocious
+D011629	Puberty, Precocious	C19	+	Puberties, Familial Precocious
+D011629	Puberty, Precocious	C19	+	Puberties, Male-Limited Precocious
+D011629	Puberty, Precocious	C19	+	Puberties, Precocious
+D011629	Puberty, Precocious	C19	+	Puberty, Central Precocious
+D011629	Puberty, Precocious	C19	+	Puberty, Familial Precocious
+D011629	Puberty, Precocious	C19	+	Puberty, Male-Limited Precocious
+D011629	Puberty, Precocious	C19	+	Sexual Precocities
+D011629	Puberty, Precocious	C19	+	Sexual Precocities, Idiopathic
+D011629	Puberty, Precocious	C19	+	Sexual Precocity
+D011629	Puberty, Precocious	C19	+	Sexual Precocity, Idiopathic
+D011629	Puberty, Precocious	C19	+	Testotoxicosis
+D011645	Puerperal Infection	C01, C13	+	Postpartum Sepses
+D011645	Puerperal Infection	C01, C13	+	Postpartum Sepsis
+D011645	Puerperal Infection	C01, C13	+	Sepses, Postpartum
+D011645	Puerperal Infection	C01, C13	+	Sepsis, Postpartum
+D011697	Purpura, Thrombotic Thrombocytopenic	C15, C23	-	Disease, Moschcowitz
+D011697	Purpura, Thrombotic Thrombocytopenic	C15, C23	-	Disease, Moschkowitz
+D011697	Purpura, Thrombotic Thrombocytopenic	C15, C23	-	Syndrome, Schulman-Upshaw
+D011697	Purpura, Thrombotic Thrombocytopenic	C15, C23	-	Syndrome, Upshaw-Schulman
+D011756	Diphosphates	D01	+	Pyrophosphate Analogs
+D011787	Quality of Health Care	N04, N05	-	Care Qualities
+D011822	Race Relations	I01	+	Interracial Relation
+D011822	Race Relations	I01	+	Interracial Relations
+D011822	Race Relations	I01	+	Racial Relations
+D011822	Race Relations	I01	+	Relation, Interracial
+D011822	Race Relations	I01	+	Relations, Interracial
+D011822	Race Relations	I01	+	Relations, Racial
+D011878	Radiotherapy	E02	+	Radiation Treatment
+D011878	Radiotherapy	E02	+	Radiation Treatments
+D011878	Radiotherapy	E02	+	Treatment, Radiation
+D011904	Rare Books	L01	-	Book, Rare
+D011904	Rare Books	L01	-	Books, Rare
+D011932	Reading	L01	-	Readings
+D011996	Records	E05, L01, N04, N05, N06	+	Record
+D011996	Records	E05, L01, N04, N05, N06	+	Records
+D011996	Records	E05, L01, N04, N05, N06	-	Forms as Topic
+D011996	Records	E05, L01, N04, N05, N06	-	Forms as Topics
+D012174	Retinitis Pigmentosa	C11, C16	-	Rod Cone Dystrophies
+D012174	Retinitis Pigmentosa	C11, C16	-	Rod Cone Dystrophy
+D012174	Retinitis Pigmentosa	C11, C16	-	Rod-Cone Dystrophies
+D012174	Retinitis Pigmentosa	C11, C16	-	Rod-Cone Dystrophy
+D012175	Retinoblastoma	C04, C11	+	Cancer, Retinoblastoma Eye
+D012175	Retinoblastoma	C04, C11	+	Cancers, Retinoblastoma Eye
+D012175	Retinoblastoma	C04, C11	+	Eye Cancers, Retinoblastoma
+D012175	Retinoblastoma	C04, C11	+	Retinoblastoma Eye Cancer
+D012175	Retinoblastoma	C04, C11	+	Retinoblastoma Eye Cancers
+D012337	RNA, Ribosomal, 18S	D13	+	18S RRNA
+D012338	RNA, Ribosomal, 23S	D13	+	23S RRNA
+D012339	RNA, Ribosomal, 28S	D13	+	28S RRNA
+D012340	RNA, Ribosomal, 5.8S	D13	+	5.8S RRNA
+D012341	RNA, Ribosomal, 5S	D13	+	5S RRNA
+D012454	Salamandra	B01	-	Salamandras
+D012572	School Health Services	N02	+	Health Service, School-Based
+D012572	School Health Services	N02	+	Health Services, School-Based
+D012572	School Health Services	N02	+	School Based Health Services
+D012572	School Health Services	N02	+	School-Based Health Service
+D012572	School Health Services	N02	+	School-Based Health Services
+D012572	School Health Services	N02	+	Service, School-Based Health
+D012572	School Health Services	N02	+	Services, School-Based Health
+D012572	School Health Services	N02	-	Health, School
+D012572	School Health Services	N02	-	School Health
+D012601	Scopolamine	D02, D03	-	BoroScopol
+D012601	Scopolamine	D02, D03	-	Hydrobromide, Scopolamine
+D012642	Selegiline	D02	-	Hydrochloride, Selegiline
+D012649	Self Concept	F01	+	Confidence, Self
+D012649	Self Concept	F01	+	Self Confidence
+D012649	Self Concept	F01	-	Concepts, Self
+D012649	Self Concept	F01	-	Esteems, Self
+D012649	Self Concept	F01	-	Self Concepts
+D012676	Senna Extract	D02, D20	-	Sennosides
+D012722	Sewage	D20	+	Sludge Flocs
+D012780	Short-Wave Therapy	E02	-	Wave Therapies, Short
+D012780	Short-Wave Therapy	E02	-	Wave Therapy, Short
+D012781	Shorthand	L01	-	Shorthands
+D012890	Sleep	F02, G11	-	Sleep, Slow Wave
+D012890	Sleep	F02, G11	-	Sleep, Slow-Wave
+D012890	Sleep	F02, G11	-	Slow-Wave Sleep
+D012894	Sleep Stages	F02, G11	+	N1 Sleep
+D012894	Sleep Stages	F02, G11	+	N1-Sleep
+D012894	Sleep Stages	F02, G11	+	N2 Sleep
+D012894	Sleep Stages	F02, G11	+	N2-Sleep
+D012894	Sleep Stages	F02, G11	+	NREM Stage 1
+D012894	Sleep Stages	F02, G11	+	NREM Stage 2
+D012894	Sleep Stages	F02, G11	-	Drowsiness
+D012894	Sleep Stages	F02, G11	-	Drowsinesses
+D012944	Social Support	I01	-	Social Network
+D012944	Social Support	I01	-	Social Networks
+D012965	Sodium Chloride	D01	-	Saline Solution
+D013013	Sorbose	D09	+	D Sorbose
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Analyses, Data
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Analysis, Data
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Analysis, Multiple Classification
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Correlation Studies
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Correlation Study
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Correlation of Data
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Data Analyses
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Data Analysis
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Data Correlation
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Data Correlations
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Studies, Correlation
+D013223	Statistics as Topic	E05, H01, N05, N06	-	Study, Correlation
+D013240	Stereotyping	F01	+	Stigmatization
+D013287	Street Drugs	D26	+	Club Drugs
+D013287	Street Drugs	D26	+	Drugs, Club
+D013312	Stress, Physiological	G07	+	Abiotic Stress
+D013312	Stress, Physiological	G07	+	Abiotic Stress Reaction
+D013312	Stress, Physiological	G07	+	Abiotic Stress Reactions
+D013312	Stress, Physiological	G07	+	Abiotic Stress Response
+D013312	Stress, Physiological	G07	+	Abiotic Stress Responses
+D013312	Stress, Physiological	G07	+	Abiotic Stresses
+D013312	Stress, Physiological	G07	+	Reaction, Abiotic Stress
+D013312	Stress, Physiological	G07	+	Reactions, Abiotic Stress
+D013312	Stress, Physiological	G07	+	Response, Abiotic Stress
+D013312	Stress, Physiological	G07	+	Stress, Abiotic
+D013312	Stress, Physiological	G07	+	Stresses, Abiotic
+D013312	Stress, Physiological	G07	-	Responses, Metabolic Stress
+D013312	Stress, Physiological	G07	-	Stress Responses, Metabolic
+D013312	Stress, Physiological	G07	-	Stresses, Biological
+D013312	Stress, Physiological	G07	-	Stresses, Metabolic
+D013315	Stress, Psychological	F01, F02	+	Psychological Stressor
+D013315	Stress, Psychological	F01, F02	+	Psychological Stressors
+D013315	Stress, Psychological	F01, F02	+	Stressor, Psychological
+D013315	Stress, Psychological	F01, F02	+	Stressors, Psychological
+D013315	Stress, Psychological	F01, F02	+	Sufferings
+D013390	Succinylcholine	D02	+	Dicholine Succinate
+D013390	Succinylcholine	D02	+	Succinate, Dicholine
+D013406	Suicide, Attempted	F01, I01	+	Parasuicide
+D013406	Suicide, Attempted	F01, I01	+	Parasuicides
+D013409	Sulfacetamide	D02	-	Monosodium Salt, Sulfacetamide
+D013409	Sulfacetamide	D02	-	Sodium, Sulfacetamide
+D013458	Sulfur Dioxide	D01	-	Anhydride, Sulfurous
+D013458	Sulfur Dioxide	D01	-	Dioxide, Sulfur
+D013974	Thyroxine	D06, D12	-	Deladande, Levothyroxin
+D013974	Thyroxine	D06, D12	-	Delalande, Levothyroxin
+D013974	Thyroxine	D06, D12	-	LThyroxin Henning
+D013974	Thyroxine	D06, D12	-	LThyroxin beta
+D013974	Thyroxine	D06, D12	-	Leo, Tiroxina
+D013974	Thyroxine	D06, D12	-	LevoT
+D013999	Timolol	D02, D03	+	2-Propanol, 1-((1,1-dimethylethyl)amino)-3-((4-(4-morpholinyl)-1,2,5-thiadiazol-3-yl)oxy)-, (S)-
+D013999	Timolol	D02, D03	-	Hemihydrate, Timolol
+D014016	Tissue Conditioning, Dental	E06	-	Conditionings, Tissue (Dental)
+D014016	Tissue Conditioning, Dental	E06	-	Tissue Conditionings (Dental)
+D014038	Toilet Facilities	J03, N06	+	Lavatories
+D014038	Toilet Facilities	J03, N06	+	Lavatory
+D014038	Toilet Facilities	J03, N06	+	Restroom
+D014038	Toilet Facilities	J03, N06	+	Restrooms
+D014041	Tokyo	Z01	-	Bonin Islands
+D014184	Transplantation, Homologous	E04	+	Allogeneic Grafting
+D014184	Transplantation, Homologous	E04	+	Grafting, Allogeneic
+D014237	Trichlormethiazide	D02, D03	-	Diurese
+D014284	Triiodothyronine	D06, D12	+	3,3',5-Triiodothyronine
+D014284	Triiodothyronine	D06, D12	+	Liothyronine Sodium
+D014480	United Nations	N03	-	ECWA
+D014480	United Nations	N03	-	FAO, United Nations
+D014480	United Nations	N03	-	Food and Agricultural Organization, United Nations
+D014480	United Nations	N03	-	UNESCO
+D014480	United Nations	N03	-	United Nations Educational, Scientific and Cultural Organization
+D014480	United Nations	N03	-	World Bank
+D014561	Urochordata	B01	+	Ascidiacea
+D014561	Urochordata	B01	+	Sea Squirt
+D014561	Urochordata	B01	+	Sea Squirts
+D014561	Urochordata	B01	+	Squirt, Sea
+D014561	Urochordata	B01	-	Ascidias
+D014561	Urochordata	B01	-	Tunicatas
+D014561	Urochordata	B01	-	Urochordatas
+D014599	Uterus	A05	+	Cornua, Uterine
+D014599	Uterus	A05	+	Fundus Uteri
+D014599	Uterus	A05	+	Fundus Uterus
+D014599	Uterus	A05	+	Fundus, Uterine
+D014599	Uterus	A05	+	Uteri, Fundus
+D014599	Uterus	A05	+	Uterine Cornua
+D014599	Uterus	A05	+	Uterine Fundus
+D014599	Uterus	A05	+	Uterus Cornua
+D014599	Uterus	A05	+	Womb
+D014599	Uterus	A05	+	Wombs
+D014635	Valproic Acid	D02, D10	-	Valproate, Calcium
+D014635	Valproic Acid	D02, D10	-	Valproate, Sodium
+D014763	Viral Matrix Proteins	D12	-	Granulin Matrix Proteins
+D014763	Viral Matrix Proteins	D12	-	M Protein, Viral
+D014763	Viral Matrix Proteins	D12	-	M Proteins, Viral
+D014763	Viral Matrix Proteins	D12	-	Matrix Proteins, Granulin
+D014763	Viral Matrix Proteins	D12	-	Matrix Proteins, Viral
+D014763	Viral Matrix Proteins	D12	-	Protein, Viral M
+D014763	Viral Matrix Proteins	D12	-	Proteins, Granulin Matrix
+D014763	Viral Matrix Proteins	D12	-	Proteins, Viral M
+D014763	Viral Matrix Proteins	D12	-	Proteins, Viral Matrix
+D014763	Viral Matrix Proteins	D12	-	Proteins, Viral Membrane
+D014857	Warfare	I01	-	War
+D014857	Warfare	I01	-	Wars
+D014925	Wit and Humor as Topic	F01, K01	+	Wit as Topic
+D014925	Wit and Humor as Topic	F01, K01	+	Wits
+D015122	Mercaptopurine	D02, D03	+	6H-Purine-6-thione, 1,7-dihydro-
+D015122	Mercaptopurine	D02, D03	-	Puri Nethol
+D015126	8,11,14-Eicosatrienoic Acid	D10	-	Acid, Dihomo-gamma-Linolenic
+D015126	8,11,14-Eicosatrienoic Acid	D10	-	Acid, Dihomogammalinolenic
+D015126	8,11,14-Eicosatrienoic Acid	D10	-	Acid, Homo-gamma Linolenic
+D015126	8,11,14-Eicosatrienoic Acid	D10	-	DHLA
+D015127	9,10-Dimethyl-1,2-benzanthracene	D02, D04	+	7,12-Dimethylbenz(a)anthracene
+D015127	9,10-Dimethyl-1,2-benzanthracene	D02, D04	-	DMBA
+D015283	Citalopram	D02, D03	+	Celexa
+D015283	Citalopram	D02, D03	+	Citalopram Hydrobromide
+D015283	Citalopram	D02, D03	+	Escitalopram Oxalate
+D015283	Citalopram	D02, D03	+	Seropram
+D015395	Histocompatibility Antigens Class I	D12, D23	+	Class I MHC Proteins
+D015395	Histocompatibility Antigens Class I	D12, D23	+	Class I Major Histocompatibility Molecules
+D015395	Histocompatibility Antigens Class I	D12, D23	+	MHC Class I Molecules
+D015395	Histocompatibility Antigens Class I	D12, D23	+	MHC I Molecules
+D015395	Histocompatibility Antigens Class I	D12, D23	+	MHC I Peptides
+D015395	Histocompatibility Antigens Class I	D12, D23	+	MHC-I Molecules
+D015395	Histocompatibility Antigens Class I	D12, D23	+	MHC-I Peptides
+D015395	Histocompatibility Antigens Class I	D12, D23	+	Molecules, MHC-I
+D015395	Histocompatibility Antigens Class I	D12, D23	+	Peptides, MHC-I
+D015395	Histocompatibility Antigens Class I	D12, D23	-	I Antigens, Class
+D015649	Pentostatin	D03, D13	+	Imidazo(4,5-d)(1,3)diazepin-8-ol, 3-(2-deoxy-beta-D-erythro-pentofuranosyl)-3,4,7,8-tetrahydro-, (R)-
+D015650	24,25-Dihydroxyvitamin D 3	D04, D10	+	24R,25 Dihydroxycholecalciferol
+D015740	Calcitonin Gene-Related Peptide	D12	+	alpha Calcitonin Gene Related Peptide
+D015740	Calcitonin Gene-Related Peptide	D12	+	alpha-Calcitonin Gene-Related Peptide
+D015740	Calcitonin Gene-Related Peptide	D12	+	beta Calcitonin Gene Related Peptide
+D015740	Calcitonin Gene-Related Peptide	D12	+	beta-Calcitonin Gene-Related Peptide
+D015740	Calcitonin Gene-Related Peptide	D12	-	Peptide, Calcitonin Gene-Related
+D015740	Calcitonin Gene-Related Peptide	D12	-	alpha CGRP
+D015740	Calcitonin Gene-Related Peptide	D12	-	beta CGRP
+D015773	Enalaprilat	D12	-	Anhydrous Enalaprilat Citrate
+D015773	Enalaprilat	D12	-	Anhydrous, Enalaprilat
+D015773	Enalaprilat	D12	-	Dihydrate, Enalaprilat
+D015775	Fractures, Stress	C26	+	Bone Stress Reaction
+D015775	Fractures, Stress	C26	+	Bone Stress Reactions
+D015775	Fractures, Stress	C26	+	Stress Reaction, Bone
+D015775	Fractures, Stress	C26	-	Fractures, Insufficiency
+D015897	Comorbidity	N05, N06	-	Comorbidities
+D016219	Immunotherapy, Adoptive	E02, E05	+	CAR T Cell Therapy
+D016219	Immunotherapy, Adoptive	E02, E05	+	CAR T-Cell Therapies
+D016219	Immunotherapy, Adoptive	E02, E05	+	CAR T-Cell Therapy
+D016219	Immunotherapy, Adoptive	E02, E05	+	Chimeric Antigen Receptor Therapy
+D016219	Immunotherapy, Adoptive	E02, E05	+	T-Cell Therapies, CAR
+D016219	Immunotherapy, Adoptive	E02, E05	+	T-Cell Therapy, CAR
+D016219	Immunotherapy, Adoptive	E02, E05	+	Therapies, CAR T-Cell
+D016219	Immunotherapy, Adoptive	E02, E05	+	Therapy, CAR T-Cell
+D016328	NF-kappa B	D12	+	Factor-Kappab, Nuclear
+D016328	NF-kappa B	D12	+	Nuclear Factor Kappab
+D016328	NF-kappa B	D12	+	Nuclear Factor-Kappab
+D016416	Meeting Abstract	V02	+	Meeting Abstract
+D016418	Legal Case	V02	+	Legal Case
+D016423	Congress	V02	+	Congress
+D016454	Review	V02	-	Review, Systematic
+D016563	Filoviridae	B04	+	Filovirus
+D016563	Filoviridae	B04	+	Filoviruses
+D016634	Radiosurgery	E02, E04, E05	-	Radiosurgeries
+D016642	Bupropion	D02	+	Zyban (Bupropion)
+D016649	Primary Ovarian Insufficiency	C13, C19	+	Fragile X Premature Ovarian Failure
+D016649	Primary Ovarian Insufficiency	C13, C19	+	Primary Ovarian Insufficiency, Fragile X Associated
+D016649	Primary Ovarian Insufficiency	C13, C19	+	Primary Ovarian Insufficiency, Fragile X-Associated
+D016649	Primary Ovarian Insufficiency	C13, C19	-	Insufficiency, Primary Ovarian
+D016712	Mupirocin	D02, D03, D10	+	Mupirocin Calcium
+D016712	Mupirocin	D02, D03, D10	-	Acid, Pseudomonic
+D016728	Self-Injurious Behavior	F01	-	Parasuicide
+D016728	Self-Injurious Behavior	F01	-	Parasuicides
+D016756	Immunoglobulins, Intravenous	D12	-	GlobulinN
+D016756	Immunoglobulins, Intravenous	D12	-	VenoglobulinI
+D016823	Volvocida	B01	+	Volvocidas
+D016823	Volvocida	B01	-	Chlamydomonadales
+D016896	Treatment Outcome	E01, N04, N05	-	Clinical Effectivenesses
+D016896	Treatment Outcome	E01, N04, N05	-	Effectivenesses, Clinical
+D016898	Interferon-alpha	D12, D23	-	IFN-alpha 2
+D016898	Interferon-alpha	D12, D23	-	IFN-alpha-2
+D016898	Interferon-alpha	D12, D23	-	Interferon alpha 2
+D016898	Interferon-alpha	D12, D23	-	Interferon alpha A
+D016898	Interferon-alpha	D12, D23	-	Interferon alpha-2
+D016898	Interferon-alpha	D12, D23	-	Interferon alpha-A
+D016898	Interferon-alpha	D12, D23	-	Interferon-alpha 2
+D016898	Interferon-alpha	D12, D23	-	LeIF A
+D016918	Arthritis, Reactive	C01, C05	+	Reiter's Syndrome
+D016918	Arthritis, Reactive	C01, C05	+	Reiters Syndrome
+D016918	Arthritis, Reactive	C01, C05	-	Disease, Reiter
+D016918	Arthritis, Reactive	C01, C05	-	Disease, Reiter's
+D016918	Arthritis, Reactive	C01, C05	-	Syndrome, Reiter
+D017245	Foscarnet	D02	-	Disodium Salt, Foscarnet
+D017245	Foscarnet	D02	-	Hexahydrate, Foscarnet Sodium
+D017245	Foscarnet	D02	-	Phosphonoformate, Trisodium
+D017245	Foscarnet	D02	-	Sodium Hexahydrate, Foscarnet
+D017245	Foscarnet	D02	-	Sodium, Foscarnet
+D017245	Foscarnet	D02	-	Trilithium Salt, Foscarnet
+D017245	Foscarnet	D02	-	Tripotassium Salt, Foscarnet
+D017245	Foscarnet	D02	-	Trisodium Salt, Foscarnet
+D017308	Etodolac	D03	-	AY24,236
+D017308	Etodolac	D03	-	AY24236
+D017308	Etodolac	D03	-	Acid, Etodolic
+D017315	Cilazapril	D03	-	Anhydrous, Cilazapril
+D017315	Cilazapril	D03	-	Hydrate, Cilazapril
+D017315	Cilazapril	D03	-	Monohydrate, Cilazapril
+D017315	Cilazapril	D03	-	Monohydrobromide, Cilazapril
+D017374	Paroxetine	D03	-	Hemihydrate Paroxetine Hydrochloride
+D017374	Paroxetine	D03	-	Hemihydrate, Paroxetine Hydrochloride
+D017374	Paroxetine	D03	-	Hydrochloride Hemihydrate, Paroxetine
+D017374	Paroxetine	D03	-	Hydrochloride, Hemihydrate Paroxetine
+D017671	Platinum Compounds	D01	+	Compounds, Plantinum-Containing
+D017671	Platinum Compounds	D01	+	Plantinum Containing Compounds
+D017671	Platinum Compounds	D01	+	Plantinum-Containing Compounds
+D017753	Ecosystem	G16, N06	+	Ecological Niche
+D017753	Ecosystem	G16, N06	+	Niche, Ecological
+D017756	Aquaculture	J01	+	Biofloc
+D017756	Aquaculture	J01	+	Bioflocs
+D017918	Orthohepadnavirus	B04	+	Ground Squirrel Hepatitis B Virus
+D017918	Orthohepadnavirus	B04	+	Ground Squirrel Hepatitis Virus
+D017918	Orthohepadnavirus	B04	-	Ground squirrel hepatitis B virus
+D018208	Liposarcoma, Myxoid	C04	+	Liposarcoma, Round Cell
+D018208	Liposarcoma, Myxoid	C04	+	Round Cell Liposarcoma
+D018208	Liposarcoma, Myxoid	C04	+	Round Cell Liposarcomas
+D018220	Fibroma, Desmoplastic	C04	+	Collagenous Fibroma
+D018220	Fibroma, Desmoplastic	C04	+	Collagenous Fibromas
+D018220	Fibroma, Desmoplastic	C04	+	Desmoplastic Fibroblastoma
+D018220	Fibroma, Desmoplastic	C04	+	Desmoplastic Fibroblastomas
+D018220	Fibroma, Desmoplastic	C04	+	Fibroblastoma, Desmoplastic
+D018220	Fibroma, Desmoplastic	C04	+	Fibroma, Collagenous
+D018220	Fibroma, Desmoplastic	C04	-	Fibromas, Desmoplastic
+D018227	Sarcoma, Clear Cell	C04	+	Clear Cell Sarcoma of Soft Tissue
+D018227	Sarcoma, Clear Cell	C04	+	Malignant Melanoma of Soft Parts
+D018227	Sarcoma, Clear Cell	C04	+	Melanoma of Soft Parts
+D018319	Neurofibrosarcoma	C04, C10	+	MPNST
+D018319	Neurofibrosarcoma	C04, C10	+	Malignant Neurilemmoma
+D018319	Neurofibrosarcoma	C04, C10	+	Malignant Neurilemmomas
+D018319	Neurofibrosarcoma	C04, C10	+	Malignant Neurilemoma
+D018319	Neurofibrosarcoma	C04, C10	+	Malignant Neurilemomas
+D018319	Neurofibrosarcoma	C04, C10	+	Malignant Peripheral Nerve Sheath Tumor
+D018319	Neurofibrosarcoma	C04, C10	+	Malignant Peripheral Nerve Sheath Tumors
+D018319	Neurofibrosarcoma	C04, C10	+	Malignant Schwannoma
+D018319	Neurofibrosarcoma	C04, C10	+	Malignant Schwannomas
+D018319	Neurofibrosarcoma	C04, C10	+	Neurilemmoma, Malignant
+D018319	Neurofibrosarcoma	C04, C10	+	Neurilemmosarcoma
+D018319	Neurofibrosarcoma	C04, C10	+	Neurilemmosarcomas
+D018319	Neurofibrosarcoma	C04, C10	+	Neurilemoma, Malignant
+D018319	Neurofibrosarcoma	C04, C10	+	Peripheral Nerve Sheath Tumors, Malignant
+D018319	Neurofibrosarcoma	C04, C10	+	Schwannoma, Malignant
+D018435	ATP Binding Cassette Transporter, Subfamily B	D12	+	ATP Binding Cassette Transporter, Subfamily B
+D018532	Peas	B01	+	Pisum
+D018532	Peas	B01	+	Pisums
+D018532	Peas	B01	+	sativum, Pisum
+D018552	Daucus carota	B01	+	Daucus
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Disease-Free Survivals
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Event Free Survival
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Event-Free Survival
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Event-Free Survivals
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Progression Free Survival
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Progression-Free Survival
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Progression-Free Survivals
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Survival, Event-Free
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Survival, Progression-Free
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Survivals, Disease-Free
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Survivals, Event-Free
+D018572	Disease-Free Survival	E01, E05, N05, N06	-	Survivals, Progression-Free
+D018664	Interleukin-12	D12, D23	-	p70, Interleukin-12
+D018697	Nootropic Agents	D27	+	Agents, Anti-Dementia
+D018697	Nootropic Agents	D27	+	Agents, Antidementia
+D018697	Nootropic Agents	D27	+	Agents, Procognitive
+D018697	Nootropic Agents	D27	+	Anti Dementia Agents
+D018697	Nootropic Agents	D27	+	Anti-Dementia Agents
+D018697	Nootropic Agents	D27	+	Antidementia Agents
+D018697	Nootropic Agents	D27	+	Procognitive Agents
+D018702	Filoviridae Infections	C02	+	Filovirus Infection
+D018702	Filoviridae Infections	C02	+	Filovirus Infections
+D018702	Filoviridae Infections	C02	+	Infection, Filovirus
+D018719	Receptor, ErbB-2	D08, D12, D23	+	Erb b2 Receptor Tyrosine Kinases
+D018719	Receptor, ErbB-2	D08, D12, D23	+	Erb-b2 Receptor Tyrosine Kinases
+D018796	Immunoconjugates	D12, D27	+	Antibody Drug Conjugates
+D018796	Immunoconjugates	D12, D27	+	Antibody-Drug Conjugates
+D018796	Immunoconjugates	D12, D27	+	Conjugates, Antibody-Drug
+D018869	Heat-Shock Response	G07	+	Heat Shock
+D018869	Heat-Shock Response	G07	+	Heat Shock Stress
+D018869	Heat-Shock Response	G07	+	Heat Shock Stresses
+D018869	Heat-Shock Response	G07	+	Heat Shocks
+D018869	Heat-Shock Response	G07	+	Heat Stress
+D018869	Heat-Shock Response	G07	+	Heat Stresses
+D018869	Heat-Shock Response	G07	+	Shock, Heat
+D018869	Heat-Shock Response	G07	+	Stress, Heat
+D018869	Heat-Shock Response	G07	+	Stress, Heat Shock
+D019015	Geologic Sediments	G01, G16	+	Marine OIl Snow
+D019015	Geologic Sediments	G01, G16	+	Marine Snow
+D019215	Biography	V01, V02	-	Current Biog-Obit
+D019263	Dysthymic Disorder	F03	+	Dysthymia and Chronic Depression
+D019263	Dysthymic Disorder	F03	+	Neurotic Depression, Persistent Depressive Disorder
+D019342	Acetic Acid	D02, D10	-	Acid Glacial, Acetic
+D019342	Acetic Acid	D02, D10	-	Acid, Acetic
+D019342	Acetic Acid	D02, D10	-	Acid, Glacial Acetic
+D019343	Citric Acid	D02	-	Acid Monohydrate, Citric
+D019343	Citric Acid	D02	-	Monohydrate, Citric Acid
+D019345	Zinc Acetate	D02	-	Acetate Anhydrous, Zinc
+D019345	Zinc Acetate	D02	-	Acetate Dihydrate, Zinc
+D019345	Zinc Acetate	D02	-	Acetate, Zinc
+D019345	Zinc Acetate	D02	-	Anhydrous, Zinc Acetate
+D019345	Zinc Acetate	D02	-	Dihydrate, Zinc Acetate
+D019346	Sodium Acetate	D02	-	Acetate Trihydrate, Sodium
+D019346	Sodium Acetate	D02	-	Acetate, Sodium
+D019346	Sodium Acetate	D02	-	Anhydrous Sodium Acetate
+D019346	Sodium Acetate	D02	-	Trihydrate, Sodium Acetate
+D019386	Alendronate	D02	-	4 Amino 1 Hydroxybutylidene 1,1 Biphosphonate
+D019386	Alendronate	D02	-	Bisphosphonate, Aminohydroxybutane
+D019386	Alendronate	D02	-	Sodium, Alendronate
+D019472	Universal Health Insurance	N03	+	Health Insurance, Universal
+D019472	Universal Health Insurance	N03	+	Insurance, Universal Health
+D019472	Universal Health Insurance	N03	+	Universal Health Insurance
+D019477	Portrait	V01, V02	+	Portrait
+D019478	Academic Dissertation	V02	+	Academic Dissertation
+D019479	Account Book	V02	+	Account Book
+D019480	Advertisement	V01, V02	+	Advertisement
+D019482	Almanac	V02	+	Almanac
+D019484	Address	V02	+	Address
+D019487	Annual Report	V02	+	Annual Report
+D019488	Architectural Drawing	V01, V02	+	Architectural Drawing
+D019492	Caricature	V01, V02	+	Caricature
+D019493	Cartoon	V02	+	Cartoon
+D019494	Catalog	V02	+	Catalog
+D019497	Diary	V02	+	Diary
+D019500	Encyclopedia	V02	+	Encyclopedia
+D019504	Eulogy	V02	+	Eulogy
+D019505	Funeral Sermon	V02	+	Funeral Sermon
+D019508	Guidebook	V02	+	Guidebook
+D019509	Herbal	V02	+	Herbal
+D019519	Poster	V02	+	Poster
+D019523	Sermon	V02	+	Sermon
+D019525	Price List	V02	+	Price List
+D019527	Prospectuses	V02	+	Prospectuse
+D019528	Lecture Note	V02	+	Lecture Note
+D019531	Lecture	V02	+	Lecture
+D019532	Maps	V01, V02	+	Map
+D019539	Pharmacopoeia	V02	+	Pharmacopoeia
+D019542	Programs	V02	+	Program
+D019546	Couples Therapy	F04	-	Couple Therapies
+D019546	Couples Therapy	F04	-	Therapies, Couples
+D019583	Dose Fractionation, Radiation	E02	+	Dose Fractionation, Radiation
+D019583	Dose Fractionation, Radiation	E02	+	Fractionation, Radiation Dose
+D019583	Dose Fractionation, Radiation	E02	+	Radiation Dose Fractionation
+D019583	Dose Fractionation, Radiation	E02	-	Dose Fractionation
+D019583	Dose Fractionation, Radiation	E02	-	Dose Fractionations
+D019583	Dose Fractionation, Radiation	E02	-	Fractionation, Dose
+D019583	Dose Fractionation, Radiation	E02	-	Fractionations, Dose
+D019657	Solanaceae	B01	-	Brugmansia
+D019657	Solanaceae	B01	-	Brugmansias
+D019660	Malvaceae	B01	+	Alcea
+D019660	Malvaceae	B01	+	Helictere
+D019660	Malvaceae	B01	+	Helicteres
+D019660	Malvaceae	B01	+	Hollyhock
+D019660	Malvaceae	B01	+	Hollyhocks
+D019660	Malvaceae	B01	+	Mansonia
+D019660	Malvaceae	B01	+	Sterculiaceae
+D019660	Malvaceae	B01	+	Waltheria
+D019660	Malvaceae	B01	-	Families, Mallow
+D019660	Malvaceae	B01	-	Family, Mallow
+D019736	Prostheses and Implants	E07	+	Endoprostheses
+D019736	Prostheses and Implants	E07	+	Endoprosthesis
+D019736	Prostheses and Implants	E07	+	Implant, Prosthetic
+D019736	Prostheses and Implants	E07	+	Implants, Prosthetic
+D019736	Prostheses and Implants	E07	+	Prosthetic Implant
+D019736	Prostheses and Implants	E07	+	Prosthetic Implants
+D019811	Hydroxylamine	D01	-	Chloride, Hydroxylammonium
+D019811	Hydroxylamine	D01	-	Hydrochloride, Hydroxylamine
+D019869	Phosphatidylinositol 3-Kinases	D08	+	3-Hydroxykinase, Phosphoinositide
+D019869	Phosphatidylinositol 3-Kinases	D08	+	Kinase, PI-3
+D019869	Phosphatidylinositol 3-Kinases	D08	+	Kinase, Phosphatidylinositol-3-OH
+D019869	Phosphatidylinositol 3-Kinases	D08	+	Kinases, Phosphoinositide 3
+D019869	Phosphatidylinositol 3-Kinases	D08	+	PI 3 Kinase
+D019869	Phosphatidylinositol 3-Kinases	D08	+	PI3 Kinase
+D019869	Phosphatidylinositol 3-Kinases	D08	+	Phosphatidylinositol 3 OH Kinase
+D019869	Phosphatidylinositol 3-Kinases	D08	+	Phosphoinositide 3 Hydroxykinase
+D019869	Phosphatidylinositol 3-Kinases	D08	+	Phosphoinositide 3 Kinases
+D019869	Phosphatidylinositol 3-Kinases	D08	+	PtdIns 3 Kinase
+D019869	Phosphatidylinositol 3-Kinases	D08	-	3-Kinases, PtdIns
+D019980	Amoxicillin-Potassium Clavulanate Combination	D02, D03, D26	-	Clavulanate-Amoxicillin Combination, Potassium
+D019980	Amoxicillin-Potassium Clavulanate Combination	D02, D03, D26	-	Combination, Potassium Clavulanate-Amoxicillin
+D019980	Amoxicillin-Potassium Clavulanate Combination	D02, D03, D26	-	Potentiated Amoxycillin, Clavulanate
+D019984	Quality Indicators, Health Care	N04	+	Health Metric
+D019984	Quality Indicators, Health Care	N04	+	Health Metrics
+D019984	Quality Indicators, Health Care	N04	+	Metrics, Health
+D020168	ATP Binding Cassette Transporter, Subfamily B, Member 1	D12	+	ATP Binding Cassette Transporter, Sub-Family B, Member 1
+D020168	ATP Binding Cassette Transporter, Subfamily B, Member 1	D12	+	ATP Binding Cassette Transporter, Subfamily B, Member 1
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Adolescent Myoclonic Epilepsies
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Epilepsies, Adolescent Myoclonic
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Epilepsies, Juvenile Myoclonic
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Epilepsies, Myoclonic Juvenile
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Juvenile Epilepsies, Myoclonic
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Juvenile Myoclonic Epilepsies
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Myoclonic Epilepsies, Adolescent
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Myoclonic Epilepsies, Juvenile
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Myoclonic Juvenile Epilepsies
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Panayiotopoulos Syndrome
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Panayiotopoulos Syndromes
+D020190	Myoclonic Epilepsy, Juvenile	C10	-	Petit Mals, Impulsive
+D020275	Guillain-Barre Syndrome	C10, C20	+	Familial Guillain-Barre Syndrome
+D020275	Guillain-Barre Syndrome	C10, C20	+	Familial Guillain-Barre Syndromes
+D020275	Guillain-Barre Syndrome	C10, C20	+	Guillain Barre Syndrome, Familial
+D020275	Guillain-Barre Syndrome	C10, C20	+	Guillain Barré Syndrome
+D020275	Guillain-Barre Syndrome	C10, C20	+	Guillain-Barre Syndromes, Familial
+D020275	Guillain-Barre Syndrome	C10, C20	+	Guillain-Barré Syndromes
+D020275	Guillain-Barre Syndrome	C10, C20	+	Infectious Polyneuritis, Acute
+D020275	Guillain-Barre Syndrome	C10, C20	+	Polyneuritis, Acute Infectious
+D020275	Guillain-Barre Syndrome	C10, C20	+	Syndrome, Familial Guillain-Barre
+D020275	Guillain-Barre Syndrome	C10, C20	+	Syndrome, Guillain-Barré
+D020275	Guillain-Barre Syndrome	C10, C20	+	Syndromes, Familial Guillain-Barre
+D020275	Guillain-Barre Syndrome	C10, C20	+	Syndromes, Guillain-Barré
+D020275	Guillain-Barre Syndrome	C10, C20	-	Acute, Inflammatory Polyneuropathy
+D020275	Guillain-Barre Syndrome	C10, C20	-	Inflammatory Polyneuropathy Acutes
+D020386	Isaacs Syndrome	C05, C10	-	Gamstorp-Wohlfart Syndromes
+D020386	Isaacs Syndrome	C05, C10	-	Syndromes, Gamstorp-Wohlfart
+D020386	Isaacs Syndrome	C05, C10	-	Syndromes, Isaacs-Mertens
+D020402	Medical Savings Accounts	N03	+	Health Savings Account
+D020402	Medical Savings Accounts	N03	+	Health Savings Accounts
+D020402	Medical Savings Accounts	N03	-	Account, Medical Savings
+D020402	Medical Savings Accounts	N03	-	Savings Account, Medical
+D020412	Multifactorial Inheritance	G05	+	Complex Inheritance
+D020412	Multifactorial Inheritance	G05	+	Complex Trait
+D020412	Multifactorial Inheritance	G05	+	Complex Traits
+D020412	Multifactorial Inheritance	G05	+	Inheritance, Complex
+D020412	Multifactorial Inheritance	G05	+	Inheritance, Multigenic
+D020412	Multifactorial Inheritance	G05	+	Multigenic Inheritance
+D020412	Multifactorial Inheritance	G05	+	Multigenic Trait
+D020412	Multifactorial Inheritance	G05	+	Multigenic Traits
+D020412	Multifactorial Inheritance	G05	+	Trait, Complex
+D020412	Multifactorial Inheritance	G05	+	Trait, Multigenic
+D020412	Multifactorial Inheritance	G05	+	Traits, Complex
+D020412	Multifactorial Inheritance	G05	+	Traits, Multigenic
+D020412	Multifactorial Inheritance	G05	-	Inheritances, Multifactorial
+D020412	Multifactorial Inheritance	G05	-	Inheritances, Oligogenic
+D020412	Multifactorial Inheritance	G05	-	Inheritances, Polygenic
+D020412	Multifactorial Inheritance	G05	-	Multifactorial Inheritances
+D020412	Multifactorial Inheritance	G05	-	Oligogenic Inheritances
+D020412	Multifactorial Inheritance	G05	-	Polygenic Inheritances
+D020423	Median Neuropathy	C10	+	Entrapment, Median Nerve
+D020423	Median Neuropathy	C10	+	Median Mononeuropathies
+D020423	Median Neuropathy	C10	+	Median Mononeuropathy
+D020423	Median Neuropathy	C10	+	Median Nerve Entrapment
+D020423	Median Neuropathy	C10	+	Median Nerve Entrapment Neuropathy
+D020423	Median Neuropathy	C10	+	Median Nerve Entrapments
+D020423	Median Neuropathy	C10	+	Median Nerve Neuropathies
+D020423	Median Neuropathy	C10	+	Median Nerve Neuropathy
+D020423	Median Neuropathy	C10	+	Mononeuropathy, Median
+D020423	Median Neuropathy	C10	+	Nerve Entrapment, Median
+D020423	Median Neuropathy	C10	+	Nerve Neuropathy, Median
+D020423	Median Neuropathy	C10	+	Neuropathy, Median Nerve
+D020423	Median Neuropathy	C10	-	Medial Neuropathies, Distal
+D020423	Median Neuropathy	C10	-	Median Neuropathies, Proximal
+D020423	Median Neuropathy	C10	-	Nerve Diseases, Median
+D020423	Median Neuropathy	C10	-	Neuralgias, Median Nerve
+D020423	Median Neuropathy	C10	-	Neuropathies, Distal Medial
+D020423	Median Neuropathy	C10	-	Neuropathies, Median
+D020423	Median Neuropathy	C10	-	Neuropathies, Proximal Median
+D020425	Radial Neuropathy	C10	+	Cheiralgia Paresthetica
+D020425	Radial Neuropathy	C10	+	Cheiralgia Parestheticas
+D020425	Radial Neuropathy	C10	+	Compression, Radial Nerve
+D020425	Radial Neuropathy	C10	+	Crutch Paralyses
+D020425	Radial Neuropathy	C10	+	Crutch Paralysis
+D020425	Radial Neuropathy	C10	+	Entrapment, Radial Nerve
+D020425	Radial Neuropathy	C10	+	Mononeuropathy, Radial
+D020425	Radial Neuropathy	C10	+	Nerve Compression, Radial
+D020425	Radial Neuropathy	C10	+	Nerve Entrapment, Radial
+D020425	Radial Neuropathy	C10	+	Night Palsies, Saturday
+D020425	Radial Neuropathy	C10	+	Night Palsy, Saturday
+D020425	Radial Neuropathy	C10	+	Palsies, Saturday Night
+D020425	Radial Neuropathy	C10	+	Palsy, Radial
+D020425	Radial Neuropathy	C10	+	Palsy, Radial Nerve
+D020425	Radial Neuropathy	C10	+	Palsy, Saturday Night
+D020425	Radial Neuropathy	C10	+	Paralysis, Crutch
+D020425	Radial Neuropathy	C10	+	Paresthetica, Cheiralgia
+D020425	Radial Neuropathy	C10	+	Posterior Interosseous Nerve Syndrome
+D020425	Radial Neuropathy	C10	+	Radial Mononeuropathies
+D020425	Radial Neuropathy	C10	+	Radial Mononeuropathy
+D020425	Radial Neuropathy	C10	+	Radial Nerve Compression
+D020425	Radial Neuropathy	C10	+	Radial Nerve Compressions
+D020425	Radial Neuropathy	C10	+	Radial Nerve Entrapment
+D020425	Radial Neuropathy	C10	+	Radial Nerve Entrapments
+D020425	Radial Neuropathy	C10	+	Radial Nerve Palsies
+D020425	Radial Neuropathy	C10	+	Radial Nerve Palsy
+D020425	Radial Neuropathy	C10	+	Radial Palsies
+D020425	Radial Neuropathy	C10	+	Radial Palsy
+D020425	Radial Neuropathy	C10	+	Radial Tunnel Syndrome
+D020425	Radial Neuropathy	C10	+	Radial Tunnel Syndromes
+D020425	Radial Neuropathy	C10	+	Supinator Syndrome
+D020425	Radial Neuropathy	C10	+	Supinator Syndromes
+D020425	Radial Neuropathy	C10	+	Syndrome, Supinator
+D020425	Radial Neuropathy	C10	+	Tunnel Syndrome, Radial
+D020425	Radial Neuropathy	C10	+	Wartenberg Syndrome
+D020425	Radial Neuropathy	C10	+	Wrist Drop
+D020425	Radial Neuropathy	C10	+	Wrist-Drop
+D020425	Radial Neuropathy	C10	-	Lesion, Radial Nerve
+D020425	Radial Neuropathy	C10	-	Lesions, Radial Nerve
+D020425	Radial Neuropathy	C10	-	Nerve Disease, Radial
+D020425	Radial Neuropathy	C10	-	Nerve Diseases, Radial
+D020425	Radial Neuropathy	C10	-	Nerve Lesion, Radial
+D020425	Radial Neuropathy	C10	-	Nerve Lesions, Radial
+D020425	Radial Neuropathy	C10	-	Neuropathies, Radial
+D020425	Radial Neuropathy	C10	-	Palsies, Crutch
+D020425	Radial Neuropathy	C10	-	Radial Nerve Lesion
+D020425	Radial Neuropathy	C10	-	Radial Nerve Lesions
+D020427	Peroneal Neuropathies	C10	+	Common Peroneal Nerve Entrapment
+D020427	Peroneal Neuropathies	C10	+	Entrapment, Peroneal Nerve
+D020427	Peroneal Neuropathies	C10	+	Foot Drop
+D020427	Peroneal Neuropathies	C10	+	Foot Drops
+D020427	Peroneal Neuropathies	C10	+	Mononeuropathy, Peroneal
+D020427	Peroneal Neuropathies	C10	+	Nerve Entrapment, Peroneal
+D020427	Peroneal Neuropathies	C10	+	Palsy, Peroneal
+D020427	Peroneal Neuropathies	C10	+	Peroneal Mononeuropathies
+D020427	Peroneal Neuropathies	C10	+	Peroneal Mononeuropathy
+D020427	Peroneal Neuropathies	C10	+	Peroneal Nerve Entrapment
+D020427	Peroneal Neuropathies	C10	+	Peroneal Nerve Entrapments
+D020427	Peroneal Neuropathies	C10	+	Peroneal Palsies
+D020427	Peroneal Neuropathies	C10	+	Peroneal Palsy
+D020427	Peroneal Neuropathies	C10	-	Nerve Disease, Peroneal
+D020427	Peroneal Neuropathies	C10	-	Nerve Diseases, Fibular
+D020427	Peroneal Neuropathies	C10	-	Nerve Diseases, Peroneal
+D020427	Peroneal Neuropathies	C10	-	Nerve Paralyses, Peroneal
+D020427	Peroneal Neuropathies	C10	-	Neuropathies, Common Peroneal
+D020427	Peroneal Neuropathies	C10	-	Neuropathies, Deep Peroneal
+D020427	Peroneal Neuropathies	C10	-	Neuropathies, External Popliteal
+D020427	Peroneal Neuropathies	C10	-	Neuropathies, Lateral Popliteal
+D020427	Peroneal Neuropathies	C10	-	Neuropathies, Peroneal
+D020427	Peroneal Neuropathies	C10	-	Neuropathies, Superficial Peroneal
+D020427	Peroneal Neuropathies	C10	-	Paralyses, Peroneal Nerve
+D020427	Peroneal Neuropathies	C10	-	Peroneal Neuropathies, Common
+D020427	Peroneal Neuropathies	C10	-	Peroneal Neuropathies, Deep
+D020427	Peroneal Neuropathies	C10	-	Peroneal Neuropathies, Superficial
+D020427	Peroneal Neuropathies	C10	-	Peroneal Neuropathy, Common
+D020427	Peroneal Neuropathies	C10	-	Popliteal Neuropathies, External
+D020427	Peroneal Neuropathies	C10	-	Popliteal Neuropathies, Lateral
+D020428	Femoral Neuropathy	C10	+	Bernhardt Roth Syndrome
+D020428	Femoral Neuropathy	C10	+	Bernhardt-Roth Syndrome
+D020428	Femoral Neuropathy	C10	+	Femoral Nerve Dysfunction
+D020428	Femoral Neuropathy	C10	+	Femoral Nerve Dysfunctions
+D020428	Femoral Neuropathy	C10	+	Femoral Neuritides
+D020428	Femoral Neuropathy	C10	+	Lateral Femoral Cutaneous Nerve Entrapment
+D020428	Femoral Neuropathy	C10	+	Meralgia Paresthetica
+D020428	Femoral Neuropathy	C10	+	Nerve Dysfunction, Femoral
+D020428	Femoral Neuropathy	C10	+	Neuritis, Femoral
+D020428	Femoral Neuropathy	C10	-	Mononeuropathies, Femoral
+D020428	Femoral Neuropathy	C10	-	Neuropathies, Femoral
+D020434	Abducens Nerve Diseases	C10	+	Abducens Palsies
+D020434	Abducens Nerve Diseases	C10	+	Abducens Palsy
+D020434	Abducens Nerve Diseases	C10	+	Palsies, Abducens
+D020434	Abducens Nerve Diseases	C10	+	Palsy, Abducens
+D020434	Abducens Nerve Diseases	C10	-	Nerve Palsies, 6th
+D020434	Abducens Nerve Diseases	C10	-	Nerve Palsies, VI
+D020434	Abducens Nerve Diseases	C10	-	Nerve Palsy, 6th
+D020434	Abducens Nerve Diseases	C10	-	Nerve Palsy, VI
+D020466	Atlas	V02	+	Atlas
+D020468	Chart	V01, V02	+	Chart
+D020470	Collected Work	V02	+	Collected Work
+D020471	Collection	V02	+	Collection
+D020471	Collection	V02	-	Collections
+D020472	Drawing	V01, V02	+	Drawing
+D020474	Essays	V02	+	Essay
+D020475	Examination Question	V02	+	Examination Question
+D020476	Exhibition	V02	+	Exhibition
+D020478	Form	V02	+	Form
+D020479	Handbook	V02	+	Handbook
+D020480	Wit and Humor	V02	+	Wit and Humor
+D020481	Index	V02	+	Index
+D020484	Laboratory Manual	V02	+	Laboratory Manual
+D020486	Manuscript	V02	+	Manuscript
+D020488	Nurses Instruction	V02	+	Nurses Instruction
+D020489	Outline	V02	+	Outline
+D020490	Patent	V02	+	Patent
+D020492	Periodical	V02	+	Periodical
+D020494	Phrase	V02	+	Phrase
+D020495	Pictorial Work	V02	+	Pictorial Work
+D020496	Popular Work	V02	+	Popular Work
+D020501	Table	V02	+	Table
+D020507	Resource Guide	V02	+	Resource Guide
+D020682	Cefixime	D02, D03	-	Anhydrous, Cefixime
+D020682	Cefixime	D02, D03	-	Trihydrate, Cefixime
+D020764	cdc42 GTP-Binding Protein	D08, D12	+	Cell Division Control Protein 42 Homolog
+D020764	cdc42 GTP-Binding Protein	D08, D12	+	Cell Division Cycle 42 Protein
+D020764	cdc42 GTP-Binding Protein	D08, D12	+	G25K GTP Binding Protein
+D020764	cdc42 GTP-Binding Protein	D08, D12	+	G25K GTP-Binding Protein
+D020764	cdc42 GTP-Binding Protein	D08, D12	+	GTP-Binding Protein, G25K
+D020764	cdc42 GTP-Binding Protein	D08, D12	-	G25P GTP Binding Protein
+D020764	cdc42 GTP-Binding Protein	D08, D12	-	G25P GTP-Binding Protein
+D020764	cdc42 GTP-Binding Protein	D08, D12	-	GTP-Binding Protein, G25P
+D020888	Vigabatrin	D02, D12	-	Acid, gamma-Vinyl-gamma-Aminobutyric
+D020911	Ketorolac Tromethamine	D03	-	Tromethamine, Ketorolac
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Atrophies, Spinobulbar
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Atrophies, Spinobulbar Muscular
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Atrophy, Muscular, Spinobulbar
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Atrophy, Spinobulbar
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Atrophy, Spinobulbar Muscular
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Muscular Atrophies, Spinobulbar
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Muscular Atrophy, Spinobulbar
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Spinal and Bulbar Muscular Atrophy
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Spinobulbar Atrophies
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Spinobulbar Atrophy
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Spinobulbar Muscular Atrophies
+D020966	Muscular Disorders, Atrophic	C05, C10	-	Spinobulbar Muscular Atrophy
+D022902	Unpublished Work	V02	+	Unpublished Work
+D022903	Government Document	V02	+	Government Document
+D022921	Book Review	V02	+	Book Review
+D022922	Fictional Work	V02	+	Fictional Work
+D022923	Textbook	V02	+	Textbook
+D023281	Genomics	H01	+	Comparative Genomic
+D023281	Genomics	H01	+	Comparative Genomics
+D023281	Genomics	H01	+	Genomic, Comparative
+D023281	Genomics	H01	+	Genomics, Comparative
+D024042	Collagen Type I	D05, D12	+	COL1A2
+D024042	Collagen Type I	D05, D12	+	Collagen Type 1 alpha 2
+D024042	Collagen Type I	D05, D12	+	Collagen Type 1 alpha-2
+D024042	Collagen Type I	D05, D12	+	alpha 2 Collagen Type I
+D024042	Collagen Type I	D05, D12	+	alpha 2(I) Collagen
+D024042	Collagen Type I	D05, D12	+	alpha2(I)-Collagen
+D024502	alpha-Tocopherol	D03	+	Vitamin E Succinate
+D024502	alpha-Tocopherol	D03	-	Calcium Succinate, alpha-Tocopheryl
+D024502	alpha-Tocopherol	D03	-	Succinate, Tocopherol
+D024661	Potassium Channels, Inwardly Rectifying	D12	+	Inwardly Rectifying Potassium Channels
+D024661	Potassium Channels, Inwardly Rectifying	D12	-	Inwardly Rectifying Postassium Channels
+D024802	Nurse's Role	F01, N05	+	Nurse Scope, Practice
+D024802	Nurse's Role	F01, N05	+	Nurse's Scope of Practice
+D024802	Nurse's Role	F01, N05	+	Nurses Role
+D024802	Nurse's Role	F01, N05	+	Nurses Roles
+D024802	Nurse's Role	F01, N05	+	Nurses Scope, Practice
+D024802	Nurse's Role	F01, N05	+	Practice Nurse's Scope
+D024802	Nurse's Role	F01, N05	+	Practice Nurse's Scopes
+D024802	Nurse's Role	F01, N05	+	Role, Nurses
+D024802	Nurse's Role	F01, N05	+	Roles, Nurses
+D026323	Myristica	B01	+	Myristica
+D026323	Myristica	B01	-	Myristica fragran
+D026323	Myristica	B01	-	Nutmegs
+D026323	Myristica	B01	-	fragran, Myristica
+D026741	Physical Therapy Modalities	E02	+	Group Physiotherapies
+D026741	Physical Therapy Modalities	E02	+	Group Physiotherapy
+D026741	Physical Therapy Modalities	E02	+	Physiotherapies, Group
+D026741	Physical Therapy Modalities	E02	+	Physiotherapy, Group
+D027381	Liver-Specific Organic Anion Transporter 1	D12	+	Liver Specific Organic Anion Transporter 1
+D027381	Liver-Specific Organic Anion Transporter 1	D12	+	Liver-Specific Organic Anion Transporter 1
+D027381	Liver-Specific Organic Anion Transporter 1	D12	-	SLCO1B1 Protein
+D027381	Liver-Specific Organic Anion Transporter 1	D12	-	Solute Carrier Organic Anion Transporter Family Member 1b1
+D027885	Astragalus propinquus	B01	+	Astragalus mongholicus
+D027885	Astragalus propinquus	B01	+	Astragalus propinquus
+D028227	Amyloid Neuropathies, Familial	C10, C16, C18	+	Cerebral Amyloid Angiopathy, British Type
+D028227	Amyloid Neuropathies, Familial	C10, C16, C18	-	Syndrome, Neuropathic Amyloid
+D028227	Amyloid Neuropathies, Familial	C10, C16, C18	-	Syndrome, Wohlwill-Andrade
+D028227	Amyloid Neuropathies, Familial	C10, C16, C18	-	Syndrome, Wohlwill-Corino Andrade
+D028227	Amyloid Neuropathies, Familial	C10, C16, C18	-	Syndromes, Neuropathic Amyloid
+D028381	Nidovirales	B04	+	Alphamesonivirus
+D028381	Nidovirales	B04	+	Alphamesoniviruses
+D028381	Nidovirales	B04	+	Mesoniviridae
+D028381	Nidovirales	B04	+	Mesonivirus
+D028381	Nidovirales	B04	+	Mesoniviruses
+D029523	Illicium	B01	-	Anises, Star
+D029523	Illicium	B01	-	Illicium anisatums
+D029523	Illicium	B01	-	Illicium verums
+D029523	Illicium	B01	-	Illiciums
+D029523	Illicium	B01	-	Star Anises
+D029523	Illicium	B01	-	anisatums, Illicium
+D029523	Illicium	B01	-	verums, Illicium
+D029623	Primulaceae	B01	+	Aegiceras
+D029623	Primulaceae	B01	+	Myrsinaceae
+D029623	Primulaceae	B01	+	Oncostemon
+D029623	Primulaceae	B01	-	Loosestrifes, Yellow
+D029623	Primulaceae	B01	-	Lysimachias
+D029623	Primulaceae	B01	-	Yellow Loosestrifes
+D029752	Stellaria	B01	+	Chickweed, Common
+D029752	Stellaria	B01	+	Chickweeds, Common
+D029752	Stellaria	B01	+	Common Chickweed
+D029752	Stellaria	B01	+	Common Chickweeds
+D030781	Organisms, Genetically Modified	B05	+	GMO Organism
+D030781	Organisms, Genetically Modified	B05	+	Genetically Modified Organism
+D030781	Organisms, Genetically Modified	B05	+	Modified Organism, Genetically
+D030781	Organisms, Genetically Modified	B05	+	Organism, Genetically Modified
+D030781	Organisms, Genetically Modified	B05	+	Organism, Transgenic
+D030781	Organisms, Genetically Modified	B05	+	Organisms, Genetically Engineered
+D031308	Salicaceae	B01	+	Salicaceae
+D031308	Salicaceae	B01	-	Flacourtia
+D031308	Salicaceae	B01	-	Flacourtias
+D031309	Ryania	B01	-	Ryania speciosas
+D031309	Ryania	B01	-	speciosa, Ryania
+D031310	Fumariaceae	B01	-	Dicentra
+D031310	Fumariaceae	B01	-	Dicentras
+D031681	Sanguinaria	B01	-	Sanguinaria canadenses
+D031681	Sanguinaria	B01	-	Sanguinarias
+D031681	Sanguinaria	B01	-	canadensis, Sanguinaria
+D031951	Resedaceae	B01	-	Resedas
+D031955	Rhamnus	B01	+	Rhamnus
+D031955	Rhamnus	B01	+	Rhamnus frangula
+D031955	Rhamnus	B01	+	Rhamnus purshiana
+D031955	Rhamnus	B01	+	Rhamnus purshianas
+D031955	Rhamnus	B01	+	purshiana, Rhamnus
+D031955	Rhamnus	B01	-	Frangula purshianas
+D031955	Rhamnus	B01	-	Rhammus frangula
+D031955	Rhamnus	B01	-	Rhammus frangulas
+D031955	Rhamnus	B01	-	Rhammus purshiana
+D031955	Rhamnus	B01	-	Rhammus purshianas
+D031955	Rhamnus	B01	-	frangulas, Rhammus
+D031955	Rhamnus	B01	-	purshiana, Frangula
+D031955	Rhamnus	B01	-	purshianas, Rhammus
+D032065	Mitragyna	B01	+	Kratom
+D032065	Mitragyna	B01	+	Kratoms
+D032462	Cycadopsida	B01	+	Cycadophyta
+D032462	Cycadopsida	B01	+	Cycadophytas
+D035163	Bombax	B01	-	Bombax ceibas
+D035163	Bombax	B01	-	Bombax malabaricums
+D035163	Bombax	B01	-	Bombaxs
+D035163	Bombax	B01	-	Salmalia malabaricums
+D035163	Bombax	B01	-	ceibas, Bombax
+D037761	Sirtuins	D08, D12	+	SIRTs
+D038801	International Classification of Diseases	L01	+	ICD 10 Procedure Coding System
+D038801	International Classification of Diseases	L01	+	ICD-10 Procedure Coding System
+D038801	International Classification of Diseases	L01	+	ICD-10-PCS
+D038801	International Classification of Diseases	L01	+	ICD-11
+D041441	Retinoschisis	C11	+	Congenital X Linked Retinoschisis
+D041441	Retinoschisis	C11	+	Congenital X-Linked Retinoschises
+D041441	Retinoschisis	C11	+	Retinoschises, Congenital X-Linked
+D041441	Retinoschisis	C11	+	Retinoschisis, Congenital X-Linked
+D041441	Retinoschisis	C11	+	X-Linked Retinoschises, Congenital
+D041441	Retinoschisis	C11	+	X-Linked Retinoschisis, Congenital
+D041441	Retinoschisis	C11	-	Juvenile, Retinoschisis X-Linked
+D041441	Retinoschisis	C11	-	Juveniles, Retinoschisis X-Linked
+D041441	Retinoschisis	C11	-	Retinoschisis X Linked Juvenile
+D041441	Retinoschisis	C11	-	Retinoschisis X-Linked Juveniles
+D041441	Retinoschisis	C11	-	X-Linked Juvenile, Retinoschisis
+D041441	Retinoschisis	C11	-	X-Linked Juveniles, Retinoschisis
+D041721	3T3-L1 Cells	A11	+	3T3-L1
+D044243	Linoleic Acids, Conjugated	D10	+	Conjugated Linoleic Acid (CLA)
+D044802	Euglena longa	B01	+	Astasia, Genus
+D044802	Euglena longa	B01	+	Astasias, Genus
+D044802	Euglena longa	B01	+	Genus Astasia
+D044802	Euglena longa	B01	+	Genus Astasias
+D044802	Euglena longa	B01	-	Astasia longas
+D044802	Euglena longa	B01	-	Euglena longas
+D044802	Euglena longa	B01	-	longa, Euglena
+D044802	Euglena longa	B01	-	longas, Astasia
+D046948	Secologanin Tryptamine Alkaloids	D03	+	Derivatives, Strictosidine
+D046948	Secologanin Tryptamine Alkaloids	D03	+	Strictosidine Derivatives
+D049970	Graves Ophthalmopathy	C11, C16, C19, C20	+	Graves Orbitopathies
+D049970	Graves Ophthalmopathy	C11, C16, C19, C20	+	Graves Orbitopathy
+D049970	Graves Ophthalmopathy	C11, C16, C19, C20	+	Orbitopathies, Graves
+D049970	Graves Ophthalmopathy	C11, C16, C19, C20	+	Orbitopathy, Graves
+D050050	Protein Carbonylation	G02, G03, G05, G07	-	Formation, Carbonylated Protein
+D050050	Protein Carbonylation	G02, G03, G05, G07	-	Formation, Protein Carbonyl
+D050050	Protein Carbonylation	G02, G03, G05, G07	-	Protein Formation, Carbonylated
+D050719	Crk-Associated Substrate Protein	D12	+	BCAR1 p130Cas Protein
+D050719	Crk-Associated Substrate Protein	D12	+	CRKAS Protein
+D050719	Crk-Associated Substrate Protein	D12	+	Protein, BCAR1 p130Cas
+D050719	Crk-Associated Substrate Protein	D12	+	Protein, CRKAS
+D050719	Crk-Associated Substrate Protein	D12	+	p130Cas Protein, BCAR1
+D050719	Crk-Associated Substrate Protein	D12	-	CKRAS Protein
+D050719	Crk-Associated Substrate Protein	D12	-	Cas Protein, p130
+D050719	Crk-Associated Substrate Protein	D12	-	Crk-Associated Substrate, p130
+D050719	Crk-Associated Substrate Protein	D12	-	Substrate Protein, Crk-Associated
+D050719	Crk-Associated Substrate Protein	D12	-	Substrate, p130 Crk-Associated
+D052556	Niemann-Pick Disease, Type C	C10, C15, C16, C18	+	Niemann Pick Disease, Type C1
+D053098	Familial Hypophosphatemic Rickets	C05, C12, C13, C16, C18	-	Vitamin D Resistant Rickets
+D053210	Pharmaceutical Preparations, Dental	D25, D26	+	Dental Pharmaceuticals
+D053210	Pharmaceutical Preparations, Dental	D25, D26	+	Pharmaceuticals, Dental
+D053279	Polyynes	D02	-	Polyacetylene
+D053279	Polyynes	D02	-	Polyacetylenes
+D053280	Diynes	D02	+	Bisacetylenic Oxylipins
+D053280	Diynes	D02	+	Oxylipins, Bisacetylenic
+D053549	Pachyonychia Congenita	C16, C17	+	Jackson Lawler Syndrome (Pc 2)
+D053549	Pachyonychia Congenita	C16, C17	+	Jadassohn Lewandowski Syndrome (Pc 1)
+D053549	Pachyonychia Congenita	C16, C17	+	Syndrome, Jackson-Lawler (Pc-2)
+D053549	Pachyonychia Congenita	C16, C17	+	Syndrome, Jadassohn-Lewandowski (Pc-1)
+D053549	Pachyonychia Congenita	C16, C17	-	Congenita Syndrome, Pachyonychia
+D053549	Pachyonychia Congenita	C16, C17	-	Congenita Syndromes, Pachyonychia
+D053549	Pachyonychia Congenita	C16, C17	-	Congenita, Pachyonychia
+D053549	Pachyonychia Congenita	C16, C17	-	Congenital Pachyonychias
+D053549	Pachyonychia Congenita	C16, C17	-	Pachyonychia Congenita Syndromes
+D053549	Pachyonychia Congenita	C16, C17	-	Pachyonychias, Congenital
+D053549	Pachyonychia Congenita	C16, C17	-	Syndrome, Pachyonychia Congenita
+D053549	Pachyonychia Congenita	C16, C17	-	Syndromes, Pachyonychia Congenita
+D054304	Anti-Mullerian Hormone	D06, D09, D12	+	Anti Muellerian Hormone
+D054304	Anti-Mullerian Hormone	D06, D09, D12	+	Anti-Muellerian Hormone
+D054304	Anti-Mullerian Hormone	D06, D09, D12	+	Hormone, Anti-Muellerian
+D054868	Jacobsen Distal 11q Deletion Syndrome	C15, C16	+	11q- Deletion Syndromes
+D054868	Jacobsen Distal 11q Deletion Syndrome	C15, C16	+	Deletion Syndrome, 11q-
+D054868	Jacobsen Distal 11q Deletion Syndrome	C15, C16	+	Paris-Trousseau Type Thrombocytopenia
+D054868	Jacobsen Distal 11q Deletion Syndrome	C15, C16	+	Paris-Trousseau Type Thrombocytopenias
+D054868	Jacobsen Distal 11q Deletion Syndrome	C15, C16	+	Thrombocytopenia, Paris Trousseau Type
+D054868	Jacobsen Distal 11q Deletion Syndrome	C15, C16	+	Thrombocytopenia, Paris-Trousseau Type
+D054868	Jacobsen Distal 11q Deletion Syndrome	C15, C16	+	Type Thrombocytopenia, Paris-Trousseau
+D054868	Jacobsen Distal 11q Deletion Syndrome	C15, C16	-	Disorder, 11q Deletion
+D054868	Jacobsen Distal 11q Deletion Syndrome	C15, C16	-	Disorder, 11q23 Deletion
+D054868	Jacobsen Distal 11q Deletion Syndrome	C15, C16	-	Syndrome, Jacobsen
+D054868	Jacobsen Distal 11q Deletion Syndrome	C15, C16	-	Syndrome, Paris-Trousseau
+D054880	Aspartylglucosaminuria	C16, C18	+	Deficiencies, Glycoasparaginase
+D054880	Aspartylglucosaminuria	C16, C18	+	Deficiency, Glycoasparaginase
+D054880	Aspartylglucosaminuria	C16, C18	+	Glycoasparaginase Deficiencies
+D054880	Aspartylglucosaminuria	C16, C18	+	Glycoasparaginase Deficiency
+D054880	Aspartylglucosaminuria	C16, C18	-	Glycoasparaginase
+D054880	Aspartylglucosaminuria	C16, C18	-	Glycoasparaginases
+D055049	Salt Tolerance	G07, G16	+	Adaptation, Salt
+D055049	Salt Tolerance	G07, G16	+	Adaption, Salt
+D055049	Salt Tolerance	G07, G16	+	Salinity Tolerance
+D055049	Salt Tolerance	G07, G16	+	Salinity Tolerances
+D055049	Salt Tolerance	G07, G16	+	Salt Adaptation
+D055049	Salt Tolerance	G07, G16	+	Salt Adaptations
+D055049	Salt Tolerance	G07, G16	+	Salt Adaptions
+D055049	Salt Tolerance	G07, G16	+	Salt Tolerances
+D055049	Salt Tolerance	G07, G16	+	Tolerance, Salinity
+D055049	Salt Tolerance	G07, G16	+	Tolerance, Salt
+D055453	Coriolaceae	B01	-	Ceriporiopses
+D055453	Coriolaceae	B01	-	Fome
+D055453	Coriolaceae	B01	-	Fomitopses
+D055534	Bulbo-Spinal Atrophy, X-Linked	C10, C16	+	Atrophy, Muscular, Spinobulbar
+D055534	Bulbo-Spinal Atrophy, X-Linked	C10, C16	+	Atrophy, Spinobulbar Muscular
+D055534	Bulbo-Spinal Atrophy, X-Linked	C10, C16	+	Muscular Atrophy, Spinobulbar
+D055534	Bulbo-Spinal Atrophy, X-Linked	C10, C16	+	Spinal and Bulbar Muscular Atrophy
+D055534	Bulbo-Spinal Atrophy, X-Linked	C10, C16	+	Spinobulbar Muscular Atrophies
+D055534	Bulbo-Spinal Atrophy, X-Linked	C10, C16	+	Spinobulbar Muscular Atrophy
+D055534	Bulbo-Spinal Atrophy, X-Linked	C10, C16	-	Disease, Kennedy
+D055534	Bulbo-Spinal Atrophy, X-Linked	C10, C16	-	Disease, Kennedy's
+D055534	Bulbo-Spinal Atrophy, X-Linked	C10, C16	-	Kennedys Disease
+D055534	Bulbo-Spinal Atrophy, X-Linked	C10, C16	-	Syndrome, Kennedy
+D055824	Formulary	V02	+	Formulary
+D055869	Tornadoes	G16, N06	+	Tornados
+D055869	Tornadoes	G16, N06	-	Tornadoe
+D055871	Tidal Waves	G01, G16, N06	-	Earth Tide
+D055871	Tidal Waves	G01, G16, N06	-	Ocean Tide
+D055871	Tidal Waves	G01, G16, N06	-	Tide, Earth
+D055871	Tidal Waves	G01, G16, N06	-	Tide, Ocean
+D055876	Landslides	G01, N06	+	Mudslide
+D056324	Diffusion Tensor Imaging	E01, E05	+	DTI MRI
+D056324	Diffusion Tensor Imaging	E01, E05	+	Diffusion Tensor MRI
+D056324	Diffusion Tensor Imaging	E01, E05	+	Diffusion Tensor MRIs
+D056324	Diffusion Tensor Imaging	E01, E05	+	Diffusion Tensor Magnetic Resonance Imaging
+D056324	Diffusion Tensor Imaging	E01, E05	+	MRI, Diffusion Tensor
+D056564	Sirtuin 1	D08, D12	+	Sirt1
+D056565	Sirtuin 2	D08, D12	+	Sirt2
+D056566	Sirtuin 3	D08, D12	+	Sirt3
+D056571	Postcard	V02	+	Postcard
+D056687	Off-Label Use	E02	+	Dose Sparing Drug Use
+D056687	Off-Label Use	E02	+	Dose-Sparing Drug Use
+D056687	Off-Label Use	E02	+	Dose-Sparing Drug Uses
+D056687	Off-Label Use	E02	+	Fractional Dose Drug Use
+D056687	Off-Label Use	E02	+	Reduced Dose Drug Use
+D056687	Off-Label Use	E02	+	Reduced-Dose Drug Use
+D056687	Off-Label Use	E02	+	Reduced-Dose Drug Uses
+D056687	Off-Label Use	E02	-	Indications, Unlabeled
+D056687	Off-Label Use	E02	-	Prescribings, Off-Label
+D056687	Off-Label Use	E02	-	Use, Off-Label
+D056687	Off-Label Use	E02	-	Uses, Off-Label
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Jaw Surgeries
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Jaw Surgery
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Maxillo Mandibular Surgery
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Maxillo-Mandibular Surgeries
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Maxillo-Mandibular Surgery
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Maxillofacial Orthognathic Surgeries
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Maxillofacial Orthognathic Surgery
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Orthognathic Surgeries, Maxillofacial
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Orthognathic Surgery, Maxillofacial
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Surgeries, Jaw
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Surgeries, Maxillo-Mandibular
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Surgeries, Maxillofacial Orthognathic
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Surgery, Jaw
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Surgery, Maxillo-Mandibular
+D056948	Orthognathic Surgical Procedures	E04, E06	+	Surgery, Maxillofacial Orthognathic
+D057185	Sedentary Behavior	F01	+	Behavior, Sedentary
+D057185	Sedentary Behavior	F01	+	Sedentary Behavior
+D057185	Sedentary Behavior	F01	+	Sedentary Behaviors
+D057185	Sedentary Behavior	F01	-	Lifestyles, Sedentary
+D057185	Sedentary Behavior	F01	-	Sedentary Lifestyles
+D057193	Medical Tourism	N05	+	Health Tourism
+D057193	Medical Tourism	N05	+	Medical Tourist
+D057193	Medical Tourism	N05	+	Medical Tourists
+D057193	Medical Tourism	N05	+	Surgical Tourism
+D057193	Medical Tourism	N05	+	Tourism, Health
+D057193	Medical Tourism	N05	+	Tourism, Surgical
+D057193	Medical Tourism	N05	+	Tourist, Medical
+D057193	Medical Tourism	N05	+	Tourists, Medical
+D057909	Orthognathic Surgery	E06, H02	-	Jaw Surgeries
+D057909	Orthognathic Surgery	E06, H02	-	Jaw Surgery
+D057909	Orthognathic Surgery	E06, H02	-	Maxillofacial Orthognathic Surgeries
+D057909	Orthognathic Surgery	E06, H02	-	Maxillofacial Orthognathic Surgery
+D057909	Orthognathic Surgery	E06, H02	-	Orthognathic Surgeries, Maxillofacial
+D057909	Orthognathic Surgery	E06, H02	-	Orthognathic Surgery, Maxillofacial
+D057909	Orthognathic Surgery	E06, H02	-	Surgeries, Jaw
+D057909	Orthognathic Surgery	E06, H02	-	Surgeries, Maxillofacial Orthognathic
+D057909	Orthognathic Surgery	E06, H02	-	Surgery, Jaw
+D057909	Orthognathic Surgery	E06, H02	-	Surgery, Maxillofacial Orthognathic
+D058110	Counterfeit Drugs	D26	+	Drugs, Falsified
+D058110	Counterfeit Drugs	D26	+	Falsified Drugs
+D058110	Counterfeit Drugs	D26	+	Falsified Medicines
+D058110	Counterfeit Drugs	D26	+	Medicines, Falsified
+D058110	Counterfeit Drugs	D26	-	Counterfeiting, Drug
+D058110	Counterfeit Drugs	D26	-	Drug Counterfeiting
+D058445	Bullying	F01, I01	-	Cyberbullying
+D058467	Tardigrada	B01	+	Eutardigrada
+D058467	Tardigrada	B01	+	Eutardigradas
+D058467	Tardigrada	B01	+	Hypsibiidae
+D058467	Tardigrada	B01	+	Hypsibiinae
+D058467	Tardigrada	B01	+	Hypsibius
+D058467	Tardigrada	B01	+	Hypsibius dujardini
+D058467	Tardigrada	B01	+	Hypsibius exemplaris
+D058467	Tardigrada	B01	-	Bear, Water
+D058467	Tardigrada	B01	-	Bears, Water
+D058539	Phosphatidylinositol 3-Kinase	D08	+	Kinase, Phosphoinositide 3
+D058539	Phosphatidylinositol 3-Kinase	D08	+	Phosphoinositide 3 Kinase
+D058570	TOR Serine-Threonine Kinases	D08, D12	+	Mammalian Target of Rapamycin
+D058570	TOR Serine-Threonine Kinases	D08, D12	-	Associated Protein, FKBP12-Rapamycin
+D058570	TOR Serine-Threonine Kinases	D08, D12	-	Complex-Associated Protein, FKBP12-Rapamycin
+D058570	TOR Serine-Threonine Kinases	D08, D12	-	Protein, FKBP12-Rapamycin Associated
+D058570	TOR Serine-Threonine Kinases	D08, D12	-	Protein, FKBP12-Rapamycin Complex-Associated
+D058570	TOR Serine-Threonine Kinases	D08, D12	-	Protein, Rapamycin Target
+D058570	TOR Serine-Threonine Kinases	D08, D12	-	Rapamycin Proteins Target
+D058570	TOR Serine-Threonine Kinases	D08, D12	-	Target Protein, Rapamycin
+D058634	Molecular Farming	J01	+	Molecular Pharming
+D058634	Molecular Farming	J01	+	Pharming
+D058634	Molecular Farming	J01	+	Pharming, Molecular
+D058639	Cold-Shock Response	G07	+	Cold Shock
+D058639	Cold-Shock Response	G07	+	Cold Shock Stress
+D058639	Cold-Shock Response	G07	+	Cold Shock Stresses
+D058639	Cold-Shock Response	G07	+	Cold Shocks
+D058639	Cold-Shock Response	G07	+	Cold Stress
+D058639	Cold-Shock Response	G07	+	Shock Stress, Cold
+D058639	Cold-Shock Response	G07	+	Shock Stresses, Cold
+D058639	Cold-Shock Response	G07	+	Stress, Cold
+D058639	Cold-Shock Response	G07	+	Stress, Cold Shock
+D058639	Cold-Shock Response	G07	+	Stresses, Cold Shock
+D058668	Adrenergic alpha-1 Receptor Antagonists	D27	+	Antagonists, alpha1-Adrenergic
+D058668	Adrenergic alpha-1 Receptor Antagonists	D27	+	alpha1 Adrenergic Antagonists
+D058668	Adrenergic alpha-1 Receptor Antagonists	D27	+	alpha1-Adrenergic Antagonists
+D058669	Adrenergic alpha-2 Receptor Antagonists	D27	+	Antagonists, alpha2-Adrenergic
+D058669	Adrenergic alpha-2 Receptor Antagonists	D27	+	alpha2 Adrenergic Antagonists
+D058669	Adrenergic alpha-2 Receptor Antagonists	D27	+	alpha2-Adrenergic Antagonists
+D058671	Adrenergic beta-1 Receptor Antagonists	D27	+	Antagonists, beta1-Adrenergic
+D058671	Adrenergic beta-1 Receptor Antagonists	D27	+	beta1 Adrenergic Antagonists
+D058671	Adrenergic beta-1 Receptor Antagonists	D27	+	beta1-Adrenergic Antagonists
+D058672	Adrenergic beta-2 Receptor Antagonists	D27	+	Antagonists, beta2-Adrenergic
+D058672	Adrenergic beta-2 Receptor Antagonists	D27	+	beta2 Adrenergic Antagonists
+D058672	Adrenergic beta-2 Receptor Antagonists	D27	+	beta2-Adrenergic Antagonists
+D058673	Adrenergic beta-3 Receptor Antagonists	D27	+	Antagonists, beta3-Adrenergic
+D058673	Adrenergic beta-3 Receptor Antagonists	D27	+	beta3 Adrenergic Antagonists
+D058673	Adrenergic beta-3 Receptor Antagonists	D27	+	beta3-Adrenergic Antagonists
+D058850	Opiate Substitution Treatment	E02	+	Medication Assisted Treatment of Opioid
+D058850	Opiate Substitution Treatment	E02	+	Medication-Assisted Treatment, Opiate
+D058850	Opiate Substitution Treatment	E02	+	Opiate Medication Assisted Treatment
+D058850	Opiate Substitution Treatment	E02	+	Opiate Medication-Assisted Treatment
+D058850	Opiate Substitution Treatment	E02	+	Opiate Medication-Assisted Treatments
+D058850	Opiate Substitution Treatment	E02	+	Opioid Medication Assisted Treatment
+D058850	Opiate Substitution Treatment	E02	-	Replacement Therapies, Opiate
+D058850	Opiate Substitution Treatment	E02	-	Replacement Therapies, Opioid
+D058850	Opiate Substitution Treatment	E02	-	Substitution Therapies, Opioid
+D058850	Opiate Substitution Treatment	E02	-	Substitution Treatments, Opiate
+D058850	Opiate Substitution Treatment	E02	-	Substitution Treatments, Opioid
+D058850	Opiate Substitution Treatment	E02	-	Therapies, Opiate Replacement
+D058850	Opiate Substitution Treatment	E02	-	Therapies, Opioid Replacement
+D058850	Opiate Substitution Treatment	E02	-	Therapies, Opioid Substitution
+D058850	Opiate Substitution Treatment	E02	-	Therapy, Opiate Replacement
+D058850	Opiate Substitution Treatment	E02	-	Therapy, Opioid Replacement
+D058850	Opiate Substitution Treatment	E02	-	Treatment, Opiate Substitution
+D058850	Opiate Substitution Treatment	E02	-	Treatment, Opioid Substitution
+D058850	Opiate Substitution Treatment	E02	-	Treatments, Opiate Substitution
+D058850	Opiate Substitution Treatment	E02	-	Treatments, Opioid Substitution
+D058989	Vitrification	G01	+	Glass Liquid Transition
+D058989	Vitrification	G01	+	Glass Transition
+D058989	Vitrification	G01	+	Glass-Liquid Transition
+D058989	Vitrification	G01	+	Liquid Glass Transition
+D058989	Vitrification	G01	+	Liquid-Glass Transition
+D058989	Vitrification	G01	+	Transition, Glass
+D058989	Vitrification	G01	+	Transition, Glass-Liquid
+D058989	Vitrification	G01	+	Transition, Liquid-Glass
+D058990	Molecular Targeted Therapy	E02	-	Molecular Therapies, Targeted
+D058990	Molecular Targeted Therapy	E02	-	Targeted Therapies, Molecular
+D058990	Molecular Targeted Therapy	E02	-	Therapies, Molecular Targeted
+D058990	Molecular Targeted Therapy	E02	-	Therapies, Targeted Molecular
+D059014	High-Throughput Nucleotide Sequencing	E05	+	Pyrosequencing
+D059014	High-Throughput Nucleotide Sequencing	E05	-	High-Throughput DNA Sequencings
+D059014	High-Throughput Nucleotide Sequencing	E05	-	Sequencings, Deep
+D059014	High-Throughput Nucleotide Sequencing	E05	-	Sequencings, Massively-Parallel
+D059036	Photograph	V02	+	Photograph
+D059451	Biosimilar Pharmaceuticals	D20	+	Biologics, Follow-on
+D059451	Biosimilar Pharmaceuticals	D20	+	Biologics, Subsequent Entry
+D059451	Biosimilar Pharmaceuticals	D20	+	Follow on Biologics
+D059451	Biosimilar Pharmaceuticals	D20	+	Follow-on Biologics
+D059451	Biosimilar Pharmaceuticals	D20	+	Subsequent Entry Biologics
+D059630	Mesenchymal Stem Cells	A11	+	Adipose Derived Mesenchymal Stem Cells
+D059630	Mesenchymal Stem Cells	A11	+	Adipose Derived Mesenchymal Stromal Cells
+D059630	Mesenchymal Stem Cells	A11	+	Adipose Tissue Derived Mesenchymal Stem Cells
+D059630	Mesenchymal Stem Cells	A11	+	Adipose Tissue Derived Mesenchymal Stromal Cells
+D059630	Mesenchymal Stem Cells	A11	+	Adipose Tissue-Derived Mesenchymal Stem Cells
+D059630	Mesenchymal Stem Cells	A11	+	Adipose Tissue-Derived Mesenchymal Stromal Cells
+D059630	Mesenchymal Stem Cells	A11	+	Adipose-Derived Mesenchymal Stem Cells
+D059630	Mesenchymal Stem Cells	A11	+	Adipose-Derived Mesenchymal Stromal Cells
+D059630	Mesenchymal Stem Cells	A11	+	Bone Marrow Mesenchymal Stem Cells
+D059630	Mesenchymal Stem Cells	A11	+	Bone Marrow Stromal Stem Cells
+D059630	Mesenchymal Stem Cells	A11	+	Mesenchymal Stem Cells, Adipose Derived
+D059630	Mesenchymal Stem Cells	A11	+	Mesenchymal Stem Cells, Adipose-Derived
+D059630	Mesenchymal Stem Cells	A11	-	Cell, Mesenchymal Progenitor
+D059630	Mesenchymal Stem Cells	A11	-	Cell, Mesenchymal Stem
+D059630	Mesenchymal Stem Cells	A11	-	Cell, Mesenchymal Stromal
+D059630	Mesenchymal Stem Cells	A11	-	Cell, Wharton's Jelly
+D059630	Mesenchymal Stem Cells	A11	-	Cells, Mesenchymal Progenitor
+D059630	Mesenchymal Stem Cells	A11	-	Cells, Mesenchymal Stem
+D059630	Mesenchymal Stem Cells	A11	-	Cells, Mesenchymal Stromal
+D059630	Mesenchymal Stem Cells	A11	-	Cells, Wharton Jelly
+D059630	Mesenchymal Stem Cells	A11	-	Cells, Wharton's Jelly
+D059630	Mesenchymal Stem Cells	A11	-	Jelly Cell, Wharton's
+D060731	Emergency Responders	M01	+	First Responder
+D060731	Emergency Responders	M01	+	First Responders
+D060731	Emergency Responders	M01	+	Responder, First
+D060731	Emergency Responders	M01	+	Responders, First
+D060756	Social Networking	L01	+	Network, Social
+D060756	Social Networking	L01	+	Social Network
+D060756	Social Networking	L01	+	Social Networks
+D061108	Social Media	L01	-	Mediums, Social
+D061108	Social Media	L01	-	Social Mediums
+D061485	Tobacco Use Cessation Devices	E02	+	Delivery Device, Nicotine
+D061485	Tobacco Use Cessation Devices	E02	+	Delivery Devices, Nicotine
+D061485	Tobacco Use Cessation Devices	E02	+	Device, Nicotine Delivery
+D061485	Tobacco Use Cessation Devices	E02	+	Devices, Nicotine Delivery
+D061485	Tobacco Use Cessation Devices	E02	+	Nicotine Delivery Device
+D061485	Tobacco Use Cessation Devices	E02	+	Nicotine Delivery Devices
+D061485	Tobacco Use Cessation Devices	E02	+	Tobacco Use Cessation Devices
+D061485	Tobacco Use Cessation Devices	E02	-	Cessation Product, Smoking
+D061485	Tobacco Use Cessation Devices	E02	-	Cessation Products, Smoking
+D061485	Tobacco Use Cessation Devices	E02	-	Nicotine Polacrilices
+D061485	Tobacco Use Cessation Devices	E02	-	Polacrilices, Nicotine
+D061665	Time-to-Treatment	E02, N02	+	Delay, Treatment
+D061665	Time-to-Treatment	E02, N02	+	Delayed Treatment
+D061665	Time-to-Treatment	E02, N02	+	Delayed Treatments
+D061665	Time-to-Treatment	E02, N02	+	Treatment Delay
+D061665	Time-to-Treatment	E02, N02	+	Treatment Delays
+D061665	Time-to-Treatment	E02, N02	+	Treatment, Delayed
+D061665	Time-to-Treatment	E02, N02	-	Door-to-Treatment Times
+D061665	Time-to-Treatment	E02, N02	-	Time, Door-to-Treatment
+D061665	Time-to-Treatment	E02, N02	-	Times, Door-to-Treatment
+D061665	Time-to-Treatment	E02, N02	-	Treatment, Time to
+D061665	Time-to-Treatment	E02, N02	-	Treatments, Time to
+D061766	Proton Therapy	E02	+	Proton Beam Radiation Therapy
+D061766	Proton Therapy	E02	-	Beam Therapies, Proton
+D061766	Proton Therapy	E02	-	Beam Therapy, Proton
+D062210	Personal Narrative	V01, V02	+	Personal Narrative
+D063766	Pediatric Obesity	C18, C23, E01, G07	-	Childhood Overweights
+D063947	Enslavement	I01	-	Slaveholdings
+D064028	Tracheophyta	B01	+	Pteridophyta
+D064209	Phytochemicals	D23	+	Bioactive Compounds, Plant
+D064209	Phytochemicals	D23	+	Bioactive Coumpounds, Plant
+D064209	Phytochemicals	D23	+	Biologically Active Coumpounds, Plant
+D064209	Phytochemicals	D23	+	Compounds, Plant Bioactive
+D064209	Phytochemicals	D23	+	Coumpounds, Plant Bioactive
+D064209	Phytochemicals	D23	+	Plant Bioactive Compounds
+D064209	Phytochemicals	D23	+	Plant Bioactive Coumpounds
+D064209	Phytochemicals	D23	+	Plant Biologically Active Compounds
+D064286	ATP Binding Cassette Transporter 1	D12	+	ATP Binding Cassette Transporter, Subfamily A, Member 1
+D064286	ATP Binding Cassette Transporter 1	D12	-	Protein, ABCA1
+D064286	ATP Binding Cassette Transporter 1	D12	-	Protein, CERP
+D064286	ATP Binding Cassette Transporter 1	D12	-	Protein, Cholesterol-Efflux Regulatory
+D064286	ATP Binding Cassette Transporter 1	D12	-	Regulatory Protein, Cholesterol-Efflux
+D064307	Microbiota	G06, G16, N06	+	Community Composition, Microbial
+D064307	Microbiota	G06, G16, N06	+	Community Structure, Microbial
+D064307	Microbiota	G06, G16, N06	+	Community, Microbial
+D064307	Microbiota	G06, G16, N06	+	Composition, Microbial Community
+D064307	Microbiota	G06, G16, N06	+	Microbial Communities
+D064307	Microbiota	G06, G16, N06	+	Microbial Community
+D064307	Microbiota	G06, G16, N06	+	Microbial Community Composition
+D064307	Microbiota	G06, G16, N06	+	Microbial Community Compositions
+D064307	Microbiota	G06, G16, N06	+	Microbial Community Structure
+D064307	Microbiota	G06, G16, N06	+	Microbial Community Structures
+D064307	Microbiota	G06, G16, N06	-	Microbiomes, Human
+D064591	Allografts	A01	+	Allogeneic Graft
+D064591	Allografts	A01	+	Allogeneic Grafts
+D064591	Allografts	A01	+	Allogeneic Transplant
+D064591	Allografts	A01	+	Allogeneic Transplants
+D064591	Allografts	A01	+	Graft, Allogeneic
+D064591	Allografts	A01	+	Grafts, Allogeneic
+D064591	Allografts	A01	+	Transplant, Allogeneic
+D064591	Allografts	A01	+	Transplants, Allogeneic
+D064705	Racepinephrine	D02	-	Hydrochloride, Racepinephrine
+D064705	Racepinephrine	D02	-	Mixture Adrenaline, Racemic
+D064705	Racepinephrine	D02	-	Mixture Epinephrine, Racemic
+D065227	Transfusion Reaction	C15, C20	+	Posttransfusion Purpura
+D065227	Transfusion Reaction	C15, C20	+	Posttransfusion Purpuras
+D065227	Transfusion Reaction	C15, C20	+	Purpura, Posttransfusion
+D065427	Factor Xa Inhibitors	D27	-	Inhibitors, Factor Xa
+D066229	Speech Sound Disorder	F03	-	Sound Disorder, Speech
+D066229	Speech Sound Disorder	F03	-	Sound Disorders, Speech
+D066246	ErbB Receptors	D08, D12	+	EGF Receptor
+D066246	ErbB Receptors	D08, D12	+	Epidermal Growth Factor Receptor
+D066246	ErbB Receptors	D08, D12	+	Epidermal Growth Factor Receptor Kinase
+D066246	ErbB Receptors	D08, D12	+	Epidermal Growth Factor Receptor Protein Tyrosine Kinase
+D066246	ErbB Receptors	D08, D12	+	Epidermal Growth Factor Receptor Protein-Tyrosine Kinase
+D066246	ErbB Receptors	D08, D12	+	ErbB-1 Receptor
+D066246	ErbB Receptors	D08, D12	+	Proto oncogene c ErbB 1 Protein
+D066246	ErbB Receptors	D08, D12	+	Proto-Oncogene Protein, erbB-1
+D066246	ErbB Receptors	D08, D12	+	Proto-oncogene c-ErbB-1 Protein
+D066246	ErbB Receptors	D08, D12	+	Receptor Tyrosine protein Kinase erbB 1
+D066246	ErbB Receptors	D08, D12	+	Receptor Tyrosine-protein Kinase erbB-1
+D066246	ErbB Receptors	D08, D12	+	Receptor, EGF
+D066246	ErbB Receptors	D08, D12	+	Receptor, Epidermal Growth Factor
+D066246	ErbB Receptors	D08, D12	+	Receptor, ErbB 1
+D066246	ErbB Receptors	D08, D12	+	Receptor, ErbB-1
+D066246	ErbB Receptors	D08, D12	+	Receptor, TGF alpha
+D066246	ErbB Receptors	D08, D12	+	Receptor, TGF-alpha
+D066246	ErbB Receptors	D08, D12	+	Receptor, Transforming Growth Factor alpha
+D066246	ErbB Receptors	D08, D12	+	Receptor, Transforming-Growth Factor alpha
+D066246	ErbB Receptors	D08, D12	+	Receptor, Urogastrone
+D066246	ErbB Receptors	D08, D12	+	TGF-alpha Receptor
+D066246	ErbB Receptors	D08, D12	+	Transforming Growth Factor alpha Receptor
+D066246	ErbB Receptors	D08, D12	+	Urogastrone Receptor
+D066246	ErbB Receptors	D08, D12	+	c erbB 1 Protein
+D066246	ErbB Receptors	D08, D12	+	c-ErbB-1 Protein, Proto-oncogene
+D066246	ErbB Receptors	D08, D12	+	c-erbB-1 Protein
+D066246	ErbB Receptors	D08, D12	+	erbB 1 Proto Oncogene Protein
+D066246	ErbB Receptors	D08, D12	+	erbB-1 Proto-Oncogene Protein
+D066246	ErbB Receptors	D08, D12	-	Erb b2 Receptor Tyrosine Kinases
+D066246	ErbB Receptors	D08, D12	-	Erb-b2 Receptor Tyrosine Kinases
+D066290	Libraries, Special	J03, L01	-	Libraries, Pharmacy
+D066290	Libraries, Special	J03, L01	-	Library, Pharmacy
+D066290	Libraries, Special	J03, L01	-	Library, Special
+D066290	Libraries, Special	J03, L01	-	Pharmacy Libraries
+D066309	Public Service Announcement	V02	+	Public Service Announcement
+D066330	Printing, Three-Dimensional	J01, L01	-	3 Dimensional Printings
+D066330	Printing, Three-Dimensional	J01, L01	-	3D Printer
+D066330	Printing, Three-Dimensional	J01, L01	-	3D Printers
+D066330	Printing, Three-Dimensional	J01, L01	-	Dimensional Printing, 3
+D066330	Printing, Three-Dimensional	J01, L01	-	Dimensional Printing, Three
+D066330	Printing, Three-Dimensional	J01, L01	-	Dimensional Printings, 3
+D066330	Printing, Three-Dimensional	J01, L01	-	Dimensional Printings, Three
+D066330	Printing, Three-Dimensional	J01, L01	-	Printer, 3D
+D066330	Printing, Three-Dimensional	J01, L01	-	Printers, 3D
+D066330	Printing, Three-Dimensional	J01, L01	-	Printing, 3 Dimensional
+D066330	Printing, Three-Dimensional	J01, L01	-	Printings, 3 Dimensional
+D066330	Printing, Three-Dimensional	J01, L01	-	Printings, Three Dimensional
+D066330	Printing, Three-Dimensional	J01, L01	-	Three Dimensional Printings

@@ -1,0 +1,41 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000068959	Body Weight Maintenance	G07	Weight Cycling	
+D000068997	Smartphone	L01	Mobile Applications	
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	Brain-Gut Axis	
+D000069350	Telerehabilitation	E02, H02, L01, N02, N04	Exergaming	
+D000072001	Diet, Healthy	F01, G07	Orthorexia Nervosa	
+D000072666	National Center for Advancing Translational Sciences (U.S.)	I01, N03	Translational Science, Biomedical	
+D000077260	Sleepiness	C23, G11		Sleep
+D000077962	Body-Weight Trajectory	C23, G07	Weight Cycling	
+D000086382	COVID-19	C01, C08	SARS-CoV-2	
+D000375	Aging	G07	Plant Senescence	
+D000931	Antidotes	D27	Anticoagulant Reversal Agents	
+D001300	Audiometry, Evoked Response	E01	Evoked Potentials, Auditory, Brain Stem	
+D001452	Balneology	E02	Aquatic Therapy	
+D002908	Chronic Disease	C23	Persistent Infection	
+D003140	Communicable Disease Control	N06	Biosecurity	
+D003264	Containment of Biohazards	E05, N06	Biosecurity	
+D005556	Form Perception	F02		Contrast Sensitivity
+D006798	Housing	J03, N01, N06	Housing Quality	
+D007511	Ischemia	C23	Ischemic Preconditioning; Reperfusion Injury	
+D008511	Medicine	H02	Insurance, Health	
+D008913	Minority Groups	I01	Ethnic and Racial Minorities	
+D009569	Nitric Oxide	D01	Fractional Exhaled Nitric Oxide Testing	
+D009633	Nonverbal Communication	F01, L01	Haptic Technology	
+D009895	Opsonin Proteins	D12	Opsonization	Phagocytosis
+D011787	Quality of Health Care	N04, N05	Ambulatory Care Sensitive Conditions	
+D014121	Toxoids	D20	Cyanobacteria Toxins	
+D015331	Cohort Studies	E05, N05, N06	Birth Cohort	
+D015350	Contrast Sensitivity	E01, F02, G14		Form Perception
+D015424	Reperfusion	E04, E05	Reperfusion Injury	
+D015427	Reperfusion Injury	C14, C23	Ischemia; Reperfusion	
+D015925	Cryopreservation	E01, E02, E05	Fertility Preservation	
+D016922	Cellular Senescence	G04, G07	Plant Senescence	
+D019411	Clinical Laboratory Techniques	E01, E05	Laboratories, Clinical	
+D023482	Bioterrorism	I01		Biological Warfare
+D058070	Asymptomatic Diseases	C23	Elite Controllers	
+D059247	Fertility Preservation	E02, E04, E05	Cryopreservation	
+D061765	Endoscopic Ultrasound-Guided Fine Needle Aspiration	E01, E04, E05	Rapid On-site Evaluation	
+D063731	Mobile Applications	L01	Smartphone	
+D064790	Clinical Laboratory Services	N02	Laboratories, Clinical	Laboratories
+D064798	Polypharmacology	E05	Network Pharmacology	

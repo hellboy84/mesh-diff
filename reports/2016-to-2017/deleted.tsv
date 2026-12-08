@@ -1,0 +1,43 @@
+DescriptorUI	OldName	OldCategories	MovedTo	MovedToCategories	OldTreeNumbers	MovedToTreeNumbers
+D000068960	Functional Behavior, Psychology	F01	不明（補助概念に移った可能性）		F01.145.437	
+D005510	Food Habits	F01, G07	Diet Therapy (D004035); Feeding Behavior (D005247)	E02, F01, G07	F01.145.407.432, F01.145.466.349, G07.203.650.353.432	E02.642.249; F01.145.113.547, F01.145.407, G07.203.650.353
+D013749	Tetrachlorodibenzodioxin	D03	Polychlorinated Dibenzodioxins (D000072317)	D02, D03	D03.383.231.900	D02.309.500.450, D03.633.300.786
+D027881	Agavaceae	B01	Asparagaceae (D000070357); Xanthorrhoeaceae (D000070380)	B01	B01.650.940.800.575.100.018	B01.650.940.800.575.100.099.060; B01.650.940.800.575.100.099.970
+D029885	Lotus	B01	Loteae (D000070116)	B01	B01.650.940.800.575.100.401.562	B01.650.940.800.575.100.401.544
+D039361	Genetic Processes	G05	Genetic Phenomena (D055614)	G05	G05.355	G05
+D043702	Musculoskeletal Physiological Processes	G11	Musculoskeletal Physiological Phenomena (D009142)	G11	G11.427.590	G11.427
+D043723	Ocular Physiological Processes	G14	Ocular Physiological Phenomena (D009799)	G14	G14.640	G14
+D044703	Respiratory Physiological Processes	G09	Respiratory Physiological Phenomena (D012143)	G09	G09.772.770	G09.772
+D045123	Blood Physiological Processes	G09	Blood Physiological Phenomena (D001790)	G09	G09.188.124	G09.188
+D045125	Cardiovascular Physiological Processes	G09	Cardiovascular Physiological Phenomena (D002320)	G09	G09.330.190	G09.330
+D045382	Pneumocystis jirovecii	B01	Pneumocystis carinii (D045363)	B01	B01.300.107.730.700	B01.300.107.730.650
+D052778	Nervous System Physiological Processes	G11	Nervous System Physiological Phenomena (D009424)	G11	G11.561.600	G11.561
+D052796	Nutrition Processes	G07	Nutritional Physiological Phenomena (D009747)	G07	G07.203.650.593, G07.700.620	G07.203.650
+D052799	Digestive System Processes	G10	Digestive System Physiological Phenomena (D004068)	G10	G10.261.326	G10.261
+D055260	Immunogenetic Processes	G12	Immunogenetic Phenomena (D055261)	G12	G12.425.742, G12.500.349	G12.500
+D055438	Biochemical Processes	G02	Biochemical Phenomena (D001669)	G02	G02.111.087, G02.149.115	G02.111
+D055586	Physical Processes	G01	Physical Phenomena (D055585)	G01	G01.595	G01
+D055588	Astronomical Processes	G01	Astronomical Phenomena (D055580)	G01	G01.060.374, G01.595.060	G01.060
+D055594	Geological Processes	G01	Geological Phenomena (D055593)	G01	G01.311.340, G01.595.340	G01.311
+D055596	Mechanical Processes	G01	Mechanical Phenomena (D055595)	G01	G01.374.676, G01.595.540	G01.374
+D055597	Biophysical Processes	G01	Biophysical Phenomena (D055592)	G01	G01.154.100, G01.595.100	G01.154
+D055599	Chemical Processes	G02	Chemical Phenomena (D055598)	G02	G02.149	G02
+D055602	Organic Chemistry Processes	G02	Organic Chemistry Phenomena (D055601)	G02	G02.149.465, G02.607.750	G02.607
+D055605	Physicochemical Phenomena	G02	Chemical Phenomena (D055598)	G02	G02.842	G02
+D055606	Physicochemical Processes	G02	Chemical Phenomena (D055598)	G02	G02.149.767, G02.842.750	G02
+D055621	Optical Processes	G01	Optical Phenomena (D055620)	G01	G01.590.770, G01.595.640	G01.590
+D055635	Immune System Processes	G12	Immune System Phenomena (D055633)	G12	G12.425	G12
+D055639	Plant Physiological Processes	G15	Plant Physiological Phenomena (D018521)	G15	G15.744	G15
+D055648	Cell Physiological Processes	G04	Cell Physiological Phenomena (D002468)	G04	G04.299	G04
+D055679	Microbiological Processes	G06	Microbiological Phenomena (D008827)	G06	G06.590	G06
+D055681	Virus Physiological Processes	G06	Virus Physiological Phenomena (D018406)	G06	G06.590.875, G06.920.875	G06.920
+D055683	Bacterial Processes	G06	Bacterial Physiological Phenomena (D018407)	G06	G06.099.112, G06.590.110	G06.099
+D055690	Dental Physiological Processes	G10	Dental Physiological Phenomena (D009063)	G10	G10.549.235	G10.549
+D055691	Ecological and Environmental Processes	G16	Ecological and Environmental Phenomena (D055669)	G16	G16.500.240	G16.500
+D055694	Biological Processes	G16	Biological Phenomena (D001686)	G16	G16.100	G16
+D055702	Urinary Tract Physiological Processes	G08	Urinary Tract Physiological Phenomena (D014553)	G08	G08.852.796	G08.852
+D055704	Reproductive Physiological Processes	G08	Reproductive Physiological Phenomena (D055703)	G08	G08.686.785	G08.686
+D055705	Physiological Processes	G07	Physiological Phenomena (D010829)	G07	G07.700	G07
+D055725	Electrophysiological Processes	G07	Electrophysiological Phenomena (D055724)	G07	G07.265.337, G07.700.240	G07.265
+D055754	Metabolic Phenomena	G03	Metabolism (D008660)	G03	G03	G03
+D055928	Skin Physiological Processes	G13	Skin Physiological Phenomena (D012879)	G13	G13.750.829	G13.750

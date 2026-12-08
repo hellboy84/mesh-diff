@@ -1,0 +1,2229 @@
+DescriptorUI	Name	Categories	Change	Term
+D000001	Calcimycin	D02, D03, D04	+	4-Benzoxazolecarboxylic acid, 5-(methylamino)-2-((3,9,11-trimethyl-8-(1-methyl-2-oxo-2-(1H-pyrrol-2-yl)ethyl)-1,7-dioxaspiro(5.5)undec-2-yl)methyl)-, (6S-(6alpha(2S*,3S*),8beta(R*),9beta,11alpha))-
+D000027	Abortion, Incomplete	C12	+	Miscarriage, Missed
+D000027	Abortion, Incomplete	C12	+	Miscarriages, Missed
+D000027	Abortion, Incomplete	C12	+	Missed Miscarriage
+D000027	Abortion, Incomplete	C12	+	Missed Miscarriages
+D000067917	Cloud Computing	L01	+	Computing, Edge
+D000067917	Cloud Computing	L01	+	Computing, Fog
+D000067917	Cloud Computing	L01	+	Edge Computing
+D000067917	Cloud Computing	L01	+	Fog Computing
+D000068036	Graphic Novel	V02	-	Comic Book
+D000068036	Graphic Novel	V02	-	Comic Books
+D000069450	Liraglutide	D06	-	2211, NN
+D000071064	Alert Fatigue, Health Personnel	C23, F01, N04, N05	+	Alarm Fatigue
+D000071064	Alert Fatigue, Health Personnel	C23, F01, N04, N05	+	Fatigue, Alarm
+D000071225	Influenza A Virus, H5N8 Subtype	B04	+	H5N8 subtype
+D000071225	Influenza A Virus, H5N8 Subtype	B04	+	H5N8 subtypes
+D000071225	Influenza A Virus, H5N8 Subtype	B04	+	subtype, H5N8
+D000071225	Influenza A Virus, H5N8 Subtype	B04	-	Viruses, H5N8
+D000072339	Sexual and Gender Minorities	M01	+	Diverse, Gender
+D000072339	Sexual and Gender Minorities	M01	+	Gender Diverse
+D000072339	Sexual and Gender Minorities	M01	+	LGBTQ
+D000072339	Sexual and Gender Minorities	M01	+	LGBTQIA
+D000072339	Sexual and Gender Minorities	M01	-	GLBTQ Person
+D000072339	Sexual and Gender Minorities	M01	-	GLBTQ Persons
+D000072339	Sexual and Gender Minorities	M01	-	Person, GLBTQ
+D000072339	Sexual and Gender Minorities	M01	-	Persons, GLBTQ
+D000073176	Naja naja	B01	+	Caspian Cobra
+D000073176	Naja naja	B01	+	Cobra, Caspian
+D000073176	Naja naja	B01	+	Naja philippinensis
+D000073176	Naja naja	B01	-	Cobras, Asian
+D000073176	Naja naja	B01	-	Cobras, Asiatic
+D000073176	Naja naja	B01	-	Cobras, Central Asian
+D000073176	Naja naja	B01	-	Cobras, Indian
+D000073176	Naja naja	B01	-	Cobras, Indian Spectacled
+D000073176	Naja naja	B01	-	Cobras, Monocled
+D000073176	Naja naja	B01	-	Cobras, Philippine
+D000073176	Naja naja	B01	-	Cobras, Spectacled
+D000073176	Naja naja	B01	-	Spectacled Cobras, Indian
+D000073179	Hemachatus	B01	+	Rinkhals
+D000073180	Hydrophiidae	B01	+	Aipysurus
+D000073180	Hydrophiidae	B01	-	Snakes, Sea
+D000073181	Coral Snakes	B01	+	Calliophis
+D000073181	Coral Snakes	B01	+	Hemibungarus
+D000073181	Coral Snakes	B01	+	Sinomicrurus
+D000073181	Coral Snakes	B01	-	Coral Snakes, American
+D000073181	Coral Snakes	B01	-	Coral Snakes, Sonoran
+D000073181	Coral Snakes	B01	-	Snakes, American Coral
+D000073181	Coral Snakes	B01	-	Snakes, Coral
+D000073181	Coral Snakes	B01	-	Snakes, Sonoran Coral
+D000073397	Occupational Stress	C24, F01, F02	+	Demand, Job
+D000073397	Occupational Stress	C24, F01, F02	+	Job Control
+D000073397	Occupational Stress	C24, F01, F02	+	Job Demand
+D000073397	Occupational Stress	C24, F01, F02	+	Job Demands
+D000073397	Occupational Stress	C24, F01, F02	+	Stress, Work
+D000073397	Occupational Stress	C24, F01, F02	+	Work Stress
+D000073397	Occupational Stress	C24, F01, F02	+	Work Stresses
+D000073397	Occupational Stress	C24, F01, F02	-	Abuses, Workplace
+D000073397	Occupational Stress	C24, F01, F02	-	Stresses, Job
+D000073397	Occupational Stress	C24, F01, F02	-	Stresses, Job-related
+D000073397	Occupational Stress	C24, F01, F02	-	Stresses, Occupational
+D000073397	Occupational Stress	C24, F01, F02	-	Stresses, Professional
+D000073397	Occupational Stress	C24, F01, F02	-	Stresses, Work Place
+D000073397	Occupational Stress	C24, F01, F02	-	Stresses, Work-related
+D000073562	Crotalinae	B01	+	Atropoides
+D000073562	Crotalinae	B01	+	Crotalidae
+D000073562	Crotalinae	B01	+	Deinagkistrodon
+D000073562	Crotalinae	B01	+	Lachesis
+D000073562	Crotalinae	B01	+	Metlapilcoatlus
+D000073562	Crotalinae	B01	+	Porthidium
+D000073562	Crotalinae	B01	+	Sistrurus
+D000073562	Crotalinae	B01	-	Crotalid
+D000073562	Crotalinae	B01	-	Vipers, Pit
+D000073924	Graphic Novels as Topic	J01, L01	-	Comic Books as Topic
+D000074403	Meniscectomy	E04	-	Meniscectomies, Arthroscopic
+D000075363	Immunoglobulin Light-chain Amyloidosis	C04, C18, C20	+	Monoclonal Immunoglobulin Deposition Disease
+D000076251	Wearable Electronic Devices	E07	+	Computer, Wearable
+D000076251	Wearable Electronic Devices	E07	+	Wearable Computer
+D000076251	Wearable Electronic Devices	E07	+	Wearable Computers
+D000077487	Pramipexole	D03	-	Dexpramipexole
+D000077487	Pramipexole	D03	-	KNS 760704
+D000077487	Pramipexole	D03	-	KNS-760704
+D000077487	Pramipexole	D03	-	KNS760704
+D000077487	Pramipexole	D03	-	Pramipexol, (R)-isomer
+D000077487	Pramipexole	D03	-	SND 919CL2x
+D000077487	Pramipexole	D03	-	SND-919CL2x
+D000077487	Pramipexole	D03	-	SND919CL2x
+D000078182	Systematic Review	V03	+	Umbrella Review
+D000078202	Systematic Reviews as Topic	L01	+	Umbrella Reviews as Topic
+D000078323	Observational Study, Veterinary	V03	+	Natural Experiment, Veterinary
+D000078323	Observational Study, Veterinary	V03	+	Naturalistic Observation Study, Veterinary
+D000078789	Polyacetylene Polymer	D02, D05, D25, J01	+	Alkene Polyacetylene
+D000078789	Polyacetylene Polymer	D02, D05, D25, J01	+	Alkene Polyacetylenes
+D000078789	Polyacetylene Polymer	D02, D05, D25, J01	+	Polyacetylene, Alkene
+D000078789	Polyacetylene Polymer	D02, D05, D25, J01	+	Polyacetylenes, Alkene
+D000078789	Polyacetylene Polymer	D02, D05, D25, J01	-	Polyacetylene
+D000078789	Polyacetylene Polymer	D02, D05, D25, J01	-	Polymer, Polyacetylene
+D000078789	Polyacetylene Polymer	D02, D05, D25, J01	-	Polymers, Polyacetylene
+D000079225	Psychological Distress	F01	-	Emotional Stress
+D000079225	Psychological Distress	F01	-	Stress, Emotional
+D000079426	Vector Borne Diseases	C01	-	Mosquito Borne Disease
+D000079426	Vector Borne Diseases	C01	-	Mosquito Borne Diseases
+D000079426	Vector Borne Diseases	C01	-	Mosquito-Borne Disease
+D000079426	Vector Borne Diseases	C01	-	Mosquito-Borne Diseases
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Auditory Toxicity
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Cochlear Toxicities, Drug-Induced
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Cochleotoxicities, Drug-Induced
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Drug-Induced Cochleotoxicities
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Drug-Induced Ototoxicities
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Drug-Induced Vestibular Toxicities
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Drug-Induced Vestibulotoxicities
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Drug-Related Cochleotoxicities
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Otological Toxicities, Drug-Induced
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Otological Toxicities, Drug-Related
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Otological Toxicity
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Ototoxicities, Drug-Induced
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Ototoxicities, Radiation-Induced
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Ototoxicity, Radiation-Induced
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Radiation Induced Ototoxicity
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Radiation-Induced Ototoxicities
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Radiation-Induced Ototoxicity
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Toxicity, Otological
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Vestibular Toxicities, Drug-Induced
+D000081015	Ototoxicity	C09, C23, C25, C26, G01	+	Vestibulotoxicities, Drug-Induced
+D000081406	Peptidyl-Prolyl Isomerase F	D08, D12	+	Cyclophilin D, Mitochondrial
+D000081406	Peptidyl-Prolyl Isomerase F	D08, D12	+	Cyclophilin D, PPIF
+D000081406	Peptidyl-Prolyl Isomerase F	D08, D12	+	Cyclophilin F
+D000081406	Peptidyl-Prolyl Isomerase F	D08, D12	+	D, PPIF Cyclophilin
+D000081406	Peptidyl-Prolyl Isomerase F	D08, D12	+	Mitochondrial Cyclophilin D
+D000081406	Peptidyl-Prolyl Isomerase F	D08, D12	+	PPIF Cyclophilin D
+D000081406	Peptidyl-Prolyl Isomerase F	D08, D12	+	Peptidylprolyl Isomerase F
+D000081406	Peptidyl-Prolyl Isomerase F	D08, D12	-	Cyclophilin 40
+D000081406	Peptidyl-Prolyl Isomerase F	D08, D12	-	Cyclophilin D
+D000081406	Peptidyl-Prolyl Isomerase F	D08, D12	-	Cyclophilin-40
+D000084802	Caregiver Burden	F01	+	Burnout, Caregiving
+D000084802	Caregiver Burden	F01	+	Caregiver Stress
+D000084802	Caregiver Burden	F01	+	Caregiver Stresses
+D000084802	Caregiver Burden	F01	+	Caregiving Burnout
+D000084802	Caregiver Burden	F01	+	Caregiving Burnouts
+D000084802	Caregiver Burden	F01	+	Caregiving Stress
+D000084802	Caregiver Burden	F01	+	Caregiving Stresses
+D000084802	Caregiver Burden	F01	+	Stress, Caregiver
+D000084802	Caregiver Burden	F01	+	Stress, Caregiving
+D000084802	Caregiver Burden	F01	-	Burden, Care
+D000084802	Caregiver Burden	F01	-	Burdens, Caregiver
+D000084802	Caregiver Burden	F01	-	Giving Burden, Care
+D000085326	Teleworking	N01, N04	+	Hybrid Work
+D000085326	Teleworking	N01, N04	+	Hybrid Working
+D000085326	Teleworking	N01, N04	+	Remote Work
+D000085326	Teleworking	N01, N04	+	Remote Works
+D000085326	Teleworking	N01, N04	+	Work, Hybrid
+D000085326	Teleworking	N01, N04	+	Work, Remote
+D000085326	Teleworking	N01, N04	+	Working, Hybrid
+D000085326	Teleworking	N01, N04	-	Workplaces, Flexible
+D000085762	Physical Distancing	N06	-	Distances, Physical
+D000085762	Physical Distancing	N06	-	Physical Distances
+D000086042	3C Viral Proteases	D08, D12	+	3C Proteases
+D000086042	3C Viral Proteases	D08, D12	+	3C Proteinases
+D000086042	3C Viral Proteases	D08, D12	+	Proteases, 3C
+D000086042	3C Viral Proteases	D08, D12	+	Proteases, 3C-like Viral
+D000086042	3C Viral Proteases	D08, D12	+	Proteinases, 3C
+D000086042	3C Viral Proteases	D08, D12	+	Viral Proteases, 3C-like
+D000086042	3C Viral Proteases	D08, D12	-	3C like Viral Proteases
+D000086522	Financial Stress	F01	+	Adversity, Socioeconomic
+D000086522	Financial Stress	F01	+	Financial Resource Strain
+D000086522	Financial Stress	F01	+	Financial Resource Strains
+D000086522	Financial Stress	F01	+	Financial Resource, Insufficient
+D000086522	Financial Stress	F01	+	Financial Strain
+D000086522	Financial Stress	F01	+	Financial Strains
+D000086522	Financial Stress	F01	+	Insufficient Financial Resource
+D000086522	Financial Stress	F01	+	Insufficient Financial Resources
+D000086522	Financial Stress	F01	+	Resource Strain, Financial
+D000086522	Financial Stress	F01	+	Resource, Insufficient Financial
+D000086522	Financial Stress	F01	+	Socioeconomic Adversities
+D000086522	Financial Stress	F01	+	Socioeconomic Adversity
+D000086522	Financial Stress	F01	+	Strain, Financial
+D000086522	Financial Stress	F01	+	Strain, Financial Resource
+D000086522	Financial Stress	F01	-	Burdens, Economic
+D000086522	Financial Stress	F01	-	Burdens, Financial
+D000086522	Financial Stress	F01	-	Challenges, Financial
+D000086522	Financial Stress	F01	-	Hardships, Economic
+D000086522	Financial Stress	F01	-	Hardships, Financial
+D000086522	Financial Stress	F01	-	Pressures, Financial
+D000086522	Financial Stress	F01	-	Stresses, Financial
+D000086522	Financial Stress	F01	-	Toxicities, Financial
+D000087503	mRNA Vaccines	D12, D20, D23	+	RNA Vaccine
+D000087503	mRNA Vaccines	D12, D20, D23	+	RNA Vaccine, Self-Amplifying
+D000087503	mRNA Vaccines	D12, D20, D23	+	Self Amplifying RNA Vaccine
+D000087503	mRNA Vaccines	D12, D20, D23	+	Self-Amplifying RNA Vaccine
+D000087503	mRNA Vaccines	D12, D20, D23	+	Trans Amplifying RNA Vaccine
+D000087503	mRNA Vaccines	D12, D20, D23	+	Vaccine, RNA
+D000087503	mRNA Vaccines	D12, D20, D23	+	Vaccine, Self-Amplifying RNA
+D000087503	mRNA Vaccines	D12, D20, D23	+	Vaccine, mRNA
+D000087503	mRNA Vaccines	D12, D20, D23	+	Vaccine, saRNA
+D000087503	mRNA Vaccines	D12, D20, D23	+	Vaccine, taRNA
+D000087503	mRNA Vaccines	D12, D20, D23	+	mRNA Vaccine
+D000087503	mRNA Vaccines	D12, D20, D23	+	saRNA Vaccine
+D000087503	mRNA Vaccines	D12, D20, D23	+	taRNA Vaccine
+D000087662	Centenarians	M01	+	Semi-Supercentenarians
+D000087662	Centenarians	M01	+	Semisupercentenarians
+D000087662	Centenarians	M01	+	Super-Centenarians
+D000087662	Centenarians	M01	+	Supercentenarian
+D000087662	Centenarians	M01	+	Supercentenarians
+D000088063	Candida auris	B01	+	C auris
+D000088063	Candida auris	B01	-	C auri
+D000090382	Prolonged Grief Disorder	F01, F03	+	Persistent Complex Bereavement Disorder
+D000090983	2019-nCoV Vaccine mRNA-1273	D12, D20, D23	+	Moderna COVID 19 Vaccine, Bivalent
+D000090983	2019-nCoV Vaccine mRNA-1273	D12, D20, D23	+	Moderna COVID-19 Vaccine, Bivalent
+D000091202	Health Disparate Minority and Vulnerable Populations	M01	+	Health Disparate Minority and Vulnerable Populations
+D000091682	Health Inequities	I01, N01	+	Disparity, Health
+D000091682	Health Inequities	I01, N01	+	Health Disparities
+D000091682	Health Inequities	I01, N01	+	Health Disparity
+D000091682	Health Inequities	I01, N01	-	Inequalities, Health
+D000091682	Health Inequities	I01, N01	-	Inequities, Health
+D000092223	Hippocampal Sclerosis	C10, C16	+	Scleroses, Mesial Temporal
+D000092223	Hippocampal Sclerosis	C10, C16	-	Mesial Temporal Scleroses
+D000092223	Hippocampal Sclerosis	C10, C16	-	Temporal Sclerosis, Mesial
+D000092943	Resource-Limited Settings	N03, N05	+	Austere Condition
+D000092943	Resource-Limited Settings	N03, N05	+	Austere Conditions
+D000092943	Resource-Limited Settings	N03, N05	+	Austere Environment
+D000092943	Resource-Limited Settings	N03, N05	+	Austere Environments
+D000092943	Resource-Limited Settings	N03, N05	+	Condition, Austere
+D000092943	Resource-Limited Settings	N03, N05	+	Conditions, Austere
+D000092943	Resource-Limited Settings	N03, N05	+	Environment, Austere
+D000092943	Resource-Limited Settings	N03, N05	+	Environments, Austere
+D000092943	Resource-Limited Settings	N03, N05	+	Low Resource Setting
+D000092943	Resource-Limited Settings	N03, N05	+	Low Resource Settings
+D000092943	Resource-Limited Settings	N03, N05	+	Resource Setting, Low
+D000092943	Resource-Limited Settings	N03, N05	+	Resource Settings, Low
+D000092943	Resource-Limited Settings	N03, N05	+	Setting, Low Resource
+D000092943	Resource-Limited Settings	N03, N05	+	Settings, Low Resource
+D000093763	Intermittent Fasting	F01, G07	+	Breakfast Skipping
+D000093763	Intermittent Fasting	F01, G07	+	Meal Skipping
+D000093763	Intermittent Fasting	F01, G07	+	Skipping, Breakfast
+D000093763	Intermittent Fasting	F01, G07	+	Skipping, Meal
+D000094024	Post-Acute COVID-19 Syndrome	C01, C08, C23	+	COVID-19 Post-Acute Sequelae
+D000094024	Post-Acute COVID-19 Syndrome	C01, C08, C23	+	PASC Post Acute Sequelae of COVID 19
+D000094024	Post-Acute COVID-19 Syndrome	C01, C08, C23	+	PASC Post Acute Sequelae of COVID-19
+D000094024	Post-Acute COVID-19 Syndrome	C01, C08, C23	+	Post Acute Sequelae of COVID 19
+D000094024	Post-Acute COVID-19 Syndrome	C01, C08, C23	+	Post-Acute Sequelae of COVID-19
+D000094182	Microphysiological Systems	A10, E01, E05, E07	+	Microfluidic Device, Organ-on-Chip
+D000094182	Microphysiological Systems	A10, E01, E05, E07	+	Organ on Chip Microfluidic Devices
+D000094182	Microphysiological Systems	A10, E01, E05, E07	+	Organ-on-Chip Microfluidic Device
+D000094182	Microphysiological Systems	A10, E01, E05, E07	+	Organ-on-Chip Microfluidic Devices
+D000094182	Microphysiological Systems	A10, E01, E05, E07	+	Organs on Chip
+D000094182	Microphysiological Systems	A10, E01, E05, E07	+	Organs on Chips
+D000094243	Proteolysis Targeting Chimera	D27	+	Chimeras, Proteolysis Targeting
+D000094243	Proteolysis Targeting Chimera	D27	+	PROTAC Proteolysis Targeting Chimera
+D000094243	Proteolysis Targeting Chimera	D27	+	Proteolysis Targeting Chimeras
+D000094243	Proteolysis Targeting Chimera	D27	+	Targeting Chimeras, Proteolysis
+D000094383	T-Cell Exhaustion	G12	+	Exhaustion, T-Lymphocyte
+D000094383	T-Cell Exhaustion	G12	+	Exhaustions, T-Lymphocyte
+D000094383	T-Cell Exhaustion	G12	+	T Lymphocyte Exhaustion
+D000094383	T-Cell Exhaustion	G12	+	T-Lymphocyte Exhaustion
+D000094383	T-Cell Exhaustion	G12	+	T-Lymphocyte Exhaustions
+D000094383	T-Cell Exhaustion	G12	-	Senescence, T-Cell
+D000094383	T-Cell Exhaustion	G12	-	T Cell Senescence
+D000094383	T-Cell Exhaustion	G12	-	T-Cell Senescence
+D000094602	Developmental Defects of Enamel	C07, C16	+	Developmental Defect of Enamel
+D000094602	Developmental Defects of Enamel	C07, C16	+	Developmental Dental Enamel Defect
+D000094603	Dental Enamel Hypomineralization	C07, C16	+	Enamel Hypocalcification
+D000094603	Dental Enamel Hypomineralization	C07, C16	+	Enamel Hypomineralization
+D000094603	Dental Enamel Hypomineralization	C07, C16	+	Enamel Hypomineralizations
+D000094603	Dental Enamel Hypomineralization	C07, C16	+	Hypocalcification of Enamel
+D000094603	Dental Enamel Hypomineralization	C07, C16	+	Hypocalcification, Enamel
+D000094603	Dental Enamel Hypomineralization	C07, C16	+	Hypomineralization of Enamel of Tooth
+D000094603	Dental Enamel Hypomineralization	C07, C16	+	Hypomineralization, Enamel
+D000094604	Molar Hypomineralization	C07, C16	+	Hypomineralization, Incisor Molar
+D000094604	Molar Hypomineralization	C07, C16	+	Incisor Molar Hypomineralization
+D000094604	Molar Hypomineralization	C07, C16	+	Incisor Molar Hypomineralizations
+D000094604	Molar Hypomineralization	C07, C16	+	Molar Hypomineralization, Incisor
+D000094604	Molar Hypomineralization	C07, C16	+	Molar Incisor Hypomineralizations
+D000094604	Molar Hypomineralization	C07, C16	-	Hypomineralizations, Molar
+D000094682	Endovascular Aneurysm Repair	E04	+	Endovascular Repair, Thoracic
+D000094682	Endovascular Aneurysm Repair	E04	+	Repair, Thoracic Endovascular
+D000094682	Endovascular Aneurysm Repair	E04	+	Thoracic Endovascular Repair
+D000094682	Endovascular Aneurysm Repair	E04	+	Thoracic Endovascular Repairs
+D000095028	Multiomics	H01, L01	+	Integrative Omics
+D000095028	Multiomics	H01, L01	+	Integrative-Omics
+D000095028	Multiomics	H01, L01	+	Omics, Integrative
+D000095028	Multiomics	H01, L01	+	Pan Omics
+D000095028	Multiomics	H01, L01	+	Pan-Omics
+D000095028	Multiomics	H01, L01	+	Panomics
+D000095028	Multiomics	H01, L01	-	Multiomic
+D000095284	Maori People	M01	+	Māori People
+D000095284	Maori People	M01	+	Māori Peoples
+D000095284	Maori People	M01	+	People, Māori
+D000114	Acetylene	D02	+	Ethyne
+D000117	Acetylglucosamine	D09	+	Acetyl Glucosamine
+D000117	Acetylglucosamine	D09	+	Glucosamine, Acetyl
+D000117	Acetylglucosamine	D09	+	Glucosamine, N-Acetyl
+D000117	Acetylglucosamine	D09	+	N Acetyl Glucosamine
+D000117	Acetylglucosamine	D09	+	N Acetyl beta D Glucosamine
+D000117	Acetylglucosamine	D09	+	N Acetylglucosamine
+D000117	Acetylglucosamine	D09	+	N-Acetyl Glucosamine
+D000117	Acetylglucosamine	D09	+	N-Acetyl-beta-D-Glucosamine
+D000117	Acetylglucosamine	D09	+	N-Acetylglucosamine
+D000117	Acetylglucosamine	D09	+	beta N Acetylglucosamine
+D000117	Acetylglucosamine	D09	+	beta-N-Acetylglucosamine
+D000223	Adaptation, Psychological	F01	+	Adaptation, Healthy
+D000223	Adaptation, Psychological	F01	+	Adaptation, Positive
+D000223	Adaptation, Psychological	F01	+	Healthy Adaptation
+D000223	Adaptation, Psychological	F01	+	Healthy Adaptations
+D000223	Adaptation, Psychological	F01	+	Positive Adaptation
+D000223	Adaptation, Psychological	F01	+	Positive Adaptations
+D000223	Adaptation, Psychological	F01	+	Psychological Recoveries
+D000223	Adaptation, Psychological	F01	+	Psychological Recovery
+D000223	Adaptation, Psychological	F01	+	Recovery, Psychological
+D000223	Adaptation, Psychological	F01	-	Behavior, Coping
+D000223	Adaptation, Psychological	F01	-	Behaviors, Adaptive
+D000223	Adaptation, Psychological	F01	-	Behaviors, Coping
+D000223	Adaptation, Psychological	F01	-	Coping Behavior
+D000223	Adaptation, Psychological	F01	-	Coping Behaviors
+D000223	Adaptation, Psychological	F01	-	Coping Skill
+D000223	Adaptation, Psychological	F01	-	Coping Skills
+D000223	Adaptation, Psychological	F01	-	Coping Strategies
+D000223	Adaptation, Psychological	F01	-	Coping Strategy
+D000223	Adaptation, Psychological	F01	-	Skill, Coping
+D000223	Adaptation, Psychological	F01	-	Skills, Coping
+D000223	Adaptation, Psychological	F01	-	Strategies, Coping
+D000223	Adaptation, Psychological	F01	-	Strategy, Coping
+D000488	Allied Health Personnel	M01, N02	+	Child Life Specialist
+D000488	Allied Health Personnel	M01, N02	+	Child Life Specialists
+D000488	Allied Health Personnel	M01, N02	+	Specialist, Child Life
+D000488	Allied Health Personnel	M01, N02	+	Specialists, Child Life
+D000524	Alphavirus	B04	+	Sagiyama virus
+D000535	Aluminum	D01	+	Aluminium
+D000622	Aminolevulinic Acid	D02, D12	+	5 Amino Levulinic Acid
+D000622	Aminolevulinic Acid	D02, D12	+	5-Amino Levulinic Acid
+D000622	Aminolevulinic Acid	D02, D12	+	Acid, 5-Amino Levulinic
+D000622	Aminolevulinic Acid	D02, D12	+	Levulinic Acid, 5-Amino
+D000832	Animals, Poisonous	B01	+	Animal, Venomous
+D000832	Animals, Poisonous	B01	+	Animals, Venomous
+D000832	Animals, Poisonous	B01	+	Venomous Animal
+D000832	Animals, Poisonous	B01	+	Venomous Animals
+D000848	Anodontia	C07, C16	+	Agenesis, Familial Dental
+D000848	Anodontia	C07, C16	+	Anodontia, Partial
+D000848	Anodontia	C07, C16	+	Anodontia, Total
+D000848	Anodontia	C07, C16	+	Dental Agenesis, Familial
+D000848	Anodontia	C07, C16	+	Familial Dental Ageneses
+D000848	Anodontia	C07, C16	+	Familial Dental Agenesis
+D000848	Anodontia	C07, C16	+	Oligodontia
+D000848	Anodontia	C07, C16	+	Oligodontias
+D000848	Anodontia	C07, C16	+	Partial Anodontia
+D000848	Anodontia	C07, C16	+	Partial Anodontias
+D000848	Anodontia	C07, C16	+	Total Anodontia
+D000848	Anodontia	C07, C16	+	Total Anodontias
+D000848	Anodontia	C07, C16	-	Ageneses, Familial Tooth
+D000848	Anodontia	C07, C16	-	Hypodontia Oligodontia 1s
+D000848	Anodontia	C07, C16	-	Oligodontia 1s, Hypodontia
+D000848	Anodontia	C07, C16	-	Tooth Ageneses, Familial
+D000873	Anthracenes	D02, D04	-	Anthrones
+D000880	Anthraquinones	D02, D04	+	Dianthraquinones
+D000880	Anthraquinones	D02, D04	+	Dianthrones
+D000880	Anthraquinones	D02, D04	-	Compounds, Anthraquinone
+D000880	Anthraquinones	D02, D04	-	Derivatives, Anthraquinone
+D000935	Antifungal Agents	D27	+	Anti Fungal Agents
+D000935	Antifungal Agents	D27	+	Anti-Fungal Agents
+D000935	Antifungal Agents	D27	-	Agents, Antifungal
+D000968	Antimycin A	D02	+	Butanoic acid, 2(or 3)-methyl-, 3-((3-(formylamino)-2-hydroxybenzoyl)amino)-8-hexyl-2,6-dimethyl-4,9-dioxo-1,5-dioxonan-7-yl ester
+D000987	Antisocial Personality Disorder	F03	+	Behavior, Deviant
+D000987	Antisocial Personality Disorder	F03	+	Behaviors, Deviant
+D000987	Antisocial Personality Disorder	F03	+	Deviant Behavior
+D000987	Antisocial Personality Disorder	F03	+	Deviant Behaviors
+D001098	Spider Bites	C25, C26	+	Latrodectism
+D001098	Spider Bites	C25, C26	+	Loxoscelism
+D001098	Spider Bites	C25, C26	-	Bites, Spider
+D001288	Attention	F02	+	Attention, Selective
+D001288	Attention	F02	+	Selective Attention
+D001288	Attention	F02	+	Selective Attentions
+D001288	Attention	F02	-	Attentions, Social
+D001342	Autonomic Nervous System Diseases	C10	+	Autonomic Disorder
+D001342	Autonomic Nervous System Diseases	C10	+	Autonomic Disorders
+D001342	Autonomic Nervous System Diseases	C10	+	Disorder, Autonomic
+D001342	Autonomic Nervous System Diseases	C10	+	Dysautonomia
+D001342	Autonomic Nervous System Diseases	C10	+	Dysautonomia, Non-Familial
+D001342	Autonomic Nervous System Diseases	C10	+	Dysautonomias
+D001342	Autonomic Nervous System Diseases	C10	+	Non Familial Dysautonomia
+D001342	Autonomic Nervous System Diseases	C10	+	Non-Familial Dysautonomia
+D001342	Autonomic Nervous System Diseases	C10	+	Non-Familial Dysautonomias
+D001412	Bacillus subtilis	B03	+	Bacillus subtilis subsp. natto
+D001485	Basement Membrane	A10, A11	+	Densas, Lamina
+D001485	Basement Membrane	A10, A11	+	Lamina Densa
+D001485	Basement Membrane	A10, A11	+	Lamina Lucida
+D001485	Basement Membrane	A10, A11	+	Lamina Reticularis
+D001485	Basement Membrane	A10, A11	+	Lucida, Lamina
+D001485	Basement Membrane	A10, A11	+	Reticularis, Lamina
+D001485	Basement Membrane	A10, A11	-	Basal Laminas
+D001485	Basement Membrane	A10, A11	-	Basement Laminas
+D001485	Basement Membrane	A10, A11	-	Laminas, Basal
+D001485	Basement Membrane	A10, A11	-	Laminas, Basement
+D001516	Bees	B01	+	Apis mellifera
+D001516	Bees	B01	+	Apis mellifica
+D001516	Bees	B01	+	Bee, European Honey
+D001516	Bees	B01	+	European Honey Bee
+D001516	Bees	B01	+	European Honey Bees
+D001516	Bees	B01	+	Honey Bee, European
+D001516	Bees	B01	-	Api
+D001516	Bees	B01	-	Bee Drone, Honey
+D001685	Biological Factors	D23	-	Agent, Biologic
+D001685	Biological Factors	D23	-	Agent, Biological
+D001685	Biological Factors	D23	-	Agents, Biologic
+D001685	Biological Factors	D23	-	Agents, Biological
+D001685	Biological Factors	D23	-	Biologic Agent
+D001685	Biological Factors	D23	-	Biologic Agents
+D001685	Biological Factors	D23	-	Biological Agent
+D001685	Biological Factors	D23	-	Biological Agents
+D001708	Biopterins	D03, D08	+	2-Amino-6-((1S,2R)-1,2-dihydroxypropyl)-4(1H)-pteridinone
+D001708	Biopterins	D03, D08	+	2-Amino-6-((1S,2S)-1,2-dihydroxypropyl)-4(1H)-pteridinone
+D001708	Biopterins	D03, D08	+	2-Amino-6-(1,2-dihydroxypropyl)-4(8H)-pteridinone
+D001708	Biopterins	D03, D08	+	2-amino-6-((1R,2R)-1,2-dihydroxypropyl)-4(3H)-pteridinone
+D001708	Biopterins	D03, D08	+	4(1H)-Pteridinone, 2-amino-6-(1,2-dihydroxypropyl)-, (S-(R*,S*))-
+D001708	Biopterins	D03, D08	+	6 Biopterin
+D001708	Biopterins	D03, D08	+	6-Biopterin
+D001708	Biopterins	D03, D08	+	Biopterins
+D001708	Biopterins	D03, D08	+	D threo Biopterin
+D001708	Biopterins	D03, D08	+	D-threo-Biopterin
+D001708	Biopterins	D03, D08	+	L Biopterin
+D001708	Biopterins	D03, D08	+	L erythro Biopterin
+D001708	Biopterins	D03, D08	+	L threo Biopterin
+D001708	Biopterins	D03, D08	+	L-Biopterin
+D001708	Biopterins	D03, D08	+	L-erythro-Biopterin
+D001708	Biopterins	D03, D08	+	L-threo-Biopterin
+D001716	Bird Fancier's Lung	C08, C20, C24	+	Duvet Lung, Feather
+D001716	Bird Fancier's Lung	C08, C20, C24	+	Duvet Lungs, Feather
+D001716	Bird Fancier's Lung	C08, C20, C24	+	Feather Duvet Lung
+D001716	Bird Fancier's Lung	C08, C20, C24	+	Feather Duvet Lungs
+D001716	Bird Fancier's Lung	C08, C20, C24	+	Lung, Feather Duvet
+D001716	Bird Fancier's Lung	C08, C20, C24	+	Lungs, Feather Duvet
+D001740	Black Widow Spider	B01	+	Lactrodectus schuchii
+D001740	Black Widow Spider	B01	+	Southern Black Widow Spider
+D001740	Black Widow Spider	B01	-	Latrodectus mactan
+D001740	Black Widow Spider	B01	-	Spiders, Black Widow
+D001740	Black Widow Spider	B01	-	Widow Spiders, Black
+D001740	Black Widow Spider	B01	-	mactan, Latrodectus
+D002367	Ricinus communis	B01	+	Castor Bean Plant
+D002367	Ricinus communis	B01	+	Castor Bean Plants
+D002367	Ricinus communis	B01	+	Castor Oil Plant
+D002367	Ricinus communis	B01	+	Castor Oil Plants
+D002367	Ricinus communis	B01	+	Plant, Castor Bean
+D002367	Ricinus communis	B01	+	Plant, Castor Oil
+D002367	Ricinus communis	B01	+	Plants, Castor Bean
+D002367	Ricinus communis	B01	+	Plants, Castor Oil
+D002367	Ricinus communis	B01	+	Ricinus communis
+D002367	Ricinus communis	B01	+	Ricinus sanguineus
+D002586	Cesium	D01	+	Caesium
+D002586	Cesium	D01	+	Caesium 133
+D002586	Cesium	D01	+	Caesium-133
+D002649	Child Abuse	I01	+	Abuse Experience, Childhood
+D002649	Child Abuse	I01	+	Abuse Experiences, Childhood
+D002649	Child Abuse	I01	+	Child Neglect Experience
+D002649	Child Abuse	I01	+	Child Neglect Experiences
+D002649	Child Abuse	I01	+	Child Neglect, Physical
+D002649	Child Abuse	I01	+	Childhood Abuse Experience
+D002649	Child Abuse	I01	+	Childhood Abuse Experiences
+D002649	Child Abuse	I01	+	Childhood Neglect Experience
+D002649	Child Abuse	I01	+	Childhood Neglect Experiences
+D002649	Child Abuse	I01	+	Childhood Physical Neglect
+D002649	Child Abuse	I01	+	Childhood Physical Neglects
+D002649	Child Abuse	I01	+	Experience, Child Neglect
+D002649	Child Abuse	I01	+	Experience, Childhood Abuse
+D002649	Child Abuse	I01	+	Experience, Childhood Neglect
+D002649	Child Abuse	I01	+	Neglect Experience, Child
+D002649	Child Abuse	I01	+	Neglect Experience, Childhood
+D002649	Child Abuse	I01	+	Neglect Experiences, Childhood
+D002649	Child Abuse	I01	+	Neglect, Childhood Physical
+D002649	Child Abuse	I01	+	Neglect, Physical Child
+D002649	Child Abuse	I01	+	Physical Child Neglect
+D002649	Child Abuse	I01	+	Physical Child Neglects
+D002649	Child Abuse	I01	+	Physical Neglect, Childhood
+D002851	Chromatography, High Pressure Liquid	E05	+	UPLC
+D002851	Chromatography, High Pressure Liquid	E05	+	Ultra Performance Liquid Chromatography
+D002959	Civil Defense	I01	-	Emergency Preparedness
+D002959	Civil Defense	I01	-	Preparedness, Emergency
+D003047	Coccidioidomycosis	C01	+	Coccidioides Infection
+D003047	Coccidioidomycosis	C01	+	Coccidioides Infections
+D003047	Coccidioidomycosis	C01	+	Coccidioides posadasii Infection
+D003047	Coccidioidomycosis	C01	+	Coccidioides posadasii Infections
+D003047	Coccidioidomycosis	C01	+	Coccidioidomycosis Infection
+D003047	Coccidioidomycosis	C01	+	Coccidioidomycosis Infections
+D003047	Coccidioidomycosis	C01	+	Infection, Coccidioides
+D003047	Coccidioidomycosis	C01	+	Infection, Coccidioides posadasii
+D003047	Coccidioidomycosis	C01	+	Infection, Coccidioidomycosis
+D003047	Coccidioidomycosis	C01	-	Infections, Coccidioides immitis
+D003195	Computer Communication Networks	L01	+	Cognitive Radio
+D003195	Computer Communication Networks	L01	+	Cognitive Radios
+D003195	Computer Communication Networks	L01	+	Radio, Cognitive
+D003195	Computer Communication Networks	L01	-	Networks, Computer Communication
+D003195	Computer Communication Networks	L01	-	Networks, Telecommunication
+D003195	Computer Communication Networks	L01	-	Protocols, Network Communication
+D003195	Computer Communication Networks	L01	-	Systems, Distributed
+D003220	Conflict, Psychological	F01	-	Conflicts, Psychological
+D003220	Conflict, Psychological	F01	-	Conflicts, Psychology
+D003336	Tectum Mesencephali	A08	+	Plate, Tectal
+D003336	Tectum Mesencephali	A08	+	Tectal Plate
+D003336	Tectum Mesencephali	A08	+	Tectal Plates
+D003336	Tectum Mesencephali	A08	-	Colliculus Commissures, Inferior
+D003336	Tectum Mesencephali	A08	-	Colliculus Commissures, Superior
+D003336	Tectum Mesencephali	A08	-	Plates, Quadrigeminal
+D003336	Tectum Mesencephali	A08	-	Quadrigemina, Corpora
+D003336	Tectum Mesencephali	A08	-	Quadrigemina, Lamina
+D003435	Crotalid Venoms	D20, D23	+	Crotalidae Venoms
+D003435	Crotalid Venoms	D20, D23	+	Venoms, Crotalidae
+D003435	Crotalid Venoms	D20, D23	-	Bothrops jararaca Venom
+D003435	Crotalid Venoms	D20, D23	-	Venom, Bothrops jararaca
+D003636	DEAE-Cellulose	D09	+	Diethylaminoethyl Cellulose
+D003668	Pressure Ulcer	C17	+	Decubitus Sore
+D003668	Pressure Ulcer	C17	+	Decubitus Sores
+D003668	Pressure Ulcer	C17	+	Injury, Pressure
+D003668	Pressure Ulcer	C17	+	Pressure Injuries
+D003668	Pressure Ulcer	C17	+	Pressure Injury
+D003668	Pressure Ulcer	C17	+	Sore, Decubitus
+D003668	Pressure Ulcer	C17	-	Sores, Bed
+D003668	Pressure Ulcer	C17	-	Sores, Pressure
+D003668	Pressure Ulcer	C17	-	Ulcers, Decubitus
+D003668	Pressure Ulcer	C17	-	Ulcers, Pressure
+D003727	Dental Auxiliaries	M01, N02	-	Dental Receptionist
+D003727	Dental Auxiliaries	M01, N02	-	Dental Receptionists
+D003727	Dental Auxiliaries	M01, N02	-	Receptionist, Dental
+D003727	Dental Auxiliaries	M01, N02	-	Receptionists, Dental
+D003797	Dental Staff	M01, N02	+	Dental Receptionist
+D003797	Dental Staff	M01, N02	+	Dental Receptionists
+D003797	Dental Staff	M01, N02	+	Receptionist, Dental
+D003797	Dental Staff	M01, N02	+	Receptionists, Dental
+D003870	Dermacentor	B01	+	Dermacentor andersoni
+D003870	Dermacentor	B01	+	Rocky Mountain Wood Tick
+D003870	Dermacentor	B01	-	Dermacentors
+D003876	Dermatitis, Atopic	C16, C17, C20	-	Atopic Dermatitides
+D003876	Dermatitis, Atopic	C16, C17, C20	-	Atopic Neurodermatitides
+D003876	Dermatitis, Atopic	C16, C17, C20	-	Dermatitides, Atopic
+D003876	Dermatitis, Atopic	C16, C17, C20	-	Disseminated Neurodermatitides
+D003876	Dermatitis, Atopic	C16, C17, C20	-	Neurodermatitides, Atopic
+D003876	Dermatitis, Atopic	C16, C17, C20	-	Neurodermatitides, Disseminated
+D003915	Dextromethorphan	D03, D04	-	Levomethorphan
+D003915	Dextromethorphan	D03, D04	-	l-Methorphan
+D004141	Dinoflagellida	B01	+	Amphidinium
+D004141	Dinoflagellida	B01	+	Dinoflagellata
+D004141	Dinoflagellida	B01	+	Dinophyceae
+D004141	Dinoflagellida	B01	+	Dinophycidae
+D004141	Dinoflagellida	B01	+	Dinophyta
+D004141	Dinoflagellida	B01	+	Dinophytes
+D004141	Dinoflagellida	B01	+	Pyrrhophyta
+D004141	Dinoflagellida	B01	+	Pyrrophyta
+D004141	Dinoflagellida	B01	-	Dinoflagellate
+D004141	Dinoflagellida	B01	-	Dinoflagellidas
+D004141	Dinoflagellida	B01	-	Gonyaulaxs
+D004141	Dinoflagellida	B01	-	Gymnodiniums
+D004141	Dinoflagellida	B01	-	Peridiniums
+D004189	Disaster Planning	N06	+	Disaster Management
+D004189	Disaster Planning	N06	+	Emergency Preparedness
+D004189	Disaster Planning	N06	+	Management, Disaster
+D004189	Disaster Planning	N06	+	Preparedness, Emergency
+D004189	Disaster Planning	N06	-	Disaster Relief Plannings
+D004189	Disaster Planning	N06	-	Plannings, Disaster Relief
+D004189	Disaster Planning	N06	-	Relief Plannings, Disaster
+D004249	DNA Damage	G05	+	DNA Lesion
+D004249	DNA Damage	G05	+	DNA Lesions
+D004249	DNA Damage	G05	-	DNA Damages
+D004249	DNA Damage	G05	-	Damage, DNA
+D004249	DNA Damage	G05	-	Damages, DNA
+D004249	DNA Damage	G05	-	Genotoxic Stresses
+D004249	DNA Damage	G05	-	Injuries, DNA
+D004249	DNA Damage	G05	-	Stresses, Genotoxic
+D004255	Deoxyribodipyrimidine Photo-Lyase	D08	+	Photoreactivation Enzyme
+D004260	DNA Repair	G02, G05	+	DNA Damage Response
+D004260	DNA Repair	G02, G05	-	Base Excision Repair
+D004260	DNA Repair	G02, G05	-	Base Excision Repairs
+D004260	DNA Repair	G02, G05	-	Excision Repair
+D004260	DNA Repair	G02, G05	-	Excision Repair, Base
+D004260	DNA Repair	G02, G05	-	Excision Repair, Nucleotide
+D004260	DNA Repair	G02, G05	-	Excision Repairs
+D004260	DNA Repair	G02, G05	-	Nucleotide Excision Repair
+D004260	DNA Repair	G02, G05	-	Nucleotide Excision Repairs
+D004260	DNA Repair	G02, G05	-	Repair, Base Excision
+D004260	DNA Repair	G02, G05	-	Repair, Excision
+D004260	DNA Repair	G02, G05	-	Repairs, Base Excision
+D004290	DOM 2,5-Dimethoxy-4-Methylamphetamine	D02	+	2,5-Dimethoxy-4-Methylamphetamine (DOM)
+D004290	DOM 2,5-Dimethoxy-4-Methylamphetamine	D02	+	2,5-Dimethoxy-4-Methylamphetamine, DOM
+D004290	DOM 2,5-Dimethoxy-4-Methylamphetamine	D02	+	DOM 2,5 Dimethoxy 4 Methylamphetamine
+D004290	DOM 2,5-Dimethoxy-4-Methylamphetamine	D02	+	DOM 2,5-Dimethoxy-4-Methylamphetamine
+D004290	DOM 2,5-Dimethoxy-4-Methylamphetamine	D02	-	DOM
+D004352	Drug Resistance, Microbial	G06, G07	+	Antimicrobial Resistance, Drug
+D004352	Drug Resistance, Microbial	G06, G07	+	Antimicrobial Resistances, Drug
+D004352	Drug Resistance, Microbial	G06, G07	+	Drug Antimicrobial Resistance
+D004352	Drug Resistance, Microbial	G06, G07	+	Drug Antimicrobial Resistances
+D004352	Drug Resistance, Microbial	G06, G07	+	Resistance, Drug Antimicrobial
+D004352	Drug Resistance, Microbial	G06, G07	+	Resistances, Drug Antimicrobial
+D004475	Ectoderm	A16	+	Apical Ectodermal Ridge
+D004475	Ectoderm	A16	+	Apical Ectodermal Ridges
+D004475	Ectoderm	A16	+	Ectodermal Ridge, Apical
+D004485	Eczema	C17	-	Dermatitides, Eczematous
+D004485	Eczema	C17	-	Eczemas
+D004485	Eczema	C17	-	Eczematous Dermatitides
+D004552	Elder Abuse	I01	+	Abuse Experience, Elder
+D004552	Elder Abuse	I01	+	Abuse Experiences, Elder
+D004552	Elder Abuse	I01	+	Elder Abuse Experience
+D004552	Elder Abuse	I01	+	Elder Abuse Experiences
+D004552	Elder Abuse	I01	+	Experience of Elder Abuse
+D004552	Elder Abuse	I01	+	Experience, Elder Abuse
+D004552	Elder Abuse	I01	+	Neglect, Senior
+D004552	Elder Abuse	I01	+	Senior Neglect
+D004552	Elder Abuse	I01	+	Senior Neglects
+D004562	Electrocardiography	E01	+	Cardiographies
+D004562	Electrocardiography	E01	+	Cardiography
+D004605	Elephantiasis, Filarial	C01, C15	+	Brugian Filariases
+D004605	Elephantiasis, Filarial	C01, C15	+	Brugian Filariasis
+D004605	Elephantiasis, Filarial	C01, C15	+	Brugoa malayi Infection
+D004605	Elephantiasis, Filarial	C01, C15	+	Brugoa malayi Infections
+D004605	Elephantiasis, Filarial	C01, C15	+	Filariasis, Brugian
+D004605	Elephantiasis, Filarial	C01, C15	+	Infection, Brugoa malayi
+D004605	Elephantiasis, Filarial	C01, C15	+	Infection, Wuchereria bancrofti
+D004605	Elephantiasis, Filarial	C01, C15	+	Wuchereria bancrofti Infection
+D004605	Elephantiasis, Filarial	C01, C15	+	Wuchereria bancrofti Infections
+D004605	Elephantiasis, Filarial	C01, C15	-	Elephantiases, Bancroftian
+D004605	Elephantiasis, Filarial	C01, C15	-	Elephantiases, Filarial
+D004605	Elephantiasis, Filarial	C01, C15	-	Elephantiases, Malayi
+D004605	Elephantiasis, Filarial	C01, C15	-	Filariases, Bancroftian
+D004605	Elephantiasis, Filarial	C01, C15	-	Filariases, Lymphatic
+D004605	Elephantiasis, Filarial	C01, C15	-	Filariases, Malayi
+D004628	Embryonic Structures	A16	+	Presumptive Structure
+D004628	Embryonic Structures	A16	+	Presumptive Structures
+D004628	Embryonic Structures	A16	+	Structure, Presumptive
+D004628	Embryonic Structures	A16	-	Structures, Embryonic
+D004628	Embryonic Structures	A16	-	Structures, Prenatal
+D004636	Emergency Service, Hospital	N02, N04	+	Emergency Room, Hospital
+D004636	Emergency Service, Hospital	N02, N04	+	Emergency Rooms, Hospital
+D004636	Emergency Service, Hospital	N02, N04	+	Emergency Services Utilization
+D004636	Emergency Service, Hospital	N02, N04	+	Hospital Emergency Room
+D004636	Emergency Service, Hospital	N02, N04	+	Hospital Emergency Rooms
+D004636	Emergency Service, Hospital	N02, N04	+	Hospital Emergency Services Utilization
+D004636	Emergency Service, Hospital	N02, N04	+	Room, Hospital Emergency
+D004636	Emergency Service, Hospital	N02, N04	+	Rooms, Hospital Emergency
+D004636	Emergency Service, Hospital	N02, N04	+	Services Utilization, Emergency
+D004636	Emergency Service, Hospital	N02, N04	+	Services Utilizations, Emergency
+D004636	Emergency Service, Hospital	N02, N04	+	Utilization, Emergency Services
+D004651	Employment	N01	-	Employment Insecurities
+D004651	Employment	N01	-	Employment Insecurity
+D004651	Employment	N01	-	Employment, Marginal
+D004651	Employment	N01	-	Employment, Precarious
+D004651	Employment	N01	-	Insecurity, Employment
+D004651	Employment	N01	-	Marginal Employment
+D004651	Employment	N01	-	Precarious Employment
+D004670	Encephalitis, California	C01, C10	+	Disease, Tahyna Virus
+D004670	Encephalitis, California	C01, C10	+	Infection, Tahyna Virus
+D004670	Encephalitis, California	C01, C10	+	Jamestown Canyon Virus Disease
+D004670	Encephalitis, California	C01, C10	+	Jamestown Canyon Virus Encephalitis
+D004670	Encephalitis, California	C01, C10	+	Tahyna Virus Disease
+D004670	Encephalitis, California	C01, C10	+	Tahyna Virus Infection
+D004670	Encephalitis, California	C01, C10	+	Virus Disease, Tahyna
+D004670	Encephalitis, California	C01, C10	+	Virus Infection, Tahyna
+D004671	Encephalitis, Arbovirus	C01, C10	+	Australian Encephalitis
+D004671	Encephalitis, Arbovirus	C01, C10	+	Encephalitis, Australian
+D004671	Encephalitis, Arbovirus	C01, C10	+	Encephalitis, Murray Valley
+D004671	Encephalitis, Arbovirus	C01, C10	+	Murray Valley Encephalitis
+D004671	Encephalitis, Arbovirus	C01, C10	+	Valley Encephalitis, Murray
+D004671	Encephalitis, Arbovirus	C01, C10	-	Encephalitides, Arboviral
+D004671	Encephalitis, Arbovirus	C01, C10	-	Encephalitides, Arbovirus
+D004671	Encephalitis, Arbovirus	C01, C10	-	Encephalitides, Arthropod-Borne
+D004671	Encephalitis, Arbovirus	C01, C10	-	Encephalitides, Arthropod-Borne Viral
+D004671	Encephalitis, Arbovirus	C01, C10	-	Encephalitides, Epidemic
+D004671	Encephalitis, Arbovirus	C01, C10	-	Encephalitides, Mosquito-Borne
+D004671	Encephalitis, Arbovirus	C01, C10	-	Viral Encephalitides, Arthropod-Borne
+D004707	Endoderm	A16	+	Definitive Endoderm
+D004707	Endoderm	A16	+	Definitive Endoderms
+D004707	Endoderm	A16	+	Endoderm, Definitive
+D004912	Erythrocytes	A11, A15	-	Corpuscle, Red Blood
+D004912	Erythrocytes	A11, A15	-	Corpuscles, Red Blood
+D005005	Ethmoid Sinus	A04	+	Air Cell, Ethmoidal
+D005005	Ethmoid Sinus	A04	+	Air Cell, Onodi
+D005005	Ethmoid Sinus	A04	+	Bulla Ethmoidali
+D005005	Ethmoid Sinus	A04	+	Bulla Ethmoidalis
+D005005	Ethmoid Sinus	A04	+	Bulla, Ethmoid
+D005005	Ethmoid Sinus	A04	+	Cell, Ethmoidal Air
+D005005	Ethmoid Sinus	A04	+	Cell, Haller
+D005005	Ethmoid Sinus	A04	+	Cell, Infraorbital Ethmoid
+D005005	Ethmoid Sinus	A04	+	Cell, Sphenoethmoidal Air
+D005005	Ethmoid Sinus	A04	+	Ethmoid Bulla
+D005005	Ethmoid Sinus	A04	+	Ethmoid Cell, Infraorbital
+D005005	Ethmoid Sinus	A04	+	Ethmoid Sinuse
+D005005	Ethmoid Sinus	A04	+	Ethmoid Sinuses
+D005005	Ethmoid Sinus	A04	+	Ethmoidal Air Cell
+D005005	Ethmoid Sinus	A04	+	Ethmoidal Air Cells
+D005005	Ethmoid Sinus	A04	+	Haller Cell
+D005005	Ethmoid Sinus	A04	+	Infraorbital Ethmoid Cell
+D005005	Ethmoid Sinus	A04	+	Infraorbital Ethmoid Cells
+D005005	Ethmoid Sinus	A04	+	Onodi Air Cell
+D005005	Ethmoid Sinus	A04	+	Sphenoethmoidal Air Cell
+D005005	Ethmoid Sinus	A04	+	Sphenoethmoidal Air Cells
+D005191	Family Characteristics	F01, I01, N01, N06	-	Characteristic, Family
+D005191	Family Characteristics	F01, I01, N01, N06	-	Characteristics, Family
+D005191	Family Characteristics	F01, I01, N01, N06	-	Demographies, Family
+D005191	Family Characteristics	F01, I01, N01, N06	-	Family Sizes, Average
+D005191	Family Characteristics	F01, I01, N01, N06	-	Family Sizes, Completed
+D005191	Family Characteristics	F01, I01, N01, N06	-	Family Sizes, Desired
+D005191	Family Characteristics	F01, I01, N01, N06	-	Family Sizes, Expected
+D005191	Family Characteristics	F01, I01, N01, N06	-	Households, One-Person
+D005191	Family Characteristics	F01, I01, N01, N06	-	Life Survey, Family
+D005191	Family Characteristics	F01, I01, N01, N06	-	Life Surveys, Family
+D005191	Family Characteristics	F01, I01, N01, N06	-	Surveys, Family Life
+D005222	Mental Fatigue	C23, F01	+	Cognitive Exhaustion
+D005222	Mental Fatigue	C23, F01	+	Cognitive Exhaustions
+D005222	Mental Fatigue	C23, F01	+	Cognitive Weariness
+D005222	Mental Fatigue	C23, F01	+	Cognitive Wearinesses
+D005222	Mental Fatigue	C23, F01	+	Exhaustion, Cognitive
+D005222	Mental Fatigue	C23, F01	+	Weariness, Cognitive
+D005239	Fear	F01	+	Cue, Threat
+D005239	Fear	F01	+	Sensitivity, Threat
+D005239	Fear	F01	+	Threat Cue
+D005239	Fear	F01	+	Threat Cues
+D005239	Fear	F01	+	Threat Sensitivities
+D005239	Fear	F01	+	Threat Sensitivity
+D005247	Feeding Behavior	F01, G07	+	Behaviors, Eating
+D005247	Feeding Behavior	F01, G07	+	Behaviors, Feeding
+D005247	Feeding Behavior	F01, G07	+	Behaviors, Feeding-Related
+D005247	Feeding Behavior	F01, G07	+	Dietary Restriction, Faith-based
+D005247	Feeding Behavior	F01, G07	+	Dietary Restrictions, Faith-based
+D005247	Feeding Behavior	F01, G07	+	Faith based Dietary Restrictions
+D005247	Feeding Behavior	F01, G07	+	Faith-based Dietary Restriction
+D005247	Feeding Behavior	F01, G07	+	Faith-based Dietary Restrictions
+D005247	Feeding Behavior	F01, G07	+	Patterns, Feeding
+D005247	Feeding Behavior	F01, G07	+	Restrictions, Faith-based Dietary
+D005609	Free Radicals	D01, D02	-	Radical, Free
+D005609	Free Radicals	D01, D02	-	Radicals, Free
+D005626	Frontal Sinus	A04	+	Agger Nasi Cell
+D005626	Frontal Sinus	A04	+	Agger Nasi Cells
+D005626	Frontal Sinus	A04	+	Cell, Agger Nasi
+D005626	Frontal Sinus	A04	+	Frontal Recess
+D005626	Frontal Sinus	A04	+	Frontal Recesses
+D005626	Frontal Sinus	A04	+	Frontal Sinus Ostium
+D005626	Frontal Sinus	A04	+	Frontal Sinus Ostiums
+D005626	Frontal Sinus	A04	+	Recess, Frontal
+D005626	Frontal Sinus	A04	+	Sinus Ostium, Frontal
+D005626	Frontal Sinus	A04	+	Sinus Ostiums, Frontal
+D005947	Glucose	D09	-	Glucose, (L)-Isomer
+D005947	Glucose	D09	-	L Glucose
+D005947	Glucose	D09	-	L-Glucose
+D006179	Gyrus Cinguli	A08	+	Anteriors, Gyrus Cinguli
+D006179	Gyrus Cinguli	A08	+	Cinguli Anteriors, Gyrus
+D006299	Health Services for the Aged	N02	+	Age Friendly Health Care
+D006299	Health Services for the Aged	N02	+	Age Friendly Health Services
+D006299	Health Services for the Aged	N02	+	Age Friendly Health Systems
+D006299	Health Services for the Aged	N02	+	Age-Friendly Health Care
+D006299	Health Services for the Aged	N02	+	Age-Friendly Health Cares
+D006299	Health Services for the Aged	N02	+	Age-Friendly Health Service
+D006299	Health Services for the Aged	N02	+	Age-Friendly Health Services
+D006299	Health Services for the Aged	N02	+	Age-Friendly Health System
+D006299	Health Services for the Aged	N02	+	Age-Friendly Health Systems
+D006299	Health Services for the Aged	N02	+	Care, Age-Friendly Health
+D006299	Health Services for the Aged	N02	+	Care, Geriatric Health
+D006299	Health Services for the Aged	N02	+	Cares, Age-Friendly Health
+D006299	Health Services for the Aged	N02	+	Cares, Geriatric Health
+D006299	Health Services for the Aged	N02	+	Geriatric Health Care
+D006299	Health Services for the Aged	N02	+	Geriatric Health Cares
+D006299	Health Services for the Aged	N02	+	Geriatric Health System
+D006299	Health Services for the Aged	N02	+	Geriatric Health Systems
+D006299	Health Services for the Aged	N02	+	Health Care for the Aged
+D006299	Health Services for the Aged	N02	+	Health Care, Age-Friendly
+D006299	Health Services for the Aged	N02	+	Health Care, Geriatric
+D006299	Health Services for the Aged	N02	+	Health Cares, Age-Friendly
+D006299	Health Services for the Aged	N02	+	Health Cares, Geriatric
+D006299	Health Services for the Aged	N02	+	Health Service, Age-Friendly
+D006299	Health Services for the Aged	N02	+	Health Services, Age-Friendly
+D006299	Health Services for the Aged	N02	+	Health System, Age-Friendly
+D006299	Health Services for the Aged	N02	+	Health System, Geriatric
+D006299	Health Services for the Aged	N02	+	Health Systems for the Aged
+D006299	Health Services for the Aged	N02	+	Health Systems, Age-Friendly
+D006299	Health Services for the Aged	N02	+	Health Systems, Geriatric
+D006299	Health Services for the Aged	N02	+	Service, Age-Friendly Health
+D006299	Health Services for the Aged	N02	+	Services, Age-Friendly Health
+D006299	Health Services for the Aged	N02	+	System, Age-Friendly Health
+D006299	Health Services for the Aged	N02	+	System, Geriatric Health
+D006299	Health Services for the Aged	N02	+	Systems, Age-Friendly Health
+D006299	Health Services for the Aged	N02	+	Systems, Geriatric Health
+D006477	Arenaviruses, New World	B04	+	Chapare mammarenavirus
+D006477	Arenaviruses, New World	B04	+	Chapare mammarenaviruses
+D006478	Hemorrhagic Fever, American	C01	+	American Hemorrhagic Fevers
+D006478	Hemorrhagic Fever, American	C01	+	Argentine Hemorrhagic Fever
+D006478	Hemorrhagic Fever, American	C01	+	Bolivian Hemorrhagic Fevers
+D006478	Hemorrhagic Fever, American	C01	+	Brazilian Hemorrhagic Fever
+D006478	Hemorrhagic Fever, American	C01	+	Brazilian Hemorrhagic Fevers
+D006478	Hemorrhagic Fever, American	C01	+	Fever, Argentine Hemorrhagic
+D006478	Hemorrhagic Fever, American	C01	+	Fever, Brazilian Hemorrhagic
+D006478	Hemorrhagic Fever, American	C01	+	Hemorrhagic Fever, Argentine
+D006478	Hemorrhagic Fever, American	C01	+	Hemorrhagic Fever, Brazilian
+D006478	Hemorrhagic Fever, American	C01	+	Infection, Junin virus
+D006478	Hemorrhagic Fever, American	C01	+	Infection, Machupo virus
+D006478	Hemorrhagic Fever, American	C01	+	Infection, Sabia virus
+D006478	Hemorrhagic Fever, American	C01	+	Junin virus Infection
+D006478	Hemorrhagic Fever, American	C01	+	Junin virus Infections
+D006478	Hemorrhagic Fever, American	C01	+	Machupo virus Infection
+D006478	Hemorrhagic Fever, American	C01	+	Machupo virus Infections
+D006478	Hemorrhagic Fever, American	C01	+	Sabia virus Infection
+D006478	Hemorrhagic Fever, American	C01	+	Sabia virus Infections
+D006646	Histiocytosis, Langerhans-Cell	C08, C15	+	Disease, Hashimoto-Pritzger
+D006646	Histiocytosis, Langerhans-Cell	C08, C15	+	Diseases, Hashimoto-Pritzger
+D006646	Histiocytosis, Langerhans-Cell	C08, C15	+	Hashimoto Pritzger Disease
+D006646	Histiocytosis, Langerhans-Cell	C08, C15	+	Hashimoto-Pritzger Diseases
+D006694	Holistic Health	E02, K01, N01	+	Health, Whole Person
+D006694	Holistic Health	E02, K01, N01	+	Person Health, Whole
+D006694	Holistic Health	E02, K01, N01	+	Whole Person Health
+D006952	Hyperlipoproteinemia Type III	C16, C18	+	Hypercholesterolemia, Autosomal Recessive
+D006990	Hypnosis	E02, F04	+	Autohypnosis
+D006990	Hypnosis	E02, F04	+	Clinical Hypnosis
+D006990	Hypnosis	E02, F04	+	Hypnosis, Clinical
+D006990	Hypnosis	E02, F04	+	Self Hypnosis
+D006990	Hypnosis	E02, F04	+	Self-Hypnosis
+D007197	Indians, Central American	M01	+	American, Indigenous Central
+D007197	Indians, Central American	M01	+	Central American, Indigenous
+D007197	Indians, Central American	M01	+	Indigenous Central American
+D007197	Indians, Central American	M01	+	Indigenous Central Americans
+D007197	Indians, Central American	M01	-	American Amerinds, Central
+D007197	Indians, Central American	M01	-	American Indians, Central
+D007198	Indians, North American	M01	+	American, Indigenous North
+D007198	Indians, North American	M01	+	Indigenous North American
+D007198	Indians, North American	M01	+	Indigenous North Americans
+D007198	Indians, North American	M01	+	North American, Indigenous
+D007198	Indians, North American	M01	-	American Indians, North
+D007199	Indians, South American	M01	+	American, Indigenous South
+D007199	Indians, South American	M01	+	Americans, Indigenous South
+D007199	Indians, South American	M01	+	Indigenous South American
+D007199	Indians, South American	M01	+	Indigenous South Americans
+D007199	Indians, South American	M01	+	South American, Indigenous
+D007199	Indians, South American	M01	+	South Americans, Indigenous
+D007240	Equartevirus	B04	+	Alphaarterivirus
+D007240	Equartevirus	B04	+	Alphaarteriviruses
+D007252	Influenza Vaccines	D20	-	Influenza Vaccines, Monovalent
+D007252	Influenza Vaccines	D20	-	Vaccine, Universal Flu
+D007252	Influenza Vaccines	D20	-	Vaccine, Universal Influenza
+D007252	Influenza Vaccines	D20	-	Vaccines, Monovalent Influenza
+D007418	Intestinal Pseudo-Obstruction	C06	+	CIPO
+D007695	Killifishes	B01	-	Cyprinodons
+D007719	Knee Joint	A02	-	Joints, Knee
+D007719	Knee Joint	A02	-	Joints, Superior Tibiofibular
+D007719	Knee Joint	A02	-	Tibiofibular Joints, Superior
+D007742	Labial Frenum	A14	+	Fraenum, Labial
+D007742	Labial Frenum	A14	+	Labial Fraenum
+D007742	Labial Frenum	A14	+	Labial Fraenum, Mandibular
+D007742	Labial Frenum	A14	+	Labial Fraenum, Maxillary
+D007742	Labial Frenum	A14	+	Labial Frenum, Lower
+D007742	Labial Frenum	A14	+	Labial Frenum, Mandibular
+D007742	Labial Frenum	A14	+	Labial Frenum, Upper
+D007742	Labial Frenum	A14	+	Labial Frenums, Mandibular
+D007742	Labial Frenum	A14	+	Lower Labial Frenum
+D007742	Labial Frenum	A14	+	Lower Labial Frenums
+D007742	Labial Frenum	A14	+	Mandibular Labial Fraenum
+D007742	Labial Frenum	A14	+	Mandibular Labial Frenum
+D007742	Labial Frenum	A14	+	Mandibular Labial Frenums
+D007742	Labial Frenum	A14	+	Maxillary Labial Fraenum
+D007742	Labial Frenum	A14	+	Maxillary Labial Fraenums
+D007742	Labial Frenum	A14	+	Upper Labial Frenum
+D007742	Labial Frenum	A14	+	Upper Labial Frenums
+D007742	Labial Frenum	A14	-	Frenum, Maxillary Labial
+D007742	Labial Frenum	A14	-	Frenums, Labial
+D007742	Labial Frenum	A14	-	Frenums, Maxillary Labial
+D007742	Labial Frenum	A14	-	Labial Frenums
+D007742	Labial Frenum	A14	-	Labial Frenums, Maxillary
+D007795	Laminaria	B01	-	Kjellmaniellas
+D007795	Laminaria	B01	-	Kombu
+D007795	Laminaria	B01	-	Kombus
+D007795	Laminaria	B01	-	Laminaria japonica
+D007795	Laminaria	B01	-	Laminarias
+D007795	Laminaria	B01	-	Saccharina japonica
+D007795	Laminaria	B01	-	Saccharinas
+D007832	Lasalocid	D02, D03, D04	+	X 537A
+D007832	Lasalocid	D02, D03, D04	+	X537A
+D008016	Life Change Events	F01	+	Crisis, Life
+D008016	Life Change Events	F01	+	Life Crises
+D008016	Life Change Events	F01	+	Life Crisis
+D008016	Life Change Events	F01	-	Events, Life Change
+D008016	Life Change Events	F01	-	Experiences, Life
+D008116	Lizards	B01	-	Gila Monster
+D008116	Lizards	B01	-	Gila Monsters
+D008116	Lizards	B01	-	Monster, Gila
+D008116	Lizards	B01	-	Monsters, Gila
+D008318	Malpractice	I01, N03	+	Professional Negligence
+D008318	Malpractice	I01, N03	+	Professional Negligences
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Dysostoses, MFD1 Mandibulofacial
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Dysostosis, MFD1 Mandibulofacial
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	MFD1 Mandibulofacial Dysostoses
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	MFD1 Mandibulofacial Dysostosis
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Mandibulofacial Dysostoses, MFD1
+D008342	Mandibulofacial Dysostosis	C05, C11, C16	+	Mandibulofacial Dysostosis, MFD1
+D008379	Marburg Virus Disease	C01, C22	+	Infection, Marburg
+D008379	Marburg Virus Disease	C01, C22	+	Infection, Marburg Virus
+D008379	Marburg Virus Disease	C01, C22	+	Marburg Infection
+D008379	Marburg Virus Disease	C01, C22	+	Marburg Infections
+D008379	Marburg Virus Disease	C01, C22	+	Marburg Virus Infection
+D008379	Marburg Virus Disease	C01, C22	+	Marburg Virus Infections
+D008379	Marburg Virus Disease	C01, C22	+	Virus Infection, Marburg
+D008387	Marine Toxins	D23	+	Phycotoxins
+D008387	Marine Toxins	D23	-	Biotoxins, Marine
+D008387	Marine Toxins	D23	-	Toxins, Marine
+D008443	Maxillary Sinus	A04	+	Maxillary Ostium
+D008443	Maxillary Sinus	A04	+	Maxillary Ostiums
+D008443	Maxillary Sinus	A04	-	Antrums, Maxillary
+D008478	Mediastinal Emphysema	C08, C23	+	Emphysema, Pulmonary Interstitial
+D008478	Mediastinal Emphysema	C08, C23	+	Emphysemas, Pulmonary Interstitial
+D008478	Mediastinal Emphysema	C08, C23	+	Interstitial Emphysema, Pulmonary
+D008478	Mediastinal Emphysema	C08, C23	+	Interstitial Emphysemas, Pulmonary
+D008478	Mediastinal Emphysema	C08, C23	+	Pulmonary Interstitial Emphysema
+D008478	Mediastinal Emphysema	C08, C23	+	Pulmonary Interstitial Emphysemas
+D008554	Melioidosis	C01	+	Disease, Whitmore's
+D008554	Melioidosis	C01	+	Whitmore Disease
+D008554	Melioidosis	C01	+	Whitmore's Disease
+D008554	Melioidosis	C01	-	Infections, Burkholderia pseudomallei
+D008585	Meningitis, Meningococcal	C01, C10	+	Meningitis, Neisseria
+D008585	Meningitis, Meningococcal	C01, C10	+	Neisseria Meningitides
+D008585	Meningitis, Meningococcal	C01, C10	+	Neisseria Meningitis
+D008589	Meningococcal Infections	C01	+	Meningococcal Septicemia
+D008589	Meningococcal Infections	C01	+	Septicemia, Meningococcal
+D008647	Mesocricetus	B01	+	Golden Hamster, Syrian
+D008647	Mesocricetus	B01	+	Hamster, Syrian Golden
+D008647	Mesocricetus	B01	+	Syrian Golden Hamster
+D008647	Mesocricetus	B01	-	Syrian Hamsters, Golden
+D008993	Monkeypox virus	B04	+	MPXV Virus
+D008993	Monkeypox virus	B04	+	MPXV Viruses
+D008993	Monkeypox virus	B04	+	Mpox Virus
+D008993	Monkeypox virus	B04	+	Mpox Viruses
+D008993	Monkeypox virus	B04	+	Virus, MPXV
+D008993	Monkeypox virus	B04	+	Virus, Mpox
+D008993	Monkeypox virus	B04	+	Viruses, MPXV
+D008993	Monkeypox virus	B04	+	Viruses, Mpox
+D009050	Fluorosis, Dental	C07, C16	+	Mottled Teeth
+D009050	Fluorosis, Dental	C07, C16	+	Teeth, Mottled
+D009264	Nails, Malformed	C23	+	Onychauxis
+D009264	Nails, Malformed	C23	+	Onychogryposis
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	ASM Deficiencies
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	ASM Deficiency
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	ASM Deficient Niemann Pick Disease
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	ASM-Deficient Niemann-Pick Disease
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	ASM-Deficient Niemann-Pick Diseases
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Acid Sphingomyelinase Deficiency
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Acid Sphingomyelinase deficient Niemann Pick Disease
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Acid Sphingomyelinase-deficient Niemann-Pick Disease
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Deficiencies, ASM
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Deficiencies, Acid Sphingomyelinase
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Deficiency, ASM
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Deficiency, Acid Sphingomyelinase
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Disease, ASM-Deficient Niemann-Pick
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Diseases, ASM-Deficient Niemann-Pick
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Niemann-Pick Disease, ASM-Deficient
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Niemann-Pick Diseases, ASM-Deficient
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Sphingomyelinase Deficiencies, Acid
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Sphingomyelinase Deficiency, Acid
+D009847	Olivary Nucleus	A08	+	Complex, Olivary
+D009847	Olivary Nucleus	A08	+	Olivary Bodies
+D009847	Olivary Nucleus	A08	+	Olivary Body
+D009847	Olivary Nucleus	A08	+	Olivary Complex
+D009847	Olivary Nucleus	A08	+	Olivary Nuclei
+D009847	Olivary Nucleus	A08	-	Basalis, Olivary Nucleus
+D009849	Olivopontocerebellar Atrophies	C10, C16	+	Hypoplasia, Olivopontocerebellar
+D009849	Olivopontocerebellar Atrophies	C10, C16	+	Olivopontocerebellar Hypoplasia
+D009849	Olivopontocerebellar Atrophies	C10, C16	+	Olivopontocerebellar Hypoplasias
+D009849	Olivopontocerebellar Atrophies	C10, C16	-	Ataxias, Presenile
+D009849	Olivopontocerebellar Atrophies	C10, C16	-	Degenerations, Olivo-Ponto-Cerebellar
+D009849	Olivopontocerebellar Atrophies	C10, C16	-	Degenerations, Olivopontocerebellar
+D009849	Olivopontocerebellar Atrophies	C10, C16	-	Olivopontocerebellar Atrophies, Idiopathic
+D009849	Olivopontocerebellar Atrophies	C10, C16	-	Olivopontocerebellar Atrophies, Inherited
+D009980	Influenza A virus	B04	+	Alphainfluenzavirus influenzae
+D009980	Influenza A virus	B04	+	FLUAV
+D009980	Influenza A virus	B04	+	Human Influenza A Virus
+D009980	Influenza A virus	B04	+	Influenza Virus Type A
+D009980	Influenza A virus	B04	-	Plague Viruses, Fowl
+D009980	Influenza A virus	B04	-	Viruses, Fowl Plague
+D009981	Influenza B virus	B04	+	Betainfluenzavirus influenzae
+D009981	Influenza B virus	B04	+	FLUBV
+D009981	Influenza B virus	B04	+	Human Influenza B Virus
+D009981	Influenza B virus	B04	+	Influenza virus type B
+D009982	Gammainfluenzavirus	B04	+	FLUCV
+D009982	Gammainfluenzavirus	B04	+	Gammainfluenzavirus
+D009982	Gammainfluenzavirus	B04	+	Gammainfluenzavirus influenzae
+D009982	Gammainfluenzavirus	B04	+	Gammainfluenzaviruses
+D009982	Gammainfluenzavirus	B04	+	Influenza virus type C
+D009982	Gammainfluenzavirus	B04	-	Viruses, Influenza C
+D010163	Paleontology	H01, I01	+	Archaeoparasitology
+D010163	Paleontology	H01, I01	+	Paleoparasitology
+D010190	Pancreatic Neoplasms	C04, C06, C19	+	Acinar Carcinoma, Pancreatic
+D010190	Pancreatic Neoplasms	C04, C06, C19	+	Acinar Carcinomas, Pancreatic
+D010190	Pancreatic Neoplasms	C04, C06, C19	+	Carcinoma, Pancreatic
+D010190	Pancreatic Neoplasms	C04, C06, C19	+	Carcinoma, Pancreatic Acinar
+D010190	Pancreatic Neoplasms	C04, C06, C19	+	Carcinomas, Pancreatic
+D010190	Pancreatic Neoplasms	C04, C06, C19	+	Carcinomas, Pancreatic Acinar
+D010190	Pancreatic Neoplasms	C04, C06, C19	+	Pancreatic Acinar Carcinoma
+D010190	Pancreatic Neoplasms	C04, C06, C19	+	Pancreatic Acinar Carcinomas
+D010190	Pancreatic Neoplasms	C04, C06, C19	+	Pancreatic Carcinoma
+D010190	Pancreatic Neoplasms	C04, C06, C19	+	Pancreatic Carcinomas
+D010256	Paranasal Sinuses	A04	+	Cell, Supraorbital Ethmoid
+D010256	Paranasal Sinuses	A04	+	Complex, Osteomeatal
+D010256	Paranasal Sinuses	A04	+	Ethmoid Cell, Supraorbital
+D010256	Paranasal Sinuses	A04	+	Osteomeatal Complex
+D010256	Paranasal Sinuses	A04	+	Osteomeatal Complices
+D010256	Paranasal Sinuses	A04	+	Ostiomeatal Complex
+D010256	Paranasal Sinuses	A04	+	Ostiomeatal Complices
+D010256	Paranasal Sinuses	A04	+	Ostiomeatal Unit
+D010256	Paranasal Sinuses	A04	+	Ostiomeatal Units
+D010256	Paranasal Sinuses	A04	+	Supraorbital Ethmoid Cell
+D010256	Paranasal Sinuses	A04	+	Supraorbital Ethmoid Cells
+D010256	Paranasal Sinuses	A04	-	Sinuses, Paranasal
+D010549	Personal Satisfaction	F01	+	Life Satisfaction
+D010549	Personal Satisfaction	F01	+	Life Satisfactions
+D010549	Personal Satisfaction	F01	+	Satisfaction, Life
+D010549	Personal Satisfaction	F01	+	Satisfactions, Life
+D010554	Personality Disorders	F03	-	As If Personality
+D010554	Personality Disorders	F03	-	Narcissistic Personality Disorder
+D010554	Personality Disorders	F03	-	Personality Disorder, Narcissistic
+D010554	Personality Disorders	F03	-	Personality, As If
+D010565	Persuasive Communication	L01	-	Brainwashing
+D010661	Phenylketonurias	C10, C16, C18	+	Biopterin Deficiencies
+D010661	Phenylketonurias	C10, C16, C18	+	Biopterin Deficiency
+D010661	Phenylketonurias	C10, C16, C18	+	Deficiency, Biopterin
+D010778	Photochemotherapy	E02	+	Blue Light Photodynamic Therapy
+D010778	Photochemotherapy	E02	+	Light PDT, Red
+D010778	Photochemotherapy	E02	+	PDT, Red Light
+D010778	Photochemotherapy	E02	+	Red Light PDT
+D010778	Photochemotherapy	E02	+	Red Light Photodynamic Therapy
+D010789	Phototherapy	E02	+	Blue Light Therapies
+D010789	Phototherapy	E02	+	Blue Light Therapy
+D010789	Phototherapy	E02	+	Blue-light Therapies
+D010789	Phototherapy	E02	+	Blue-light Therapy
+D010789	Phototherapy	E02	+	Light Phototherapies, Red
+D010789	Phototherapy	E02	+	Light Phototherapy, Red
+D010789	Phototherapy	E02	+	Light Therapies, Blue
+D010789	Phototherapy	E02	+	Light Therapy, Blue
+D010789	Phototherapy	E02	+	Phototherapies, Red Light
+D010789	Phototherapy	E02	+	Phototherapy, Red Light
+D010789	Phototherapy	E02	+	Red Light Phototherapies
+D010789	Phototherapy	E02	+	Red Light Phototherapy
+D010789	Phototherapy	E02	+	Therapies, Blue Light
+D010789	Phototherapy	E02	+	Therapies, Blue-light
+D010789	Phototherapy	E02	+	Therapy, Blue Light
+D010789	Phototherapy	E02	+	Therapy, Blue-light
+D010838	Phytophthora	B01	+	Phytophthora sp. ex Parrotia persica
+D010838	Phytophthora	B01	+	Sudden Oak Death Agent
+D010838	Phytophthora	B01	-	Phytophthora cinnamomus
+D010838	Phytophthora	B01	-	Phytophthora parasiticas
+D010838	Phytophthora	B01	-	Phytophthora ramorums
+D010838	Phytophthora	B01	-	Phytophthoras
+D010838	Phytophthora	B01	-	cinnamomi, Phytophthora
+D010838	Phytophthora	B01	-	parasitica, Phytophthora
+D010838	Phytophthora	B01	-	ramorums, Phytophthora
+D010921	Placenta Accreta	C12	+	Accreta Spectrum, Placenta
+D010921	Placenta Accreta	C12	+	Adherent Placenta, Morbidly
+D010921	Placenta Accreta	C12	+	Morbidly Adherent Placenta
+D010921	Placenta Accreta	C12	+	Morbidly Adherent Placentas
+D010921	Placenta Accreta	C12	+	Placenta Accreta Spectrum
+D010921	Placenta Accreta	C12	+	Placenta, Morbidly Adherent
+D010934	Planning Techniques	N04	-	Methodologies, Planning
+D010934	Planning Techniques	N04	-	Technics, Planning
+D010934	Planning Techniques	N04	-	Techniques, Planning
+D010934	Planning Techniques	N04	-	Theories, Planning
+D010975	Platelet Aggregation Inhibitors	D27	+	PAR 1 Antagonists
+D010975	Platelet Aggregation Inhibitors	D27	+	PAR-1 Antagonists
+D010975	Platelet Aggregation Inhibitors	D27	+	Protease Activated Receptor 1 Antagonists
+D010975	Platelet Aggregation Inhibitors	D27	+	Protease-Activated Receptor-1 Antagonists
+D010975	Platelet Aggregation Inhibitors	D27	-	Agents, Antiplatelet
+D010975	Platelet Aggregation Inhibitors	D27	-	Aggregation Inhibitors, Platelet
+D010975	Platelet Aggregation Inhibitors	D27	-	Antagonists, Blood Platelet
+D010975	Platelet Aggregation Inhibitors	D27	-	Antagonists, Platelet
+D010975	Platelet Aggregation Inhibitors	D27	-	Antiaggregants, Blood Platelet
+D010975	Platelet Aggregation Inhibitors	D27	-	Drugs, Antiplatelet
+D010975	Platelet Aggregation Inhibitors	D27	-	Inhibitors, Platelet
+D010975	Platelet Aggregation Inhibitors	D27	-	Inhibitors, Platelet Aggregation
+D011057	Politics	I01	-	Voting
+D011213	Poxviridae Infections	C01	+	Infection, Orthopoxvirus
+D011213	Poxviridae Infections	C01	+	Orthopoxvirus Infection
+D011213	Poxviridae Infections	C01	+	Orthopoxvirus Infections
+D011213	Poxviridae Infections	C01	-	Node, Milker's
+D011213	Poxviridae Infections	C01	-	Nodes, Milker's
+D011329	Prisoners	M01	+	Detained Person
+D011329	Prisoners	M01	+	Detained Persons
+D011329	Prisoners	M01	+	Imprisoned Individual
+D011329	Prisoners	M01	+	Imprisoned Individuals
+D011329	Prisoners	M01	+	Incarcerated Individual
+D011329	Prisoners	M01	+	Incarcerated Individuals
+D011329	Prisoners	M01	+	Individual, Imprisoned
+D011329	Prisoners	M01	+	Individual, Incarcerated
+D011329	Prisoners	M01	+	Inmate
+D011329	Prisoners	M01	+	Inmates
+D011329	Prisoners	M01	+	Person, Detained
+D011351	Proctoscopy	E01, E04	+	Anoscopic Examination
+D011351	Proctoscopy	E01, E04	+	Anoscopic Examinations
+D011351	Proctoscopy	E01, E04	+	Anoscopies
+D011351	Proctoscopy	E01, E04	+	Anoscopy
+D011351	Proctoscopy	E01, E04	+	Examination, Anoscopic
+D011351	Proctoscopy	E01, E04	+	Examinations, Anoscopic
+D011351	Proctoscopy	E01, E04	+	Rectoscopies
+D011351	Proctoscopy	E01, E04	+	Rectoscopy
+D011547	Pseudohypoparathyroidism	C05, C16, C18	+	Pseudohypoparathyroidism Type 1B
+D011547	Pseudohypoparathyroidism	C05, C16, C18	+	Pseudohypoparathyroidism Type 1Bs
+D011562	Psilocybin	D03	+	1H-Indol-4-ol, 3-(2-(Dimethylamino)ethyl)-, Dihydrogen Phosphate (ester)
+D011570	Psychiatry	F04, H02	-	Psychiatrist
+D011570	Psychiatry	F04, H02	-	Psychiatrists
+D011581	Psychological Tests	F04	+	Index, Parenting Stress
+D011581	Psychological Tests	F04	+	Parenting Stress Index
+D011581	Psychological Tests	F04	+	Stress Index, Parenting
+D011581	Psychological Tests	F04	-	Stress Tests, Trier
+D011581	Psychological Tests	F04	-	Tests, Psychologic
+D011581	Psychological Tests	F04	-	Tests, Trier Stress
+D011621	Pteridines	D03	+	1,3,5,8-Tetraazanaphthalene
+D011621	Pteridines	D03	+	Pyrazino(2,3-d)pyrimidine
+D011621	Pteridines	D03	+	Pyrimido(4,5-b)pyrazine
+D011740	Pyrimidine Dimers	D03, D13, G05	+	Cyclobutane Dimers, Thymine-Thymine
+D011740	Pyrimidine Dimers	D03, D13, G05	+	Pyrimidine Dimers, Cyclobutane
+D011740	Pyrimidine Dimers	D03, D13, G05	+	Thymine-Cyclobutane Dimers
+D011740	Pyrimidine Dimers	D03, D13, G05	+	Thymine-Thymine Cyclobutane Dimers
+D011740	Pyrimidine Dimers	D03, D13, G05	-	Dimer, Cyclobutane Pyrimidine
+D011740	Pyrimidine Dimers	D03, D13, G05	-	Dimer, Cyclobutane-Pyrimidine
+D011740	Pyrimidine Dimers	D03, D13, G05	-	Dimer, Cytosine-Thymine
+D011740	Pyrimidine Dimers	D03, D13, G05	-	Dimer, Pyrimidine
+D011740	Pyrimidine Dimers	D03, D13, G05	-	Dimer, Thymine
+D011740	Pyrimidine Dimers	D03, D13, G05	-	Dimer, Thymine-Cyclobutane
+D011740	Pyrimidine Dimers	D03, D13, G05	-	Dimer, Thymine-Thymine Cyclobutane
+D011740	Pyrimidine Dimers	D03, D13, G05	-	Dimers, Cyclobutane-Pyrimidine
+D011740	Pyrimidine Dimers	D03, D13, G05	-	Dimers, Cytosine-Thymine
+D011740	Pyrimidine Dimers	D03, D13, G05	-	Dimers, Pyrimidine
+D011740	Pyrimidine Dimers	D03, D13, G05	-	Dimers, Thymine
+D012075	Remission, Spontaneous	C23, G16	+	Healing, Spontaneous
+D012075	Remission, Spontaneous	C23, G16	+	Regression, Spontaneous
+D012075	Remission, Spontaneous	C23, G16	+	Spontaneous Healing
+D012075	Remission, Spontaneous	C23, G16	+	Spontaneous Healings
+D012075	Remission, Spontaneous	C23, G16	+	Spontaneous Regression
+D012075	Remission, Spontaneous	C23, G16	+	Spontaneous Regressions
+D012075	Remission, Spontaneous	C23, G16	-	Remissions, Spontaneous
+D012075	Remission, Spontaneous	C23, G16	-	Spontaneous Remissions
+D012111	Residence Characteristics	N01, N06	-	Arrangements, Living
+D012111	Residence Characteristics	N01, N06	-	Characteristic, Residence
+D012111	Residence Characteristics	N01, N06	-	Characteristics, Residence
+D012111	Residence Characteristics	N01, N06	-	Residential Selections
+D012111	Residence Characteristics	N01, N06	-	Selection, Residential
+D012111	Residence Characteristics	N01, N06	-	Selections, Residential
+D012136	Respiratory Syncytial Viruses	B04	+	Orthopneumovirus
+D012136	Respiratory Syncytial Viruses	B04	+	Orthopneumoviruses
+D012136	Respiratory Syncytial Viruses	B04	+	RSV Respiratory Syncytial Virus
+D012136	Respiratory Syncytial Viruses	B04	-	Coryza Agents, Chimpanzee
+D012136	Respiratory Syncytial Viruses	B04	-	Syncytial Viruses, Respiratory
+D012136	Respiratory Syncytial Viruses	B04	-	Viruses, Respiratory Syncytial
+D012278	Ricinus	B01	-	Castor Bean Plant
+D012278	Ricinus	B01	-	Castor Bean Plants
+D012278	Ricinus	B01	-	Castor Oil Plant
+D012278	Ricinus	B01	-	Castor Oil Plants
+D012278	Ricinus	B01	-	Plant, Castor Bean
+D012278	Ricinus	B01	-	Plant, Castor Oil
+D012278	Ricinus	B01	-	Plants, Castor Bean
+D012278	Ricinus	B01	-	Plants, Castor Oil
+D012278	Ricinus	B01	-	Ricinus communis
+D012371	Robotics	H01, J01, L01	+	Humanoid Robot
+D012371	Robotics	H01, J01, L01	+	Humanoid Robots
+D012371	Robotics	H01, J01, L01	+	Robot, Humanoid
+D012371	Robotics	H01, J01, L01	-	Assistive Robots, Socially
+D012371	Robotics	H01, J01, L01	-	Robotics, Soft
+D012371	Robotics	H01, J01, L01	-	Robots, Companion
+D012371	Robotics	H01, J01, L01	-	Robots, Social
+D012371	Robotics	H01, J01, L01	-	Robots, Socially Assistive
+D012398	Ross River virus	B04	-	Sagiyama virus
+D012639	Seeds	A18, G07, J02	+	Diaspore
+D012639	Seeds	A18, G07, J02	+	Diaspores
+D012639	Seeds	A18, G07, J02	+	Elaiosome
+D012639	Seeds	A18, G07, J02	+	Elaiosomes
+D012697	Serine Endopeptidases	D08	+	Endopeptidase, Serine
+D012697	Serine Endopeptidases	D08	+	Serine Endopeptidase
+D012765	Shikimic Acid	D02	+	1-Cyclohexene-1-carboxylic acid, 3,4,5-trihydroxy-, (3R-(3alpha,4alpha,5beta))-
+D012765	Shikimic Acid	D02	+	Shikimates
+D012765	Shikimic Acid	D02	+	Shikimic Acid Derivatives
+D012900	Smallpox Vaccine	D20	+	Mpox Vaccine
+D012900	Smallpox Vaccine	D20	+	Mpox and Smallpox Vaccine
+D012900	Smallpox Vaccine	D20	+	Smallpox and Mpox Vaccine
+D012900	Smallpox Vaccine	D20	+	Vaccine, Mpox
+D012909	Snake Bites	C25, C26	+	Envenomation, Snake
+D012909	Snake Bites	C25, C26	+	Envenoming, Snakebite
+D012909	Snake Bites	C25, C26	+	Snake Envenomation
+D012909	Snake Bites	C25, C26	+	Snake Envenomations
+D012909	Snake Bites	C25, C26	+	Snakebite Envenoming
+D012909	Snake Bites	C25, C26	+	Snakebite Envenomings
+D012909	Snake Bites	C25, C26	-	Envenomings, Snake
+D012910	Snake Venoms	D20, D23	+	Duvernoy Gland Secretion
+D012910	Snake Venoms	D20, D23	+	Duvernoy Secretion
+D012910	Snake Venoms	D20, D23	+	Duvernoy's Gland Secretion
+D012910	Snake Venoms	D20, D23	+	Duvernoy's Secretion
+D012910	Snake Venoms	D20, D23	+	Duvernoys Gland Secretion
+D012910	Snake Venoms	D20, D23	+	Duvernoys Secretion
+D012910	Snake Venoms	D20, D23	+	Secretion, Duvernoy's
+D012910	Snake Venoms	D20, D23	+	Secretion, Duvernoy's Gland
+D012910	Snake Venoms	D20, D23	-	Toxins, Snake
+D012910	Snake Venoms	D20, D23	-	Venoms, Snake
+D012918	Social Alienation	I01	+	Adversities, Social
+D012918	Social Alienation	I01	+	Adversity, Social
+D012918	Social Alienation	I01	+	Social Adversities
+D012918	Social Alienation	I01	+	Social Adversity
+D013002	Somatomedins	D12, D23	-	Factor, Insulin-Like Growth
+D013002	Somatomedins	D12, D23	-	Factors, Insulin-Like Growth
+D013002	Somatomedins	D12, D23	-	Growth Factor, Insulin-Like
+D013002	Somatomedins	D12, D23	-	Growth Factors, Insulin-Like
+D013002	Somatomedins	D12, D23	-	Insulin Like Growth Factor
+D013002	Somatomedins	D12, D23	-	Insulin Like Growth Factors
+D013002	Somatomedins	D12, D23	-	Insulin-Like Growth Factor
+D013002	Somatomedins	D12, D23	-	Insulin-Like Growth Factors
+D013315	Stress, Psychological	F01, F02	+	Condition, Psychological Stressful
+D013315	Stress, Psychological	F01, F02	+	Condition, Psychologically Stressful
+D013315	Stress, Psychological	F01, F02	+	Conditions, Psychologically Stressful
+D013315	Stress, Psychological	F01, F02	+	Cumulative Stress, Psychological
+D013315	Stress, Psychological	F01, F02	+	Cumulative Stresses, Psychological
+D013315	Stress, Psychological	F01, F02	+	Emotional Stress
+D013315	Stress, Psychological	F01, F02	+	Experience, Psychological Stress
+D013315	Stress, Psychological	F01, F02	+	Individual Stressor
+D013315	Stress, Psychological	F01, F02	+	Individual Stressors
+D013315	Stress, Psychological	F01, F02	+	Measurement, Psychological Stress
+D013315	Stress, Psychological	F01, F02	+	Overload, Psychological Stress
+D013315	Stress, Psychological	F01, F02	+	Psychological Cumulative Stress
+D013315	Stress, Psychological	F01, F02	+	Psychological Cumulative Stresses
+D013315	Stress, Psychological	F01, F02	+	Psychological Stress Experience
+D013315	Stress, Psychological	F01, F02	+	Psychological Stress Experiences
+D013315	Stress, Psychological	F01, F02	+	Psychological Stress Measurement
+D013315	Stress, Psychological	F01, F02	+	Psychological Stress Measurements
+D013315	Stress, Psychological	F01, F02	+	Psychological Stress Overload
+D013315	Stress, Psychological	F01, F02	+	Psychological Stress Overloads
+D013315	Stress, Psychological	F01, F02	+	Psychological Stress Processe
+D013315	Stress, Psychological	F01, F02	+	Psychological Stress Processes
+D013315	Stress, Psychological	F01, F02	+	Psychological Stressful Condition
+D013315	Stress, Psychological	F01, F02	+	Psychological Stressful Conditions
+D013315	Stress, Psychological	F01, F02	+	Psychologically Stressful Condition
+D013315	Stress, Psychological	F01, F02	+	Psychologically Stressful Conditions
+D013315	Stress, Psychological	F01, F02	+	Stress Experience, Psychological
+D013315	Stress, Psychological	F01, F02	+	Stress Experiences, Psychological
+D013315	Stress, Psychological	F01, F02	+	Stress Measurement, Psychological
+D013315	Stress, Psychological	F01, F02	+	Stress Overload, Psychological
+D013315	Stress, Psychological	F01, F02	+	Stress Processe, Psychological
+D013315	Stress, Psychological	F01, F02	+	Stress Processes, Psychological
+D013315	Stress, Psychological	F01, F02	+	Stress, Emotional
+D013315	Stress, Psychological	F01, F02	+	Stress, Psychological Cumulative
+D013315	Stress, Psychological	F01, F02	+	Stressful Condition, Psychological
+D013315	Stress, Psychological	F01, F02	+	Stressful Condition, Psychologically
+D013315	Stress, Psychological	F01, F02	+	Stressful Conditions, Psychological
+D013315	Stress, Psychological	F01, F02	+	Stressor, Individual
+D013315	Stress, Psychological	F01, F02	-	Stresses, Life
+D013315	Stress, Psychological	F01, F02	-	Stresses, Psychological
+D013315	Stress, Psychological	F01, F02	-	Stressors, Psychological
+D013927	Thrombosis	C14	+	Atherothrombosis
+D013927	Thrombosis	C14	-	Clot, Blood
+D013927	Thrombosis	C14	-	Clots, Blood
+D013943	Thymol	D02	+	2 Isopropyl 5 Methyl Phenol
+D013943	Thymol	D02	+	2 Isopropyl 5 Methylphenol
+D013943	Thymol	D02	+	2-Isopropyl-5-Methyl-Phenol
+D013943	Thymol	D02	+	2-Isopropyl-5-Methylphenol
+D013943	Thymol	D02	+	Phenol, 5-methyl-2-(1-methylethyl)-
+D014026	Nicotiana	B01	+	Plant, Tobacco
+D014026	Nicotiana	B01	+	Plants, Tobacco
+D014026	Nicotiana	B01	+	Tobacco Plant
+D014026	Nicotiana	B01	+	Tobacco Plants
+D014026	Nicotiana	B01	-	Nicotiana tabacums
+D014026	Nicotiana	B01	-	Nicotianas
+D014026	Nicotiana	B01	-	Tobacco
+D014026	Nicotiana	B01	-	Tobaccos
+D014026	Nicotiana	B01	-	tabacum, Nicotiana
+D014175	Translating	L01	+	Materials Translation, Written
+D014175	Translating	L01	+	Materials Translations, Written
+D014175	Translating	L01	+	Translation, Written Materials
+D014175	Translating	L01	+	Translations, Written Materials
+D014175	Translating	L01	+	Written Materials Translation
+D014175	Translating	L01	+	Written Materials Translations
+D014189	Transsexualism	F01, F02	+	Fluidity, Gender
+D014189	Transsexualism	F01, F02	+	Gender Fluidities
+D014189	Transsexualism	F01, F02	+	Gender Fluidity
+D014189	Transsexualism	F01, F02	+	Transexualism
+D014189	Transsexualism	F01, F02	+	Transexualisms
+D014256	Trichotillomania	F03	+	Disorder, Hair Pulling
+D014256	Trichotillomania	F03	+	Hair Pulling Disorder
+D014256	Trichotillomania	F03	+	Hair Pulling Disorders
+D014256	Trichotillomania	F03	+	Pulling Disorder, Hair
+D014421	Turkey	Z01	+	Turkiye
+D014581	Urticaria	C17, C20	+	Urticarial Wheal
+D014581	Urticaria	C17, C20	+	Urticarial Wheals
+D014581	Urticaria	C17, C20	+	Wheal, Urticarial
+D014581	Urticaria	C17, C20	+	Wheals, Urticarial
+D014676	Diet, Vegetarian	E02, G07	-	Diet, Plant Based
+D014676	Diet, Vegetarian	E02, G07	-	Diet, Plant-Based
+D014676	Diet, Vegetarian	E02, G07	-	Diets, Plant-Based
+D014676	Diet, Vegetarian	E02, G07	-	Nutrition, Plant-Based
+D014676	Diet, Vegetarian	E02, G07	-	Plant Based Diet
+D014676	Diet, Vegetarian	E02, G07	-	Plant Based Nutrition
+D014676	Diet, Vegetarian	E02, G07	-	Plant-Based Diet
+D014676	Diet, Vegetarian	E02, G07	-	Plant-Based Diets
+D014676	Diet, Vegetarian	E02, G07	-	Plant-Based Nutrition
+D014754	Violence	I01	+	Assault, Physical
+D014754	Violence	I01	+	Attack, Physical
+D014754	Violence	I01	+	Attacks, Physical
+D014754	Violence	I01	+	Physical Assault
+D014754	Violence	I01	+	Physical Assaults
+D014754	Violence	I01	+	Physical Attack
+D014754	Violence	I01	+	Physical Attacks
+D014754	Violence	I01	-	Violences, Interpersonal
+D014901	West Nile Fever	C01, C10	+	Infection, Kunjin virus
+D014901	West Nile Fever	C01, C10	+	Kunjin virus Infection
+D014901	West Nile Fever	C01, C10	+	Kunjin virus Infections
+D014901	West Nile Fever	C01, C10	-	Infections, WNV
+D014947	Wounds and Injuries	C26	+	Physical Trauma
+D014947	Wounds and Injuries	C26	+	Physical Traumas
+D014947	Wounds and Injuries	C26	+	Trauma, Physical
+D014947	Wounds and Injuries	C26	-	Injuries, Research-Related
+D015223	Wolman Disease	C16, C18	+	Acid Cholesteryl Ester Hydrolase Deficiency, Type 2
+D015223	Wolman Disease	C16, C18	+	Acid Lipase Deficiencies
+D015223	Wolman Disease	C16, C18	+	Acid Lipase Disease
+D015223	Wolman Disease	C16, C18	+	Acid Lipase Diseases
+D015223	Wolman Disease	C16, C18	+	Cholesterol ester hydrolase deficiency
+D015223	Wolman Disease	C16, C18	+	Deficiencies, Acid Lipase
+D015223	Wolman Disease	C16, C18	+	Deficiencies, LAL
+D015223	Wolman Disease	C16, C18	+	Deficiencies, LIPA
+D015223	Wolman Disease	C16, C18	+	Deficiency, Acid Lipase
+D015223	Wolman Disease	C16, C18	+	Deficiency, LAL
+D015223	Wolman Disease	C16, C18	+	Deficiency, LIPA
+D015223	Wolman Disease	C16, C18	+	Disease, Acid Lipase
+D015223	Wolman Disease	C16, C18	+	Diseases, Acid Lipase
+D015223	Wolman Disease	C16, C18	+	LAL Deficiencies
+D015223	Wolman Disease	C16, C18	+	LAL Deficiency
+D015223	Wolman Disease	C16, C18	+	LIPA Deficiencies
+D015223	Wolman Disease	C16, C18	+	LIPA Deficiency
+D015223	Wolman Disease	C16, C18	+	Lipase Deficiencies, Acid
+D015223	Wolman Disease	C16, C18	+	Lipase Deficiency, Acid
+D015223	Wolman Disease	C16, C18	+	Lipase Disease, Acid
+D015223	Wolman Disease	C16, C18	+	Lipase Diseases, Acid
+D015223	Wolman Disease	C16, C18	+	Lysosomal Acid Lipase Deficiency
+D015223	Wolman Disease	C16, C18	+	Wolman Disease with Hypolipoproteinemia and Acanthocytosis
+D015267	Churg-Strauss Syndrome	C14, C15, C17, C20	+	Disorder, EGPA
+D015267	Churg-Strauss Syndrome	C14, C15, C17, C20	+	Disorders, EGPA
+D015267	Churg-Strauss Syndrome	C14, C15, C17, C20	+	EGPA Disorder
+D015267	Churg-Strauss Syndrome	C14, C15, C17, C20	+	EGPA Disorders
+D015267	Churg-Strauss Syndrome	C14, C15, C17, C20	+	Eosinophilic Granulomatosis with Polyangiitis
+D015267	Churg-Strauss Syndrome	C14, C15, C17, C20	-	Eosinophilic Granulomatous Vasculitides
+D015673	Fatigue Syndrome, Chronic	C05, C10, C23	-	Fatigue Disorders, Chronic
+D015673	Fatigue Syndrome, Chronic	C05, C10, C23	-	Fatigue Syndromes, Postviral
+D015673	Fatigue Syndrome, Chronic	C05, C10, C23	-	Syndromes, Postviral Fatigue
+D015835	Ocular Motility Disorders	C10, C11	+	Brown Syndrome
+D015835	Ocular Motility Disorders	C10, C11	+	Brown's Syndrome
+D015835	Ocular Motility Disorders	C10, C11	+	Browns Syndrome
+D015835	Ocular Motility Disorders	C10, C11	+	Syndrome, Brown
+D015835	Ocular Motility Disorders	C10, C11	+	Syndrome, Brown's
+D016179	Granulocyte Colony-Stimulating Factor	D09, D12, D23	+	Colony Stimulating Factor, Granulocyte
+D016179	Granulocyte Colony-Stimulating Factor	D09, D12, D23	+	Colony-Stimulating Factor, Granulocyte
+D016179	Granulocyte Colony-Stimulating Factor	D09, D12, D23	+	Factor, Granulocyte Colony-Stimulating
+D016179	Granulocyte Colony-Stimulating Factor	D09, D12, D23	+	Factor, Myeloid Growth
+D016179	Granulocyte Colony-Stimulating Factor	D09, D12, D23	+	Granulocyte Colony Stimulating Factor
+D016179	Granulocyte Colony-Stimulating Factor	D09, D12, D23	+	Growth Factor, Myeloid
+D016179	Granulocyte Colony-Stimulating Factor	D09, D12, D23	+	Myeloid Growth Factor
+D016312	Treatment Refusal	F01, I01, N03, N05	+	Avoidance of Health Care
+D016312	Treatment Refusal	F01, I01, N03, N05	+	Avoidance of Healthcare
+D016312	Treatment Refusal	F01, I01, N03, N05	+	Avoided Health Care
+D016312	Treatment Refusal	F01, I01, N03, N05	+	Avoided Healthcare
+D016312	Treatment Refusal	F01, I01, N03, N05	+	Health Care Avoidance
+D016312	Treatment Refusal	F01, I01, N03, N05	+	Healthcare Avoidance
+D016312	Treatment Refusal	F01, I01, N03, N05	-	Elopements, Patient
+D016312	Treatment Refusal	F01, I01, N03, N05	-	Patient Elopements
+D016312	Treatment Refusal	F01, I01, N03, N05	-	Refusal, Treatment
+D016312	Treatment Refusal	F01, I01, N03, N05	-	Refusals, Treatment
+D016366	Open Reading Frames	G05	+	ORF
+D016366	Open Reading Frames	G05	+	Small Open Reading Frame
+D016366	Open Reading Frames	G05	+	Small Open Reading Frames
+D016366	Open Reading Frames	G05	+	sORF
+D016366	Open Reading Frames	G05	-	Coding Regions, Protein
+D016366	Open Reading Frames	G05	-	Frame, Open Reading
+D016366	Open Reading Frames	G05	-	Frame, Unassigned Reading
+D016366	Open Reading Frames	G05	-	Frames, Open Reading
+D016366	Open Reading Frames	G05	-	Frames, Unassigned Reading
+D016366	Open Reading Frames	G05	-	Frames, Unidentified Reading
+D016366	Open Reading Frames	G05	-	Reading Frames, Open
+D016366	Open Reading Frames	G05	-	Reading Frames, Unassigned
+D016366	Open Reading Frames	G05	-	Reading Frames, Unidentified
+D016366	Open Reading Frames	G05	-	Regions, Protein Coding
+D016672	Zenker Diverticulum	C06, C23	+	Pharyngeal Pouch, Posterior
+D016672	Zenker Diverticulum	C06, C23	+	Posterior Pharyngeal Pouch
+D016672	Zenker Diverticulum	C06, C23	+	Pouch, Posterior Pharyngeal
+D016672	Zenker Diverticulum	C06, C23	-	Diverticulums, Esophagopharyngeal
+D016752	Hepatitis E virus	B04	+	Hepatitis E virus (strain Burma)
+D016752	Hepatitis E virus	B04	+	Orthohepevirus A
+D016752	Hepatitis E virus	B04	+	Paslahepevirus
+D016752	Hepatitis E virus	B04	+	Paslahepevirus balayani
+D016752	Hepatitis E virus	B04	+	Paslahepeviruses
+D017216	Telemedicine	H02, L01, N04	+	Tele Care
+D017216	Telemedicine	H02, L01, N04	+	Tele-Care
+D017216	Telemedicine	H02, L01, N04	+	Telecare
+D017630	Connexins	D12	+	Connexin Complex Proteins
+D017756	Aquaculture	J01	-	Aquiculture
+D017756	Aquaculture	J01	-	Aquicultures
+D017812	Colubridae	B01	+	Colubrid Snake
+D017812	Colubridae	B01	+	Colubrid Snakes
+D017812	Colubridae	B01	+	Colubrinae
+D017812	Colubridae	B01	+	Snake, Colubrid
+D017812	Colubridae	B01	+	Toxicodryas
+D017812	Colubridae	B01	-	Snakes, Garter
+D017812	Colubridae	B01	-	Snakes, King
+D017812	Colubridae	B01	-	Snakes, Water
+D017815	Elapidae	B01	+	Acanthophiinae
+D017815	Elapidae	B01	+	Notechis
+D017815	Elapidae	B01	+	Pseudonaja
+D017815	Elapidae	B01	-	Snakes, Elapid
+D017819	Viperidae	B01	-	Adders, European
+D017819	Viperidae	B01	-	Bitis
+D017819	Viperidae	B01	-	Cerastes
+D017819	Viperidae	B01	-	Gaboon Viper
+D017819	Viperidae	B01	-	Gaboon Vipers
+D017819	Viperidae	B01	-	Lachesis
+D017819	Viperidae	B01	-	True Viper
+D017819	Viperidae	B01	-	True Vipers
+D017819	Viperidae	B01	-	Viper, Gaboon
+D017819	Viperidae	B01	-	Viper, True
+D017819	Viperidae	B01	-	Viperinae
+D017819	Viperidae	B01	-	Vipers, European
+D017819	Viperidae	B01	-	Vipers, Gaboon
+D017819	Viperidae	B01	-	Vipers, True
+D017836	Agkistrodon	B01	+	Agkistrodon conanti
+D017836	Agkistrodon	B01	+	Agkistrodon contortrix contortrix
+D017836	Agkistrodon	B01	+	Agkistrodon contortrix laticinctus
+D017836	Agkistrodon	B01	+	Agkistrodon contortrix mokasen
+D017836	Agkistrodon	B01	+	Agkistrodon contortrix phaeogaster
+D017836	Agkistrodon	B01	+	Agkistrodon contortrix pictigaster
+D017836	Agkistrodon	B01	+	Agkistrodon piscivorus conanti
+D017836	Agkistrodon	B01	+	Agkistrodon piscivorus leucostoma
+D017836	Agkistrodon	B01	+	Agkistrodon piscivorus piscivorus
+D017836	Agkistrodon	B01	+	Boa contortrix
+D017836	Agkistrodon	B01	+	Broad Banded Copperhead
+D017836	Agkistrodon	B01	+	Broad-Banded Copperhead
+D017836	Agkistrodon	B01	+	Broad-Banded Copperheads
+D017836	Agkistrodon	B01	+	Copperhead, Broad-Banded
+D017836	Agkistrodon	B01	+	Copperhead, Northern
+D017836	Agkistrodon	B01	+	Copperhead, Osage
+D017836	Agkistrodon	B01	+	Copperhead, Southern
+D017836	Agkistrodon	B01	+	Copperhead, Trans-Pecos
+D017836	Agkistrodon	B01	+	Cottonmouth, Eastern
+D017836	Agkistrodon	B01	+	Cottonmouth, Florida
+D017836	Agkistrodon	B01	+	Cottonmouth, Western
+D017836	Agkistrodon	B01	+	Eastern Cottonmouth
+D017836	Agkistrodon	B01	+	Eastern Cottonmouths
+D017836	Agkistrodon	B01	+	Florida Cottonmouth
+D017836	Agkistrodon	B01	+	Northern Copperhead
+D017836	Agkistrodon	B01	+	Northern Copperheads
+D017836	Agkistrodon	B01	+	Osage Copperhead
+D017836	Agkistrodon	B01	+	Southern Copperhead
+D017836	Agkistrodon	B01	+	Southern Copperheads
+D017836	Agkistrodon	B01	+	Trans Pecos Copperhead
+D017836	Agkistrodon	B01	+	Trans-Pecos Copperhead
+D017836	Agkistrodon	B01	+	Trans-Pecos Copperheads
+D017836	Agkistrodon	B01	+	Western Cottonmouth
+D017836	Agkistrodon	B01	+	Western Cottonmouths
+D017837	Bothrops	B01	-	Bothrops jararaca
+D017837	Bothrops	B01	-	Fer de Lance
+D017837	Bothrops	B01	-	Fer-de-Lance
+D017837	Bothrops	B01	-	Fer-de-Lances
+D017837	Bothrops	B01	-	Jararaca
+D017840	Daboia	B01	+	Coluber russelii
+D017840	Daboia	B01	+	Daboia
+D017840	Daboia	B01	+	Daboia pulchella
+D017840	Daboia	B01	+	Daboia russeli limitis
+D017840	Daboia	B01	+	Daboia russelii
+D017840	Daboia	B01	+	Daboia russelii limitis
+D017840	Daboia	B01	+	Daboia russelii pulchella
+D017840	Daboia	B01	+	Daboia russelii russelii
+D017840	Daboia	B01	+	Daboia russelli limitis
+D017840	Daboia	B01	+	Daboia russelli russelli
+D017840	Daboia	B01	+	Daboia russellii
+D017840	Daboia	B01	+	Daboia russellii limitis
+D017840	Daboia	B01	+	Daboia russellii pulchella
+D017840	Daboia	B01	+	Daboia russellii russellii
+D017840	Daboia	B01	+	Vipera russelli
+D017840	Daboia	B01	+	Vipera russelli russelli
+D017840	Daboia	B01	+	Vipera russellii
+D018070	Biological Specimen Banks	N02	+	Biobank
+D018070	Biological Specimen Banks	N02	+	Biobanks
+D018070	Biological Specimen Banks	N02	+	Biorepositories
+D018070	Biological Specimen Banks	N02	+	Biorepository
+D018080	Receptors, GABA-B	D12	+	GABA receptor rho1
+D018080	Receptors, GABA-B	D12	+	GABA type B receptor, subunit 1
+D018080	Receptors, GABA-B	D12	+	GABA(B)R1
+D018080	Receptors, GABA-B	D12	+	GABA(B)R1 receptor
+D018080	Receptors, GABA-B	D12	+	GABA(B)R1a protein
+D018080	Receptors, GABA-B	D12	+	GABA(B)R1a receptor
+D018080	Receptors, GABA-B	D12	+	GABA(B)R1b protein
+D018080	Receptors, GABA-B	D12	+	GABA(B)R1b receptor
+D018080	Receptors, GABA-B	D12	+	GABBR1 protein
+D018080	Receptors, GABA-B	D12	+	GB1a protein
+D018080	Receptors, GABA-B	D12	+	GB1b protein
+D018080	Receptors, GABA-B	D12	+	GBR1B protein
+D018080	Receptors, GABA-B	D12	+	rho1 subunit, GABA receptor
+D018080	Receptors, GABA-B	D12	-	GABA B Receptor
+D018080	Receptors, GABA-B	D12	-	GABA B Receptors
+D018080	Receptors, GABA-B	D12	-	Receptor, Baclofen
+D018080	Receptors, GABA-B	D12	-	Receptor, GABA-B
+D018080	Receptors, GABA-B	D12	-	Receptors, GABA B
+D018113	Respiratory Syncytial Virus, Human	B04	+	HRSV Human respiratory syncytial virus
+D018113	Respiratory Syncytial Virus, Human	B04	+	RSV, human
+D018113	Respiratory Syncytial Virus, Human	B04	+	human RSV
+D018113	Respiratory Syncytial Virus, Human	B04	+	human RSVs
+D018117	Thogotovirus	B04	-	Influenza D Virus
+D018117	Thogotovirus	B04	-	Influenza D Viruses
+D018117	Thogotovirus	B04	-	Influenza Viruses Type D
+D018117	Thogotovirus	B04	-	Influenzavirus D
+D018117	Thogotovirus	B04	-	Orthomyxoviruses Type D
+D018354	Alphavirus Infections	C01	+	Fever, Sindbis
+D018354	Alphavirus Infections	C01	+	Getah Virus Infection
+D018354	Alphavirus Infections	C01	+	Infection, Getah Virus
+D018354	Alphavirus Infections	C01	+	Infection, Sagiyama Virus
+D018354	Alphavirus Infections	C01	+	Infection, Sindbis Virus
+D018354	Alphavirus Infections	C01	+	Sagiyama Virus Infection
+D018354	Alphavirus Infections	C01	+	Semliki Forest Virus Infection
+D018354	Alphavirus Infections	C01	+	Sindbis Fever
+D018354	Alphavirus Infections	C01	+	Sindbis Fevers
+D018354	Alphavirus Infections	C01	+	Sindbis Virus Infection
+D018354	Alphavirus Infections	C01	+	Sindbis Virus Infections
+D018354	Alphavirus Infections	C01	+	Virus Infection, Getah
+D018354	Alphavirus Infections	C01	+	Virus Infection, Sagiyama
+D018354	Alphavirus Infections	C01	+	Virus Infection, Sindbis
+D018354	Alphavirus Infections	C01	-	Mayaro Virus Infections
+D018354	Alphavirus Infections	C01	-	Ross River Virus Infection
+D018357	Respiratory Syncytial Virus Infections	C01	+	Infection, RSV
+D018357	Respiratory Syncytial Virus Infections	C01	+	RSV Infection
+D018357	Respiratory Syncytial Virus Infections	C01	+	RSV Infections
+D018385	Centrosome	A11	+	Material, Pericentriolar
+D018385	Centrosome	A11	+	Matrix, Pericentriolar
+D018385	Centrosome	A11	+	Pericentriolar Material
+D018385	Centrosome	A11	+	Pericentriolar Materials
+D018385	Centrosome	A11	+	Pericentriolar Matrices
+D018385	Centrosome	A11	+	Pericentriolar Matrix
+D018385	Centrosome	A11	-	Regions, Pericentriolar
+D018432	Drug Resistance, Multiple	G07	+	Drug Resistance, Extensively
+D018432	Drug Resistance, Multiple	G07	+	Extensively Drug Resistance
+D018432	Drug Resistance, Multiple	G07	+	Extensively Drug Resistances
+D018432	Drug Resistance, Multiple	G07	+	Extensively-Drug Resistance
+D018432	Drug Resistance, Multiple	G07	+	Extensively-Drug Resistances
+D018432	Drug Resistance, Multiple	G07	+	Resistance, Extensively Drug
+D018432	Drug Resistance, Multiple	G07	+	Resistance, Extensively-Drug
+D018532	Pisum sativum	B01	-	Pisums
+D018532	Pisum sativum	B01	-	sativum, Pisum
+D018545	Lactuca	B01	+	Iceberg Lettuce
+D018545	Lactuca	B01	+	Iceberg Lettuces
+D018545	Lactuca	B01	+	Lactuca
+D018545	Lactuca	B01	+	Lettuce, Iceberg
+D018545	Lactuca	B01	+	Lettuces
+D018545	Lactuca	B01	+	Lettuces, Iceberg
+D018884	Ixodes	B01	+	Blacklegged Tick
+D018884	Ixodes	B01	+	Blacklegged Tick, Western
+D018884	Ixodes	B01	+	Blacklegged Ticks
+D018884	Ixodes	B01	+	California Black Legged Tick
+D018884	Ixodes	B01	+	Ixodes pacificus
+D018884	Ixodes	B01	+	Tick, Blacklegged
+D018884	Ixodes	B01	+	Tick, Western Blacklegged
+D018884	Ixodes	B01	+	Western Black Legged Tick
+D018884	Ixodes	B01	+	Western Blacklegged Tick
+D018884	Ixodes	B01	+	Western Blacklegged Ticks
+D018884	Ixodes	B01	-	Bean Tick, Castor
+D018884	Ixodes	B01	-	Bean Ticks, Castor
+D018884	Ixodes	B01	-	Ixode
+D018884	Ixodes	B01	-	Ticks, Black-legged
+D018884	Ixodes	B01	-	Ticks, Castor Bean
+D018884	Ixodes	B01	-	Ticks, Deer
+D018884	Ixodes	B01	-	dammini, Ixodes
+D018884	Ixodes	B01	-	scapularis, Ixodes
+D018912	Arabs	M01	+	Bedouin People
+D018912	Arabs	M01	+	Bedouin Peoples
+D018912	Arabs	M01	+	People, Bedouin
+D019096	Vitronectin	D09, D12	+	Complement S Protein
+D019096	Vitronectin	D09, D12	+	Serum Spreading Factor
+D019661	Apiaceae	B01	-	Fangfeng
+D019661	Apiaceae	B01	-	Fangfengs
+D019958	Attention Deficit and Disruptive Behavior Disorders	F03	-	Defiant Disorder, Oppositional
+D019958	Attention Deficit and Disruptive Behavior Disorders	F03	-	Oppositional Defiant Disorder
+D019987	Visually Impaired Persons	M01	+	Disabled Person, Visually
+D019987	Visually Impaired Persons	M01	+	Disabled Persons, Visually
+D019987	Visually Impaired Persons	M01	+	Person, Visually Disabled
+D019987	Visually Impaired Persons	M01	+	Persons with Visual Impairments
+D019987	Visually Impaired Persons	M01	+	Persons, Visually Disabled
+D019987	Visually Impaired Persons	M01	+	Visually Disabled Person
+D019987	Visually Impaired Persons	M01	+	Visually Disabled Persons
+D020168	ATP Binding Cassette Transporter, Subfamily B, Member 1	D09, D12	+	1, P-Glycoprotein
+D020168	ATP Binding Cassette Transporter, Subfamily B, Member 1	D09, D12	+	ABCB1, ATP-Dependent Translocase
+D020168	ATP Binding Cassette Transporter, Subfamily B, Member 1	D09, D12	+	ATP Dependent Translocase ABCB1
+D020168	ATP Binding Cassette Transporter, Subfamily B, Member 1	D09, D12	+	ATP-Dependent Translocase ABCB1
+D020168	ATP Binding Cassette Transporter, Subfamily B, Member 1	D09, D12	+	MDR1B Protein
+D020168	ATP Binding Cassette Transporter, Subfamily B, Member 1	D09, D12	+	P Glycoprotein 1
+D020168	ATP Binding Cassette Transporter, Subfamily B, Member 1	D09, D12	+	P-Glycoprotein 1
+D020168	ATP Binding Cassette Transporter, Subfamily B, Member 1	D09, D12	+	Protein, MDR1B
+D020168	ATP Binding Cassette Transporter, Subfamily B, Member 1	D09, D12	+	Translocase ABCB1, ATP-Dependent
+D020216	Carotid-Cavernous Sinus Fistula	C10, C14, C16, C23, C26	+	Caroticocavernous Fistula
+D020216	Carotid-Cavernous Sinus Fistula	C10, C14, C16, C23, C26	+	Caroticocavernous Fistulas
+D020216	Carotid-Cavernous Sinus Fistula	C10, C14, C16, C23, C26	+	Fistula, Caroticocavernous
+D020226	Cavernous Sinus Thrombosis	C10, C14	+	Cavernous Sinusitis, Septic
+D020226	Cavernous Sinus Thrombosis	C10, C14	+	Septic Cavernous Sinusitides
+D020226	Cavernous Sinus Thrombosis	C10, C14	+	Septic Cavernous Sinusitis
+D020226	Cavernous Sinus Thrombosis	C10, C14	+	Sinusitides, Septic Cavernous
+D020226	Cavernous Sinus Thrombosis	C10, C14	+	Sinusitis, Septic Cavernous
+D020226	Cavernous Sinus Thrombosis	C10, C14	-	Sinus Thrombophlebitides, Cavernous
+D020226	Cavernous Sinus Thrombosis	C10, C14	-	Sinus Thrombophlebitis, Cavernous
+D020226	Cavernous Sinus Thrombosis	C10, C14	-	Sinus Thromboses, Cavernous
+D020226	Cavernous Sinus Thrombosis	C10, C14	-	Thrombophlebitides, Cavernous Sinus
+D020226	Cavernous Sinus Thrombosis	C10, C14	-	Thrombophlebitis, Cavernous Sinus
+D020700	Proctoscopes	E07	+	Anoscope
+D020700	Proctoscopes	E07	+	Anoscopes
+D020700	Proctoscopes	E07	+	Rectoscope
+D020700	Proctoscopes	E07	+	Rectoscopes
+D020903	Tanacetum parthenium	B01	-	Chrysanthemum partheniums
+D020903	Tanacetum parthenium	B01	-	Tanacetum partheniums
+D020903	Tanacetum parthenium	B01	-	partheniums, Chrysanthemum
+D020903	Tanacetum parthenium	B01	-	partheniums, Tanacetum
+D020918	Complex Regional Pain Syndromes	C10	+	Acute Regional Pain Syndrome
+D020918	Complex Regional Pain Syndromes	C10	+	Chronic Regional Pain Syndrome
+D020927	Dexmedetomidine	D03	+	Cepedex
+D020927	Dexmedetomidine	D03	+	Dexdomitor
+D020927	Dexmedetomidine	D03	+	Dexdor
+D020927	Dexmedetomidine	D03	+	Igalmi
+D020927	Dexmedetomidine	D03	+	Sedadex
+D020927	Dexmedetomidine	D03	+	Sileo
+D020939	Zingiber officinale	B01	-	Zingiber officinales
+D020939	Zingiber officinale	B01	-	officinales, Zingiber
+D020944	Silybum marianum	B01	-	Silybum marianums
+D020944	Silybum marianum	B01	-	marianums, Silybum
+D022223	Vaccines, Subunit	D20	-	Peptide Vaccine
+D022223	Vaccines, Subunit	D20	-	Peptide Vaccines
+D022223	Vaccines, Subunit	D20	-	Vaccine, Peptide
+D022223	Vaccines, Subunit	D20	-	Vaccines, Peptide
+D023781	Fundulidae	B01	-	Atlantic Killifish
+D023781	Fundulidae	B01	-	Fundulus heteroclitus
+D023781	Fundulidae	B01	-	Killifish
+D023781	Fundulidae	B01	-	Mummichog
+D023781	Fundulidae	B01	-	Mummichogs
+D024901	Drug Resistance, Multiple, Bacterial	G06, G07	+	Bacterial Multidrug Resistance
+D024901	Drug Resistance, Multiple, Bacterial	G06, G07	+	Bacterial Multidrug Resistances
+D024901	Drug Resistance, Multiple, Bacterial	G06, G07	+	Drug Resistance, Extensive, Bacterial
+D024901	Drug Resistance, Multiple, Bacterial	G06, G07	+	Drug Resistance, Extensively, Bacterial
+D024901	Drug Resistance, Multiple, Bacterial	G06, G07	+	Extensive Antibacterial Drug Resistance
+D024901	Drug Resistance, Multiple, Bacterial	G06, G07	+	Extensively Antibacterial Drug Resistance
+D024901	Drug Resistance, Multiple, Bacterial	G06, G07	+	Multidrug Resistance, Bacterial
+D024901	Drug Resistance, Multiple, Bacterial	G06, G07	+	Resistance, Bacterial Multidrug
+D024921	Drug Resistance, Multiple, Viral	G06, G07	+	Drug Resistance, Extensive, Viral
+D024921	Drug Resistance, Multiple, Viral	G06, G07	+	Drug Resistance, Extensively, Viral
+D024921	Drug Resistance, Multiple, Viral	G06, G07	+	Extensive Antiviral Drug Resistance
+D024921	Drug Resistance, Multiple, Viral	G06, G07	+	Extensively Antiviral Drug Resistance
+D024921	Drug Resistance, Multiple, Viral	G06, G07	+	Multidrug Resistance, Viral
+D024921	Drug Resistance, Multiple, Viral	G06, G07	+	Resistance, Viral Multidrug
+D024921	Drug Resistance, Multiple, Viral	G06, G07	+	Viral Multidrug Resistance
+D024921	Drug Resistance, Multiple, Viral	G06, G07	+	Viral Multidrug Resistances
+D026141	Drug Resistance, Multiple, Fungal	G06, G07	+	Drug Resistance, Extensively, Fungal
+D026141	Drug Resistance, Multiple, Fungal	G06, G07	+	Extensively Antifungal Drug Resistance
+D026862	Argasidae	B01	+	Argasid Tick
+D026862	Argasidae	B01	+	Argasid Ticks
+D026862	Argasidae	B01	+	Tick, Argasid
+D026862	Argasidae	B01	-	Ticks, Soft
+D028021	Sodium-Potassium-Chloride Symporters	D12	+	NKCC Proteins
+D028021	Sodium-Potassium-Chloride Symporters	D12	+	NKCCs
+D028021	Sodium-Potassium-Chloride Symporters	D12	-	Cotransporters, Sodium-Potassium-Chloride
+D028021	Sodium-Potassium-Chloride Symporters	D12	-	SLC12A Transporters
+D028021	Sodium-Potassium-Chloride Symporters	D12	-	Solute Carrier Family 12
+D028021	Sodium-Potassium-Chloride Symporters	D12	-	Symporters, Sodium-Potassium-Chloride
+D028021	Sodium-Potassium-Chloride Symporters	D12	-	Transporters, SLC12A
+D028022	Low-Level Light Therapy	E02	+	Photobiomodulation
+D028022	Low-Level Light Therapy	E02	+	Photobiomodulations
+D028361	Mitochondrial Diseases	C18	+	Defect, Mitochondrial
+D028361	Mitochondrial Diseases	C18	+	Dysfunction, Mitochondria
+D028361	Mitochondrial Diseases	C18	+	Dysfunction, Mitochondrial
+D028361	Mitochondrial Diseases	C18	+	Mitochondria Dysfunction
+D028361	Mitochondrial Diseases	C18	+	Mitochondria Dysfunctions
+D028361	Mitochondrial Diseases	C18	+	Mitochondrial Defect
+D028361	Mitochondrial Diseases	C18	+	Mitochondrial Defects
+D028361	Mitochondrial Diseases	C18	+	Mitochondrial Dysfunction
+D028361	Mitochondrial Diseases	C18	+	Mitochondrial Dysfunctions
+D028361	Mitochondrial Diseases	C18	-	Deficiencies, Oxidative Phosphorylation
+D028361	Mitochondrial Diseases	C18	-	Deficiencies, Respiratory Chain
+D028361	Mitochondrial Diseases	C18	-	Deficiency, Respiratory Chain
+D028361	Mitochondrial Diseases	C18	-	Disorders, Mitochondrial
+D028361	Mitochondrial Diseases	C18	-	Phosphorylation Deficiencies, Oxidative
+D028361	Mitochondrial Diseases	C18	-	Respiratory Chain Deficiency
+D029024	Marburgvirus	B04	+	Ravn Virus
+D029024	Marburgvirus	B04	+	Ravn Viruses
+D029024	Marburgvirus	B04	+	Virus, Ravn
+D029024	Marburgvirus	B04	-	Viruses, Marburg
+D029521	Alphainfluenzavirus	B04	+	Alphainfluenzavirus
+D029521	Alphainfluenzavirus	B04	+	Alphainfluenzaviruses
+D029524	Betainfluenzavirus	B04	+	Betainfluenzavirus
+D029524	Betainfluenzavirus	B04	+	Betainfluenzaviruses
+D029790	Ephedra sinica	B01	+	Cao Ma-Huang
+D029790	Ephedra sinica	B01	+	Ephedra equisetina
+D029790	Ephedra sinica	B01	+	Ephedra vulgaris
+D029790	Ephedra sinica	B01	+	Ephedra, Mongolian
+D029790	Ephedra sinica	B01	+	Ma Huang
+D029790	Ephedra sinica	B01	+	Ma Huang, Muzei
+D029790	Ephedra sinica	B01	+	Ma-Huang, Cao
+D029790	Ephedra sinica	B01	+	Mongolian Ephedra
+D029790	Ephedra sinica	B01	+	Muzei Ma Huang
+D029790	Ephedra sinica	B01	-	Chinese Ephedras
+D029790	Ephedra sinica	B01	-	Ephedras, Chinese
+D029790	Ephedra sinica	B01	-	Ma huang
+D029790	Ephedra sinica	B01	-	Ma huangs
+D029846	Senna Plant	B01	+	Cassia acutifolia
+D029846	Senna Plant	B01	+	Indian Senna
+D029846	Senna Plant	B01	+	Indian Sennas
+D029846	Senna Plant	B01	+	Senna, Indian
+D029846	Senna Plant	B01	-	Cassia angustifolias
+D029846	Senna Plant	B01	-	Cassia occidentali
+D029846	Senna Plant	B01	-	Cassia sennas
+D029846	Senna Plant	B01	-	Plants, Senna
+D029846	Senna Plant	B01	-	Senna alexandrinas
+D029846	Senna Plant	B01	-	Senna occidentali
+D029846	Senna Plant	B01	-	Sennas, Coffee
+D029846	Senna Plant	B01	-	alexandrinas, Senna
+D029846	Senna Plant	B01	-	angustifolia, Cassia
+D029846	Senna Plant	B01	-	occidentalis, Cassia
+D029846	Senna Plant	B01	-	occidentalis, Senna
+D029846	Senna Plant	B01	-	senna, Cassia
+D031164	Ambrosia	B01	+	Ambrosia artemisiifolia
+D031164	Ambrosia	B01	+	Ambrosia paniculata
+D031164	Ambrosia	B01	+	Ambrosia trifida
+D031164	Ambrosia	B01	+	Annual Ragweed
+D031164	Ambrosia	B01	+	Annual Ragweeds
+D031164	Ambrosia	B01	+	Common Ragweed
+D031164	Ambrosia	B01	+	Common Ragweeds
+D031164	Ambrosia	B01	+	Giant Ragweed
+D031164	Ambrosia	B01	+	Giant Ragweeds
+D031164	Ambrosia	B01	+	Ragweed, Annual
+D031164	Ambrosia	B01	+	Ragweed, Common
+D031164	Ambrosia	B01	+	Ragweed, Giant
+D031164	Ambrosia	B01	+	Ragweed, Short
+D031164	Ambrosia	B01	+	Short Ragweed
+D031164	Ambrosia	B01	+	Short Ragweeds
+D031164	Ambrosia	B01	-	Ambrosias
+D031256	Eleocharis	B01	-	Chestnuts, Water
+D031449	Zigadenus	B01	+	Zigadenus glaberrimus
+D031622	Artocarpus	B01	+	Artocarpus altilis
+D031622	Artocarpus	B01	+	Artocarpus communis
+D031622	Artocarpus	B01	+	Artocarpus heterophylla
+D031622	Artocarpus	B01	+	Artocarpus heterophyllus
+D031622	Artocarpus	B01	+	Breadfruit Plant
+D031622	Artocarpus	B01	+	Breadfruit Plants
+D031622	Artocarpus	B01	+	Jackfruit Plant
+D031622	Artocarpus	B01	+	Jackfruit Plants
+D031657	Forsythia	B01	-	Lian qiao
+D031657	Forsythia	B01	-	Lian qiaos
+D031657	Forsythia	B01	-	qiaos, Lian
+D032268	Ailanthus	B01	+	Ailanthus altissimus
+D032268	Ailanthus	B01	+	Chinese Sumac
+D032268	Ailanthus	B01	+	Chinese Sumacs
+D032268	Ailanthus	B01	+	Sumac, Chinese
+D032268	Ailanthus	B01	+	Toxicodendron altissimum
+D032268	Ailanthus	B01	-	Ailanthus altissimas
+D032268	Ailanthus	B01	-	Heaven, Tree Of
+D032268	Ailanthus	B01	-	Heavens, Tree Of
+D032268	Ailanthus	B01	-	Of Heaven, Tree
+D032268	Ailanthus	B01	-	Of Heavens, Tree
+D032268	Ailanthus	B01	-	altissimas, Ailanthus
+D032521	Immunity, Herd	G12	+	Community Immunities
+D032521	Immunity, Herd	G12	+	Community Immunity
+D032521	Immunity, Herd	G12	+	Immunity, Community
+D032521	Immunity, Herd	G12	+	Immunity, Population
+D032521	Immunity, Herd	G12	+	Population Immunity
+D033361	Cladocera	B01	+	Cladoceran
+D033361	Cladocera	B01	+	Cladocerans
+D033361	Cladocera	B01	-	Cladoceras
+D033361	Cladocera	B01	-	Fleas, Water
+D033621	Tephritidae	B01	-	Anastrepha luden
+D033621	Tephritidae	B01	-	Anastrepha suspensas
+D033621	Tephritidae	B01	-	Anastrephas
+D033621	Tephritidae	B01	-	Bactrocera tryonus
+D033621	Tephritidae	B01	-	Bactroceras
+D033621	Tephritidae	B01	-	Flies, Caribbean Fruit
+D033621	Tephritidae	B01	-	Flies, Mexican Fruit
+D033621	Tephritidae	B01	-	Flies, Queensland Fruit
+D033621	Tephritidae	B01	-	Fly, Caribbean Fruit
+D033621	Tephritidae	B01	-	Fly, Mexican Fruit
+D033621	Tephritidae	B01	-	Fly, Queensland Fruit
+D033621	Tephritidae	B01	-	Fruit Flies, Mexican
+D033621	Tephritidae	B01	-	Rhagoleti
+D033621	Tephritidae	B01	-	luden, Anastrepha
+D033621	Tephritidae	B01	-	suspensas, Anastrepha
+D033621	Tephritidae	B01	-	tryoni, Bactrocera
+D033681	Mitochondrial Membrane Transport Proteins	D12	+	Carrier Proteins, Mitochondrial
+D033681	Mitochondrial Membrane Transport Proteins	D12	+	Mitochondrial Carrier Proteins
+D033681	Mitochondrial Membrane Transport Proteins	D12	+	Mitochondrial Carriers
+D033681	Mitochondrial Membrane Transport Proteins	D12	+	Mitochondrial Transport Proteins
+D033681	Mitochondrial Membrane Transport Proteins	D12	+	Transport Proteins, Mitochondrial
+D034421	Sus scrofa	B01	+	Sus scrofa domesticus
+D034921	Lamin Type B	D12	+	LMN2 protein
+D034921	Lamin Type B	D12	+	LMNB2 protein
+D034921	Lamin Type B	D12	+	Lamin B1
+D034921	Lamin Type B	D12	+	Lamin B2
+D034921	Lamin Type B	D12	+	Lamin B3
+D034921	Lamin Type B	D12	-	Lamins, Type B
+D036624	Solidago	B01	+	Canadian Goldenrod
+D036624	Solidago	B01	+	European Goldenrod
+D036624	Solidago	B01	+	European Goldenrods
+D036624	Solidago	B01	+	Goldenrod, Canadian
+D036624	Solidago	B01	+	Goldenrod, European
+D036624	Solidago	B01	+	Solidago canadensis
+D036701	Limonins	D02	+	Limonoid Tetranortriterpene
+D036701	Limonins	D02	+	Limonoid Tetranortriterpenes
+D036701	Limonins	D02	+	Tetranortriterpene
+D036701	Limonins	D02	+	Tetranortriterpene, Limonoid
+D036701	Limonins	D02	+	Tetranortriterpenes
+D040901	Proteomics	H01	+	Peptidomics
+D041905	Erythroid Cells	A11	+	Erythron
+D041905	Erythroid Cells	A11	-	Cells, Erythroid
+D043204	Mineralocorticoid Excess Syndrome, Apparent	C16, C18	+	11-beta-Ketoreductase Deficiency, Cortisol
+D043204	Mineralocorticoid Excess Syndrome, Apparent	C16, C18	+	Cortisol 11 beta Ketoreductase Deficiency
+D043204	Mineralocorticoid Excess Syndrome, Apparent	C16, C18	+	Cortisol 11-beta-Ketoreductase Deficiencies
+D043204	Mineralocorticoid Excess Syndrome, Apparent	C16, C18	+	Cortisol 11-beta-Ketoreductase Deficiency
+D043204	Mineralocorticoid Excess Syndrome, Apparent	C16, C18	+	Deficiency, Cortisol 11-beta-Ketoreductase
+D043586	Methylmalonyl-CoA Decarboxylase	D08	+	(S)-methylmalonyl-CoA Decarboxylase (Sodium-Transporting)
+D043586	Methylmalonyl-CoA Decarboxylase	D08	+	Decarboxylase, Methylmalonyl-Coenzyme A
+D043586	Methylmalonyl-CoA Decarboxylase	D08	+	Methylmalonyl Coenzyme A Decarboxylase
+D043586	Methylmalonyl-CoA Decarboxylase	D08	+	Methylmalonyl-Coenzyme A Decarboxylase
+D043586	Methylmalonyl-CoA Decarboxylase	D08	-	Carboxylase, Propionyl-Coenzyme A
+D043586	Methylmalonyl-CoA Decarboxylase	D08	-	Propionyl CoA Carboxylase
+D043586	Methylmalonyl-CoA Decarboxylase	D08	-	Propionyl Coenzyme A Carboxylase
+D043586	Methylmalonyl-CoA Decarboxylase	D08	-	Propionyl-CoA Carboxylase
+D043586	Methylmalonyl-CoA Decarboxylase	D08	-	Propionyl-Coenzyme A Carboxylase
+D044382	Population Groups	M01, N01	-	Groups, Population
+D044445	Ulva	B01	-	Lettuces, Sea
+D044445	Ulva	B01	-	Ulva arasakius
+D044445	Ulva	B01	-	Ulvas
+D044445	Ulva	B01	-	arasakius, Ulva
+D044645	Fucus	B01	+	Fucus serratus
+D044646	Ascophyllum	B01	+	Ascophyllum nodosum
+D044648	Undaria	B01	-	Undaria pinnatifida
+D044648	Undaria	B01	-	Wakame
+D044662	Macrocystis	B01	-	Kelps, Giant
+D044662	Macrocystis	B01	-	Macrocysti
+D044662	Macrocystis	B01	-	Macrocystis pyriferas
+D044662	Macrocystis	B01	-	pyriferas, Macrocystis
+D044664	Porphyra	B01, B05	-	Nori
+D044664	Porphyra	B01, B05	-	Norus
+D044664	Porphyra	B01, B05	-	Porphyras
+D044707	Forensic Sciences	I01	+	Digital Forensic
+D044707	Forensic Sciences	I01	+	Digital Forensics
+D044707	Forensic Sciences	I01	+	Forensic Mathematic
+D044707	Forensic Sciences	I01	+	Forensic Mathematics
+D044707	Forensic Sciences	I01	+	Forensic, Digital
+D044707	Forensic Sciences	I01	+	Mathematic, Forensic
+D044707	Forensic Sciences	I01	+	Mathematics, Forensic
+D044707	Forensic Sciences	I01	-	Sciences, Forensic
+D044723	Chondrus	B01	-	Irish Mosses
+D044724	Gracilaria	B01, B05	-	Gracilarias
+D045404	Hendra Virus	B04	+	Genotype 2, HeV
+D045404	Hendra Virus	B04	+	HeV Genotype 2
+D045404	Hendra Virus	B04	+	HeV-g2
+D045404	Hendra Virus	B04	+	Hendra Virus Genotype 2
+D045404	Hendra Virus	B04	+	Hendra henipavirus
+D045404	Hendra Virus	B04	+	Hendra henipaviruses
+D045404	Hendra Virus	B04	-	Morbilliviruses, Equine
+D045404	Hendra Virus	B04	-	Viruses, Hendra
+D045405	Nipah Virus	B04	+	Nipah henipavirus
+D045405	Nipah Virus	B04	+	Nipah henipaviruses
+D045405	Nipah Virus	B04	-	Viruses, Nipah
+D045908	Mpox (monkeypox)	C01, C22	+	Mpox (monkeypox)
+D045908	Mpox (monkeypox)	C01, C22	+	Mpoxs (monkeypox)
+D046109	Passeriformes	B01	+	Bird, Passerine
+D046109	Passeriformes	B01	+	Passerine Bird
+D046109	Passeriformes	B01	+	Passerine Birds
+D046109	Passeriformes	B01	+	Perching Bird
+D046109	Passeriformes	B01	+	Perching Birds
+D046948	Secologanin Tryptamine Alkaloids	D03	+	Alkaloids, Monoterpene Indole
+D046948	Secologanin Tryptamine Alkaloids	D03	+	Indole Alkaloids, Monoterpene
+D046948	Secologanin Tryptamine Alkaloids	D03	+	Monoterpene Indole Alkaloids
+D046948	Secologanin Tryptamine Alkaloids	D03	-	Derivatives, Strictosidine
+D047630	Depsipeptides	D04, D12	+	Peptolide
+D047630	Depsipeptides	D04, D12	+	Peptolides
+D047709	Hirudo medicinalis	B01	+	European Medicinal Leech
+D047709	Hirudo medicinalis	B01	+	Leech, European Medicinal
+D047709	Hirudo medicinalis	B01	+	Medicinal Leech, European
+D047709	Hirudo medicinalis	B01	-	Hirudo medicinali
+D047709	Hirudo medicinalis	B01	-	medicinali, Hirudo
+D047748	Pituitary ACTH Hypersecretion	C10, C19	-	ACTH Hypersecretion, Pituitary
+D047748	Pituitary ACTH Hypersecretion	C10, C19	-	Cushing Diseases, Pituitary
+D047748	Pituitary ACTH Hypersecretion	C10, C19	-	Pituitary Cushing Diseases
+D051381	Rats	B01	+	Norway Rat
+D051381	Rats	B01	+	Norway Rats
+D051381	Rats	B01	+	Rat, Norway
+D051381	Rats	B01	+	norvegicus, Rattus
+D051907	Lysosomal Membrane Proteins	D09, D12	+	LAMP Lysosomal Associated Membrane Protein
+D051907	Lysosomal Membrane Proteins	D09, D12	+	LAMP Lysosomal Associated Membrane Proteins
+D051907	Lysosomal Membrane Proteins	D09, D12	+	LAMP Lysosomal-Associated Membrane Protein
+D051907	Lysosomal Membrane Proteins	D09, D12	+	LAMP Lysosomal-Associated Membrane Proteins
+D051907	Lysosomal Membrane Proteins	D09, D12	+	Membrane Proteins, Lysosomal-Associated
+D051907	Lysosomal Membrane Proteins	D09, D12	+	Membrane Proteins, Lysosome-Associated
+D051907	Lysosomal Membrane Proteins	D09, D12	-	Glycoprotein, Lysosomal Membrane
+D051907	Lysosomal Membrane Proteins	D09, D12	-	Glycoprotein, Lysosome-Associated Membrane
+D051907	Lysosomal Membrane Proteins	D09, D12	-	LAMP Protein
+D051907	Lysosomal Membrane Proteins	D09, D12	-	LAMP Proteins
+D051907	Lysosomal Membrane Proteins	D09, D12	-	LGP Proteins (Lysosome)
+D051907	Lysosomal Membrane Proteins	D09, D12	-	LIMP Protein
+D051907	Lysosomal Membrane Proteins	D09, D12	-	LIMP Proteins
+D051907	Lysosomal Membrane Proteins	D09, D12	-	Lipophosphoglycan Proteins (Lysosome)
+D051907	Lysosomal Membrane Proteins	D09, D12	-	Protein, LAMP
+D051907	Lysosomal Membrane Proteins	D09, D12	-	Protein, LIMP
+D051907	Lysosomal Membrane Proteins	D09, D12	-	Protein, Lysosomal Membrane
+D051907	Lysosomal Membrane Proteins	D09, D12	-	Protein, Lysosomal-Associated Membrane
+D051907	Lysosomal Membrane Proteins	D09, D12	-	Protein, Lysosome-Associated Membrane
+D052078	Conus Snail	B01	-	Snails, Conus
+D053059	Dengue Vaccines	D20	+	Dengue Tetravalent Vaccine, Live
+D053059	Dengue Vaccines	D20	+	Dengue Vaccine, Tetravalent
+D053059	Dengue Vaccines	D20	+	Dengvaxia
+D053059	Dengue Vaccines	D20	+	Dengvaxia Vaccine
+D053059	Dengue Vaccines	D20	+	Tetravalent Dengue Vaccine
+D053059	Dengue Vaccines	D20	+	Vaccine, Dengvaxia
+D053059	Dengue Vaccines	D20	+	Vaccine, Tetravalent Dengue
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	H1N1 Influenza Virus
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	H1N1 Influenza Viruses
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	H1N1 subtype
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	H1N1 subtypes
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	H1N1v Virus
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	H1N1v Viruses
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	Influenza A (H1N1)pdm09
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	Influenza A (H1N1)pdm09 Virus
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	Influenza A H1N1, Variant Virus
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	Influenza Virus, H1N1
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	Virus, H1N1 Influenza
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	Virus, H1N1v
+D053118	Influenza A Virus, H1N1 Subtype	B04	+	subtype, H1N1
+D053118	Influenza A Virus, H1N1 Subtype	B04	-	Viruses, H1N1
+D053120	Respiratory Aspiration	C08, C23	+	Accidental Aspiration
+D053120	Respiratory Aspiration	C08, C23	+	Accidental Aspirations
+D053120	Respiratory Aspiration	C08, C23	+	Aspiration, Accidental
+D053120	Respiratory Aspiration	C08, C23	+	Aspiration, Foreign Body
+D053120	Respiratory Aspiration	C08, C23	+	Aspirations, Accidental
+D053120	Respiratory Aspiration	C08, C23	+	Aspirations, Foreign Body
+D053120	Respiratory Aspiration	C08, C23	+	Body Aspiration, Foreign
+D053120	Respiratory Aspiration	C08, C23	+	Body Aspirations, Foreign
+D053120	Respiratory Aspiration	C08, C23	+	Foreign Body Aspiration
+D053120	Respiratory Aspiration	C08, C23	+	Foreign Body Aspirations
+D053121	Influenza A Virus, H2N2 Subtype	B04	+	H2N2 subtype
+D053121	Influenza A Virus, H2N2 Subtype	B04	+	H2N2 subtypes
+D053121	Influenza A Virus, H2N2 Subtype	B04	-	Viruses, H2N2
+D053122	Influenza A Virus, H3N2 Subtype	B04	+	H3N2v Virus
+D053122	Influenza A Virus, H3N2 Subtype	B04	+	H3N2v Viruses
+D053122	Influenza A Virus, H3N2 Subtype	B04	+	Influenza A H3N2, Variant Virus
+D053122	Influenza A Virus, H3N2 Subtype	B04	+	Virus, H3N2v
+D053122	Influenza A Virus, H3N2 Subtype	B04	+	Viruses, H3N2v
+D053123	Influenza A Virus, H3N8 Subtype	B04	+	H3N8 subtype
+D053123	Influenza A Virus, H3N8 Subtype	B04	+	H3N8 subtypes
+D053123	Influenza A Virus, H3N8 Subtype	B04	+	subtype, H3N8
+D053123	Influenza A Virus, H3N8 Subtype	B04	-	Viruses, H3N8
+D053124	Influenza A Virus, H5N1 Subtype	B04	+	H5N1 Avian Influenza Virus
+D053124	Influenza A Virus, H5N1 Subtype	B04	+	H5N1 Bird Flu Virus
+D053124	Influenza A Virus, H5N1 Subtype	B04	+	H5N1 subtype
+D053124	Influenza A Virus, H5N1 Subtype	B04	+	H5N1 subtypes
+D053124	Influenza A Virus, H5N1 Subtype	B04	-	Viruses, H5N1
+D053125	Influenza A Virus, H5N2 Subtype	B04	+	H5N2 subtype
+D053125	Influenza A Virus, H5N2 Subtype	B04	+	H5N2 subtypes
+D053125	Influenza A Virus, H5N2 Subtype	B04	+	subtype, H5N2
+D053125	Influenza A Virus, H5N2 Subtype	B04	-	Viruses, H5N2
+D053126	Influenza A Virus, H7N7 Subtype	B04	+	H7N7 subtype
+D053126	Influenza A Virus, H7N7 Subtype	B04	+	H7N7 subtypes
+D053126	Influenza A Virus, H7N7 Subtype	B04	+	subtype, H7N7
+D053126	Influenza A Virus, H7N7 Subtype	B04	-	Viruses, H7N7
+D053127	Influenza A Virus, H9N2 Subtype	B04	+	H9N2
+D053127	Influenza A Virus, H9N2 Subtype	B04	+	H9N2 subtype
+D053127	Influenza A Virus, H9N2 Subtype	B04	+	H9N2 subtypes
+D053127	Influenza A Virus, H9N2 Subtype	B04	+	subtype, H9N2
+D053127	Influenza A Virus, H9N2 Subtype	B04	-	Viruses, H9N2
+D053279	Polyynes	D02	+	Alkyne Polyacetylene
+D053279	Polyynes	D02	+	Alkyne Polyacetylenes
+D053279	Polyynes	D02	+	Alkynic Polyacetylene
+D053279	Polyynes	D02	+	Alkynic Polyacetylenes
+D053279	Polyynes	D02	+	Natural Polyacetylenes
+D053279	Polyynes	D02	+	Polyacetylene Natural Compounds
+D053279	Polyynes	D02	+	Polyacetylene, Alkyne
+D053279	Polyynes	D02	+	Polyacetylene, Alkynic
+D053279	Polyynes	D02	+	Polyacetylenes, Alkyne
+D053279	Polyynes	D02	+	Polyacetylenes, Alkynic
+D053279	Polyynes	D02	+	Polyacetylenes, Natural
+D053279	Polyynes	D02	+	Polyyne
+D054089	Endocardial Cushions	A07, A16	+	Atrioventricular Canal
+D054089	Endocardial Cushions	A07, A16	+	Atrioventricular Canals
+D054089	Endocardial Cushions	A07, A16	+	Canal, Atrioventricular
+D054314	Drug Inverse Agonism	G07	+	Agonism, Inverse
+D054314	Drug Inverse Agonism	G07	+	Agonisms, Inverse
+D054314	Drug Inverse Agonism	G07	+	Agonist, Inverse
+D054314	Drug Inverse Agonism	G07	+	Agonists, Inverse
+D054314	Drug Inverse Agonism	G07	+	Inverse Agonism
+D054314	Drug Inverse Agonism	G07	+	Inverse Agonisms
+D054314	Drug Inverse Agonism	G07	+	Inverse Agonist
+D054314	Drug Inverse Agonism	G07	+	Inverse Agonists
+D054517	Orbital Cellulitis	C11, C17	+	Cellulitis, Peri-Orbital
+D054517	Orbital Cellulitis	C11, C17	+	Cellulitis, Periorbital
+D054517	Orbital Cellulitis	C11, C17	+	Peri Orbital Cellulitis
+D054517	Orbital Cellulitis	C11, C17	+	Peri-Orbital Cellulitides
+D054517	Orbital Cellulitis	C11, C17	+	Peri-Orbital Cellulitis
+D054517	Orbital Cellulitis	C11, C17	+	Periorbital Cellulitides
+D054517	Orbital Cellulitis	C11, C17	+	Periorbital Cellulitis
+D054517	Orbital Cellulitis	C11, C17	-	Cellulitides, Orbital
+D054969	Primary Dysautonomias	C10	-	Dysautonomia
+D054969	Primary Dysautonomias	C10	-	Dysautonomias
+D055391	Psilocybe	B01	+	Magic Mushrooms
+D055391	Psilocybe	B01	+	Mushroom, Magic
+D055391	Psilocybe	B01	+	Mushroom, Teonanacatl
+D055391	Psilocybe	B01	+	Teonanacatl Mushroom
+D055391	Psilocybe	B01	+	Teonanacatl Mushrooms
+D055391	Psilocybe	B01	-	Psilocybes
+D055500	Resilience, Psychological	F02	+	Immunity, Stress
+D055500	Resilience, Psychological	F02	+	Psychological Resilient Response
+D055500	Resilience, Psychological	F02	+	Psychological Resilient Responses
+D055500	Resilience, Psychological	F02	+	Resilience
+D055500	Resilience, Psychological	F02	+	Resiliences
+D055500	Resilience, Psychological	F02	+	Resiliencies
+D055500	Resilience, Psychological	F02	+	Resiliency
+D055500	Resilience, Psychological	F02	+	Resilient Response, Psychological
+D055500	Resilience, Psychological	F02	+	Resilient Responses, Psychological
+D055500	Resilience, Psychological	F02	+	Response, Psychological Resilient
+D055500	Resilience, Psychological	F02	+	Stress Immunities
+D055500	Resilience, Psychological	F02	+	Stress Immunity
+D055874	Extreme Heat	G16, N06	+	Extreme Hot Weather
+D055874	Extreme Heat	G16, N06	+	Hot Weather, Extreme
+D055874	Extreme Heat	G16, N06	-	Extreme Heats
+D055874	Extreme Heat	G16, N06	-	Heats, Extreme
+D055963	Asthma, Aspirin-Induced	C08, C20, C25	+	Disease, NSAID-Exacerbated Respiratory
+D055963	Asthma, Aspirin-Induced	C08, C20, C25	+	Diseases, NSAID-Exacerbated Respiratory
+D055963	Asthma, Aspirin-Induced	C08, C20, C25	+	NERD NSAID Exacerbated Respiratory Disease
+D055963	Asthma, Aspirin-Induced	C08, C20, C25	+	NERD NSAID-Exacerbated Respiratory Disease
+D055963	Asthma, Aspirin-Induced	C08, C20, C25	+	NSAID Exacerbated Respiratory Disease
+D055963	Asthma, Aspirin-Induced	C08, C20, C25	+	NSAID-Exacerbated Respiratory Disease
+D055963	Asthma, Aspirin-Induced	C08, C20, C25	+	NSAID-Exacerbated Respiratory Diseases
+D055963	Asthma, Aspirin-Induced	C08, C20, C25	+	Respiratory Disease, NSAID-Exacerbated
+D055963	Asthma, Aspirin-Induced	C08, C20, C25	+	Respiratory Diseases, NSAID-Exacerbated
+D055964	Alien Limb Phenomenon	C10, C23, F01	+	Leg Syndrome, Alien
+D056189	Viral Tropism	G06, G07	+	Tropism, Virus
+D056189	Viral Tropism	G06, G07	+	Virus Tropism
+D056189	Viral Tropism	G06, G07	-	Bacterial Tropism
+D056189	Viral Tropism	G06, G07	-	Bacterial Tropisms
+D056189	Viral Tropism	G06, G07	-	Cell Tropism, Host
+D056189	Viral Tropism	G06, G07	-	Cell Tropisms, Host
+D056189	Viral Tropism	G06, G07	-	Host Cell Tropism
+D056189	Viral Tropism	G06, G07	-	Host Cell Tropisms
+D056189	Viral Tropism	G06, G07	-	Host Tissue Tropism
+D056189	Viral Tropism	G06, G07	-	Host Tissue Tropisms
+D056189	Viral Tropism	G06, G07	-	Host Tropism
+D056189	Viral Tropism	G06, G07	-	Host Tropisms
+D056189	Viral Tropism	G06, G07	-	Tissue Tropism, Host
+D056189	Viral Tropism	G06, G07	-	Tissue Tropisms, Host
+D056189	Viral Tropism	G06, G07	-	Tropism, Bacterial
+D056189	Viral Tropism	G06, G07	-	Tropism, Host
+D056189	Viral Tropism	G06, G07	-	Tropism, Host Cell
+D056189	Viral Tropism	G06, G07	-	Tropism, Host Tissue
+D056189	Viral Tropism	G06, G07	-	Tropisms, Bacterial
+D056189	Viral Tropism	G06, G07	-	Tropisms, Host
+D056189	Viral Tropism	G06, G07	-	Tropisms, Host Cell
+D056189	Viral Tropism	G06, G07	-	Tropisms, Host Tissue
+D056189	Viral Tropism	G06, G07	-	Tropisms, Viral
+D056189	Viral Tropism	G06, G07	-	Viral Tropisms
+D056693	Propionic Acidemia	C16, C18	-	Acidemias, Propionic
+D056693	Propionic Acidemia	C16, C18	-	Acidurias, Propionic
+D056693	Propionic Acidemia	C16, C18	-	Deficiencies, PCC
+D056693	Propionic Acidemia	C16, C18	-	Propionics, Acidemia
+D056730	Silver-Russell Syndrome	C05, C16	+	Russell-Silver Syndromes
+D056730	Silver-Russell Syndrome	C05, C16	+	Syndrome, Russell-Silver
+D056730	Silver-Russell Syndrome	C05, C16	+	Syndromes, Russell-Silver
+D056905	Chromosome Breakpoints	G05	+	Break Point, Chromosome
+D056905	Chromosome Breakpoints	G05	+	Break Points, Chromosome
+D056905	Chromosome Breakpoints	G05	+	Chromosome Break Point
+D056905	Chromosome Breakpoints	G05	+	Chromosome Break Points
+D056905	Chromosome Breakpoints	G05	+	Point, Chromosome Break
+D056905	Chromosome Breakpoints	G05	+	Points, Chromosome Break
+D057048	Plant Nectar	D20	+	Extrafloral Nectar
+D057048	Plant Nectar	D20	+	Nectar, Extrafloral
+D057048	Plant Nectar	D20	-	Nectars
+D057048	Plant Nectar	D20	-	Nectars, Plant
+D057048	Plant Nectar	D20	-	Plant Nectars
+D057071	Patellofemoral Joint	A02	+	Contact, Patellofemoral
+D057071	Patellofemoral Joint	A02	+	Patellofemoral Contact
+D057071	Patellofemoral Joint	A02	+	Patellofemoral Contacts
+D057071	Patellofemoral Joint	A02	-	Articulations, Femoropatellar
+D057071	Patellofemoral Joint	A02	-	Articulations, Patellofemoral
+D057210	Delayed Diagnosis	E01, E02, N02	+	Diagnosis Delay
+D057210	Delayed Diagnosis	E01, E02, N02	+	Diagnosis Delays
+D057221	Influenza A Virus, H1N2 Subtype	B04	+	H1N2 subtype
+D057221	Influenza A Virus, H1N2 Subtype	B04	+	H1N2 subtypes
+D057221	Influenza A Virus, H1N2 Subtype	B04	+	H1N2v Virus
+D057221	Influenza A Virus, H1N2 Subtype	B04	+	H1N2v Viruses
+D057221	Influenza A Virus, H1N2 Subtype	B04	+	Influenza A H1N2, Variant Virus
+D057221	Influenza A Virus, H1N2 Subtype	B04	+	Virus, H1N2v
+D057221	Influenza A Virus, H1N2 Subtype	B04	+	subtype, H1N2
+D057221	Influenza A Virus, H1N2 Subtype	B04	-	Viruses, H1N2
+D057725	Operative Blood Salvage	E04	+	Cell Saver Technique
+D057725	Operative Blood Salvage	E04	+	Cell Saver Techniques
+D057725	Operative Blood Salvage	E04	+	Saver Technique, Cell
+D057725	Operative Blood Salvage	E04	+	Technique, Cell Saver
+D057725	Operative Blood Salvage	E04	-	Salvage, Operative Blood
+D057916	Influenza A Virus, H7N1 Subtype	B04	+	H7N1 subtype
+D057916	Influenza A Virus, H7N1 Subtype	B04	+	H7N1 subtypes
+D057916	Influenza A Virus, H7N1 Subtype	B04	+	subtype, H7N1
+D057916	Influenza A Virus, H7N1 Subtype	B04	-	Viruses, H7N1
+D057917	Influenza A Virus, H7N2 Subtype	B04	+	H7N2 subtype
+D057917	Influenza A Virus, H7N2 Subtype	B04	+	H7N2 subtypes
+D057917	Influenza A Virus, H7N2 Subtype	B04	+	subtype, H7N2
+D057917	Influenza A Virus, H7N2 Subtype	B04	-	Viruses, H7N2
+D057920	Influenza A Virus, H7N3 Subtype	B04	+	H7N3 subtype
+D057920	Influenza A Virus, H7N3 Subtype	B04	+	H7N3 subtypes
+D057920	Influenza A Virus, H7N3 Subtype	B04	-	Viruses, H7N3
+D057921	Influenza A Virus, H10N7 Subtype	B04	+	H10N7 subtype
+D057921	Influenza A Virus, H10N7 Subtype	B04	+	H10N7 subtypes
+D057921	Influenza A Virus, H10N7 Subtype	B04	+	subtype, H10N7
+D058069	Neglected Diseases	C23	+	Disease, Neglected Tropical
+D058069	Neglected Diseases	C23	+	Neglected Tropical Disease
+D058069	Neglected Diseases	C23	+	Neglected Tropical Diseases
+D058069	Neglected Diseases	C23	+	Tropical Disease, Neglected
+D058069	Neglected Diseases	C23	-	Diseases, Neglected
+D058507	Host Specificity	G06, G16	+	Host Specialization
+D058507	Host Specificity	G06, G16	+	Host Specializations
+D058507	Host Specificity	G06, G16	+	Specialization, Host
+D058507	Host Specificity	G06, G16	+	Specializations, Host
+D058750	Epithelial-Mesenchymal Transition	G04	-	Epithelial-Mesenchymal Transformations
+D058750	Epithelial-Mesenchymal Transition	G04	-	Epithelial-Mesenchymal Transitions
+D058750	Epithelial-Mesenchymal Transition	G04	-	Transformations, Epithelial-Mesenchymal
+D058750	Epithelial-Mesenchymal Transition	G04	-	Transitions, Epithelial-Mesenchymal
+D058870	Food, Organic	G07, J02	+	Food, Natural
+D058870	Food, Organic	G07, J02	+	Foods, Natural
+D058870	Food, Organic	G07, J02	+	Natural Food
+D058870	Food, Organic	G07, J02	+	Natural Foods
+D059350	Chronic Pain	C23	+	Chronic Primary Pain
+D059350	Chronic Pain	C23	+	Chronic Secondary Pain
+D059350	Chronic Pain	C23	+	Pain, Chronic Primary
+D059350	Chronic Pain	C23	+	Pain, Chronic Secondary
+D059350	Chronic Pain	C23	+	Primary Pain, Chronic
+D059350	Chronic Pain	C23	+	Secondary Pain, Chronic
+D059350	Chronic Pain	C23	-	Chronic Pains
+D059350	Chronic Pain	C23	-	Chronic Pains, Widespread
+D059350	Chronic Pain	C23	-	Pains, Chronic
+D059350	Chronic Pain	C23	-	Pains, Widespread Chronic
+D059350	Chronic Pain	C23	-	Widespread Chronic Pains
+D060705	Dyscalculia	C10, C23, F03	-	Acalculias, Secondary
+D060705	Dyscalculia	C10, C23, F03	-	Dyscalculias, Acquired
+D060705	Dyscalculia	C10, C23, F03	-	Dyscalculias, Developmental
+D060705	Dyscalculia	C10, C23, F03	-	Dyscalculias, Primary
+D061108	Social Media	L01	+	Folksonomies
+D061108	Social Media	L01	+	Folksonomy
+D061108	Social Media	L01	+	Media Messaging, Social
+D061108	Social Media	L01	+	Messaging, Social Media
+D061108	Social Media	L01	+	Mobile Social Media
+D061108	Social Media	L01	+	Mobile Social Medias
+D061108	Social Media	L01	+	Mobile Social Network
+D061108	Social Media	L01	+	Mobile Social Networks
+D061108	Social Media	L01	+	Social Media Messaging
+D061108	Social Media	L01	+	Social Media Messagings
+D061108	Social Media	L01	+	Social Media, Mobile
+D061108	Social Media	L01	+	Social Network, Mobile
+D061108	Social Media	L01	+	Social Tagging
+D061108	Social Media	L01	+	Social Taggings
+D061108	Social Media	L01	+	Tagging, Social
+D061108	Social Media	L01	-	2.0s, Web
+D061665	Time-to-Treatment	E02, N02	-	Delay, Treatment
+D061665	Time-to-Treatment	E02, N02	-	Delayed Treatment
+D061665	Time-to-Treatment	E02, N02	-	Delayed Treatments
+D061665	Time-to-Treatment	E02, N02	-	Treatment Delay
+D061665	Time-to-Treatment	E02, N02	-	Treatment Delays
+D061665	Time-to-Treatment	E02, N02	-	Treatment, Delayed
+D062028	Bioprinting	E05, J01	+	3D Bioprinting
+D062028	Bioprinting	E05, J01	+	3D Bioprintings
+D062028	Bioprinting	E05, J01	+	Bioprinting, 3D
+D062028	Bioprinting	E05, J01	+	Bioprinting, Three-Dimensional
+D062028	Bioprinting	E05, J01	+	Three Dimensional Bioprinting
+D062028	Bioprinting	E05, J01	+	Three-Dimensional Bioprinting
+D062028	Bioprinting	E05, J01	+	Three-Dimensional Bioprintings
+D062528	Medicalization	I01	+	Demedicalization
+D062528	Medicalization	I01	+	Depathologization
+D062528	Medicalization	I01	+	Over Medicalization
+D062528	Medicalization	I01	+	Over Pathologization
+D062528	Medicalization	I01	+	Over-Medicalization
+D062528	Medicalization	I01	+	Over-Pathologization
+D062528	Medicalization	I01	+	Overmedicalization
+D062528	Medicalization	I01	+	Overpathologization
+D062528	Medicalization	I01	+	Pathologization
+D062528	Medicalization	I01	-	Medicalizations
+D063106	Transgender Persons	M01	+	Person, Trans-Feminine
+D063106	Transgender Persons	M01	+	Person, Trans-Masculine
+D063106	Transgender Persons	M01	+	Person, Transfeminine
+D063106	Transgender Persons	M01	+	Person, Transmasculine
+D063106	Transgender Persons	M01	+	Trans Feminine Persons
+D063106	Transgender Persons	M01	+	Trans Masculine Persons
+D063106	Transgender Persons	M01	+	Trans-Feminine Person
+D063106	Transgender Persons	M01	+	Trans-Feminine Persons
+D063106	Transgender Persons	M01	+	Trans-Masculine Person
+D063106	Transgender Persons	M01	+	Trans-Masculine Persons
+D063106	Transgender Persons	M01	+	Transfeminine Person
+D063106	Transgender Persons	M01	+	Transfeminine Persons
+D063106	Transgender Persons	M01	+	Transmasculine Person
+D063106	Transgender Persons	M01	+	Transmasculine Persons
+D063106	Transgender Persons	M01	-	Persons, Transgendered
+D063508	Social Discrimination	F01	+	Discrimination Exposure
+D063508	Social Discrimination	F01	+	Discrimination Exposures
+D063508	Social Discrimination	F01	+	Discriminatory Practice
+D063508	Social Discrimination	F01	+	Discriminatory Practices
+D063508	Social Discrimination	F01	+	Exposure to Discrimination
+D063508	Social Discrimination	F01	+	Exposure to Discriminations
+D063508	Social Discrimination	F01	+	Exposure, Discrimination
+D063508	Social Discrimination	F01	+	Practice, Discriminatory
+D063508	Social Discrimination	F01	-	Ableism
+D063508	Social Discrimination	F01	-	Disability Discrimination
+D063508	Social Discrimination	F01	-	Discrimination, Disability
+D064507	Solute Carrier Family 12, Member 4	D12	+	Cotransporter, KCC1
+D064507	Solute Carrier Family 12, Member 4	D12	+	KCC1 Cotransporter
+D064507	Solute Carrier Family 12, Member 4	D12	+	Potassium Chloride Cotransporter 1
+D064507	Solute Carrier Family 12, Member 4	D12	+	Potassium-Chloride Cotransporter 1
+D064507	Solute Carrier Family 12, Member 4	D12	+	SLC12A4 Proteins
+D064507	Solute Carrier Family 12, Member 4	D12	+	Solute Carrier Family 12 Member 4
+D064766	Influenza A Virus, H7N9 Subtype	B04	+	H7N9 subtype
+D064766	Influenza A Virus, H7N9 Subtype	B04	+	H7N9 subtypes
+D064766	Influenza A Virus, H7N9 Subtype	B04	+	subtype, H7N9
+D064766	Influenza A Virus, H7N9 Subtype	B04	-	Viruses, H7N9
+D064887	Observational Studies as Topic	E05, N05, N06	+	Natural Experiment as Topic
+D064887	Observational Studies as Topic	E05, N05, N06	+	Natural Experiments as Topic
+D064887	Observational Studies as Topic	E05, N05, N06	+	Naturalistic Observation Studies as Topic
+D064887	Observational Studies as Topic	E05, N05, N06	+	Naturalistic Observation Study as Topic
+D064888	Observational Study	V03	+	Natural Experiment
+D064888	Observational Study	V03	+	Natural Experiment Study
+D064888	Observational Study	V03	+	Naturalistic Observation Study
+D064890	Social Determinants of Health	I01, N01	+	Commercial Determinants of Health
+D064890	Social Determinants of Health	I01, N01	+	Socio Economic Determinants of Health
+D064890	Social Determinants of Health	I01, N01	+	Socio-Economic Determinants of Health
+D064890	Social Determinants of Health	I01, N01	-	Health Social Determinant
+D064890	Social Determinants of Health	I01, N01	-	Health Social Determinants
+D064890	Social Determinants of Health	I01, N01	-	Health Structural Determinant
+D064890	Social Determinants of Health	I01, N01	-	Health Structural Determinants
+D065832	Superior Olivary Complex	A08	+	Olivary Body, Superior
+D065832	Superior Olivary Complex	A08	+	Superior Olivary Bodies
+D065832	Superior Olivary Complex	A08	+	Superior Olivary Body
+D065832	Superior Olivary Complex	A08	-	Complex, Superior Olivary
+D065832	Superior Olivary Complex	A08	-	Complex, Trapezoid Nuclear
+D065832	Superior Olivary Complex	A08	-	Nucleus Olivaris Superiors
+D065832	Superior Olivary Complex	A08	-	Olivaris Superior, Nucleus
+D065832	Superior Olivary Complex	A08	-	Olivaris Superiors, Nucleus
+D065832	Superior Olivary Complex	A08	-	Olive, Superior
+D065832	Superior Olivary Complex	A08	-	Olives, Superior
+D065832	Superior Olivary Complex	A08	-	Superior, Nucleus Olivaris
+D065832	Superior Olivary Complex	A08	-	Superiors, Nucleus Olivaris
+D065926	Influenza A Virus, H10N8 Subtype	B04	+	H10N8 subtype
+D065926	Influenza A Virus, H10N8 Subtype	B04	+	H10N8 subtypes
+D065926	Influenza A Virus, H10N8 Subtype	B04	+	subtype, H10N8
+D065926	Influenza A Virus, H10N8 Subtype	B04	-	Viruses, H10N8

@@ -1,0 +1,3030 @@
+Table	Change	Columns...
+concepts	+	D000024	M0000029	Y	Abortion, Illegal
+concepts	+	D000047	M000767027	N	Think Tanks
+concepts	+	D000067250	M000767930	N	Psychological Rehabilitation
+concepts	+	D000067570	M000766547	N	Social Learning Theory
+concepts	+	D000071076	M000613060	Y	Network Meta-Analysis as Topic
+concepts	+	D000072339	M000767826	N	Asexuals
+concepts	+	D000072358	M000766372	N	Work-Family Conflict
+concepts	+	D000073278	M000767929	N	Self-Management Programs
+concepts	+	D000074222	M000768001	N	Cognitive Perseveration
+concepts	+	D000074222	M000768002	N	Brooding Rumination
+concepts	+	D000074222	M000768003	N	Reflective Rumination
+concepts	+	D000075923	M000767851	N	Forest Fires
+concepts	+	D000075923	M000767852	N	Brushfires
+concepts	+	D000075923	M000767853	N	Bushfires
+concepts	+	D000076783	M000767682	N	Early Abuse Experiences
+concepts	+	D000079262	M000644135	Y	Pregnancy in Obesity
+concepts	+	D000083342	M000767969	N	Health Beliefs
+concepts	+	D000083342	M000767970	N	Patient Beliefs
+concepts	+	D000084002	M000680557	Y	Tinea Cruris
+concepts	+	D000084803	M000768018	N	Gender Mainstreaming
+concepts	+	D000091182	M000748026	Y	Medicine, Iranian Traditional
+concepts	+	D000091762	M000768055	N	Black, Indigenous, and People of Color
+concepts	+	D000091762	M000768056	N	People of Color
+concepts	+	D000095982	M000759452	Y	Channa punctata
+concepts	+	D000097813	M000767681	N	Coping Potential
+concepts	+	D000098145	M0024290	Y	Lacrosse
+concepts	+	D000098184	M000766090	Y	Agroecology
+concepts	+	D000098222	M000766246	Y	Quantum Mechanics
+concepts	+	D000098243	M000766307	Y	Plain Language Summaries
+concepts	+	D000098282	M000766354	Y	Cognitive Flexibility
+concepts	+	D000098282	M000766355	N	Cognitive Inflexibility
+concepts	+	D000098302	M000766370	Y	Pooled Testing
+concepts	+	D000098302	M000768077	N	Data Pooling
+concepts	+	D000098302	M000768078	N	Pooled Sample
+concepts	+	D000098303	M000766371	Y	Athletic Trainers
+concepts	+	D000098322	M000766393	Y	Disordered Eating Behavior
+concepts	+	D000098342	M000766425	Y	Large Language Models
+concepts	+	D000098346	M000766447	Y	Meta-Research
+concepts	+	D000098355	M000766474	Y	Street Food
+concepts	+	D000098363	M000766491	Y	Price Transparency
+concepts	+	D000098365	M000766497	Y	Human Challenge Trials as Topic
+concepts	+	D000098365	M000766676	N	Controlled Human Infection Models as Topic
+concepts	+	D000098368	M000766510	Y	Human Challenge Trials
+concepts	+	D000098382	M000766576	Y	Emotional Eating
+concepts	+	D000098402	M000766603	Y	Autonomous Robots
+concepts	+	D000098403	M000766604	Y	Intelligent Systems
+concepts	+	D000098403	M000766605	N	Semi-Autonomous AI Systems
+concepts	+	D000098404	M000766606	Y	Boosting Machine Learning Algorithms
+concepts	+	D000098404	M000766607	N	Adaptive Boosting Algorithms
+concepts	+	D000098404	M000766608	N	Iterative Model Building
+concepts	+	D000098404	M000766609	N	Gradient Boosting Algorithms
+concepts	+	D000098404	M000766610	N	Extreme Gradient Boost
+concepts	+	D000098404	M000766611	N	Light Gradient Boosting Machine
+concepts	+	D000098404	M000766612	N	Categorical Boosting
+concepts	+	D000098405	M000766613	Y	Dimensionality Reduction
+concepts	+	D000098405	M000766614	N	Singular Value Decomposition
+concepts	+	D000098405	M000766615	N	Linear Discriminant Analysis
+concepts	+	D000098406	M000766616	Y	Ensemble Learning
+concepts	+	D000098407	M000766617	Y	Federated Learning
+concepts	+	D000098408	M000766619	Y	Reinforcement Machine Learning
+concepts	+	D000098408	M000767424	N	Deep Reinforcement Learning
+concepts	+	D000098409	M000766620	Y	Representation Machine Learning
+concepts	+	D000098410	M000766622	Y	Transfer Machine Learning
+concepts	+	D000098411	M000766625	Y	Prediction Methods, Machine
+concepts	+	D000098412	M000766626	Y	Predictive Learning Models
+concepts	+	D000098413	M000766628	Y	Particle Swarm Optimization
+concepts	+	D000098413	M000766629	N	Classical Particle Swarm Optimization
+concepts	+	D000098413	M000766630	N	Swarm Intelligence
+concepts	+	D000098413	M000766631	N	Particle Swarm Optimization with Time Varying Acceleration Coefficient
+concepts	+	D000098414	M000766632	Y	Pattern Analysis, Machine
+concepts	+	D000098414	M000766633	N	Pattern Recognition, Machine
+concepts	+	D000098415	M000766634	Y	Convolutional Neural Networks
+concepts	+	D000098415	M000766635	N	LeNet-5 Convolutional Neural Network
+concepts	+	D000098415	M000766636	N	AlexNet
+concepts	+	D000098415	M000766637	N	VGGNet
+concepts	+	D000098415	M000766638	N	ZFNet
+concepts	+	D000098415	M000766639	N	GoogLeNet
+concepts	+	D000098415	M000766640	N	MobileNets
+concepts	+	D000098415	M000766641	N	Residual Neural Network
+concepts	+	D000098415	M000766642	N	EfficientNet
+concepts	+	D000098415	M000766643	N	Densely Connected Convolutional Networks
+concepts	+	D000098417	M000766647	Y	Long Short Term Memory
+concepts	+	D000098418	M000766648	Y	Cellular Neural Networks, Computer
+concepts	+	D000098419	M000766651	Y	Feedforward Neural Networks
+concepts	+	D000098419	M000766653	N	Deep Feedforward Networks
+concepts	+	D000098420	M000766654	Y	Extreme Learning Machines
+concepts	+	D000098421	M000766655	Y	Multilayer Perceptrons
+concepts	+	D000098422	M000766656	Y	Graph Neural Networks
+concepts	+	D000098423	M000766657	Y	Radial Basis Function Networks
+concepts	+	D000098423	M000766658	N	Radial Basis Functions
+concepts	+	D000098424	M000766659	Y	Recurrent Neural Networks
+concepts	+	D000098425	M000766660	Y	Hopfield Neural Networks
+concepts	+	D000098425	M000768093	N	Ising Model
+concepts	+	D000098426	M000766661	Y	Adaptive Algorithms
+concepts	+	D000098426	M000766809	N	Machine Adaptation Models
+concepts	+	D000098427	M000766662	Y	Generative Adversarial Networks
+concepts	+	D000098428	M000766663	Y	Backtracking Algorithms
+concepts	+	D000098429	M000766664	Y	Classification Algorithms
+concepts	+	D000098430	M000766665	Y	Clustering Algorithms
+concepts	+	D000098431	M000766666	Y	Compression Algorithms
+concepts	+	D000098432	M000766667	Y	Detection Algorithms
+concepts	+	D000098432	M000766668	N	Object Detection Algorithms
+concepts	+	D000098432	M000766669	N	Deep Learning-Based Object Detection Algorithms
+concepts	+	D000098432	M000766670	N	You Only Look Once Networks
+concepts	+	D000098433	M000766671	Y	Dynamic Programming
+concepts	+	D000098434	M000766672	Y	Genetic Algorithms
+concepts	+	D000098435	M000766673	Y	Machine Learning Algorithms
+concepts	+	D000098436	M000766674	Y	Parallel Algorithms
+concepts	+	D000098437	M000766675	Y	Prediction Algorithms
+concepts	+	D000098446	M000766685	Y	Autoencoder
+concepts	+	D000098448	M000766686	Y	Hidden Markov Models
+concepts	+	D000098451	M000766687	Y	Multiple-Instance Learning Algorithms
+concepts	+	D000098452	M0016619	Y	Claustrophobia
+concepts	+	D000098453	M000766692	N	School Refusal
+concepts	+	D000098453	M0016620	Y	Phobia, School
+concepts	+	D000098463	M000766718	Y	Ethical Dilemmas
+concepts	+	D000098465	M000766722	Y	Remote Patient Monitoring
+concepts	+	D000098482	M000766735	Y	Body Satisfaction
+concepts	+	D000098482	M000766736	N	Body Image Postitivity
+concepts	+	D000098483	M000766737	Y	Constraint Induced Movement Therapy
+concepts	+	D000098483	M000766738	N	Forced-use Therapy
+concepts	+	D000098484	M0018010	Y	Psychologists
+concepts	+	D000098485	M000766740	Y	Emergency Use Authorization
+concepts	+	D000098522	M000766769	Y	Tracheostomy Decannulation
+concepts	+	D000098522	M000766770	N	Tracheostomy Capping
+concepts	+	D000098523	M000766771	Y	Device Lead Extraction
+concepts	+	D000098523	M000766772	N	Transvenous Lead Extraction
+concepts	+	D000098523	M000766773	N	Pacemaker Lead Extraction
+concepts	+	D000098523	M000766774	N	Implantable Cardioverter Defibrillator Lead Extraction
+concepts	+	D000098523	M000766775	N	Laser Lead Extraction
+concepts	+	D000098523	M000766776	N	Percutaneous Lead Extraction
+concepts	+	D000098523	M000766777	N	Rotational Lead Extraction
+concepts	+	D000098523	M000766778	N	Cardiovascular Implantable Electronic Device Lead Extraction
+concepts	+	D000098523	M000766779	N	Coronary Sinus Lead Extraction
+concepts	+	D000098524	M000766780	Y	Hardware Removal
+concepts	+	D000098524	M000766781	N	Prosthesis Removal
+concepts	+	D000098524	M000768094	N	Orthopedic Hardware Removal
+concepts	+	D000098525	M000766783	Y	Coccidioidal Meningitis
+concepts	+	D000098526	M000766784	Y	Congenital Portosystemic Shunt
+concepts	+	D000098526	M000766785	N	Congenital Intrahepatic Portosystemic Shunt
+concepts	+	D000098526	M000766786	N	Congenital Extrahepatic Portosystemic Shunt
+concepts	+	D000098542	M000766807	Y	Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease
+concepts	+	D000098542	M000768140	N	Myelin Oligodendrocyte Glycoprotein-Associated Disorders
+concepts	+	D000098543	M000766810	Y	Dynamic Contrast Enhanced Magnetic Resonance Imaging
+concepts	+	D000098544	M000766826	Y	Lucilia Blowflies
+concepts	+	D000098546	M0373673	Y	Interleukin-21
+concepts	+	D000098550	M0440544	Y	Structural Maintenance of Chromosome Protein 1
+concepts	+	D000098551	M0267739	Y	Prospero-Related Homeobox 1 Protein
+concepts	+	D000098552	M0303649	Y	Slit Homolog 2 Protein
+concepts	+	D000098553	M0077275	Y	Nicotinate-Nucleotide Diphosphorylase (Carboxylating)
+concepts	+	D000098554	M000766850	Y	Lucilia sericata
+concepts	+	D000098555	M000766851	Y	Lucilia cuprina
+concepts	+	D000098556	M0077170	Y	mRNA Guanylyltransferases
+concepts	+	D000098557	M000766882	Y	Periodization
+concepts	+	D000098559	M000766884	Y	Mesolimbic System
+concepts	+	D000098560	M000766886	Y	Disulfidptosis
+concepts	+	D000098562	M000766910	Y	Personal Trainers
+concepts	+	D000098563	M0202593	Y	Seven in Absentia Proteins
+concepts	+	D000098565	M000768127	N	Christmas Atoll
+concepts	+	D000098565	M000768128	N	Gilbert Islands
+concepts	+	D000098565	M0013794	Y	Kiribati
+concepts	+	D000098566	M000766679	Y	Medical Debt
+concepts	+	D000098566	M000766981	N	Medical Financial Hardship
+concepts	+	D000098583	M000767015	Y	Scoping Review
+concepts	+	D000098584	M000767016	Y	Scoping Review as Topic
+concepts	+	D000098623	M000767039	Y	Gene Therapy Agents
+concepts	+	D000098624	M000767044	Y	Digital Media
+concepts	+	D000098625	M000767054	Y	Shotgun Sequencing
+concepts	+	D000098642	M000767068	N	Dynamic Susceptibility Contrast Perfusion Weighted Imaging
+concepts	+	D000098642	M000767069	N	Arterial Spin Labeling Perfusion Weighted Imaging
+concepts	+	D000098642	M0416335	Y	Perfusion Magnetic Resonance Imaging
+concepts	+	D000098644	M000767072	Y	Vaso-Occlusive Crises
+concepts	+	D000098647	M000767078	Y	Generalized Anxiety Disorder
+concepts	+	D000098647	M000767079	N	Overanxious Disorder
+concepts	+	D000098650	M000767081	Y	Guttate Psoriasis
+concepts	+	D000098653	M000767084	Y	Nociplastic Pain
+concepts	+	D000098662	M0232069	Y	Vasodilator-Stimulated Phosphoprotein
+concepts	+	D000098662	M0490834	N	Ena-VASP Family Proteins
+concepts	+	D000098682	M0238840	Y	Steroidogenic Acute Regulatory Protein
+concepts	+	D000098704	M000767147	Y	Bisphenols
+concepts	+	D000098706	M0361031	Y	Taste Receptors, Type 2
+concepts	+	D000098724	M000767275	Y	Frontline Workers
+concepts	+	D000098724	M000767277	N	Essential Personnel
+concepts	+	D000098724	M000767827	N	Grocery and General Merchandise Store Cashiers
+concepts	+	D000098724	M000767828	N	Frontline Public Safety Workers
+concepts	+	D000098724	M000768129	N	Emergency Medical Service Personnel
+concepts	+	D000098724	M000768130	N	Fire Control Personnel
+concepts	+	D000098724	M000768131	N	Food Supply and Agriculture Workers
+concepts	+	D000098724	M000768132	N	Frontline Health Care Workers
+concepts	+	D000098724	M000768133	N	Hazmat Control Personnel
+concepts	+	D000098724	M000768134	N	Police Personnel
+concepts	+	D000098742	M000767307	Y	Ferroportin
+concepts	+	D000098783	M000767329	Y	Diphenyl Sulfone Compounds
+concepts	+	D000098802	M000767365	Y	Men's Health Services
+concepts	+	D000098815	M000767379	Y	T-bet Transcription Factor
+concepts	+	D000098825	M000767389	Y	Oxysterol Binding Proteins
+concepts	+	D000098826	M000767391	Y	Bisphenol A Compounds
+concepts	+	D000098827	M000767394	Y	Polycarbonates
+concepts	+	D000098829	M0573271	Y	Paternal Death
+concepts	+	D000098830	M000767398	Y	AICDA (Activation-Induced Cytidine Deaminase)
+concepts	+	D000098831	M000767399	Y	Bisphenol S Compounds
+concepts	+	D000098832	M0149366	N	Transcription Factor TFIIIC0
+concepts	+	D000098832	M0149367	N	Transcription Factor TFIIIC1
+concepts	+	D000098832	M0149368	N	Transcription Factor TFIIIC2
+concepts	+	D000098832	M0149373	Y	Transcription Factor TFIIIC
+concepts	+	D000098833	M000767401	Y	Bisphenol F Compounds
+concepts	+	D000098842	M000766677	Y	Generative Artificial Intelligence
+concepts	+	D000098842	M000767429	N	Chatbot
+concepts	+	D000098842	M000768085	N	Chat-GPT
+concepts	+	D000098843	M0240822	Y	Ubiquitin-Conjugating Enzyme UBC9
+concepts	+	D000098845	M000767413	Y	Developmental Origins of Health and Disease
+concepts	+	D000098846	M000767414	Y	Battered Men
+concepts	+	D000098849	M000767272	Y	Unaccompanied Minors
+concepts	+	D000098849	M000768080	N	Unaccompanied Adolescents
+concepts	+	D000098849	M000768081	N	Unaccompanied Children
+concepts	+	D000098850	M0530795	Y	Polymorphic Catecholaminergic Ventricular Tachycardia
+concepts	+	D000098850	M0537430	N	Familial Polymorphic Ventricular Tachycardia
+concepts	+	D000098850	M0537431	N	Stress-Induced Polymorphic Ventricular Tachycardia
+concepts	+	D000098851	M000767421	Y	Carboranes
+concepts	+	D000098852	M000767422	Y	Polyether Compounds
+concepts	+	D000098853	M000767423	Y	Podoplanin
+concepts	+	D000098854	M000767442	Y	Kcnj10 Channel
+concepts	+	D000098855	M000767443	Y	Collapsin Response Mediator Protein 1
+concepts	+	D000098858	M0445230	Y	Cronkhite-Canada Syndrome
+concepts	+	D000098859	M000767447	Y	Long-Chain-Fatty-Acid-CoA Ligase
+concepts	+	D000098859	M0071365	N	Very Long Chain Fatty Acid Acyl-CoA Synthetase
+concepts	+	D000098859	M0465051	N	Palmitoyl CoA Ligase
+concepts	+	D000098859	M0465054	N	Nafenopin-CoA Ligase
+concepts	+	D000098859	M0465055	N	Pristanoyl-CoA Synthetase
+concepts	+	D000098860	M000646993	N	LY3298176
+concepts	+	D000098860	M000646994	Y	Tirzepatide
+concepts	+	D000098860	M000766691	N	Zepbound
+concepts	+	D000098860	M000767450	N	Mounjaro
+concepts	+	D000098862	M000767455	Y	T Lineage-Specific Activation Antigen 1
+concepts	+	D000098882	M000767457	Y	Cocaine- and Amphetamine-Regulated Transcript Protein
+concepts	+	D000098902	M000767468	Y	CD163 Antigen
+concepts	+	D000098902	M0377638	N	CD163B
+concepts	+	D000098903	M000767470	Y	Skin Microbiome
+concepts	+	D000098904	M000767471	Y	Seashore
+concepts	+	D000098904	M000767472	N	High Shore
+concepts	+	D000098904	M000767473	N	Low Shore
+concepts	+	D000098904	M000767474	N	Middle Shore
+concepts	+	D000098904	M000767863	N	Coastal Wetlands
+concepts	+	D000098907	M000767477	Y	R-Spondins
+concepts	+	D000098908	M0204396	Y	Brachyury Protein
+concepts	+	D000098923	M000767526	Y	Bisphenol B Compounds
+concepts	+	D000098943	M000767846	N	Choroidal Melanoma
+concepts	+	D000098943	M000767847	N	Iris Melanoma
+concepts	+	D000098943	M000767848	N	Ciliary Body Melanoma
+concepts	+	D000098943	M000767849	N	Ciliochoroidal Melanoma
+concepts	+	D000098943	M0530955	Y	Uveal Melanoma
+concepts	+	D000098944	M000767565	Y	Aquablation
+concepts	+	D000098946	M000767586	Y	Gaelic Football
+concepts	+	D000098948	M000767588	Y	Forced Labor, Employment
+concepts	+	D000098962	M000767632	Y	Grief Therapy
+concepts	+	D000098962	M000767633	N	Grief Counseling
+concepts	+	D000098963	M000767634	Y	Onco-anesthesia
+concepts	+	D000098966	M000767675	Y	Cerebellar Cognitive Affective Syndrome
+concepts	+	D000098968	M000767679	Y	Community-Acquired Pneumonia
+concepts	+	D000098971	M000640939	Y	Data Analytics
+concepts	+	D000098972	M000767685	Y	Chemogenetics
+concepts	+	D000098984	M000767707	Y	Fluorescent Chemosensor Compounds
+concepts	+	D000098985	M000767712	Y	Emphysematous Pyelonephritis
+concepts	+	D000098986	M000767714	Y	Epigenome Editing
+concepts	+	D000098986	M000767715	N	Epigenetic Editing
+concepts	+	D000098987	M000767718	Y	Fetus-in-Fetu
+concepts	+	D000099002	M000767722	Y	Historically Black Colleges and Universities
+concepts	+	D000099004	M000767724	Y	Chemsex
+concepts	+	D000099004	M000767725	N	Slamsex
+concepts	+	D000099005	M000767746	Y	Cloacal Exstrophy
+concepts	+	D000099005	M000767747	N	Congenital Vesicointestinal Fissure
+concepts	+	D000099006	M000767748	Y	Opticians
+concepts	+	D000099006	M000768146	N	Ophthalmic Dispensing
+concepts	+	D000099022	M000767765	Y	RNA Damage
+concepts	+	D000099023	M000767766	Y	Sense of Agency
+concepts	+	D000099023	M000767769	N	Sense of Control
+concepts	+	D000099024	M000767773	Y	Mindfulness-Based Stress Reduction
+concepts	+	D000099025	M000767774	Y	Mindfulness-Based Cognitive Therapy
+concepts	+	D000099027	M000767776	Y	Climate Anxiety
+concepts	+	D000099042	M000767506	Y	Pregnancy-Related Death
+concepts	+	D000099051	M000767883	Y	Diving and Hyperbaric Medicine
+concepts	+	D000099051	M000767884	N	Diving Medicine
+concepts	+	D000099051	M000767885	N	Hyperbaric Medicine
+concepts	+	D000099052	M0266138	Y	CRF Receptor, Type 1
+concepts	+	D000099053	M000767887	Y	Histidine-Rich Glycoprotein
+concepts	+	D000099053	M000768068	N	Histidine-Rich Glycoproteins
+concepts	+	D000099053	M0068984	N	Histidine-Proline-Rich Glycoprotein
+concepts	+	D000099054	M000767924	Y	Exostosin Glycosyltransferase Family
+concepts	+	D000099055	M000767925	Y	Treatment Expectations
+concepts	+	D000099055	M000767927	N	Pre-Treatment Expectations
+concepts	+	D000099055	M000767928	N	Post-Treatment Expectations
+concepts	+	D000099056	M000640712	Y	Outcome Expectations
+concepts	+	D000099056	M000767933	N	Negative Outcome Expectancies
+concepts	+	D000099056	M000767934	N	Positive Outcome Expectancies
+concepts	+	D000099057	M000767931	Y	Chronic Care Model
+concepts	+	D000099057	M000767932	N	Chronic Care Management
+concepts	+	D000099058	M0274532	Y	Exostosin 1
+concepts	+	D000099059	M000767971	Y	Assessment of Medication Adherence
+concepts	+	D000099059	M000767972	N	Fidelity Monitoring
+concepts	+	D000099059	M000767973	N	Medication Adherence Rate
+concepts	+	D000099059	M000767974	N	Medication Adherence Pattern
+concepts	+	D000099060	M000767984	Y	Adherence Interventions
+concepts	+	D000099061	M000767986	Y	OEIS Complex
+concepts	+	D000099065	M0265859	Y	Exostosin 2
+concepts	+	D000099066	M000767992	Y	Atrophic Maxilla
+concepts	+	D000099066	M000767993	N	Atrophic Upper Jaw
+concepts	+	D000099067	M000767994	Y	Blastic Plasmacytoid Dendritic Cell Neoplasm
+concepts	+	D000099070	M000767997	Y	Foveomacular Retinitis
+concepts	+	D000099070	M000768013	N	Solar Retinitis
+concepts	+	D000099072	M000767999	Y	Oral Allergy Syndrome
+concepts	+	D000099073	M000768000	Y	Return of Individual Research Results
+concepts	+	D000099074	M000768004	Y	Diabesity
+concepts	+	D000099075	M000768005	Y	Politicization
+concepts	+	D000099076	M000768006	Y	Social Prescribing
+concepts	+	D000099077	M000768007	Y	Biosurfactants
+concepts	+	D000099078	M000768008	Y	Continuous Flow Chemistry
+concepts	+	D000099079	M000768009	Y	Functional Medicine
+concepts	+	D000099080	M000768010	Y	Forest Therapy
+concepts	+	D000099081	M000768012	Y	RNA, Z-Form
+concepts	+	D000099084	M000768025	Y	Portable X-Ray
+concepts	+	D000099084	M000768026	N	Portable Radiography
+concepts	+	D000099085	M000768031	Y	Specialized Pro-Resolving Mediators
+concepts	+	D000099086	M000768048	Y	Non-Fungible Tokens
+concepts	+	D000099087	M000768049	Y	Advanced Maternal Age
+concepts	+	D000099087	M000768050	N	Pregnancy After 35
+concepts	+	D000099087	M000768051	N	Pregnancy at Age 35 Years or Older
+concepts	+	D000099088	M000768052	Y	Peripartum Cardiomyopathy
+concepts	+	D000099090	M000768057	Y	Surgical Procedures, Colorectal
+concepts	+	D000099091	M000768058	Y	Medical Interpreting
+concepts	+	D000099092	M000767880	Y	Nightclubs
+concepts	+	D000099093	M000606168	N	Community Dwelling
+concepts	+	D000099093	M0535010	Y	Aging in Place
+concepts	+	D000099094	M000768138	Y	Network Meta-Analysis
+concepts	+	D001521	M000767979	N	Behavior-Change Interventions
+concepts	+	D001521	M000767980	N	Behavioral Counseling
+concepts	+	D001521	M000767981	N	Behavioral Support
+concepts	+	D001521	M000767982	N	Behavioral Techniques
+concepts	+	D001559	M000767448	N	Diphenylmethyl Compounds
+concepts	+	D001601	M000767076	N	Ambiguous Loss
+concepts	+	D001759	M000767395	N	Blastomyces dermatitidis Infection
+concepts	+	D001935	M000768450	N	Branchial Cleft Cyst
+concepts	+	D002138	M000766689	N	Sensor Calibration
+concepts	+	D002138	M000766690	N	Model Calibration
+concepts	+	D002836	M000767659	N	Hemophilia B Leyden
+concepts	+	D003071	M000766395	N	Insight
+concepts	+	D003134	M0004856	Y	Commitment of Persons with Psychiatric Disorders
+concepts	+	D003143	M0004875	Y	Communication Devices for People with Disabilities
+concepts	+	D003469	M000767968	N	Cultural Beliefs
+concepts	+	D003730	M0005851	Y	Dental Care for Persons with Disabilities
+concepts	+	D003744	M000766440	N	Enamel Agenesis
+concepts	+	D003906	M000768104	N	Low Income Countries
+concepts	+	D004370	M000767661	N	Acrorenoocular Syndrome
+concepts	+	D004410	M000767651	N	Reading Disorder
+concepts	+	D004422	M000767650	N	Idiopathic Torsion Dystonia
+concepts	+	D004495	M0007084	Y	Education of Persons with Intellectual Disabilities
+concepts	+	D004631	M000766723	N	Emergency Medical Communication Centers
+concepts	+	D004670	M000768455	N	Jamestown Canyon Virus Encephalitis
+concepts	+	D004992	M000766796	N	Clinical Pragmatism
+concepts	+	D005159	M000768089	N	Health Care Facilities, Womanpower and Services
+concepts	+	D005159	M0008128	Y	Health Care Facilities Workforce and Services
+concepts	+	D005201	M000767864	N	Maladaptive Daydreaming
+concepts	+	D006201	M000767829	N	Plica neuropathica
+concepts	+	D006201	M000767830	N	Plica polonica
+concepts	+	D006233	M0009786	Y	Persons with Disabilities
+concepts	+	D006280	M000768082	N	Health Occupations Womanpower
+concepts	+	D006708	M000767605	N	Femicide
+concepts	+	D007389	M000767767	N	Internal Control Beliefs
+concepts	+	D007389	M000767768	N	External Control Beliefs
+concepts	+	D008088	M000766782	N	Listeria monocytogenes Infections
+concepts	+	D008493	M000766045	N	Short-term Medical Missions
+concepts	+	D008515	M000768060	N	Panchakarma
+concepts	+	D009051	M000766680	N	Rock Climbing
+concepts	+	D009198	M000768069	N	Fly Strike
+concepts	+	D009542	M000763277	N	Acid Sphingomyelinase-Deficient Niemann-Pick Disease
+concepts	+	D009542	M000766126	N	ASM Deficiency
+concepts	+	D010375	M000768065	N	Genogram
+concepts	+	D010505	M000766463	N	Familial Mediterranean Fever, Autosomal Recessive
+concepts	+	D010842	M000766065	N	Pagophagia
+concepts	+	D010842	M000766808	N	Trichophagia
+concepts	+	D011559	M000768044	N	Benign Intracranial Hypertension
+concepts	+	D011559	M000768045	N	Fulminant Intracranial Hypertension
+concepts	+	D011559	M000768046	N	Secondary Intracranial Hypertension
+concepts	+	D011615	M000767029	N	Multifamily Therapy
+concepts	+	D012068	M000766948	N	Religious and Spiritual Coping
+concepts	+	D012175	M000766441	N	Glioblastoma, Retinal
+concepts	+	D012175	M000766442	N	Glioma, Retinal
+concepts	+	D012175	M000766443	N	Neuroblastoma, Retinal
+concepts	+	D013088	M000766439	N	Epididymal Cyst
+concepts	+	D013533	M0020908	Y	Gestational Carriers
+concepts	+	D013636	M000767444	N	Dodoma
+concepts	+	D014320	M0022025	Y	Triphenylmethyl Compounds
+concepts	+	D014430	M000767720	N	Monochorionic Diamniotic Twins
+concepts	+	D014430	M000767721	N	Monochorionic Monoamniotic Twins
+concepts	+	D014562	M0022387	Y	Caudata
+concepts	+	D014897	M000767745	N	Spinal Muscular Atrophy Type I
+concepts	+	D015223	M0525345	N	Acid Cholesteryl Ester Hydrolase Deficiency, Type 2
+concepts	+	D015417	M0336135	N	HMN (Hereditary Motor Neuropathy) Proximal Type I
+concepts	+	D015438	M000767975	N	Health-Seeking Behavior
+concepts	+	D015444	M000767327	N	Physical Activity
+concepts	+	D015509	M000767678	N	Evolutionary Developmental Biology
+concepts	+	D016116	M000767708	N	Albinism, Cutaneous
+concepts	+	D016116	M000767709	N	Albinism, Partial
+concepts	+	D016285	M000767396	N	Aurlumyn
+concepts	+	D016440	M0025130	Y	Retraction Notice
+concepts	+	D017065	M000767914	N	Treatment Guideline
+concepts	+	D017065	M000767915	N	Intervention Guideline
+concepts	+	D017065	M000767916	N	Therapeutic Guideline
+concepts	+	D017281	M000767771	N	Pill Burden
+concepts	+	D017281	M000767819	N	Economic Burden of Disease
+concepts	+	D017495	M000767832	N	Post-Inflammatory Hyperpigmentation
+concepts	+	D017533	M0013051	N	Currently Married
+concepts	+	D017533	M0013053	N	Ever Married
+concepts	+	D018190	M0027419	Y	Neoplasm, Lymphatic Tissue
+concepts	+	D018222	M000767074	N	Musculoaponeurotic Fibromatosis
+concepts	+	D018222	M0027451	Y	Desmoid Tumors
+concepts	+	D018810	M000767066	N	Time Of Flight MRA
+concepts	+	D018810	M000767067	N	Contrast Enhanced MRA
+concepts	+	D018884	M000767711	N	Ixodes cookei
+concepts	+	D019111	M0028520	Y	Single-Use Internal Condom
+concepts	+	D019986	M0029694	Y	Persons with Hearing Disabilities
+concepts	+	D019987	M0029695	Y	Persons with Visual Disabilities
+concepts	+	D019988	M0029696	Y	Children with Disabilities
+concepts	+	D019989	M0029697	Y	Persons with Intellectual Disabilities
+concepts	+	D020048	M000768449	N	Ectobiidae
+concepts	+	D020177	M000767833	N	Sleep Inertia
+concepts	+	D020247	M000768016	N	Facial-Oral Tract Therapy
+concepts	+	D020754	M000767654	N	Autosomal Dominant Cerebellar Ataxia, Type II
+concepts	+	D020936	M000767687	N	Epilepsy, Benign Neonatal-Infantile
+concepts	+	D020936	M000767688	N	Benign Infantile Familial Convulsions
+concepts	+	D023822	M000767543	N	Biofabrication
+concepts	+	D027641	M000767676	N	Clown Therapy
+concepts	+	D028642	M0382810	Y	Persons with Psychiatric Disorders
+concepts	+	D029631	M000766389	N	Nephelium mutabile
+concepts	+	D030014	M000766405	N	Ervatamia
+concepts	+	D032487	M0400616	N	Sequoia sempervirens
+concepts	+	D032488	M000767245	N	Sequoiadendron giganteum
+concepts	+	D033283	M000766681	N	Open Notes
+concepts	+	D034462	M000766467	N	Interpersonal Conflict
+concepts	+	D037462	M000767910	N	Chironex fleckeri
+concepts	+	D037841	M000768084	N	Pregnant Woman
+concepts	+	D037841	M0017472	Y	Pregnant People
+concepts	+	D038062	M000768095	N	Congenital Hand and Upper-Limb Anomaly
+concepts	+	D038901	M0417776	Y	X-Linked Intellectual Disability
+concepts	+	D041964	M000766435	N	Flexibacteraceae
+concepts	+	D044468	M000748105	Y	Native Hawaiian or Pacific Islander
+concepts	+	D045908	M0450226	Y	Mpox, Monkeypox
+concepts	+	D053718	M000767652	N	Lichen Myxedematosus
+concepts	+	D054853	M000767635	N	Erythrokeratoderma en cocardes
+concepts	+	D055656	M000767770	N	Medication Regimen
+concepts	+	D056784	M000766444	N	Leukoencephalopathy With Vanishing White Matter 5
+concepts	+	D057829	M0539291	Y	Gender-Affirming Procedures
+concepts	+	D057830	M0539292	Y	Gender-Affirming Surgery
+concepts	+	D060329	M0553702	Y	Education of Persons with Visual Disabilities
+concepts	+	D060345	M0553766	Y	Education of Persons with Hearing Disabilities
+concepts	+	D062625	M000767417	N	Clear Cell Adenofibroma
+concepts	+	D064866	M000767772	N	Mindfulness Meditation
+concepts	-	D000024	M0000029	Y	Abortion, Criminal
+concepts	-	D000071076	M000613060	Y	Network Meta-Analysis
+concepts	-	D000075262	M000630042	N	Xp21 Contiguous Gene Deletion Syndrome
+concepts	-	D000077488	M000640939	N	Data Analytics
+concepts	-	D000079262	M000644135	Y	Obesity, Maternal
+concepts	-	D000084002	M000680557	Y	Tinea cruris
+concepts	-	D000091182	M000748026	Y	Medicine, Persian
+concepts	-	D000095225	M0014012	N	Chinese
+concepts	-	D000095225	M0450499	N	Japanese
+concepts	-	D000095225	M0450500	N	Koreans
+concepts	-	D000095982	M000759452	Y	Channa punctatus
+concepts	-	D001714	M000733058	N	Manic Depression
+concepts	-	D003134	M0004856	Y	Commitment of Mentally Ill
+concepts	-	D003143	M0004875	Y	Communication Aids for Disabled
+concepts	-	D003213	M000643180	N	Social Learning Theory
+concepts	-	D003469	M0005413	N	Beliefs
+concepts	-	D003730	M0005851	Y	Dental Care for Disabled
+concepts	-	D003906	M000757695	N	Low Income Countries
+concepts	-	D004495	M0007084	Y	Education of Intellectually Disabled
+concepts	-	D005159	M0008128	Y	Health Care Facilities, Manpower, and Services
+concepts	-	D006233	M0009786	Y	Disabled Persons
+concepts	-	D008849	M0013794	N	Kiribati
+concepts	-	D009035	M0014093	N	Mothers' Clubs
+concepts	-	D009042	M000640712	N	Expectations
+concepts	-	D009542	M000763277	N	Acid Sphingomyelinase-deficient Niemann-Pick Disease
+concepts	-	D009542	M000763278	N	ASM-Deficient Niemann-Pick Disease
+concepts	-	D010698	M0016619	N	Claustrophobia
+concepts	-	D010698	M0016620	N	Phobia, School
+concepts	-	D011584	M0018010	N	Psychologists
+concepts	-	D013533	M0020908	Y	Surrogate Mothers
+concepts	-	D014320	M0022025	Y	Trityl Compounds
+concepts	-	D014562	M0022387	Y	Urodela
+concepts	-	D014611	M0022452	N	Immunization, Active
+concepts	-	D014897	M0336135	N	HMN (Hereditary Motor Neuropathy) Proximal Type I
+concepts	-	D015223	M0525345	N	Lysosomal Acid Lipase Deficiency
+concepts	-	D015865	M0024290	N	Lacrosse
+concepts	-	D016440	M0025130	Y	Retraction of Publication
+concepts	-	D017438	M0361919	N	Delton
+concepts	-	D017819	M0026918	N	Bushmaster
+concepts	-	D018190	M0027419	Y	Lymphatic Vessel Tumors
+concepts	-	D018222	M0027451	Y	Fibromatosis, Aggressive
+concepts	-	D018810	M0416335	N	Perfusion Magnetic Resonance Imaging
+concepts	-	D019111	M0028520	Y	Condoms, Female
+concepts	-	D019986	M0029694	Y	Persons With Hearing Impairments
+concepts	-	D019987	M0029695	Y	Visually Impaired Persons
+concepts	-	D019988	M0029696	Y	Disabled Children
+concepts	-	D019989	M0029697	Y	Persons with Mental Disabilities
+concepts	-	D028642	M0382810	Y	Mentally Ill Persons
+concepts	-	D029743	M0589086	N	Boswellia sacra
+concepts	-	D032487	M0400616	N	Redwood
+concepts	-	D037841	M0017472	Y	Pregnant Women
+concepts	-	D038901	M0417776	Y	Mental Retardation, X-Linked
+concepts	-	D044468	M000748105	Y	Native Hawaiian or Other Pacific Islander
+concepts	-	D044483	M0445230	N	Cronkhite-Canada Syndrome
+concepts	-	D045908	M0450226	Y	Mpox (monkeypox)
+concepts	-	D054541	M0013051	N	Currently Married
+concepts	-	D054541	M0013053	N	Ever Married
+concepts	-	D057187	M000606168	N	Community Dwelling
+concepts	-	D057187	M0535010	N	Aging in Place
+concepts	-	D057829	M0539291	Y	Sex Reassignment Procedures
+concepts	-	D057830	M0539292	Y	Sex Reassignment Surgery
+concepts	-	D060329	M0553702	Y	Education of Visually Disabled
+concepts	-	D060345	M0553766	Y	Education of Hearing Disabled
+concepts	-	D062072	M000744325	N	Severity of Illness
+concepts	-	D063129	M0573271	N	Paternal Death
+concept_relations	+	D000047	NRW	M0000071	M000767027
+concept_relations	+	D000067250	REL	M000598273	M000767930
+concept_relations	+	D000067570	NRW	M000600210	M000766547
+concept_relations	+	D000072339	REL	M000616947	M000767826
+concept_relations	+	D000072358	REL	M000616985	M000766372
+concept_relations	+	D000073278	REL	M0019611	M000767929
+concept_relations	+	D000074222	BRD	M000625828	M000768001
+concept_relations	+	D000074222	NRW	M000625828	M000768002
+concept_relations	+	D000074222	NRW	M000625828	M000768003
+concept_relations	+	D000075923	NRW	M000631680	M000767851
+concept_relations	+	D000075923	NRW	M000631680	M000767852
+concept_relations	+	D000075923	NRW	M000631680	M000767853
+concept_relations	+	D000076783	REL	M000622401	M000767682
+concept_relations	+	D000083342	REL	M000679078	M000767969
+concept_relations	+	D000083342	REL	M000679078	M000767970
+concept_relations	+	D000084803	NRW	M000683357	M000768018
+concept_relations	+	D000089122	REL	M000743113	M000744266
+concept_relations	+	D000091762	NRW	M000750125	M000768055
+concept_relations	+	D000091762	NRW	M000750125	M000768056
+concept_relations	+	D000097813	NRW	M0000345	M000767681
+concept_relations	+	D000098282	REL	M000766354	M000766355
+concept_relations	+	D000098302	NRW	M000766370	M000768077
+concept_relations	+	D000098302	NRW	M000766370	M000768078
+concept_relations	+	D000098365	NRW	M000766497	M000766676
+concept_relations	+	D000098403	NRW	M000766604	M000766605
+concept_relations	+	D000098404	NRW	M000766606	M000766607
+concept_relations	+	D000098404	NRW	M000766606	M000766609
+concept_relations	+	D000098404	NRW	M000766606	M000766610
+concept_relations	+	D000098404	NRW	M000766606	M000766611
+concept_relations	+	D000098404	NRW	M000766606	M000766612
+concept_relations	+	D000098404	REL	M000766606	M000766608
+concept_relations	+	D000098405	NRW	M000766613	M000766614
+concept_relations	+	D000098405	NRW	M000766613	M000766615
+concept_relations	+	D000098408	NRW	M000766619	M000767424
+concept_relations	+	D000098413	NRW	M000766628	M000766629
+concept_relations	+	D000098413	NRW	M000766628	M000766631
+concept_relations	+	D000098413	REL	M000766628	M000766630
+concept_relations	+	D000098414	REL	M000766632	M000766633
+concept_relations	+	D000098415	NRW	M000766634	M000766635
+concept_relations	+	D000098415	NRW	M000766634	M000766636
+concept_relations	+	D000098415	NRW	M000766634	M000766637
+concept_relations	+	D000098415	NRW	M000766634	M000766638
+concept_relations	+	D000098415	NRW	M000766634	M000766639
+concept_relations	+	D000098415	NRW	M000766634	M000766640
+concept_relations	+	D000098415	NRW	M000766634	M000766641
+concept_relations	+	D000098415	NRW	M000766634	M000766642
+concept_relations	+	D000098415	NRW	M000766634	M000766643
+concept_relations	+	D000098419	NRW	M000766651	M000766653
+concept_relations	+	D000098423	REL	M000766657	M000766658
+concept_relations	+	D000098425	REL	M000766660	M000768093
+concept_relations	+	D000098426	REL	M000766661	M000766809
+concept_relations	+	D000098432	NRW	M000766667	M000766668
+concept_relations	+	D000098432	NRW	M000766667	M000766669
+concept_relations	+	D000098432	NRW	M000766667	M000766670
+concept_relations	+	D000098453	REL	M0016620	M000766692
+concept_relations	+	D000098482	NRW	M000766735	M000766736
+concept_relations	+	D000098483	BRD	M000766737	M000766738
+concept_relations	+	D000098522	REL	M000766769	M000766770
+concept_relations	+	D000098523	NRW	M000766771	M000766772
+concept_relations	+	D000098523	NRW	M000766771	M000766773
+concept_relations	+	D000098523	NRW	M000766771	M000766774
+concept_relations	+	D000098523	NRW	M000766771	M000766775
+concept_relations	+	D000098523	NRW	M000766771	M000766776
+concept_relations	+	D000098523	NRW	M000766771	M000766777
+concept_relations	+	D000098523	NRW	M000766771	M000766778
+concept_relations	+	D000098523	NRW	M000766771	M000766779
+concept_relations	+	D000098524	NRW	M000766780	M000768094
+concept_relations	+	D000098524	REL	M000766780	M000766781
+concept_relations	+	D000098526	NRW	M000766784	M000766785
+concept_relations	+	D000098526	NRW	M000766784	M000766786
+concept_relations	+	D000098542	BRD	M000766807	M000768140
+concept_relations	+	D000098565	NRW	M0013794	M000768127
+concept_relations	+	D000098565	NRW	M0013794	M000768128
+concept_relations	+	D000098566	NRW	M000766679	M000766981
+concept_relations	+	D000098642	NRW	M0416335	M000767068
+concept_relations	+	D000098642	NRW	M0416335	M000767069
+concept_relations	+	D000098647	NRW	M000767078	M000767079
+concept_relations	+	D000098662	NRW	M0232069	M0490834
+concept_relations	+	D000098724	NRW	M000767275	M000767827
+concept_relations	+	D000098724	NRW	M000767275	M000767828
+concept_relations	+	D000098724	NRW	M000767275	M000768129
+concept_relations	+	D000098724	NRW	M000767275	M000768130
+concept_relations	+	D000098724	NRW	M000767275	M000768131
+concept_relations	+	D000098724	NRW	M000767275	M000768132
+concept_relations	+	D000098724	NRW	M000767275	M000768133
+concept_relations	+	D000098724	NRW	M000767275	M000768134
+concept_relations	+	D000098724	REL	M000767275	M000767277
+concept_relations	+	D000098832	NRW	M0149373	M0149366
+concept_relations	+	D000098832	NRW	M0149373	M0149367
+concept_relations	+	D000098832	NRW	M0149373	M0149368
+concept_relations	+	D000098842	NRW	M000766677	M000767429
+concept_relations	+	D000098842	NRW	M000766677	M000768085
+concept_relations	+	D000098849	NRW	M000767272	M000768080
+concept_relations	+	D000098849	NRW	M000767272	M000768081
+concept_relations	+	D000098850	NRW	M0530795	M0537430
+concept_relations	+	D000098850	NRW	M0530795	M0537431
+concept_relations	+	D000098859	NRW	M000767447	M0071365
+concept_relations	+	D000098859	NRW	M000767447	M0465051
+concept_relations	+	D000098859	NRW	M000767447	M0465054
+concept_relations	+	D000098859	NRW	M000767447	M0465055
+concept_relations	+	D000098860	NRW	M000646994	M000646993
+concept_relations	+	D000098860	NRW	M000646994	M000766691
+concept_relations	+	D000098860	NRW	M000646994	M000767450
+concept_relations	+	D000098902	NRW	M000767468	M0377638
+concept_relations	+	D000098904	NRW	M000767471	M000767472
+concept_relations	+	D000098904	NRW	M000767471	M000767473
+concept_relations	+	D000098904	NRW	M000767471	M000767474
+concept_relations	+	D000098904	NRW	M000767471	M000767863
+concept_relations	+	D000098943	NRW	M0530955	M000767846
+concept_relations	+	D000098943	NRW	M0530955	M000767847
+concept_relations	+	D000098943	NRW	M0530955	M000767848
+concept_relations	+	D000098943	NRW	M0530955	M000767849
+concept_relations	+	D000098962	REL	M000767632	M000767633
+concept_relations	+	D000098986	NRW	M000767714	M000767715
+concept_relations	+	D000099004	NRW	M000767724	M000767725
+concept_relations	+	D000099005	REL	M000767746	M000767747
+concept_relations	+	D000099006	NRW	M000767748	M000768146
+concept_relations	+	D000099023	REL	M000767766	M000767769
+concept_relations	+	D000099051	NRW	M000767883	M000767884
+concept_relations	+	D000099051	NRW	M000767883	M000767885
+concept_relations	+	D000099053	NRW	M000767887	M000768068
+concept_relations	+	D000099053	NRW	M000767887	M0068984
+concept_relations	+	D000099055	NRW	M000767925	M000767927
+concept_relations	+	D000099055	NRW	M000767925	M000767928
+concept_relations	+	D000099056	NRW	M000640712	M000767933
+concept_relations	+	D000099056	NRW	M000640712	M000767934
+concept_relations	+	D000099057	REL	M000767931	M000767932
+concept_relations	+	D000099059	NRW	M000767971	M000767972
+concept_relations	+	D000099059	NRW	M000767971	M000767973
+concept_relations	+	D000099059	NRW	M000767971	M000767974
+concept_relations	+	D000099066	REL	M000767992	M000767993
+concept_relations	+	D000099070	NRW	M000767997	M000768013
+concept_relations	+	D000099084	NRW	M000768025	M000768026
+concept_relations	+	D000099087	NRW	M000768049	M000768050
+concept_relations	+	D000099087	NRW	M000768049	M000768051
+concept_relations	+	D000099093	BRD	M0535010	M000606168
+concept_relations	+	D001521	NRW	M0002286	M000767979
+concept_relations	+	D001521	NRW	M0002286	M000767980
+concept_relations	+	D001521	NRW	M0002286	M000767981
+concept_relations	+	D001521	NRW	M0002286	M000767982
+concept_relations	+	D001559	NRW	M0002345	M000767448
+concept_relations	+	D001601	NRW	M0002398	M000767076
+concept_relations	+	D001759	NRW	M0002647	M000767395
+concept_relations	+	D001935	REL	M0002890	M000768450
+concept_relations	+	D002138	NRW	M0003196	M000766689
+concept_relations	+	D002138	NRW	M0003196	M000766690
+concept_relations	+	D002836	REL	M0004363	M000767659
+concept_relations	+	D003071	REL	M0004721	M000766395
+concept_relations	+	D003469	NRW	M0005415	M000767968
+concept_relations	+	D003744	NRW	M0005875	M000766440
+concept_relations	+	D003906	NRW	M0006098	M000768104
+concept_relations	+	D004370	REL	M0006873	M000767661
+concept_relations	+	D004410	BRD	M0006921	M000767651
+concept_relations	+	D004422	REL	M0006936	M000767650
+concept_relations	+	D004631	NRW	M0007267	M000766723
+concept_relations	+	D004670	NRW	M0007355	M000768455
+concept_relations	+	D004992	NRW	M0007853	M000766796
+concept_relations	+	D005159	NRW	M0008128	M000768089
+concept_relations	+	D005201	NRW	M0008230	M000767864
+concept_relations	+	D006201	NRW	M0009750	M000767829
+concept_relations	+	D006201	NRW	M0009750	M000767830
+concept_relations	+	D006280	NRW	M0009854	M000768082
+concept_relations	+	D006708	NRW	M0010509	M000767605
+concept_relations	+	D007389	NRW	M0011520	M000767767
+concept_relations	+	D007389	NRW	M0011520	M000767768
+concept_relations	+	D008088	NRW	M0012614	M000766782
+concept_relations	+	D008493	NRW	M000642929	M000766045
+concept_relations	+	D008515	NRW	M0013255	M000768060
+concept_relations	+	D009051	REL	M0014120	M000766680
+concept_relations	+	D009198	REL	M0014334	M000768069
+concept_relations	+	D009542	NRW	M0014846	M000766126
+concept_relations	+	D010375	NRW	M0016091	M000768065
+concept_relations	+	D010505	NRW	M0016320	M000766463
+concept_relations	+	D010842	NRW	M0016832	M000766065
+concept_relations	+	D010842	NRW	M0016832	M000766808
+concept_relations	+	D011559	NRW	M0017966	M000768044
+concept_relations	+	D011559	NRW	M0017966	M000768045
+concept_relations	+	D011559	NRW	M0017966	M000768046
+concept_relations	+	D011615	NRW	M0018055	M000767029
+concept_relations	+	D012068	REL	M0018760	M000766948
+concept_relations	+	D012175	NRW	M0018961	M000766441
+concept_relations	+	D012175	NRW	M0018961	M000766442
+concept_relations	+	D012175	NRW	M0018961	M000766443
+concept_relations	+	D013088	NRW	M0020277	M000766439
+concept_relations	+	D013636	NRW	M0021037	M000767444
+concept_relations	+	D014430	NRW	M0022178	M000767720
+concept_relations	+	D014430	NRW	M0022178	M000767721
+concept_relations	+	D014897	NRW	M0022919	M000767745
+concept_relations	+	D015417	NRW	M0023767	M0336135
+concept_relations	+	D015438	NRW	M0023790	M000767975
+concept_relations	+	D015444	NRW	M0023802	M000767327
+concept_relations	+	D015509	NRW	M0023870	M000767678
+concept_relations	+	D016116	REL	M0024621	M000767708
+concept_relations	+	D016116	REL	M0024621	M000767709
+concept_relations	+	D016285	NRW	M0024894	M000767396
+concept_relations	+	D017065	NRW	M0025940	M000767914
+concept_relations	+	D017065	NRW	M0025940	M000767915
+concept_relations	+	D017065	NRW	M0025940	M000767916
+concept_relations	+	D017281	NRW	M0026234	M000767771
+concept_relations	+	D017281	REL	M0026234	M000767819
+concept_relations	+	D017495	NRW	M0026546	M000767832
+concept_relations	+	D017533	REL	M0026591	M0013051
+concept_relations	+	D017533	REL	M0026591	M0013053
+concept_relations	+	D018222	NRW	M0027451	M000767074
+concept_relations	+	D018810	NRW	M0028163	M000767066
+concept_relations	+	D018810	NRW	M0028163	M000767067
+concept_relations	+	D018884	NRW	M0028243	M000767711
+concept_relations	+	D020048	NRW	M0029758	M000768449
+concept_relations	+	D020177	REL	M0328334	M000767833
+concept_relations	+	D020247	NRW	M0029911	M000768016
+concept_relations	+	D020754	NRW	M0020337	M000767654
+concept_relations	+	D020936	NRW	M0328386	M000767687
+concept_relations	+	D020936	NRW	M0328386	M000767688
+concept_relations	+	D023822	NRW	M0368174	M000767543
+concept_relations	+	D027641	REL	M0380632	M000767676
+concept_relations	+	D029631	NRW	M0385072	M000766389
+concept_relations	+	D030014	NRW	M0385624	M000766405
+concept_relations	+	D032488	NRW	M0400617	M000767245
+concept_relations	+	D033283	NRW	M0016038	M000766681
+concept_relations	+	D034462	REL	M0405695	M000766467
+concept_relations	+	D037462	NRW	M0412878	M000767910
+concept_relations	+	D037841	NRW	M0017472	M000768084
+concept_relations	+	D038062	REL	M0414113	M000768095
+concept_relations	+	D041964	REL	M0005609	M000766435
+concept_relations	+	D053718	REL	M0495807	M000767652
+concept_relations	+	D054853	REL	M0508347	M000767635
+concept_relations	+	D055656	REL	M0017558	M000767770
+concept_relations	+	D056784	NRW	M0529130	M000766444
+concept_relations	+	D062625	REL	M0568819	M000767417
+concept_relations	+	D064866	REL	M0584477	M000767772
+concept_relations	-	D000075262	BRD	M000630038	M000630042
+concept_relations	-	D000077488	REL	M000640805	M000640939
+concept_relations	-	D000089122	BRD	M000743113	M000744266
+concept_relations	-	D000095225	NRW	M000757645	M0014012
+concept_relations	-	D000095225	NRW	M000757645	M0450499
+concept_relations	-	D000095225	NRW	M000757645	M0450500
+concept_relations	-	D001714	REL	M0002571	M000733058
+concept_relations	-	D003213	NRW	M0004988	M000643180
+concept_relations	-	D003469	REL	M0005415	M0005413
+concept_relations	-	D003906	NRW	M0006098	M000757695
+concept_relations	-	D008849	REL	M0013798	M0013794
+concept_relations	-	D009035	REL	M0014092	M0014093
+concept_relations	-	D009042	REL	M0014109	M000640712
+concept_relations	-	D009542	NRW	M0014846	M000763278
+concept_relations	-	D010698	NRW	M0016622	M0016619
+concept_relations	-	D010698	NRW	M0016622	M0016620
+concept_relations	-	D011584	REL	M0018011	M0018010
+concept_relations	-	D014611	REL	M0022451	M0022452
+concept_relations	-	D014897	NRW	M0022919	M0336135
+concept_relations	-	D015865	REL	M0024292	M0024290
+concept_relations	-	D017438	NRW	M0026457	M0361919
+concept_relations	-	D017819	NRW	M0026924	M0026918
+concept_relations	-	D018810	NRW	M0028163	M0416335
+concept_relations	-	D029743	NRW	M0385234	M0589086
+concept_relations	-	D044483	NRW	M0445225	M0445230
+concept_relations	-	D054541	REL	M0505983	M0013051
+concept_relations	-	D054541	REL	M0505983	M0013053
+concept_relations	-	D057187	BRD	M0000315	M000606168
+concept_relations	-	D057187	NRW	M0000315	M0535010
+concept_relations	-	D062072	BRD	M0559071	M000744325
+concept_relations	-	D063129	NRW	M0571429	M0573271
+entry_combinations	+	D000067757	Q000819	D000097789	
+entry_combinations	+	D044463	Q000037	D010975	
+entry_combinations	+	D055118	Q000706	D000099059	
+pharm_actions	+	D000097602	D017262	Siderophores
+pharm_actions	+	D000098860	D000097789	Glucagon-Like Peptide-1 Receptor Agonists
+pharm_actions	+	D043844	D002614	Chelating Agents
+pharm_actions	+	D047248	D002614	Chelating Agents
+notes	+	D000022	HistoryNote	1999(1963)
+notes	+	D000022	PublicMeSHNote	1999; see ABORTION 1966-1998; for ABORTION, SPONTANEOUS see ABORTION 1992-1998
+notes	+	D000024	HistoryNote	2025 (1966)
+notes	+	D000024	PublicMeSHNote	2025; see ABORTION, CRIMINAL 1966-2024
+notes	+	D000028	Annotation	for use of an abortifacient, coordinate with abortifacient agent with no qualifiers, not /adv eff unless text specifically discusses adverse effects; check the tags FEMALE & PREGNANCY
+notes	+	D000067570	HistoryNote	2016; SOCIAL LEARNING THEORY see CONDITIONING, PSYCHOLOGICAL 2019-2024
+notes	+	D000067570	PublicMeSHNote	2016; SOCIAL LEARNING THEORY use CONDITIONING, PSYCHOLOGICAL 2019-2024
+notes	+	D000071076	Annotation	for general design, methodology, economics, etc. of meta-analysis studies; a different heading NETWORK META-ANALYSIS is used for reports of a specific network meta-analysis study
+notes	+	D000071076	HistoryNote	2025 (2017)
+notes	+	D000071076	PublicMeSHNote	2025; was NETWORK META-ANALYSIS 2017-2024
+notes	+	D000074642	NLMClassificationNumber	WJ 356
+notes	+	D000079262	HistoryNote	2025 (2020)
+notes	+	D000079262	PublicMeSHNote	2025; see OBESITY, MATERNAL 2020-2024
+notes	+	D000083942	NLMClassificationNumber	WP 505
+notes	+	D000089162	NLMClassificationNumber	QV 164
+notes	+	D000093222	Annotation	Indexers: Do not use. Use CYTODIAGNOSIS instead; the discipline only (education, history, etc); for cytological structures use the qualifer /cytol with specific anatomical term or organism; for pathological structures use the qualifer /pathol with specific anatomical term
+notes	+	D000095283	HistoryNote	2023(1963)
+notes	+	D000095362	Annotation	Indexers: Do not use. Use DIET or specifics instead.
+notes	+	D000095463	Annotation	Indexers: Do not use
+notes	+	D000095488	PreviousIndexing	Smoking Cessation (1991-2024)
+notes	+	D000095493	Annotation	INDEXER: Do not use
+notes	+	D000095982	HistoryNote	2025(2024)
+notes	+	D000095982	PublicMeSHNote	2025(2024)
+notes	+	D000097623	HistoryNote	2024 (1987)
+notes	+	D000097623	PublicMeSHNote	2024; CEFPODOXIME was indexed under CEFTIZOXIME 1987-2024
+notes	+	D000097910	NLMClassificationNumber	WP 610
+notes	+	D000098145	HistoryNote	2025; use Team Sports 1990-2024
+notes	+	D000098145	PreviousIndexing	Racquet Sports (1990-2024)
+notes	+	D000098145	PublicMeSHNote	2025:was Team Sports 1990-2024
+notes	+	D000098184	HistoryNote	2025
+notes	+	D000098184	PublicMeSHNote	2025
+notes	+	D000098222	HistoryNote	2025
+notes	+	D000098222	PreviousIndexing	Quantum Theory (1967-2024)
+notes	+	D000098222	PublicMeSHNote	2025
+notes	+	D000098243	HistoryNote	2025
+notes	+	D000098243	PublicMeSHNote	2025
+notes	+	D000098282	HistoryNote	2025
+notes	+	D000098282	PublicMeSHNote	2025
+notes	+	D000098302	HistoryNote	2025; for DATA POOLING use META-ANALYSIS AS TOPIC 1990-2024
+notes	+	D000098302	PreviousIndexing	Mass Screening (2010-2024)
+notes	+	D000098302	PublicMeSHNote	2025; for DATA POOLING see META-ANALYSIS AS TOPIC 1990-2024
+notes	+	D000098303	HistoryNote	2025
+notes	+	D000098303	PublicMeSHNote	2025
+notes	+	D000098322	HistoryNote	2025
+notes	+	D000098322	PublicMeSHNote	2025
+notes	+	D000098342	HistoryNote	2025
+notes	+	D000098342	PublicMeSHNote	2025
+notes	+	D000098346	HistoryNote	2025
+notes	+	D000098346	PublicMeSHNote	2025
+notes	+	D000098355	HistoryNote	2025
+notes	+	D000098355	PublicMeSHNote	2025
+notes	+	D000098363	HistoryNote	2025
+notes	+	D000098363	PublicMeSHNote	2025
+notes	+	D000098365	Annotation	for general design, methodology, economics, etc. of human challenge trials; a different heading HUMAN CHALLENGE TRIALS is used for reports of a specific adaptive clinical trial
+notes	+	D000098365	HistoryNote	2025
+notes	+	D000098365	PublicMeSHNote	2025
+notes	+	D000098368	Annotation	Indexers: Do not use; this heading is used as a Publication Type; for original report of the conduct or results of a specific human challenge trial; a different heading HUMAN CHALLENGE TRIALS AS TOPIC is used for general design, methodology, economics, etc. of human challenge trials
+notes	+	D000098368	HistoryNote	2025
+notes	+	D000098382	HistoryNote	2025
+notes	+	D000098382	PreviousIndexing	Feeding Behavior (2007-2024)
+notes	+	D000098382	PublicMeSHNote	2025
+notes	+	D000098402	HistoryNote	2025
+notes	+	D000098402	PreviousIndexing	Robotics (2001-2024)
+notes	+	D000098402	PublicMeSHNote	2025
+notes	+	D000098403	HistoryNote	2025
+notes	+	D000098403	PreviousIndexing	Artificial Intelligence (1988-2024)
+notes	+	D000098403	PublicMeSHNote	2025
+notes	+	D000098404	HistoryNote	2025
+notes	+	D000098404	PublicMeSHNote	2025
+notes	+	D000098405	HistoryNote	2025
+notes	+	D000098405	PreviousIndexing	Algorithms (1994-2024)
+notes	+	D000098405	PublicMeSHNote	2025
+notes	+	D000098406	HistoryNote	2025
+notes	+	D000098406	PreviousIndexing	Machine Learning (2013-2024)
+notes	+	D000098406	PublicMeSHNote	2025
+notes	+	D000098407	HistoryNote	2025
+notes	+	D000098407	PreviousIndexing	Machine Learning (2018-2024)
+notes	+	D000098407	PublicMeSHNote	2025
+notes	+	D000098408	HistoryNote	2025
+notes	+	D000098408	PreviousIndexing	Reinforcement, Psychology (2007-2024)
+notes	+	D000098408	PublicMeSHNote	2025
+notes	+	D000098409	HistoryNote	2025
+notes	+	D000098409	PreviousIndexing	Machine Learning (2016-2024)
+notes	+	D000098409	PublicMeSHNote	2025
+notes	+	D000098410	Annotation	Indexers: Do not use. Use MACHINE LEARNING instead.
+notes	+	D000098410	HistoryNote	2025
+notes	+	D000098410	PreviousIndexing	Machine Learning (2011-2024)
+notes	+	D000098410	PublicMeSHNote	2025
+notes	+	D000098411	HistoryNote	2025
+notes	+	D000098411	PreviousIndexing	Algorithms (2006-2024)
+notes	+	D000098411	PublicMeSHNote	2025
+notes	+	D000098412	HistoryNote	2025
+notes	+	D000098412	PublicMeSHNote	2025
+notes	+	D000098413	HistoryNote	2025
+notes	+	D000098413	PreviousIndexing	Algorithms (2002-2024)
+notes	+	D000098413	PublicMeSHNote	2025
+notes	+	D000098414	Annotation	Indexers: Do not use. Use MACHINE LEARNING instead.
+notes	+	D000098414	HistoryNote	2025
+notes	+	D000098414	PublicMeSHNote	2025
+notes	+	D000098415	HistoryNote	2025
+notes	+	D000098415	PreviousIndexing	Neural Networks, Computer (2005-2024)
+notes	+	D000098415	PublicMeSHNote	2025
+notes	+	D000098417	HistoryNote	2025
+notes	+	D000098417	PreviousIndexing	Neural Networks, Computer (1997-2024)
+notes	+	D000098417	PublicMeSHNote	2025
+notes	+	D000098418	HistoryNote	2025
+notes	+	D000098418	PreviousIndexing	Neural Networks, Computer (1997-2024)
+notes	+	D000098418	PublicMeSHNote	2025
+notes	+	D000098419	HistoryNote	2025
+notes	+	D000098419	PreviousIndexing	Neural Networks, Computer (1993-2024)
+notes	+	D000098419	PublicMeSHNote	2025
+notes	+	D000098420	HistoryNote	2025
+notes	+	D000098420	PreviousIndexing	Neural Networks, Computer (2006-2024)
+notes	+	D000098420	PublicMeSHNote	2025
+notes	+	D000098421	HistoryNote	2025
+notes	+	D000098421	PreviousIndexing	Neural Networks, Computer (1993-2024)
+notes	+	D000098421	PublicMeSHNote	2025
+notes	+	D000098422	HistoryNote	2025
+notes	+	D000098422	PreviousIndexing	Neural Networks, Computer (2009-2024)
+notes	+	D000098422	PublicMeSHNote	2025
+notes	+	D000098423	HistoryNote	2025
+notes	+	D000098423	PreviousIndexing	Neural Networks, Computer (1995-2024)
+notes	+	D000098423	PublicMeSHNote	2025
+notes	+	D000098424	HistoryNote	2025
+notes	+	D000098424	PreviousIndexing	Neural Networks, Computer (1996-2024)
+notes	+	D000098424	PublicMeSHNote	2025
+notes	+	D000098425	HistoryNote	2025
+notes	+	D000098425	PreviousIndexing	Neural Networks, Computer (1996-2024)
+notes	+	D000098425	PublicMeSHNote	2025
+notes	+	D000098426	HistoryNote	2025
+notes	+	D000098426	PublicMeSHNote	2025
+notes	+	D000098427	HistoryNote	2025
+notes	+	D000098427	PreviousIndexing	Algorithms (2018-2024)
+notes	+	D000098427	PublicMeSHNote	2025
+notes	+	D000098428	HistoryNote	2025
+notes	+	D000098428	PreviousIndexing	Algorithms (2009-2024)
+notes	+	D000098428	PublicMeSHNote	2025
+notes	+	D000098429	HistoryNote	2025
+notes	+	D000098429	PreviousIndexing	Algorithms (1989-2024)
+notes	+	D000098429	PublicMeSHNote	2025
+notes	+	D000098430	HistoryNote	2025
+notes	+	D000098430	PreviousIndexing	Algorithms (1989-2024)
+notes	+	D000098430	PublicMeSHNote	2025
+notes	+	D000098431	HistoryNote	2025
+notes	+	D000098431	PreviousIndexing	Algorithms (1988-2024)
+notes	+	D000098431	PublicMeSHNote	2025
+notes	+	D000098432	HistoryNote	2025
+notes	+	D000098432	PreviousIndexing	Algorithms (1987-2024)
+notes	+	D000098432	PublicMeSHNote	2025
+notes	+	D000098433	HistoryNote	2025
+notes	+	D000098433	PreviousIndexing	Algorithms (1988-2024)
+notes	+	D000098433	PublicMeSHNote	2025
+notes	+	D000098434	HistoryNote	2025
+notes	+	D000098434	PreviousIndexing	Algorithms (1990-2024)
+notes	+	D000098434	PublicMeSHNote	2025
+notes	+	D000098435	HistoryNote	2025
+notes	+	D000098435	PreviousIndexing	Algorithms (1992-2024)
+notes	+	D000098435	PublicMeSHNote	2025
+notes	+	D000098436	HistoryNote	2025
+notes	+	D000098436	PreviousIndexing	Algorithms (1986-2024)
+notes	+	D000098436	PublicMeSHNote	2025
+notes	+	D000098437	HistoryNote	2025
+notes	+	D000098437	PreviousIndexing	Algorithms (1991-2024)
+notes	+	D000098437	PublicMeSHNote	2025
+notes	+	D000098446	HistoryNote	2025
+notes	+	D000098446	PreviousIndexing	Algorithms (2011-2024)
+notes	+	D000098446	PreviousIndexing	Neural Networks, Computer (2011-2024)
+notes	+	D000098446	PublicMeSHNote	2025
+notes	+	D000098448	HistoryNote	2025
+notes	+	D000098448	PreviousIndexing	Algorithms (2011-2024)
+notes	+	D000098448	PreviousIndexing	Markov Chains (1990-2024)
+notes	+	D000098448	PublicMeSHNote	2025
+notes	+	D000098451	HistoryNote	2025
+notes	+	D000098451	PreviousIndexing	Algorithms (2006-2024)
+notes	+	D000098451	PreviousIndexing	Artificial Intelligence (2006-2024)
+notes	+	D000098451	PublicMeSHNote	2025
+notes	+	D000098452	HistoryNote	2025; use PHOBIC DISORDERS 1978-2024
+notes	+	D000098452	PublicMeSHNote	2025; see PHOBIC DISORDERS 1978-2024
+notes	+	D000098453	HistoryNote	2025
+notes	+	D000098453	PreviousIndexing	Phobic Disorders (1981-2024)
+notes	+	D000098453	PublicMeSHNote	Phobic Disorders (1981-2024)
+notes	+	D000098463	HistoryNote	2025
+notes	+	D000098463	PublicMeSHNote	2025
+notes	+	D000098465	HistoryNote	Telemedicine (2000-2025)
+notes	+	D000098465	PreviousIndexing	Telemedicine (2000-2024)
+notes	+	D000098465	PublicMeSHNote	Telemedicine (2000-2025)
+notes	+	D000098482	HistoryNote	2025
+notes	+	D000098482	PreviousIndexing	Body Image (2002-2024)
+notes	+	D000098482	PublicMeSHNote	2025
+notes	+	D000098483	HistoryNote	2025
+notes	+	D000098483	PreviousIndexing	Exercise Therapy (2010-2024)
+notes	+	D000098483	PublicMeSHNote	2025
+notes	+	D000098484	HistoryNote	2025; use PSYCHOLOGY 1979-2024
+notes	+	D000098484	PublicMeSHNote	2025; see PSYCHOLOGY 1979-2024
+notes	+	D000098485	HistoryNote	2025
+notes	+	D000098485	PublicMeSHNote	2025
+notes	+	D000098522	HistoryNote	2025
+notes	+	D000098522	PreviousIndexing	Device Removal (1963-2024)
+notes	+	D000098522	PreviousIndexing	Tracheostomy (1963-2024)
+notes	+	D000098522	PublicMeSHNote	2025
+notes	+	D000098523	HistoryNote	2025
+notes	+	D000098523	PreviousIndexing	Device Removal (1999-2024)
+notes	+	D000098523	PublicMeSHNote	2025
+notes	+	D000098524	HistoryNote	2025
+notes	+	D000098524	PreviousIndexing	Device Removal (2002-2024)
+notes	+	D000098524	PublicMeSHNote	2025
+notes	+	D000098525	HistoryNote	2025
+notes	+	D000098525	PreviousIndexing	Coccidioidomycosis (1963-2024)
+notes	+	D000098525	PreviousIndexing	Meningitis (1963-2024)
+notes	+	D000098525	PublicMeSHNote	2025
+notes	+	D000098526	HistoryNote	2025
+notes	+	D000098526	PreviousIndexing	Vascular Malformations (2000-2024)
+notes	+	D000098526	PublicMeSHNote	2025
+notes	+	D000098542	HistoryNote	2025
+notes	+	D000098542	PreviousIndexing	Myelin-Oligodendrocyte Glycoprotein (2013-2024)
+notes	+	D000098542	PublicMeSHNote	2025
+notes	+	D000098543	HistoryNote	2025
+notes	+	D000098543	PreviousIndexing	Magnetic Resonance Imaging(1993-2024)
+notes	+	D000098543	PublicMeSHNote	2025
+notes	+	D000098544	HistoryNote	2025
+notes	+	D000098544	PreviousIndexing	Diptera (1964-2024)
+notes	+	D000098544	PublicMeSHNote	2025
+notes	+	D000098546	HistoryNote	2025 (2000)
+notes	+	D000098546	PublicMeSHNote	2025; INTERLEUKIN-21 was indexed under INTERLEUKINS 2000-2024
+notes	+	D000098550	HistoryNote	2025 (1994)
+notes	+	D000098550	PublicMeSHNote	2025; STRUCTURAL MAINTENANCE OF CHROMOSOME PROTEIN 1 was indexed under CHROMOSOMAL PROTEINS, NON-HISTONE and CELL CYCLE PROTEINS 2002-2025, and under FUNGAL PROTEINS 1994-2002
+notes	+	D000098551	HistoryNote	2025 (1996)
+notes	+	D000098551	PublicMeSHNote	2025; PROSPERO-RELATED HOMEOBOX 1 PROTEIN was indexed under HOMEODOMAIN PROTEINS and TUMOR SUPPRESSOR PROTEINS 1996-2025
+notes	+	D000098552	HistoryNote	2025 (1999)
+notes	+	D000098552	PublicMeSHNote	2025; SLIT HOMOLOG 2 PROTEIN was indexed under INTERCELLULAR SIGNALING PEPTIDES AND PROTEINS and NERVE TISSUE PROTEINS 1999-2025
+notes	+	D000098553	HistoryNote	2025 (1972)
+notes	+	D000098553	PublicMeSHNote	2025; NICOTINATE-NUCLEOTIDE DIPHOSPHORYLASE (CARBOXYLATING) was indexed under PENTOSYLTRANSFERASES 1979-2025; PENTOSEPHOSPHATES and NICOTINAMIDE MONONUCLEOTIDE 1974-1978; and PYRIDINES 1972-1975
+notes	+	D000098554	HistoryNote	2025
+notes	+	D000098554	PreviousIndexing	Diptera (1967-2024)
+notes	+	D000098554	PublicMeSHNote	2025
+notes	+	D000098555	HistoryNote	2025
+notes	+	D000098555	PreviousIndexing	Diptera (1964-2024)
+notes	+	D000098555	PublicMeSHNote	2025
+notes	+	D000098556	HistoryNote	2025 (1976); was mRNA GUANYLYLTRANSFERASE 1976-2025
+notes	+	D000098556	PublicMeSHNote	2025; see mRNA GUANYLYLTRANSFERASE 1976-2025; mRNA GUANYLYLTRANSFERASE was indexed under NUCLEOTIDYLTRANSFERASES 1981-2025; RNA, MESSENGER and GUANINE NUCLEOTIDES 1976-1981
+notes	+	D000098557	HistoryNote	2025
+notes	+	D000098557	PublicMeSHNote	2025
+notes	+	D000098559	HistoryNote	2025
+notes	+	D000098559	PublicMeSHNote	2025
+notes	+	D000098560	HistoryNote	2025
+notes	+	D000098560	PublicMeSHNote	2025
+notes	+	D000098562	Annotation	Indexers: Do not use. Use ATHLETIC TRAINERS instead.
+notes	+	D000098562	HistoryNote	2025
+notes	+	D000098562	PublicMeSHNote	2025
+notes	+	D000098563	HistoryNote	2025 (1992)
+notes	+	D000098563	PublicMeSHNote	2025; SEVEN IN ABSENTIA PROTEINS was indexed under NUCLEAR PROTEINS and UBIQUITIN-PROTEIN LIGASES 1995-2025; and EYE PROTEINS (1992-1995)
+notes	+	D000098565	HistoryNote	2025
+notes	+	D000098566	Annotation	coordinate with SOCIAL DETERMINANTS OF HEALTH
+notes	+	D000098566	HistoryNote	2025
+notes	+	D000098566	PublicMeSHNote	2025
+notes	+	D000098583	HistoryNote	2025
+notes	+	D000098584	HistoryNote	2025
+notes	+	D000098584	PreviousIndexing	Review Literature as Topic (2010-2024)
+notes	+	D000098584	PublicMeSHNote	2025
+notes	+	D000098623	HistoryNote	2025
+notes	+	D000098623	PreviousIndexing	Genetic Therapy (2013-2024)
+notes	+	D000098623	PublicMeSHNote	2025
+notes	+	D000098624	HistoryNote	2025
+notes	+	D000098624	PublicMeSHNote	2025
+notes	+	D000098625	HistoryNote	2025
+notes	+	D000098625	PreviousIndexing	Sequence Analysis, DNA (1983-2024)
+notes	+	D000098625	PublicMeSHNote	2025
+notes	+	D000098642	HistoryNote	2025
+notes	+	D000098642	PreviousIndexing	Magnetic Resonance Angiography (2000-2024)
+notes	+	D000098642	PublicMeSHNote	2025
+notes	+	D000098644	HistoryNote	2025
+notes	+	D000098644	PreviousIndexing	Anemia, Sickle Cell (1974-2024)
+notes	+	D000098644	PublicMeSHNote	2025
+notes	+	D000098647	HistoryNote	2025
+notes	+	D000098647	NLMClassificationNumber	WM 172
+notes	+	D000098647	PublicMeSHNote	2025
+notes	+	D000098650	HistoryNote	2025
+notes	+	D000098650	PreviousIndexing	Psoriasis (1972-2024)
+notes	+	D000098650	PublicMeSHNote	2025
+notes	+	D000098653	HistoryNote	2025
+notes	+	D000098653	PreviousIndexing	Fibromyalgia (2020-2024)
+notes	+	D000098653	PublicMeSHNote	2025
+notes	+	D000098662	HistoryNote	2025 (1989)
+notes	+	D000098662	PublicMeSHNote	2025; VASODILATOR-STIMULATED PHOSPHOPROTEIN was indexed under MEMBRANE PROTEINS (1994-1995), and under MICROFILAMENT PROTEINS, PHOSPHOPROTEINS, and CELL ADHESION MOLECULES 1994-2025
+notes	+	D000098682	HistoryNote	2025 (1994)
+notes	+	D000098682	PublicMeSHNote	2025; STEROIDOGENIC ACUTE REGULATORY PROTEIN was indexed under NEOPLASM PROTEINS (1994-1995), and PHOSPHOPROTEINS 1994-2024
+notes	+	D000098704	HistoryNote	2025
+notes	+	D000098704	PreviousIndexing	Benzhydryl Compounds (1969-2024)
+notes	+	D000098704	PreviousIndexing	Phenols (1969-2024)
+notes	+	D000098704	PublicMeSHNote	2025
+notes	+	D000098706	HistoryNote	2025 (2000)
+notes	+	D000098706	PublicMeSHNote	2025; TASTE RECEPTORS, TYPE 2 was indexed under RECEPTORS, CELL SURFACE 2000-2003
+notes	+	D000098724	HistoryNote	2025
+notes	+	D000098724	PublicMeSHNote	2025
+notes	+	D000098742	HistoryNote	2025 (2001)
+notes	+	D000098742	PublicMeSHNote	2025; FERROPORTIN was indexed under CATION TRANSPORT PROTEINS 2001-2024
+notes	+	D000098783	HistoryNote	2025
+notes	+	D000098783	PublicMeSHNote	2025
+notes	+	D000098802	HistoryNote	2025
+notes	+	D000098802	PublicMeSHNote	2025
+notes	+	D000098815	HistoryNote	2025 (2000)
+notes	+	D000098815	PublicMeSHNote	2025; T-BOX TRANSCRIPTION FACTOR was indexed under T-BOX DOMAIN PROTEINS 2000-2024
+notes	+	D000098825	HistoryNote	2025(1988); was OXYSTEROL BINDING PROTEIN 1988-2024
+notes	+	D000098825	PublicMeSHNote	2025; see OXYSTEROL BINDING PROTEIN 1988-2024; OXYSTEROL BINDING PROTEIN was indexed under RECEPTORS, STEROID 1988-2024
+notes	+	D000098826	HistoryNote	2025
+notes	+	D000098826	PublicMeSHNote	2025
+notes	+	D000098827	HistoryNote	2025
+notes	+	D000098827	PublicMeSHNote	2025
+notes	+	D000098829	HistoryNote	2025
+notes	+	D000098829	PublicMeSHNote	2025
+notes	+	D000098830	HistoryNote	2025 (2001)
+notes	+	D000098830	PublicMeSHNote	2025; AICDA (ACTIVATION-INDUCED CYTIDINE DEAMINASE) was indexed under CYTIDINE DEAMINASE 2001-2024
+notes	+	D000098831	HistoryNote	2025
+notes	+	D000098831	PreviousIndexing	Phenols (2009-2024)
+notes	+	D000098831	PublicMeSHNote	2025
+notes	+	D000098832	HistoryNote	2025 (1997)
+notes	+	D000098832	PublicMeSHNote	2025; TRANSCRIPTION FACTOR TFIIIC was indexed under TRANSCRIPTION FACTORS, TFIII 1999-2024, and under TRANSCRIPTION FACTORS 1997-1999
+notes	+	D000098833	HistoryNote	2025
+notes	+	D000098833	PublicMeSHNote	2025
+notes	+	D000098842	HistoryNote	2025
+notes	+	D000098842	PreviousIndexing	Artificial Intelligence (2023-2024)
+notes	+	D000098842	PublicMeSHNote	2025
+notes	+	D000098843	HistoryNote	2025 (1995)
+notes	+	D000098843	PublicMeSHNote	2025; UBIQUITIN-CONJUGATING ENZYME UBC9 was indexed under UBIQUITIN-CONJUGATING ENZYMES 1995-2024
+notes	+	D000098845	HistoryNote	2025
+notes	+	D000098845	PreviousIndexing	Prenatal Exposure Delayed Effects (2013-2024)
+notes	+	D000098845	PublicMeSHNote	2025
+notes	+	D000098846	HistoryNote	2025
+notes	+	D000098846	PublicMeSHNote	2025
+notes	+	D000098849	HistoryNote	2025
+notes	+	D000098849	PreviousIndexing	Minors (2003-2024)
+notes	+	D000098849	PublicMeSHNote	2025
+notes	+	D000098850	HistoryNote	2025 (2010)
+notes	+	D000098850	PublicMeSHNote	2025; POLYMORPHIC CATECHOLAMINERGIC VENTRICULAR TACHYCARDIA was indexed under TACHYCARDIA, VENTRICULAR 2010-2024
+notes	+	D000098851	HistoryNote	2025
+notes	+	D000098851	PreviousIndexing	Boranes (1968-2024)
+notes	+	D000098851	PublicMeSHNote	2025
+notes	+	D000098852	HistoryNote	2025
+notes	+	D000098852	PublicMeSHNote	2025
+notes	+	D000098853	HistoryNote	2025
+notes	+	D000098853	PreviousIndexing	Membrane Glycoproteins (1997-2024)
+notes	+	D000098853	PublicMeSHNote	2025
+notes	+	D000098854	HistoryNote	2025 (2004)
+notes	+	D000098854	PublicMeSHNote	2025; KCNJ10 CHANNEL was indexed under POTASSIUM CHANNELS, INWARDLY RECTIFYING 2004-2024
+notes	+	D000098855	HistoryNote	2025 (1997)
+notes	+	D000098855	PublicMeSHNote	2025; COLLAPSIN RESPONSE MEDIATOR PROTEIN 1 was indexed under NERVE TISSUE PROTEINS and under PHOSPHOPROTEINS 1997-2024
+notes	+	D000098858	HistoryNote	2025 (2003)
+notes	+	D000098858	PublicMeSHNote	see INTESTINAL POLYPOSIS 2003-2024.
+notes	+	D000098859	HistoryNote	2025 (1979)
+notes	+	D000098859	PublicMeSHNote	2025; LONG-CHAIN-FATTY-ACID-COA LIGASE was indexed under COENZYME A LIGASES 1979-2024
+notes	+	D000098860	HistoryNote	2025 (2019)
+notes	+	D000098860	PublicMeSHNote	2025; TIRZEPATIDE was indexed under GLUCAGON-LIKE PEPTIDE-2 RECEPTOR and GASTRIC INHIBITORY POLYPEPTIDE 2019-2024
+notes	+	D000098862	HistoryNote	2025 (1997); was CD226 ANTIGEN 1997-2024
+notes	+	D000098862	PublicMeSHNote	2025: see CD226 ANTIGEN 1997-2024; CD226 ANTIGENS was indexed under ANTIGENS, DIFFERENTIATION, T-LYMPHOCYTE 1997-2024.
+notes	+	D000098882	HistoryNote	2025 (1996)
+notes	+	D000098882	PublicMeSHNote	2025; COCAINE-and AMPHETAMINE-REGULATED TRANSCRIPT PROTEIN was indexed under NERVE TISSUE PROTEINS 1996-2024
+notes	+	D000098902	HistoryNote	2025 (1994)
+notes	+	D000098902	PublicMeSHNote	2025; CD163 ANTIGEN was indexed under RECEPTORS, CELL SURFACE; ANTIGENS, DIFFERENTIATION, MYELOMONOCYTIC; and ANTIGENS, CD 1994-2024
+notes	+	D000098903	HistoryNote	2025
+notes	+	D000098903	PreviousIndexing	MICROBIOTA (2014-2024)
+notes	+	D000098903	PreviousIndexing	SKIN (1999-2024)
+notes	+	D000098903	PublicMeSHNote	2025
+notes	+	D000098904	HistoryNote	2025
+notes	+	D000098904	PublicMeSHNote	2025
+notes	+	D000098907	HistoryNote	2025
+notes	+	D000098907	PreviousIndexing	THROMBOSPONDINS (1998-2024)
+notes	+	D000098907	PublicMeSHNote	2025
+notes	+	D000098908	HistoryNote	2025 (1999)
+notes	+	D000098908	PublicMeSHNote	2025; BRACHYURY PROTEIN was indexed under FETAL PROTEINS and under T-BOX DOMAIN PROTEINS 1999-2024
+notes	+	D000098923	HistoryNote	2025
+notes	+	D000098923	PublicMeSHNote	2025
+notes	+	D000098943	HistoryNote	2025 (2010)
+notes	+	D000098943	PublicMeSHNote	2025; UVEAL MELANOMA was indexed under MELANOMA and UVEAL NEOPLAMS 2010-2024
+notes	+	D000098944	HistoryNote	2025
+notes	+	D000098944	PreviousIndexing	Ablation Techniques (2016-2024)
+notes	+	D000098944	PublicMeSHNote	2025
+notes	+	D000098946	HistoryNote	2025
+notes	+	D000098946	PublicMeSHNote	2025
+notes	+	D000098948	Annotation	Indexers: Do not use
+notes	+	D000098948	HistoryNote	2025
+notes	+	D000098948	PreviousIndexing	Employment (2020-2024)
+notes	+	D000098948	PublicMeSHNote	2025
+notes	+	D000098962	HistoryNote	Grief (2010-2024)
+notes	+	D000098962	NLMClassificationNumber	WM 420.5.G7
+notes	+	D000098962	PreviousIndexing	Grief (2010-2024)
+notes	+	D000098962	PublicMeSHNote	Grief (2010-2024)
+notes	+	D000098963	HistoryNote	2025
+notes	+	D000098963	NLMClassificationNumber	QZ 271
+notes	+	D000098963	PreviousIndexing	Anesthesiology (2016-2024)
+notes	+	D000098963	PublicMeSHNote	2025
+notes	+	D000098966	HistoryNote	2025
+notes	+	D000098966	PublicMeSHNote	2025
+notes	+	D000098968	HistoryNote	2025
+notes	+	D000098968	NLMClassificationNumber	WC 203
+notes	+	D000098968	PreviousIndexing	Community-Acquired Infections (1992-2024)
+notes	+	D000098968	PreviousIndexing	Pneumonia (1981-2024)
+notes	+	D000098968	PublicMeSHNote	2025
+notes	+	D000098971	Annotation	Indexers: Do not use. Use DATA SCIENCE instead.
+notes	+	D000098971	HistoryNote	2025; use DATA SCIENCE 2019-2024
+notes	+	D000098971	PreviousIndexing	Data science (2019-2024)
+notes	+	D000098971	PublicMeSHNote	2025; see DATA SCIENCE 2019-2024
+notes	+	D000098972	HistoryNote	2025
+notes	+	D000098972	PublicMeSHNote	2025
+notes	+	D000098984	HistoryNote	2025; use FLUORESCENT DYES 1966-2024
+notes	+	D000098984	PublicMeSHNote	2025; see FLUORESCENT DYES 1966-2024
+notes	+	D000098985	HistoryNote	2025
+notes	+	D000098985	PreviousIndexing	Emphysema (1966-2024)
+notes	+	D000098985	PreviousIndexing	Pyelonephritis (1966-2024)
+notes	+	D000098985	PublicMeSHNote	2025
+notes	+	D000098986	HistoryNote	2025
+notes	+	D000098986	PreviousIndexing	Gene Editing (2017-2024)
+notes	+	D000098986	PublicMeSHNote	2025
+notes	+	D000098987	HistoryNote	2025
+notes	+	D000098987	PreviousIndexing	Fetus (1963-2024)
+notes	+	D000098987	PublicMeSHNote	2025
+notes	+	D000099002	HistoryNote	2025
+notes	+	D000099002	PreviousIndexing	Black or African American 2023(2004)
+notes	+	D000099002	PublicMeSHNote	2025
+notes	+	D000099004	HistoryNote	2025
+notes	+	D000099004	PreviousIndexing	Bladder Exstrophy (2015-2024)
+notes	+	D000099004	PublicMeSHNote	2025
+notes	+	D000099005	HistoryNote	2025
+notes	+	D000099005	PreviousIndexing	Bladder Exstrophy(1972-2024)
+notes	+	D000099005	PublicMeSHNote	2025
+notes	+	D000099006	HistoryNote	2025
+notes	+	D000099006	PublicMeSHNote	2025
+notes	+	D000099022	HistoryNote	2025
+notes	+	D000099022	PreviousIndexing	RNA (1989-2024)
+notes	+	D000099022	PublicMeSHNote	2025
+notes	+	D000099023	HistoryNote	2025; for Sense of Control use Internal-External Control 2019-2024
+notes	+	D000099023	PublicMeSHNote	2025; for Sense of Control see Internal-External Control 2019-2024
+notes	+	D000099024	Annotation	Indexers: Do not use. Use MINDFULNESS and STRESS, PSYCHOLOGICAL instead.
+notes	+	D000099024	HistoryNote	2025
+notes	+	D000099024	PreviousIndexing	Mindfulness (2013-2024)
+notes	+	D000099024	PreviousIndexing	Stress, Psychological (1998-2024)
+notes	+	D000099024	PublicMeSHNote	2025
+notes	+	D000099025	Annotation	Indexers: Do not use. Use MINDFULNESS and COGNITIVE BEHAVIORAL THERAPY instead.
+notes	+	D000099025	HistoryNote	2025
+notes	+	D000099025	PreviousIndexing	Cognitive Behavioral Therapy (2000-2024)
+notes	+	D000099025	PreviousIndexing	Mindfulness (2010-2024)
+notes	+	D000099025	PublicMeSHNote	2025
+notes	+	D000099027	Annotation	Indexers: Do not use. Use CLIMATE CHANGE and ANXIETY instead.
+notes	+	D000099027	HistoryNote	2025
+notes	+	D000099027	PreviousIndexing	Climate Change (2010-2024)
+notes	+	D000099027	PublicMeSHNote	2025
+notes	+	D000099042	Annotation	Indexers: Do not use. Use MATERNAL MORTALITY or MATERNAL DEATH instead; Do not confuse with MATERNAL MORTALITY, a statistical concept
+notes	+	D000099042	HistoryNote	2025
+notes	+	D000099042	PreviousIndexing	Maternal Mortality (1978-2025)
+notes	+	D000099042	PublicMeSHNote	2025
+notes	+	D000099051	HistoryNote	2025
+notes	+	D000099051	NLMClassificationNumber	WD 850
+notes	+	D000099051	PreviousIndexing	Diving (2024)
+notes	+	D000099051	PreviousIndexing	Hyperbaric Oxygenation (2024)
+notes	+	D000099051	PublicMeSHNote	2025
+notes	+	D000099052	HistoryNote	2025 (1996)
+notes	+	D000099052	PublicMeSHNote	2025; CRF RECEPTOR TYPE 1 was indexed under RECEPTORS, CORTICOTROPIN-RELEASING HORMONE 1996-2024
+notes	+	D000099053	HistoryNote	2025 (1979)
+notes	+	D000099053	PublicMeSHNote	2025; HISTIDINE-RICH GLYCOPROTEIN was indexed under PROTEINS 1979-2024
+notes	+	D000099054	HistoryNote	2025
+notes	+	D000099054	PreviousIndexing	Glycosyltransferases (2005-2024)
+notes	+	D000099054	PublicMeSHNote	2025
+notes	+	D000099055	HistoryNote	2025
+notes	+	D000099055	PreviousIndexing	Treatment Outcome (1991-2024)
+notes	+	D000099055	PublicMeSHNote	2025
+notes	+	D000099056	HistoryNote	2025(2019)
+notes	+	D000099056	PublicMeSHNote	2025; for Expectation use Motivations 2019-2024
+notes	+	D000099057	HistoryNote	2025
+notes	+	D000099057	PreviousIndexing	Models, Organizational (2001-2024)
+notes	+	D000099057	PublicMeSHNote	2025
+notes	+	D000099058	HistoryNote	2025 (1997)
+notes	+	D000099058	PublicMeSHNote	2025; EXOSTOSIN-1 was indexed under N-ACETYLGLUCOSAMINYLTRANSFERASES1997-2024
+notes	+	D000099059	HistoryNote	2025
+notes	+	D000099059	PreviousIndexing	Measurement of Adherence (2009-2024)
+notes	+	D000099059	PublicMeSHNote	2025
+notes	+	D000099060	HistoryNote	2025
+notes	+	D000099060	PreviousIndexing	Medication Adherence (2007-2024)
+notes	+	D000099060	PreviousIndexing	Patient Compliance (2003-2024)
+notes	+	D000099060	PublicMeSHNote	2025
+notes	+	D000099061	HistoryNote	2025 (2010)
+notes	+	D000099061	PublicMeSHNote	2025; OEIS COMPLEX was indexed under ANUS IMPERFORATE, HERNIA UMBILICAL, SCOLIOSIS, and UROGENITAL ABNORMALITIES 2010-2024
+notes	+	D000099065	HistoryNote	2025 (1996)
+notes	+	D000099065	PublicMeSHNote	2025; EXOSTOSIN-2 was indexed under N-ACETYLGLUCOSAMINYLTRANSFERASES 1996-2024
+notes	+	D000099066	HistoryNote	2025
+notes	+	D000099066	PreviousIndexing	Maxillary Diseases (1976-2024)
+notes	+	D000099066	PublicMeSHNote	2025
+notes	+	D000099067	HistoryNote	2025
+notes	+	D000099067	PreviousIndexing	Hematologic Neoplasms (1998-2024)
+notes	+	D000099067	PreviousIndexing	Lymphoma, T-Cell (1997-2024)
+notes	+	D000099067	PreviousIndexing	Skin Neoplasms (1998-2024)
+notes	+	D000099067	PublicMeSHNote	2025
+notes	+	D000099070	HistoryNote	2025
+notes	+	D000099070	PreviousIndexing	Radiation Injuries (1971-2024)
+notes	+	D000099070	PublicMeSHNote	2025
+notes	+	D000099072	HistoryNote	2025
+notes	+	D000099072	PreviousIndexing	Food Hypersensitivity (1987-2024)
+notes	+	D000099072	PublicMeSHNote	2025
+notes	+	D000099073	HistoryNote	2025
+notes	+	D000099073	PublicMeSHNote	2025
+notes	+	D000099074	HistoryNote	2025
+notes	+	D000099074	PreviousIndexing	Diabetes Mellitus (1980-2024)
+notes	+	D000099074	PreviousIndexing	Obesity (1980-2024)
+notes	+	D000099074	PublicMeSHNote	2025
+notes	+	D000099075	HistoryNote	2025
+notes	+	D000099075	PreviousIndexing	Politics (2000-2024)
+notes	+	D000099075	PublicMeSHNote	2025
+notes	+	D000099076	HistoryNote	2025
+notes	+	D000099076	PublicMeSHNote	2025
+notes	+	D000099077	HistoryNote	2025
+notes	+	D000099077	PreviousIndexing	Surface-Active Agents (1990-2024)
+notes	+	D000099077	PublicMeSHNote	2025
+notes	+	D000099078	HistoryNote	2025
+notes	+	D000099078	PublicMeSHNote	2025
+notes	+	D000099079	HistoryNote	2025
+notes	+	D000099079	PublicMeSHNote	2025
+notes	+	D000099080	HistoryNote	2025
+notes	+	D000099080	PreviousIndexing	Forests (2014-2024)
+notes	+	D000099080	PublicMeSHNote	2025
+notes	+	D000099081	HistoryNote	2025
+notes	+	D000099081	PreviousIndexing	Nucleic Acid Conformation (1977-2024)
+notes	+	D000099081	PreviousIndexing	RNA (1977-2024)
+notes	+	D000099081	PublicMeSHNote	2025
+notes	+	D000099084	HistoryNote	2025
+notes	+	D000099084	NLMClassificationNumber	WN 150
+notes	+	D000099084	PreviousIndexing	Radiography (1966-2024)
+notes	+	D000099084	PublicMeSHNote	2025
+notes	+	D000099085	HistoryNote	2025
+notes	+	D000099085	PreviousIndexing	Inflammation (2015-2024)
+notes	+	D000099085	PublicMeSHNote	2025
+notes	+	D000099086	HistoryNote	2025
+notes	+	D000099086	PublicMeSHNote	2025
+notes	+	D000099087	HistoryNote	2025
+notes	+	D000099087	PublicMeSHNote	2025
+notes	+	D000099088	HistoryNote	2025
+notes	+	D000099088	PublicMeSHNote	2025
+notes	+	D000099090	HistoryNote	2025
+notes	+	D000099090	NLMClassificationNumber	WI 650
+notes	+	D000099090	PublicMeSHNote	2025
+notes	+	D000099091	HistoryNote	2025
+notes	+	D000099091	PublicMeSHNote	2025
+notes	+	D000099092	HistoryNote	2025
+notes	+	D000099092	PublicMeSHNote	2025
+notes	+	D000099093	HistoryNote	2025; use INDEPENDENT LIVING 2010-2024; for COMMUNITY DWELLING use INDEPENDENT LIVING 2016-2024
+notes	+	D000099093	PreviousIndexing	Independent Living (2011-2024)
+notes	+	D000099093	PublicMeSHNote	2025; see INDEPENDENT LIVING 2010-2024; for COMMUNITY DWELLING see INDEPENDENT LIVING 2016-2024
+notes	+	D000099094	Annotation	this heading is used as a Publication Type; for original report of the conduct or results of a specific network meta-analysis study; a different heading NETWORK META-ANALYSIS AS TOPIC is used for general design, methodology, economics, etc of network meta-analyses
+notes	+	D000099094	HistoryNote	2025; NETWORK META-ANALYSIS was heading NETWORK META-ANALYSIS AS TOPIC 2017-2024
+notes	+	D000099094	PublicMeSHNote	2025
+notes	+	D000141	NLMClassificationNumber	WJ 301.5
+notes	+	D000177	NLMClassificationNumber	WP 95
+notes	+	D000290	NLMClassificationNumber	WP 275
+notes	+	D000291	NLMClassificationNumber	WP 275
+notes	+	D000419	NLMClassificationNumber	WJ 146
+notes	+	D000437	Annotation	human and animal; note entry term ALCOHOLIC INTOXICATION, CHRONIC: do not coordinate with CHRONIC DISEASE; available also are BINGE DRINKING, DRUNKENNESS see ALCOHOLIC INTOXICATION and ALCOHOLICS; acute alcoholic intoxication = ETHANOL/pois; consider also ALCOHOL-INDUCED DISORDERS and specifics; index other complications of alcoholism under ALCOHOLISM /compl + disease /etiol not /chem ind; abstinence from alcohol in alcoholism: coordinate with TEMPERANCE
+notes	+	D001168	Annotation	tends to be chronic so do not coordinate with CHRONIC DISEASE; do not confuse with ARTHRALGIA; note entry term POLYARTHRITIS but polyarthrite chronique evolutive (PCE) = ARTHRITIS, RHEUMATOID; note several specific types of arthritis are available
+notes	+	D001172	Annotation	in children = ARTHRITIS, JUVENILE RHEUMATOID; includes PCE: polyarthrite chronique evolutive; tends to be chronic so do not coord with CHRONIC DISEASE
+notes	+	D001203	HistoryNote	1999(1975)
+notes	+	D001203	PublicMeSHNote	1999; see ASCOMYCETES 1963-1998; for COCHLIOBOLUS & SCLEROTINA see ASCOMYCETES 1975-1985
+notes	+	D001487	HistoryNote	1999
+notes	+	D001487	PublicMeSHNote	1999; see BASIDIOMYCETES 1963-1998
+notes	+	D001559	HistoryNote	1975
+notes	+	D001559	PublicMeSHNote	1975
+notes	+	D001632	HistoryNote	1968
+notes	+	D001632	PublicMeSHNote	1968
+notes	+	D001743	NLMClassificationNumber	WJ 490
+notes	+	D001808	Annotation	general or unspecified only: prefer specifics and/or /blood supply with anatomical terms; permeability = VASCULAR PERMEABILITY see CAPILLARY PERMEABILITY; inflammation = VASCULITIS or its specifics; radiography of blood vessels = ANGIOGRAPHY
+notes	+	D001832	NLMClassificationNumber	QT 165
+notes	+	D001940	NLMClassificationNumber	WP 800
+notes	+	D002181	NLMClassificationNumber	WP 200
+notes	+	D002454	NLMClassificationNumber	QU 377
+notes	+	D002671	Annotation	consider also CHILD, GIFTED & MENTALLY Persons with Disabilities; check also tag CHILD or specific
+notes	+	D002979	NLMClassificationNumber	QT 107
+notes	+	D003134	HistoryNote	2025; COMMITMENT OF PERSONS WITH MENTAL ILLNESS 2024-83; was see under FORENSIC PSYCHIATRY 1975-82
+notes	+	D003134	NLMClassificationNumber	WM 37
+notes	+	D003134	PublicMeSHNote	2025; COMMITMENT OF PERSONS WITH MENTAL ILLNESS 2024-83; was see under FORENSIC PSYCHIATRY 1975-82
+notes	+	D003213	HistoryNote	2020 (1965); was CONDITIONING (PSYCHOLOGY) 1965-2019; was CONDITIONED LEARNING 1963-1964; SOCIAL LEARNING THEORY 2024 use SOCIAL LEARNING 2024-;
+notes	+	D003213	PublicMeSHNote	1965; was CONDITIONED LEARNING 1963-1964; SOCIAL LEARNING THEORY 2024 see SOCIAL LEARNING 2024-
+notes	+	D003228	Annotation	"inflammation = CONJUNCTIVITIS or specifics; do not confuse with ""conjunctive tissue"" in translated texts: this is CONNECTIVE TISSUE, not CONJUNCTIVA; /blood supply consider also CILIARY ARTERIES"
+notes	+	D003275	NLMClassificationNumber	WP 640
+notes	+	D003456	NLMClassificationNumber	WP 963
+notes	+	D003464	NLMClassificationNumber	WP 155
+notes	+	D003480	HistoryNote	1999(1966)
+notes	+	D003480	PublicMeSHNote	1999; see CUSHING'S SYNDROME 1966-1998
+notes	+	D003558	NLMClassificationNumber	WJ 490
+notes	+	D003730	HistoryNote	DENTAL CARE FOR HANDICAPPED 1980-1992; DENTAL CARE FOR DISABLED 1993-2024
+notes	+	D003730	PublicMeSHNote	DENTAL CARE FOR HANDICAPPED 1980-1992; DENTAL CARE FOR DISABLED 1993-2024
+notes	+	D003744	HistoryNote	1966 (1965)
+notes	+	D003744	PublicMeSHNote	1966; see ENAMEL HYPOPLASIA 1965
+notes	+	D003883	HistoryNote	1999; for ARTHRODERMA use ASCOMYCOTA 1975-1998; for NANNIZZIA use MICROSPORUM 1975-1998
+notes	+	D003883	PublicMeSHNote	1999; see DERMATOPHYTES 1963-1998; for ARTHRODERMA see ASCOMYCOTA 1975-1998; for NANNIZZIA see MICROSPORUM 1975-1998
+notes	+	D003932	HistoryNote	1999(1963)
+notes	+	D003932	PublicMeSHNote	1999; see DIACETYLMORPHINE 1978-1998; for HEROIN see DIACETYLMORPHINE 1963-1998
+notes	+	D004043	Annotation	/ adv eff: coordinate with disease /etiol, not /chem ind; /ther use: coordinate with specific disease /diet ther; low- or high-fiber diet: use /admin
+notes	+	D004044	Annotation	general or unspecified; prefer specifics; /adv eff: coordinate with disease /etiol, not /chem ind; /ther use: coordinate with disease /diet ther/
+notes	+	D004231	NLMClassificationNumber	WJ 146
+notes	+	D004495	HistoryNote	2025 (1967)
+notes	+	D004495	PublicMeSHNote	2025; was EDUCATION OF INTELLECTUALLY DISABLED 1967-2024; was EDUCATION OF MENTALLY DEFECTIVE 1963-1966
+notes	+	D004542	NLMClassificationNumber	QT 105
+notes	+	D004627	NLMClassificationNumber	QU 377
+notes	+	D004716	NLMClassificationNumber	WP 400
+notes	+	D004813	Annotation	specialty only; prefer /epidemiol with diseases; do not confuse with TOPOGRAPHY, MEDICAL: epidemiology emphasizes disease outbreaks & disease-related conditions, topography emphasizes geography-related events
+notes	+	D004822	NLMClassificationNumber	WP 95
+notes	+	D005058	NLMClassificationNumber	WP 963
+notes	+	D005102	HistoryNote	1992; was EXPENDITURES, HEALTH 1968-1991
+notes	+	D005102	PublicMeSHNote	1992; see EXPENDITURES, HEALTH 1968-1991
+notes	+	D005159	HistoryNote	Health Care Facilities, Manpower, and Services (1998-2024)
+notes	+	D005159	PublicMeSHNote	Health Care Facilities, Manpower, and Services (1998-2024)
+notes	+	D005187	NLMClassificationNumber	WP 300
+notes	+	D005260	Annotation	check tag only for female organs, diseases, physiologic processes, genetics, etc.; do not confuse with WOMEN as a social, cultural, political, economic force
+notes	+	D005334	Annotation	/ther = treatment of FEVER: differentiate from FEVER THERAPY see HYPERTHERMIA, INDUCED; /chem ind: consider also HYPERTHERMIA, INDUCED or PYROGENS
+notes	+	D005350	Annotation	not for uterine fibroma ( = LEIOMYOMA + UTERINE NEOPLASMS); note entry term FIBROMATOSIS but FIBROMATOSIS, ABDOMINAL; Desmoid Tumors, and FIBROMATOSIS, GINGIVAL are available; coord IM with precoord organ/neopl term (IM)
+notes	+	D005457	Annotation	/adv eff permitted but more likely is FLUORIDES /adv eff or specific fluoride term /adv eff; coordinate with substance fluoridated
+notes	+	D005502	Annotation	/adv eff = probably FOOD HYPERSENSITIVITY or FOOD POISONING; /rad eff = probably FOOD IRRADIATION or FOOD CONTAMINATION, RADIOACTIVE; food consumption = FOOD or EATING or FOOD SUPPLY; food for animals = ANIMAL FEED; refeeding after starvation goes here; differentiate from DIET & other NUTRITIONAL PHYSIOLOGIC PHENOMENA
+notes	+	D005718	NLMClassificationNumber	QU 380
+notes	+	D005834	NLMClassificationNumber	WP 145
+notes	+	D006069	NLMClassificationNumber	WC 150
+notes	+	D006080	HistoryNote	1999
+notes	+	D006080	PublicMeSHNote	1999; see GRAAFIAN FOLLICLE 1966-1998
+notes	+	D006201	HistoryNote	1980; HAIR FOLLICLE DISEASES was see HAIR DISEASES 1993-1995
+notes	+	D006201	PublicMeSHNote	1980; HAIR FOLLICLE DISEASES was see HAIR DISEASES 1993-1995
+notes	+	D006339	Annotation	chronotropic action of drugs = HEART RATE /drug eff + drug with /pharmacol + STIMULATION, CHEMICAL for positive chronotropic action & DEPRESSION, CHEMICAL for negative; for inotropic action see note on MYOCARDIAL CONTRACTION
+notes	+	D006417	NLMClassificationNumber	WJ 146
+notes	+	D006457	NLMClassificationNumber	WH 385
+notes	+	D006467	HistoryNote	1999(1966)
+notes	+	D006467	PublicMeSHNote	1999; see HEMOPHILIA 1966-1998; for HEMOPHILIA A see HEMOPHILIA 1993-1998
+notes	+	D006474	HistoryNote	1999(1963)
+notes	+	D006474	PublicMeSHNote	1999; see HEMORRHAGIC DIATHESIS 1963-1998
+notes	+	D006828	NLMClassificationNumber	WQ 240
+notes	+	D006848	NLMClassificationNumber	WP 963
+notes	+	D006869	NLMClassificationNumber	WJ 301.5
+notes	+	D007172	NLMClassificationNumber	WP 615
+notes	+	D007247	NLMClassificationNumber	WP 573
+notes	+	D007248	NLMClassificationNumber	WP 575
+notes	+	D007326	Annotation	coord IM with type of institution (IM) if pertinent; institutionalization of mentally ill: consider also Commitment of Persons with Psychiatric Disorders
+notes	+	D007486	HistoryNote	1999(1963)
+notes	+	D007486	PublicMeSHNote	1999; see IPECAC (SYRUP) 1995-1998; see IPECAC 1963-1994
+notes	+	D007511	Annotation	general or unspecified; prefer specifics; coordinate with specific organ /blood supply; for prevention and control, consider ISCHEMIC PRECONDITIONING; note ISCHEMIA-REPERFUSION INJURY is available
+notes	+	D007671	NLMClassificationNumber	WJ 301
+notes	+	D007676	NLMClassificationNumber	WJ 342.5
+notes	+	D008055	Annotation	general or unspecified; prefer specifics; differentiate from FATS; /blood: consider also HYPERLIPIDEMIAS & specifics; dyslipidemia, especially in foreign literature, is probably HYPERLIPIDEMIAS or its specifics; DIETARY FATS is also available
+notes	+	D008297	Annotation	check tag only for male organs, diseases, physiol processes, genetics, etc.; do not confuse with MEN as a social, cultural, political, economic force
+notes	+	D008418	NLMClassificationNumber	QT 105
+notes	+	D008514	Annotation	not for medicine in Arab countries ( = MEDICINE + specific country); Medicine, Iranian Traditional is also available; follow author's terminology; Avicenna (also called Ibn Sina) is indexed as Avicenna + BIOGRAPHY + HISTORY OF MEDICINE, MEDIEVAL
+notes	+	D008542	Annotation	a group of islands northeast of Australia; includes, in addition to indentions & X refs, Norfolk Island
+notes	+	D008593	NLMClassificationNumber	QT 108
+notes	+	D008594	NLMClassificationNumber	WP 320
+notes	+	D008598	NLMClassificationNumber	WP 550
+notes	+	D008607	Annotation	do not equate /rehabil with Education of Persons with Intellectual Disabilities
+notes	+	D008796	NLMClassificationNumber	WP 440
+notes	+	D008849	Annotation	a group of islands east of the Philippines; includes MARIANA ISLANDS; GUAM is available; PALAU is also available
+notes	+	D008889	Annotation	their physiology & diseases go here: reserve MILITARY MEDICINE for the specialty; includes all uniformed personnel: note entry terms; /psychol: consider also the specialties PSYCHOLOGY, MILITARY & MILITARY PSYCHIATRY; specify country
+notes	+	D008892	Annotation	assume to be cow's milk & do not coordinate with CATTLE; coordinate with other animal source (NIM); MILK SECRETION see LACTATION is also available; /adv eff; consider also MILK HYPERSENSITIVITY
+notes	+	D008993	Annotation	infection = Mpox, Monkeypox
+notes	+	D009111	HistoryNote	1999; was MUNICIPAL GOVERNMENT 1966-1998
+notes	+	D009111	PublicMeSHNote	1999; was MUNICIPAL GOVERNMENT 1966-1998
+notes	+	D009215	NLMClassificationNumber	WP 400
+notes	+	D009235	HistoryNote	1999(1963)
+notes	+	D009235	PublicMeSHNote	1999; see MYXOMYCOTA 1986-1998, see MYXOMYCETES 1963-1985
+notes	+	D009394	NLMClassificationNumber	WJ 353
+notes	+	D009397	NLMClassificationNumber	WJ 301.5
+notes	+	D009493	NLMClassificationNumber	WL 21
+notes	+	D009865	NLMClassificationNumber	WP 100
+notes	+	D009866	NLMClassificationNumber	QU 380
+notes	+	D009910	Annotation	differentiate from ORAL HEALTH; oral hyg is care toward maintaining good oral health performed by the person himself or a caregiver in the case of invalid or Persons with Disabilities; differentiate also from DENTAL CARE, care by professionals; for oral hyg using dental floss, water picks, etc. use DENTAL DEVICES, HOME CARE or TOOTHBRUSHING
+notes	+	D009919	NLMClassificationNumber	WP 960
+notes	+	D009948	NLMClassificationNumber	WP 505
+notes	+	D010049	NLMClassificationNumber	WP 320
+notes	+	D010050	NLMClassificationNumber	WP 540
+notes	+	D010300	Annotation	/chem ind = PARKINSON DISEASE, SECONDARY /chem ind
+notes	+	D010409	NLMClassificationNumber	WP 950
+notes	+	D010410	NLMClassificationNumber	WP 950
+notes	+	D010411	NLMClassificationNumber	WP 950
+notes	+	D010412	NLMClassificationNumber	WP 950
+notes	+	D010413	NLMClassificationNumber	WP 950
+notes	+	D010531	NLMClassificationNumber	WJ 379
+notes	+	D010795	HistoryNote	1975; was PHTHALIC ACID 1963-1974
+notes	+	D010795	PublicMeSHNote	1975; see PHTHALIC ACID 1963-1974
+notes	+	D010842	HistoryNote	1972(1968)
+notes	+	D010842	PublicMeSHNote	1972
+notes	+	D011076	HistoryNote	1991(1972); use DENTAL CEMENTS 1982-1990; use ACRYLIC RESINS 1977-1981; use ACRYLATES 1975-1976
+notes	+	D011076	PublicMeSHNote	1991; see DENTAL CEMENTS 1982-1990; see ACRYLIC RESINS 1977-1981; see ACRYLATES 1975-1976
+notes	+	D011247	Annotation	"IM for articles on normal pregnancy, NIM as check tag; in children or adolescents, see note under PREGNANCY IN ADOLESCENCE; surrogate pregnancy = Gestational Carriers; for ""pregnancy"" in non-placental organisms (fish, reptiles, monotremes for example): use OVIPARITY; OVOVIVIPARITY; or VIVIPARITY, NONMAMMALIAN"
+notes	+	D011468	NLMClassificationNumber	WP 948
+notes	+	D011470	NLMClassificationNumber	WP 944
+notes	+	D011471	NLMClassificationNumber	WP 946
+notes	+	D011472	NLMClassificationNumber	WP 942
+notes	+	D011507	NLMClassificationNumber	WJ 146
+notes	+	D011584	Annotation	"specialty; prefer /psychol; may be used NIM for ""psychological aspects of"" terms which do not permit /psycho"
+notes	+	D011643	Annotation	the industry & the dissemination of knowledge & research; printing & disseminating textual material: do not confuse with WRITING (the act, profession or product) or with AUTHORSHIP (identity as author); med publishing: do not coord with MEDICINE; Retraction Notice AS TOPIC is also available
+notes	+	D011702	NLMClassificationNumber	WJ 353
+notes	+	D011704	NLMClassificationNumber	WJ 353
+notes	+	D011883	Annotation	/ther use: consider CURIETHERAPY see BRACHYTHERAPY/
+notes	+	D012076	NLMClassificationNumber	QV 164
+notes	+	D012078	NLMClassificationNumber	WJ 301.5
+notes	+	D012099	NLMClassificationNumber	WQ 208
+notes	+	D012180	Annotation	for publication retraction as a subject; do not confuse with the Publication Type Retraction Notice; do not confuse with the Publication Type RETRACTED PUBLICATION which identifies an article or book cited in an NLM database as having been retracted; do not use for authors' or editors' errata
+notes	+	D012285	HistoryNote	1999(1966)
+notes	+	D012285	PublicMeSHNote	1999; see RICKETTSIA TSUTSUGAMUSHI 1966-1998
+notes	+	D012294	HistoryNote	1973; was RIFOMYCIN 1963-72
+notes	+	D012294	PublicMeSHNote	1973; was RIFOMYCIN 1963-1972
+notes	+	D012611	NLMClassificationNumber	WP 95
+notes	+	D012661	NLMClassificationNumber	WP 95
+notes	+	D012662	NLMClassificationNumber	WQ 208
+notes	+	D012669	NLMClassificationNumber	WP 95
+notes	+	D012727	NLMClassificationNumber	QT 106
+notes	+	D012734	NLMClassificationNumber	WJ 101
+notes	+	D012735	NLMClassificationNumber	WP 610
+notes	+	D012906	Annotation	smoke in any environment, not restricted to industrial smoke; can refer to smoke-filled rooms, elevators, trains, aircraft, from any source including fires, tobacco, etc.; coordinate with source of smoke (tobacco smoke = TOBACCO + SMOKE but note TOBACCO SMOKE POLLUTION is available); /adv eff: consider also SMOKE INHALATION INJURY
+notes	+	D012907	Annotation	note specific types of smoking are available; smokers' patches, smokers' tongue = LEUKOPLAKIA, ORAL; cancer caused by smoking = neoplasm term with /etiol (not /chem ind) + SMOKING /adv eff (not TOBACCO USE DISORDER); behavioral and psychological aspects of smoking = SMOKING /psychol
+notes	+	D013074	NLMClassificationNumber	WP 24.5
+notes	+	D013091	NLMClassificationNumber	QU 385
+notes	+	D013094	NLMClassificationNumber	WP 95
+notes	+	D013175	HistoryNote	1999(1963)
+notes	+	D013175	PublicMeSHNote	1999; see SPOROTRICHUM 1963-1998; for SPOROTHRIX see SPOROTRICHUM 1974-1998
+notes	+	D013246	NLMClassificationNumber	WP 645
+notes	+	D013270	Annotation	/blood supply: gastric varix or varices = ESOPHAGEAL AND GASTRIC VARICES & see note there; perforation = STOMACH /inj, not STOMACH RUPTURE; gastric secretion: index GASTRIC JUICE or GASTRIC MUCOSA, not STOMACH; /surg: consider also GASTRECTOMY; GASTROENTEROSTOMY & GASTROSTOMY; inflammation = GASTRITIS; Heidenhain pouch: index STOMACH /physiol; gastric hyperacidity: index GASTRIC ACID /metab; mucosal prolapse = GASTRIC MUCOSA + STOMACH DISEASES + PROLAPSE
+notes	+	D013514	Annotation	not the field nor specialty ( = GENERAL SURGERY); only the surgery patient or surgical procedures; prefer /surg with organs or disease; /instrum = SURGICAL INSTRUMENTS or SURGICAL EQUIPMENT; surgical injury = SURGICAL INJURIES see INTRAOPERATIVE COMPLICATIONS; unnecessary surgery = SURGERY, UNNECESSARY see UNNECESSARY PROCEDURES + specific surgical procedure; SECOND-LOOK SURGERY and REOPERATION are also available
+notes	+	D013521	NLMClassificationNumber	WJ 168
+notes	+	D013533	HistoryNote	2024; see MOTHERS 1986-1989
+notes	+	D013533	PublicMeSHNote	2024; use MOTHERS 1986-1989
+notes	+	D013733	NLMClassificationNumber	WP 963
+notes	+	D013734	NLMClassificationNumber	WJ 101
+notes	+	D013736	NLMClassificationNumber	WP 965
+notes	+	D014029	Annotation	includes cigarettes, cigars, chewing tobacco & snuff; a psychiatric diagnosis: do not confuse with SMOKING /adv eff; note entry term NICOTINE DEPENDENCE: do not coordinate with NICOTINE unless nicotine is substantially discussed as a chemical
+notes	+	D014320	HistoryNote	2025(1974)
+notes	+	D014320	PublicMeSHNote	2025; see TRITYL COMPOUNDS 1974-2024
+notes	+	D014398	NLMClassificationNumber	WJ 301.5
+notes	+	D014424	NLMClassificationNumber	WP 101
+notes	+	D014463	Annotation	IM general only; coordinate NIM with anatomical term or disease term /diag image; note many specific ultrasonographic techniques are available
+notes	+	D014516	NLMClassificationNumber	WJ 400
+notes	+	D014523	NLMClassificationNumber	WJ 600
+notes	+	D014545	NLMClassificationNumber	WJ 155
+notes	+	D014548	NLMClassificationNumber	WJ 101
+notes	+	D014562	HistoryNote	2025; use URODELA 1981-2024, SALAMANDERS 1963-1980
+notes	+	D014562	PublicMeSHNote	2025; see URODELA 1981-2024, SALAMANDERS 1963-1980
+notes	+	D014594	NLMClassificationNumber	WP 458
+notes	+	D014626	NLMClassificationNumber	WP 252
+notes	+	D014646	NLMClassificationNumber	WP 135
+notes	+	D014649	NLMClassificationNumber	WP 95
+notes	+	D014659	NLMClassificationNumber	WP 645
+notes	+	D014803	Annotation	/ther use: coordinate disease with /drug ther, not /diet ther
+notes	+	D014905	HistoryNote	1999; was WESTERN SAMOA 1975-1998
+notes	+	D014905	PublicMeSHNote	1999; was WESTERN SAMOA 1975-1998
+notes	+	D015053	NLMClassificationNumber	WP 100
+notes	+	D015417	HistoryNote	2000(1989); for HMN (HEREDITARY MOTOR NEUROPATHY) PROXIMAL TYPE I use SPINAL MUSCULAR ATROPHIES OF CHILDHOOD 1988-2025
+notes	+	D015417	PublicMeSHNote	2000; see NEUROPATHIES, HEREDITARY MOTOR AND SENSORY 1988-1999, for HMN (HEREDITARY MOTOR NEUROPATHY) PROXIMAL TYPE I see SPINAL MUSCULAR ATROPHIES OF CHILDHOOD 1988-2025,
+notes	+	D015499	NLMClassificationNumber	WJ 301.5
+notes	+	D015917	NLMClassificationNumber	WP 615
+notes	+	D016358	Annotation	coordinate with disease /epidemiol or /transm
+notes	+	D016417	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; This heading is used as a Publication Type. Bibliographies as a subject are indexed under the main heading BIBLIOGRAPHIES AS TOPIC. CATALOGER: Use for lists of print or non-print materials. For annotated bibliographies use Publication Type ABSTRACTS
+notes	+	D016418	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; this heading is used as a Publication Type
+notes	+	D016424	Annotation	Discontinued for indexing 2016 - Indexers: Do not use; This heading is used as a Publication Type. CATALOGER: do not use
+notes	+	D016426	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; this heading is used as a Publication Type; for reports of questionable data identified by the UNITED STATES OFFICE OF RESEARCH INTEGRITY and carried in the NIH Guide to Grants and Contracts; not a review article; for scientific integrity as a subject, consider the main heading SCIENTIFIC MISCONDUCT
+notes	+	D016427	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; this heading is used as a Publication Type
+notes	+	D016435	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; this heading is used as a Publication Type; for directories & lists of members of societies & academies, etc.; index under specialty (IM) + SOCIETIES or other specific corporate heading (IM) + geographic term (NIM) + Publication Type DIRECTORY; directories as a subject are indexed under main heading DIRECTORIES AS TOPIC
+notes	+	D016437	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; this heading is used as a Publication Type. Works on Dictionaries as a subject are indexed under the main heading DICTIONARIES AS TOPIC. INDEXER: Do not use
+notes	+	D016440	Annotation	This heading is used as a Publication Type. Do not confuse with the Publication Type RETRACTED PUBLICATION which labels the article being retracted. Do not confuse with the Publication Type PUBLISHED ERRATUM. Publication retraction as a subject is indexed under the main heading Retraction Notice AS TOPIC. CATALOGER: Do not use
+notes	+	D016440	HistoryNote	2025(2008)
+notes	+	D016441	Annotation	this heading is used as a Publication Type; designates an article or book cited by the author or author's representative as having been retracted after formal notice by the publication type Retraction Notice
+notes	+	D016447	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; this heading is used as a Publication Type; used for any article in any publication of the NIH Office of Medical Applications of Research (OMAR); considered as a type of review; a different main heading CONSENSUS DEVELOPMENT CONFERENCES, NIH AS TOPIC is used for NIH consensus conferences as a subject or means of scientific communication; add United States; the Publication Type CONSENSUS DEVELOPMENT CONFERENCE is also available
+notes	+	D016453	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; this heading is used as a Publication Type
+notes	+	D016889	NLMClassificationNumber	WP 458
+notes	+	D017024	Annotation	coordinate with disease /drug ther and specific drug or drugs /ther use and other form of therapy to which this is adjuvant
+notes	+	D017280	Annotation	Single-Use Internal Condom is also available
+notes	+	D017280	NLMClassificationNumber	WP 640
+notes	+	D017430	NLMClassificationNumber	WP 946
+notes	+	D017564	Annotation	assume to be caused by radiotherapy so do not coordinate routinely with RADIOTHERAPY /adv eff; coordinate with other type or source of radiation with /adv eff if pertinent
+notes	+	D017619	Annotation	in radiotherapy, coordinate with disease /radiother; for hemibody irradiation experiments, coordinate with organ or process /rad eff
+notes	+	D017698	NLMClassificationNumber	QT 109
+notes	+	D017699	NLMClassificationNumber	WE 760
+notes	+	D017773	NLMClassificationNumber	WE 760
+notes	+	D018153	HistoryNote	1994
+notes	+	D018190	HistoryNote	1994 (2025)
+notes	+	D018190	PublicMeSHNote	1994; see LYMPHATIC VESSEL TUMORS 1994-2024
+notes	+	D018194	NLMClassificationNumber	QZ 310
+notes	+	D018222	HistoryNote	2025; use FIBROMA 1991-1993 and FIBROMATOSIS, AGGRESSIVE 1994-2024
+notes	+	D018222	PublicMeSHNote	2025; see FIBROMA 1991-1993 and FIBROMATOSIS, AGGRESSIVE 1994-2024
+notes	+	D018431	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; This heading is used as a Publication Type. For items indexed from newspapers or newsletters: do not confuse with the Publication Type NEWS used for news items indexed from journals. CATALOGER: Do not use for current materials or for reprints of newspaper articles.
+notes	+	D018720	Annotation	infection: coord IM with BACTEROIDACEAE INFECTIONS (IM); named for the French microbiologist A. R. Prévot, pioneer in anaerobic microbiol
+notes	+	D019093	NLMClassificationNumber	WJ 170
+notes	+	D019111	HistoryNote	2025 (1996)
+notes	+	D019111	PublicMeSHNote	2025; see Condoms, Female 1996-2024
+notes	+	D019266	Annotation	/ adv eff: coordinate with disease /etiol, not /chem ind; /ther use: coordinate with disease /diet ther
+notes	+	D019477	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; this heading is used as a Publication Type; used for individual or group portraits in an article; portraits as a subject are indexed under the main heading PORTRAITS AS TOPIC
+notes	+	D019584	NLMClassificationNumber	QT 108
+notes	+	D019687	NLMClassificationNumber	WQ 330
+notes	+	D019724	HistoryNote	1999
+notes	+	D019724	PublicMeSHNote	1999
+notes	+	D019726	HistoryNote	1999
+notes	+	D019726	PublicMeSHNote	1999
+notes	+	D019727	HistoryNote	1999
+notes	+	D019727	PublicMeSHNote	1999
+notes	+	D019826	HistoryNote	1999; use CHOLIC ACID (NM) 1981-1998
+notes	+	D019826	PublicMeSHNote	1999; CHOLIC ACID was indexed under CHOLIC ACIDS 1983-1998
+notes	+	D019924	HistoryNote	1999
+notes	+	D019924	PublicMeSHNote	1999
+notes	+	D019935	NLMClassificationNumber	WP 615
+notes	+	D019986	HistoryNote	2025 (1998)
+notes	+	D019986	PublicMeSHNote	2025; was PERSONS WITH HEARING IMPAIRMENTS (1998-2024)
+notes	+	D019987	HistoryNote	2025(1998)
+notes	+	D019987	PublicMeSHNote	2025; see Visually Impaired Persons 1998-2024
+notes	+	D019988	HistoryNote	Disabled Children (1998-2024)
+notes	+	D019988	PublicMeSHNote	Disabled Children (1998-2024)
+notes	+	D019989	HistoryNote	2025 (1998)
+notes	+	D019989	PublicMeSHNote	2025; was PERSONS WITH MENTAL DISABILITIES 1998-2024
+notes	+	D020013	HistoryNote	1999
+notes	+	D020013	PublicMeSHNote	1999
+notes	+	D020014	HistoryNote	1999
+notes	+	D020014	PublicMeSHNote	1999
+notes	+	D020016	HistoryNote	1999
+notes	+	D020016	PublicMeSHNote	1999
+notes	+	D020022	HistoryNote	1999
+notes	+	D020022	PublicMeSHNote	1999
+notes	+	D020024	HistoryNote	1999
+notes	+	D020024	PublicMeSHNote	1999
+notes	+	D020025	HistoryNote	1999
+notes	+	D020025	PublicMeSHNote	1999
+notes	+	D020027	HistoryNote	1999
+notes	+	D020027	PublicMeSHNote	1999
+notes	+	D020029	HistoryNote	1999; use BASE COMPOSITION 1980-1998
+notes	+	D020029	PublicMeSHNote	1999; see BASE COMPOSITION 1980-1998
+notes	+	D020030	HistoryNote	1999
+notes	+	D020030	PublicMeSHNote	1999
+notes	+	D020031	HistoryNote	1999
+notes	+	D020031	PublicMeSHNote	1999
+notes	+	D020032	HistoryNote	1999
+notes	+	D020032	PublicMeSHNote	1999
+notes	+	D020033	HistoryNote	1999
+notes	+	D020033	PublicMeSHNote	1999
+notes	+	D020034	HistoryNote	1999
+notes	+	D020034	PublicMeSHNote	1999
+notes	+	D020035	HistoryNote	1999; use COENZYMES 1996-1998
+notes	+	D020035	PublicMeSHNote	1999; see COENZYMES 1996-1998
+notes	+	D020036	HistoryNote	1999
+notes	+	D020036	PublicMeSHNote	1999
+notes	+	D020037	HistoryNote	1999
+notes	+	D020037	PublicMeSHNote	1999
+notes	+	D020038	HistoryNote	1999
+notes	+	D020038	PublicMeSHNote	1999
+notes	+	D020040	HistoryNote	1999
+notes	+	D020040	PublicMeSHNote	1999
+notes	+	D020043	HistoryNote	1999
+notes	+	D020043	PublicMeSHNote	1999
+notes	+	D020045	HistoryNote	1999
+notes	+	D020045	PublicMeSHNote	1999
+notes	+	D020047	HistoryNote	1999
+notes	+	D020047	PublicMeSHNote	1999
+notes	+	D020048	HistoryNote	1999
+notes	+	D020048	PublicMeSHNote	1999
+notes	+	D020049	HistoryNote	1999
+notes	+	D020049	PublicMeSHNote	1999
+notes	+	D020050	HistoryNote	1999; for MANTIDS & PRAYING MANTIS use ORTHOPTERA 1986-1998
+notes	+	D020050	PublicMeSHNote	1999; for MANTIDS & PRAYING MANTIS see ORTHOPTERA 1986-1998
+notes	+	D020051	HistoryNote	1999; for ARYLSULFATASE B use CHONDRO-4-SULFATASE 1975-1998; use N-ACETYLGALACTOSAMINE-4-SULFATASE (NM) 1988-1998
+notes	+	D020051	PublicMeSHNote	1999; for ARYLSULFATASE B see CHONDRO-4-SULFATASE 1975-1998; N-ACETYLGALACTOSAMINE-4-SULFATE SULFATASE (now N-ACETYLGALACTOSAMINE-4-SULFATASE) was indexed under SULFATASES 1988-1998
+notes	+	D020058	HistoryNote	1999; use STYRENE (NM) 1981-1998
+notes	+	D020058	PublicMeSHNote	1999; STYRENE was indexed under STYRENES 1981-1998
+notes	+	D020059	HistoryNote	1999; use CATHEPSIN E (NM) 1980-1998
+notes	+	D020059	PublicMeSHNote	1999; CATHEPSIN E & ERYTHROCYTE MEMBRANE ASPARTIC PROTEINASE were indexed under CATHEPSINS 1980-1998
+notes	+	D020061	HistoryNote	1999
+notes	+	D020061	PublicMeSHNote	1999
+notes	+	D020062	HistoryNote	1999
+notes	+	D020062	PublicMeSHNote	1999
+notes	+	D020063	HistoryNote	1999
+notes	+	D020063	PublicMeSHNote	1999
+notes	+	D020064	HistoryNote	1999; use TRIATOMINAE 1979-1998
+notes	+	D020064	PublicMeSHNote	1999; see TRIATOMINAE 1979-1998
+notes	+	D020065	HistoryNote	1999
+notes	+	D020065	PublicMeSHNote	1999
+notes	+	D020066	HistoryNote	1999; use PLASMODIUM FALCIPARUM MEROZOITE PRECURSOR SURFACE COAT PROTEIN (NM) 1987-1998
+notes	+	D020066	PublicMeSHNote	1999; PLASMODIUM FALCIPARUM MEROZOITE PRECURSOR SURFACE COAT PROTEIN (now MEROZOITE SURFACE PROTEIN 1) was indexed under PROTOZOAN PROTEINS 1990-1998 and ANTIGENS, PROTOZOAN 1987-1989
+notes	+	D020068	HistoryNote	1999
+notes	+	D020068	PublicMeSHNote	1999
+notes	+	D020069	HistoryNote	1999
+notes	+	D020069	PublicMeSHNote	1999
+notes	+	D020070	HistoryNote	1999
+notes	+	D020070	PublicMeSHNote	1999
+notes	+	D020071	HistoryNote	1999; for MOBILE GENETIC ELEMENTS use DNA TRANSPOSABLE ELEMENTS 1986-1998; for SELFISH DNA use DNA (1983-2003)
+notes	+	D020071	PublicMeSHNote	1999; for MOBILE GENETIC ELEMENTS see DNA INSERTION ELEMENTS 1986-1998; for SELFISH DNA see DNA (1983-2003)
+notes	+	D020073	HistoryNote	1999
+notes	+	D020073	PublicMeSHNote	1999
+notes	+	D020074	HistoryNote	2005 (1999); use POLYPORACEAE 1986-1998
+notes	+	D020074	PublicMeSHNote	2005; see LENTINUS 1999-2004, see POLYPORACEAE 1986-1998
+notes	+	D020075	HistoryNote	1999
+notes	+	D020075	PublicMeSHNote	1999
+notes	+	D020076	HistoryNote	1999
+notes	+	D020076	PublicMeSHNote	1999
+notes	+	D020077	HistoryNote	1999
+notes	+	D020077	PublicMeSHNote	1999
+notes	+	D020078	HistoryNote	1999
+notes	+	D020078	PublicMeSHNote	1999
+notes	+	D020079	HistoryNote	1999; for DELTA ELEMENTS use DNA TRANSPOSABLE ELEMENTS 1988-1998; for INVERTED TERMINAL REPEAT use REPETITIVE SEQUENCE, NUCLEIC ACID 1988-1998; for LONG TERMINAL REPEAT, TERMINAL REPEAT & R REPETITIVE SEQUENCE use REPETITIVE SEQUENCE, NUCLEIC ACID 1990-1998
+notes	+	D020079	PublicMeSHNote	1999; for DELTA ELEMENTS see DNA INSERTION ELEMENTS 1988-1998; for INVERTED TERMINAL REPEAT see REPETITIVE SEQUENCE, NUCLEIC ACID 1988-1998; for LONG TERMINAL REPEAT, TERMINAL REPEAT & R REPETITIVE SEQUENCE see REPETITIVE SEQUENCE, NUCLEIC ACID 1990-1998
+notes	+	D020080	HistoryNote	1999; for TANDEM REPEAT use REPETITIVE SEQUENCE, NUCLEIC ACID 1990-1998
+notes	+	D020080	PublicMeSHNote	1999; for TANDEM REPEAT see REPETITIVE SEQUENCE, NUCLEIC ACID 1990-1998
+notes	+	D020081	HistoryNote	1999
+notes	+	D020081	PublicMeSHNote	1999
+notes	+	D020082	HistoryNote	1999
+notes	+	D020082	PublicMeSHNote	1999
+notes	+	D020083	HistoryNote	1999
+notes	+	D020083	PublicMeSHNote	1999
+notes	+	D020084	HistoryNote	1999
+notes	+	D020084	PublicMeSHNote	1999
+notes	+	D020086	HistoryNote	1999
+notes	+	D020086	PublicMeSHNote	1999
+notes	+	D020087	HistoryNote	1999; use REPETITIVE SEQUENCES, NUCLEIC ACID 1988-1998; for ALU REPETITIVE SEQUENCE, ALU FAMILY, and ALU-LIKE REPETITIVE SEQUENCE use REPETITIVE SEQUENCES, NUCLEIC ACID 1988-1998
+notes	+	D020087	PublicMeSHNote	1999; see REPETITIVE SEQUENCES, NUCLEIC ACID 1988-1998; for ALU REPETITIVE SEQUENCE, ALU FAMILY, and ALU-LIKE REPETITIVE SEQUENCE see REPETITIVE SEQUENCES, NUCLEIC ACID 1988-1998
+notes	+	D020088	HistoryNote	1999
+notes	+	D020088	PublicMeSHNote	1999
+notes	+	D020090	HistoryNote	1999
+notes	+	D020090	PublicMeSHNote	1999
+notes	+	D020091	HistoryNote	1999
+notes	+	D020091	PublicMeSHNote	1999
+notes	+	D020092	HistoryNote	1999
+notes	+	D020092	PublicMeSHNote	1999
+notes	+	D020093	HistoryNote	1999
+notes	+	D020093	PublicMeSHNote	1999
+notes	+	D020094	HistoryNote	1999
+notes	+	D020094	PublicMeSHNote	1999
+notes	+	D020095	HistoryNote	1999
+notes	+	D020095	PublicMeSHNote	1999
+notes	+	D020096	HistoryNote	1999; use MUCORMYCOSIS 1989-1998
+notes	+	D020096	PublicMeSHNote	1999; see MUCORMYCOSIS 1989-1998
+notes	+	D020098	HistoryNote	1999; use C-TYPE NATRIURETIC PEPTIDE (NM) 1990-1998
+notes	+	D020098	PublicMeSHNote	1999; C-TYPE NATRIURETIC PEPTIDE was indexed under PROTEINS 1995-1998 & NERVE TISSUE PROTEINS 1990-1994
+notes	+	D020099	HistoryNote	1999
+notes	+	D020099	PublicMeSHNote	1999
+notes	+	D020100	HistoryNote	1999
+notes	+	D020100	PublicMeSHNote	1999
+notes	+	D020101	HistoryNote	1999
+notes	+	D020101	PublicMeSHNote	1999
+notes	+	D020102	HistoryNote	1999
+notes	+	D020102	PublicMeSHNote	1999
+notes	+	D020103	HistoryNote	1999
+notes	+	D020103	PublicMeSHNote	1999
+notes	+	D020105	HistoryNote	1999; use MILRINONE (NM) 1983-1998
+notes	+	D020105	PublicMeSHNote	1999; MILRINONE was indexed under PYRIDONES 1983-1998
+notes	+	D020106	HistoryNote	1999; use ACRYLAMIDE (NM) 1982-1998
+notes	+	D020106	PublicMeSHNote	1999; ACRYLAMIDE was indexed under ACRYLAMIDES 1982-1998
+notes	+	D020107	HistoryNote	1999; use TROPONIN T (NM) 1981-1998
+notes	+	D020107	PublicMeSHNote	1999; TROPONIN T was indexed under TROPONIN 1981-1998
+notes	+	D020108	HistoryNote	1999; use NICORANDIL (NM) 1978-1998
+notes	+	D020108	PublicMeSHNote	1999; NICORANDIL was indexed under NIACINAMIDE 1983-1998 & NITRATES 1978-1982
+notes	+	D020109	HistoryNote	1999; use DEVAZEPIDE (NM) 1986-1998
+notes	+	D020109	PublicMeSHNote	1999; DEVAZEPIDE was indexed under BENZODIAZEPINONES 1986-1998
+notes	+	D020112	HistoryNote	1999; use RHODAMINE 123 (NM) 1982-1998
+notes	+	D020112	PublicMeSHNote	1999; RHODAMINE 123 was indexed under RHODAMINES 1982-1998
+notes	+	D020113	HistoryNote	1999; use PHENOLPHTHALEIN (NM) 1983-1998
+notes	+	D020113	PublicMeSHNote	1999; PHENOLPHTHALEIN was indexed under PHENOLPHTHALEINS 1983-1998
+notes	+	D020114	HistoryNote	1999
+notes	+	D020114	PublicMeSHNote	1999
+notes	+	D020115	HistoryNote	1999; use PEPSINOGENS 1987-1998
+notes	+	D020115	PublicMeSHNote	1999
+notes	+	D020116	HistoryNote	1999; for PEPSINOGEN use PEPSINOGENS 1972-1998; for UROPEPSINOGEN use PEPSINOGEN A (NM) 1978-1998
+notes	+	D020116	PublicMeSHNote	1999; for PEPSINOGEN see PEPSINOGEN 1972-1998; UROPEPSINOGEN was indexed under PEPSINOGEN 1978-1998
+notes	+	D020117	HistoryNote	1999; use CISAPRIDE (NM) 1984-1998
+notes	+	D020117	PublicMeSHNote	1999; CISAPRIDE was indexed under PIPERIDINES 1984-1998
+notes	+	D020120	HistoryNote	1999; use IODOCYANOPINDOLOL (NM) 1981-1998
+notes	+	D020120	PublicMeSHNote	1999; IODOCYANOPINDOLOL was indexed under PINDOLOL/analogs & derivatives 1981-1998
+notes	+	D020121	HistoryNote	1999
+notes	+	D020121	PublicMeSHNote	1999
+notes	+	D020122	HistoryNote	1999; use TERT-BUTYLHYDROPEROXIDE (NM) 1980-1998
+notes	+	D020122	PublicMeSHNote	1999; TERT-BUTYLHYDROPEROXIDE was indexed under PEROXIDES 1976-1998
+notes	+	D020123	HistoryNote	1999; use SIROLIMUS (NM) 1980-1997
+notes	+	D020123	PublicMeSHNote	1999; RAPAMYCIN (now SIROLIMUS) was indexed under POLYENES 1976-1998
+notes	+	D020124	HistoryNote	1999
+notes	+	D020124	PublicMeSHNote	1999
+notes	+	D020125	HistoryNote	1999
+notes	+	D020125	PublicMeSHNote	1999
+notes	+	D020126	HistoryNote	1999; use BREFELDIN A (NM) 1980-1998
+notes	+	D020126	PublicMeSHNote	1999; BREFELDIN A was indexed under CYCLOPENTANES 1974-1998
+notes	+	D020127	HistoryNote	1999
+notes	+	D020127	PublicMeSHNote	1999
+notes	+	D020128	HistoryNote	1999
+notes	+	D020128	PublicMeSHNote	1999
+notes	+	D020131	HistoryNote	1999
+notes	+	D020131	PublicMeSHNote	1999
+notes	+	D020132	HistoryNote	1999
+notes	+	D020132	PublicMeSHNote	1999
+notes	+	D020133	HistoryNote	1999
+notes	+	D020133	PublicMeSHNote	1999
+notes	+	D020135	HistoryNote	1999
+notes	+	D020135	PublicMeSHNote	1999
+notes	+	D020137	HistoryNote	1999
+notes	+	D020137	PublicMeSHNote	1999
+notes	+	D020147	HistoryNote	1999
+notes	+	D020147	PublicMeSHNote	1999
+notes	+	D020148	HistoryNote	1999; use BUTYRIC ACID (NM) 1981-1998
+notes	+	D020148	PublicMeSHNote	1999; BUTYRIC ACID was indexed under BUTYRIC ACIDS 1981-1998
+notes	+	D020151	HistoryNote	1999
+notes	+	D020151	PublicMeSHNote	1999
+notes	+	D020152	HistoryNote	1999
+notes	+	D020152	PublicMeSHNote	1999
+notes	+	D020155	HistoryNote	1999; use 3-HYDROXYBUTYRIC ACID (NM) 1980-1998
+notes	+	D020155	PublicMeSHNote	1999; 3-HYDROXYBUTYRIC ACID was indexed under HYDROXYBUTYRATES 1966-1998
+notes	+	D020156	HistoryNote	1999; use SALICYLIC ACID (NM) 1981-1998
+notes	+	D020156	PublicMeSHNote	1999; SALICYLIC ACID was indexed under SALICYLIC ACIDS 1981-1998
+notes	+	D020160	HistoryNote	1999; for SODIUM BENZOATE use BENZOIC ACID (NM) 1980-1998
+notes	+	D020160	PublicMeSHNote	1999; SODIUM BENZOATE was indexed under BENZOATES 1980-1998
+notes	+	D020161	HistoryNote	1999; for PHYSICAL MAPPING (GENETICS) use RESTRICTION MAPPING 1997-1998
+notes	+	D020161	PublicMeSHNote	1999; for PHYSICAL MAPPING (GENETICS) see RESTRICTION MAPPING 1997-1998
+notes	+	D020164	HistoryNote	1999
+notes	+	D020164	PublicMeSHNote	1999
+notes	+	D020169	HistoryNote	1999
+notes	+	D020169	PublicMeSHNote	1999
+notes	+	D020170	HistoryNote	1999; use CASPASE 1 (NM) 1989-1998
+notes	+	D020170	PublicMeSHNote	1999; INTERLEUKIN 1BETA CONVERTING ENZYME (now CASPASE 1) was indexed under CYSTEINE PROTEINASES 1995-1998 & METALLOPROTEINASES 1989-1994
+notes	+	D020171	HistoryNote	1999; use MITOSPORIC FUNGI 1975-1998
+notes	+	D020171	PublicMeSHNote	1999; see HYPHOMYCETES 1986-1998, see MONILIALES 1975-1985
+notes	+	D020172	HistoryNote	1999; use MITOSPORIC FUNGI 1975-1998
+notes	+	D020172	PublicMeSHNote	1999; see HYPHOMYCETES 1986-1998, see MONILIALES 1975-1985
+notes	+	D020180	HistoryNote	1999
+notes	+	D020180	PublicMeSHNote	1999
+notes	+	D020218	HistoryNote	1999
+notes	+	D020218	PublicMeSHNote	1999
+notes	+	D020219	HistoryNote	1999
+notes	+	D020219	PublicMeSHNote	1999
+notes	+	D020223	HistoryNote	1999
+notes	+	D020223	PublicMeSHNote	1999
+notes	+	D020224	HistoryNote	1999
+notes	+	D020224	PublicMeSHNote	1999
+notes	+	D020230	HistoryNote	1999
+notes	+	D020230	PublicMeSHNote	1999
+notes	+	D020231	HistoryNote	1999
+notes	+	D020231	PublicMeSHNote	1999
+notes	+	D020239	HistoryNote	1999
+notes	+	D020239	PublicMeSHNote	1999
+notes	+	D020245	HistoryNote	1999; use P-CHLOROMERCURIBENZOIC ACID (NM) 1980-1998
+notes	+	D020245	PublicMeSHNote	1999; 4-CHLOROMERCURIBENZOIC ACID (now P-CHLOROMERCURIBENZOIC ACID) was indexed under CHLOROMERCURIBENZOATES 1980-1998
+notes	+	D020246	HistoryNote	1999; use THROMBOPHLEBITIS 1963-1998
+notes	+	D020246	PublicMeSHNote	99; see THROMBOPHLEBITIS 1963-1998
+notes	+	D020249	HistoryNote	1999
+notes	+	D020249	PublicMeSHNote	1999
+notes	+	D020250	HistoryNote	1999
+notes	+	D020250	PublicMeSHNote	1999
+notes	+	D020252	HistoryNote	1999
+notes	+	D020252	PublicMeSHNote	1999
+notes	+	D020254	HistoryNote	1999
+notes	+	D020254	PublicMeSHNote	1999
+notes	+	D020255	HistoryNote	1999
+notes	+	D020255	PublicMeSHNote	1999
+notes	+	D020256	HistoryNote	1999
+notes	+	D020256	PublicMeSHNote	1999
+notes	+	D020257	HistoryNote	1999
+notes	+	D020257	PublicMeSHNote	1999
+notes	+	D020266	HistoryNote	1999
+notes	+	D020266	PublicMeSHNote	1999
+notes	+	D020273	HistoryNote	1999
+notes	+	D020273	PublicMeSHNote	1999
+notes	+	D020276	HistoryNote	1999
+notes	+	D020276	PublicMeSHNote	1999
+notes	+	D020283	HistoryNote	1999
+notes	+	D020283	PublicMeSHNote	1999
+notes	+	D020285	HistoryNote	1999
+notes	+	D020285	PublicMeSHNote	1999
+notes	+	D020286	HistoryNote	1999
+notes	+	D020286	PublicMeSHNote	1999
+notes	+	D020287	HistoryNote	1999
+notes	+	D020287	PublicMeSHNote	1999
+notes	+	D020296	HistoryNote	1999
+notes	+	D020296	PublicMeSHNote	1999
+notes	+	D020297	HistoryNote	1999
+notes	+	D020297	PublicMeSHNote	1999
+notes	+	D020298	HistoryNote	1999
+notes	+	D020298	PublicMeSHNote	1999
+notes	+	D020302	HistoryNote	1999
+notes	+	D020302	PublicMeSHNote	1999
+notes	+	D020303	HistoryNote	1999
+notes	+	D020303	PublicMeSHNote	1999
+notes	+	D020304	HistoryNote	1999
+notes	+	D020304	PublicMeSHNote	1999
+notes	+	D020318	HistoryNote	1999
+notes	+	D020318	PublicMeSHNote	1999
+notes	+	D020319	HistoryNote	1999; was OLIGONUCLEOTIDES, ANTISENSE 1991-1998
+notes	+	D020319	PublicMeSHNote	1999; see OLIGONUCLEOTIDES, ANTISENSE 1991-1998
+notes	+	D020320	HistoryNote	1999; was OLIGONUCLEOTIDES, ANTISENSE 1991-1998
+notes	+	D020320	PublicMeSHNote	1999; see OLIGONUCLEOTIDES, ANTISENSE 1991-1998
+notes	+	D020327	HistoryNote	1999; for AQUEOUS SHUNTS use MOLTENO IMPLANTS 1995-1998
+notes	+	D020327	PublicMeSHNote	1999; for AQUEOUS SHUNTS see MOLTENO IMPLANTS 1995-1998
+notes	+	D020332	HistoryNote	1999
+notes	+	D020332	PublicMeSHNote	1999
+notes	+	D020334	HistoryNote	1999
+notes	+	D020334	PublicMeSHNote	1999
+notes	+	D020340	HistoryNote	1999
+notes	+	D020340	PublicMeSHNote	1999
+notes	+	D020341	HistoryNote	1999
+notes	+	D020341	PublicMeSHNote	1999
+notes	+	D020342	HistoryNote	1999
+notes	+	D020342	PublicMeSHNote	1999
+notes	+	D020345	HistoryNote	1999; use ENTEROCOLITIS, PSEUDOMEMBRANOUS 1980-1998
+notes	+	D020345	PublicMeSHNote	1999; see ENTEROCOLITIS, PSEUDOMEMBRANOUS 1980-1998
+notes	+	D020346	HistoryNote	1999
+notes	+	D020346	PublicMeSHNote	1999
+notes	+	D020347	HistoryNote	1999
+notes	+	D020347	PublicMeSHNote	1999
+notes	+	D020349	HistoryNote	1999
+notes	+	D020349	PublicMeSHNote	1999
+notes	+	D020350	HistoryNote	1999
+notes	+	D020350	PublicMeSHNote	1999
+notes	+	D020355	HistoryNote	1999; for CHOLATE use CHOLIC ACIDS (NM) 1981-1998
+notes	+	D020355	PublicMeSHNote	1999; CHOLATE was indexed under CHOLIC ACIDS 1983-1998
+notes	+	D020357	HistoryNote	1999
+notes	+	D020357	PublicMeSHNote	1999
+notes	+	D020358	HistoryNote	1999; use SODIUM CHOLATE (NM) 1981-1998
+notes	+	D020358	PublicMeSHNote	1999; SODIUM CHOLATE was indexed under CHOLIC ACIDS 1983-1998
+notes	+	D020360	HistoryNote	1999
+notes	+	D020360	PublicMeSHNote	1999
+notes	+	D020365	HistoryNote	1999; for RNA HELICASE use RNA HELICASES 1989-1998
+notes	+	D020365	PublicMeSHNote	1999; RNA HELICASE was indexed under RNA NUCLEOTIDYLTRANSFERASES 1992-1998
+notes	+	D020366	HistoryNote	1999; use METHYLMETHACRYLATE (NM) 1980-1998
+notes	+	D020366	PublicMeSHNote	1999; METHYLMETHACRYLATE was indexed under METHYLMETHACRYLATES 1974-1998
+notes	+	D020369	HistoryNote	1999
+notes	+	D020369	PublicMeSHNote	1999
+notes	+	D020370	HistoryNote	1999
+notes	+	D020370	PublicMeSHNote	1999
+notes	+	D020374	HistoryNote	1999
+notes	+	D020374	PublicMeSHNote	1999
+notes	+	D020375	HistoryNote	1999; for CORRESPONDENCE COURSES see EDUCATION 1978-1998
+notes	+	D020375	PublicMeSHNote	1999; for CORRESPONDENCE COURSES see EDUCATION 1978-1998
+notes	+	D020376	HistoryNote	1999
+notes	+	D020376	PublicMeSHNote	1999
+notes	+	D020377	HistoryNote	1999
+notes	+	D020377	PublicMeSHNote	1999
+notes	+	D020378	HistoryNote	1999
+notes	+	D020378	PublicMeSHNote	1999
+notes	+	D020379	HistoryNote	1999
+notes	+	D020379	PublicMeSHNote	1999
+notes	+	D020380	HistoryNote	1999; ASSESSMENT OF HEALTH CARE NEEDS & DETERMINATION OF HEALTH CARE NEEDS use HEALTH SERVICES NEEDS AND DEMAND 1980-1998
+notes	+	D020380	PublicMeSHNote	1999; ASSESSMENT OF HEALTH CARE NEEDS & DETERMINATION OF HEALTH CARE NEEDS see HEALTH SERVICES NEEDS AND DEMAND 1980-1998
+notes	+	D020382	HistoryNote	1999; use INTERLEUKIN-18 (NM) 1995-1998
+notes	+	D020382	PublicMeSHNote	1999; INTERFERON-GAMMA INDUCING FACTOR (now INTERLEUKIN-18) was indexed under CYTOKINES 1995-1998
+notes	+	D020383	HistoryNote	1999
+notes	+	D020383	PublicMeSHNote	1999
+notes	+	D020384	HistoryNote	1999
+notes	+	D020384	PublicMeSHNote	1999
+notes	+	D020387	HistoryNote	1999
+notes	+	D020387	PublicMeSHNote	1999
+notes	+	D020390	HistoryNote	1999
+notes	+	D020390	PublicMeSHNote	1999
+notes	+	D020394	HistoryNote	1999
+notes	+	D020394	PublicMeSHNote	1999
+notes	+	D020395	HistoryNote	1999; use RECEPTORS, INTERLEUKIN-7 (NM) 1990-1998
+notes	+	D020395	PublicMeSHNote	1999; INTERLEUKIN 7 RECEPTOR (now RECEPTORS, INTERLEUKIN-7) was indexed under RECEPTORS, INTERLEUKIN 1994-1998, ANTIGENS, CD 1991-1998, & RECEPTORS, IMMUNOLOGIC 1990-1993
+notes	+	D020397	HistoryNote	1999
+notes	+	D020397	PublicMeSHNote	1999
+notes	+	D020398	HistoryNote	1999
+notes	+	D020398	PublicMeSHNote	1999
+notes	+	D020399	HistoryNote	1999
+notes	+	D020399	PublicMeSHNote	1999
+notes	+	D020400	HistoryNote	1999
+notes	+	D020400	PublicMeSHNote	1999
+notes	+	D020401	HistoryNote	1999
+notes	+	D020401	PublicMeSHNote	1999
+notes	+	D020402	HistoryNote	1999
+notes	+	D020402	PublicMeSHNote	1999
+notes	+	D020403	HistoryNote	1999
+notes	+	D020403	PublicMeSHNote	1999
+notes	+	D020404	HistoryNote	1999; for PHOSPHOGLYCERIDES use GLYCEROPHOSPHATES 1977-1998
+notes	+	D020404	PublicMeSHNote	1999; for PHOSPHOGLYCERIDES see GLYCEROPHOSPHATES 1977-1998
+notes	+	D020405	HistoryNote	1999
+notes	+	D020405	PublicMeSHNote	1999
+notes	+	D020406	HistoryNote	1999
+notes	+	D020406	PublicMeSHNote	1999
+notes	+	D020407	HistoryNote	1999; see COMPUTER COMMUNICATION NETWORKS 1996-1998
+notes	+	D020407	PublicMeSHNote	1999; use COMPUTER COMMUNICATION NETWORKS 1996-1998
+notes	+	D020408	HistoryNote	1999
+notes	+	D020408	PublicMeSHNote	1999
+notes	+	D020411	HistoryNote	1999
+notes	+	D020411	PublicMeSHNote	1999
+notes	+	D020412	HistoryNote	1999
+notes	+	D020412	PublicMeSHNote	1999
+notes	+	D020413	HistoryNote	1999
+notes	+	D020413	PublicMeSHNote	1999
+notes	+	D020414	HistoryNote	1999
+notes	+	D020414	PublicMeSHNote	1999
+notes	+	D020415	HistoryNote	1999
+notes	+	D020415	PublicMeSHNote	1999
+notes	+	D020416	HistoryNote	1999
+notes	+	D020416	PublicMeSHNote	1999
+notes	+	D020418	HistoryNote	1999
+notes	+	D020418	PublicMeSHNote	1999
+notes	+	D020420	HistoryNote	1999
+notes	+	D020420	PublicMeSHNote	1999
+notes	+	D020439	HistoryNote	1999
+notes	+	D020439	PublicMeSHNote	1999
+notes	+	D020440	HistoryNote	1999; use MULTIGENE FAMILY 1987-1998
+notes	+	D020440	PublicMeSHNote	1999; see MULTIGENE FAMILY 1987-1998
+notes	+	D020441	HistoryNote	1999; for GINKGOPHYTA see GYMNOSPERMS 1998
+notes	+	D020441	PublicMeSHNote	1999; for GINKGOPHYTA use GYMNOSPERMS 1998
+notes	+	D020442	HistoryNote	1999; for POLOXAMERS use POLOXALENE 1974-1998
+notes	+	D020442	PublicMeSHNote	1999; for POLOXAMERS see POLOXALENE 1974-1998
+notes	+	D020443	HistoryNote	1999
+notes	+	D020443	PublicMeSHNote	1999
+notes	+	D020444	HistoryNote	1999
+notes	+	D020444	PublicMeSHNote	1999
+notes	+	D020445	HistoryNote	1999
+notes	+	D020445	PublicMeSHNote	1999
+notes	+	D020446	HistoryNote	1999
+notes	+	D020446	PublicMeSHNote	1999
+notes	+	D020449	HistoryNote	1999
+notes	+	D020449	PublicMeSHNote	1999
+notes	+	D020450	HistoryNote	1999
+notes	+	D020450	PublicMeSHNote	1999
+notes	+	D020451	HistoryNote	1999
+notes	+	D020451	PublicMeSHNote	1999
+notes	+	D020452	HistoryNote	1999; see JOURNALISM, MEDICAL 1994-1997
+notes	+	D020452	PublicMeSHNote	1999; JOURNALISM was heading 1994-1997
+notes	+	D020453	HistoryNote	1999; 1963-1997; use MAMMALS 1998; use SIRENIA 1963-1967
+notes	+	D020453	PublicMeSHNote	1999; see MAMMALS 1998; see SIRENIA 1963-1967
+notes	+	D020454	HistoryNote	1999; for DUGONGS & SEA COWS use MAMMALS 1998
+notes	+	D020454	PublicMeSHNote	1999; for DUGONGS & SEA COWS see MAMMALS 1998
+notes	+	D020455	HistoryNote	1999; for MANATEES use MAMMALS 1998
+notes	+	D020455	PublicMeSHNote	1999; for MANATEES see MAMMALS 1998
+notes	+	D020456	HistoryNote	1999
+notes	+	D020456	PublicMeSHNote	1999
+notes	+	D020457	HistoryNote	1999
+notes	+	D020457	PublicMeSHNote	1999
+notes	+	D020459	HistoryNote	1999; use rRNA OPERON 1988-1998; for rRNA GENES use rRNA OPERON 1988-1998
+notes	+	D020459	PublicMeSHNote	1999; see rRNA OPERON 1988-1998; for rRNA GENES see rRNA OPERON 1988-1998
+notes	+	D020460	HistoryNote	1999
+notes	+	D020460	PublicMeSHNote	1999
+notes	+	D020461	HistoryNote	1999, 1963-1985; use MITOSPORIC FUNGI 1963-1998
+notes	+	D020461	PublicMeSHNote	1999; see HYPHOMYCETES 1986-1998, see MADURELLA 1963-1985
+notes	+	D020462	HistoryNote	1999; use MITOSPORIC FUNGI 1975-1998
+notes	+	D020462	PublicMeSHNote	1999; see HYPHOMYCETES 1986-1998, see MONILIALES 1975-1985
+notes	+	D020485	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; This heading is used as a Publication Type. CATALOGER: Use when 20% or more of the content consists of the text of laws, statutes, ordinances, or government regulations. Do not use for works that are merely discussion of law, etc. Legislation as a subject is indexed under the main heading LEGISLATION AS TOPIC
+notes	+	D020493	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; This heading is used as a Publication Type. used for autobiographies of persons; includes memoirs; Autobiographies as a subject are indexed under the main heading AUTOBIOGRAPHIES AS TOPIC. CATALOGER: Use for single as well as for collections of autobiographical accounts and personal reminiscences.
+notes	+	D020493	HistoryNote	was Pub Type PERSONAL NARRATIVES 1999-2011; was MH PERSONAL NARRATIVES 1963-1998; AUTOBIOGRAPHY was heading 1963-2011
+notes	+	D020506	HistoryNote	1999
+notes	+	D020506	PublicMeSHNote	1999
+notes	+	D020508	HistoryNote	1999
+notes	+	D020508	PublicMeSHNote	1999
+notes	+	D022642	NLMClassificationNumber	WP 630
+notes	+	D022903	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; this heading is used as a Publication Type. Government publications as a subject are indexed under the main heading GOVERNMENT PUBLICATIONS AS TOPIC. CATALOGER: Used by collaborating partners only
+notes	+	D028642	HistoryNote	2025 (2002)
+notes	+	D028642	PublicMeSHNote	2025; was MENTALLY ILL PERSONS 2002-2024
+notes	+	D030016	HistoryNote	2002; for ENTEROVIRUS-1970 use ENTEROVIRUS 1992-2001
+notes	+	D030016	PublicMeSHNote	2002; for ENTEROVIRUS-1970 see ENTEROVIRUS 1992-2001
+notes	+	D031901	NLMClassificationNumber	WQ 240
+notes	+	D032487	Annotation	SEQUOIA, GIANT is also available
+notes	+	D032762	NLMClassificationNumber	W 20.55.A9
+notes	+	D033441	NLMClassificationNumber	WP 21.5
+notes	+	D037841	HistoryNote	Pregnant Women 2003-2024
+notes	+	D037841	PublicMeSHNote	Pregnant Women 2003-2024
+notes	+	D042361	NLMClassificationNumber	WP 800
+notes	+	D044468	HistoryNote	2025 (2022)
+notes	+	D044468	PublicMeSHNote	2025; see NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER 2022-2024
+notes	+	D045685	Annotation	infection: coordinate with PNEUMONIA, MYCOPLASMA /vet + CATTLE DISEASES or MYCOPLASMA INFECTIONS /vet + CATTLE DISEASES + RESPIRATORY TRACT INFECTIONS /vet
+notes	+	D045908	HistoryNote	2025 (2004)
+notes	+	D045908	PublicMeSHNote	2025; see MONKEYPOX 2004-2023 and MPOX (MONKEYPOX) 2024
+notes	+	D047648	NLMClassificationNumber	QT 108
+notes	+	D047649	NLMClassificationNumber	QT 107
+notes	+	D051436	NLMClassificationNumber	WJ 342.5
+notes	+	D052878	NLMClassificationNumber	WJ 155
+notes	+	D054541	HistoryNote	2008; EVER MARRIED see MARITAL STATUS 2025-; CURRENTLY MARRIED see MARITAL STATUS 2025-
+notes	+	D054710	Annotation	Discontinued for indexing 12/2024 - Indexers: Do not use; This heading is used as a Publication Type. CATALOGER: do not use
+notes	+	D056887	NLMClassificationNumber	WE 760
+notes	+	D057829	HistoryNote	2025 (2011)
+notes	+	D057829	PublicMeSHNote	2025; see Sex Reassignment Procedures (2011-2024)
+notes	+	D057830	HistoryNote	2025 (2011)
+notes	+	D057830	PublicMeSHNote	2025; see Sex Reassignment Surgery (2011-2024)
+notes	+	D059247	NLMClassificationNumber	WQ 208
+notes	+	D059270	HistoryNote	2012; for GRADENIGO'S SYNDROME see under OTITIS MEDIA 1963-1981, use OTITIS MEDIA 1982-1992
+notes	+	D059270	PublicMeSHNote	2012; for GRADENIGO'S SYNDROME see under OTITIS MEDIA 1963-1981, see OTITIS MEDIA 1982-1992
+notes	+	D060329	HistoryNote	2024 (2012)
+notes	+	D060329	PublicMeSHNote	2025; see EDUCATION OF VISUALLY DISABLED 2012-2024
+notes	+	D060345	HistoryNote	2025 (2012)
+notes	+	D060345	PublicMeSHNote	2025; was EDUCATION OF HEARING DISABLED 2012-2024
+notes	+	D063130	Annotation	use PREGNANCY-RELATED DEATH for maternal death during or related to pregnancy
+notes	+	D064592	Annotation	use for the autograft itself; use AUTOGRAFTING for the surgical procedure
+notes	+	D065667	NLMClassificationNumber	WJ 301
+notes	-	D000022	HistoryNote	99(63)
+notes	-	D000022	PublicMeSHNote	99; see ABORTION 1966-98; for ABORTION, SPONTANEOUS see ABORTION 1992-98
+notes	-	D000028	Annotation	for use of an abortifacient, coordinate with abortifacient agent with no qualifiers, not ‌/‌adv ‌eff unless text specifically discusses adverse effects; check the tags FEMALE & PREGNANCY
+notes	-	D000067570	HistoryNote	2016
+notes	-	D000067570	PublicMeSHNote	2016
+notes	-	D000071076	HistoryNote	2017
+notes	-	D000071076	PublicMeSHNote	2017
+notes	-	D000074642	NLMClassificationNumber	WJ 368
+notes	-	D000074682	NLMClassificationNumber	WJ 368
+notes	-	D000077216	NLMClassificationNumber	WP 322
+notes	-	D000079262	HistoryNote	2020
+notes	-	D000079262	PublicMeSHNote	2020
+notes	-	D000092864	NLMClassificationNumber	WM 31.5
+notes	-	D000093222	Annotation	the discipline only (education, history, etc); for cytological structures use the qualifer /cytol with specific anatomical term or organism; for pathological structures use the qualifer /pathol with specific anatomical term
+notes	-	D000095283	HistoryNote	2023
+notes	-	D000095982	HistoryNote	2024
+notes	-	D000095982	PublicMeSHNote	2024
+notes	-	D000097623	HistoryNote	2024
+notes	-	D000097623	PublicMeSHNote	2024
+notes	-	D000141	NLMClassificationNumber	WJ 301
+notes	-	D000419	NLMClassificationNumber	WJ 343
+notes	-	D000437	Annotation	human and animal; note entry term ALCOHOLIC INTOXICATION, CHRONIC: do not coordinate with CHRONIC DISEASE; available also are BINGE DRINKING, DRUNKENNESS see ALCOHOLIC INTOXICATION and ALCOHOLICS; acute alcoholic intoxication = ETHANOL /‌pois; consider also ALCOHOL-INDUCED DISORDERS and specifics; index other complications of alcoholism under ALCOHOLISM /‌compl + disease /‌etiol not /‌chem ind; abstinence from alcohol in alcoholism: coordinate with TEMPERANCE
+notes	-	D000608	NLMClassificationNumber	WJ 343
+notes	-	D001168	Annotation	tends to be chronic so do not coordinate with CHRONIC DISEASE; do not confuse with ARTHRALGIA; note entry term POLYARTHRITIS but polyarthrite chronique évolutive (PCE) = ARTHRITIS, RHEUMATOID; note several specific types of arthritis are available
+notes	-	D001172	Annotation	in children = ARTHRITIS, JUVENILE RHEUMATOID; includes PCE: polyarthrite chronique évolutive; tends to be chronic so do not coord with CHRONIC DISEASE
+notes	-	D001203	HistoryNote	99(75)
+notes	-	D001203	PublicMeSHNote	99; see ASCOMYCETES 1963-98; for COCHLIOBOLUS & SCLEROTINA see ASCOMYCETES 1975-85
+notes	-	D001472	NLMClassificationNumber	WP 200
+notes	-	D001487	HistoryNote	99
+notes	-	D001487	PublicMeSHNote	99; see BASIDIOMYCETES 1963-98
+notes	-	D001559	HistoryNote	75
+notes	-	D001559	PublicMeSHNote	75
+notes	-	D001632	HistoryNote	68
+notes	-	D001632	PublicMeSHNote	68
+notes	-	D001808	Annotation	general or unspecified only: prefer specifics and/or ‌/‌blood ‌supply with anatomical terms; permeability = VASCULAR PERMEABILITY see CAPILLARY PERMEABILITY; inflammation = VASCULITIS or its specifics; radiography of blood vessels = ANGIOGRAPHY
+notes	-	D002030	NLMClassificationNumber	WJ 600
+notes	-	D002454	NLMClassificationNumber	QU 375
+notes	-	D002671	Annotation	consider also CHILD, GIFTED & MENTALLY DISABLED PERSONS; check also tag CHILD or specific
+notes	-	D002979	NLMClassificationNumber	WJ 102
+notes	-	D002988	NLMClassificationNumber	WJ 101
+notes	-	D003076	NLMClassificationNumber	WJ 710
+notes	-	D003134	HistoryNote	83(75); was see under FORENSIC PSYCHIATRY 1975-82
+notes	-	D003134	PublicMeSHNote	83; was see under FORENSIC PSYCHIATRY 1975-82
+notes	-	D003213	HistoryNote	2020 (1965); was CONDITIONING (PSYCHOLOGY) 1965-2019; was CONDITIONED LEARNING 1963-1964
+notes	-	D003213	PublicMeSHNote	1965; was CONDITIONED LEARNING 1963-1964
+notes	-	D003228	Annotation	"inflammation = CONJUNCTIVITIS or specifics; do not confuse with ""conjunctive tissue"" in translated texts: this is CONNECTIVE TISSUE, not CONJUNCTIVA; ‌/‌blood ‌supply consider also CILIARY ARTERIES"
+notes	-	D003275	NLMClassificationNumber	WJ 710
+notes	-	D003456	NLMClassificationNumber	WJ 840
+notes	-	D003464	NLMClassificationNumber	WP 141
+notes	-	D003480	HistoryNote	99(66)
+notes	-	D003480	PublicMeSHNote	99; see CUSHING'S SYNDROME 1966-98
+notes	-	D003554	NLMClassificationNumber	WJ 301
+notes	-	D003557	NLMClassificationNumber	WP 870
+notes	-	D003558	NLMClassificationNumber	WJ 500
+notes	-	D003613	NLMClassificationNumber	WP 522
+notes	-	D003730	HistoryNote	93; was DENTAL CARE FOR HANDICAPPED 1980-92
+notes	-	D003730	OnlineNote	93; use DENTAL CARE FOR DISABLED to search DENTAL CARE FOR HANDICAPPED 1980-92
+notes	-	D003730	PublicMeSHNote	93; was DENTAL CARE FOR HANDICAPPED 1980-92
+notes	-	D003744	HistoryNote	66; was ENAMEL HYPOPLASIA 1965
+notes	-	D003744	PublicMeSHNote	66; was ENAMEL HYPOPLASIA 1965
+notes	-	D003883	HistoryNote	99; for ARTHRODERMA use ASCOMYCOTA 1975-98; for NANNIZZIA use MICROSPORUM 1975-98
+notes	-	D003883	PublicMeSHNote	99; see DERMATOPHYTES 1963-98; for ARTHRODERMA see ASCOMYCOTA 1975-98; for NANNIZZIA see MICROSPORUM 1975-98
+notes	-	D003932	HistoryNote	99(63)
+notes	-	D003932	PublicMeSHNote	99; see DIACETYLMORPHINE 1978-98; for HEROIN see DIACETYLMORPHINE 1963-98
+notes	-	D004043	Annotation	‌/‌adv ‌eff: coordinate with disease /etiol, not ‌/‌chem‌ ind; ‌/‌ther ‌use: coordinate with specific disease ‌/‌diet ‌ther; low- or high-fiber diet: use /admin
+notes	-	D004044	Annotation	general or unspecified; prefer specifics; ‌/‌adv ‌eff: coordinate with disease /etiol, not ‌/‌chem‌ ind; ‌/‌ther ‌use: coordinate with disease ‌/‌diet ‌ther
+notes	-	D004231	NLMClassificationNumber	WJ 303
+notes	-	D004495	HistoryNote	67; was EDUCATION OF MENTALLY DEFECTIVE 1963-66
+notes	-	D004495	PublicMeSHNote	67; was EDUCATION OF MENTALLY DEFECTIVE 1963-66
+notes	-	D004542	NLMClassificationNumber	WJ 750
+notes	-	D004543	NLMClassificationNumber	WJ 750
+notes	-	D004627	NLMClassificationNumber	QU 375
+notes	-	D004716	NLMClassificationNumber	WP 451
+notes	-	D004813	Annotation	specialty only; prefer /‌epidemiol with diseases; do not confuse with TOPOGRAPHY, MEDICAL: epidemiology emphasizes disease outbreaks & disease-related conditions, topography emphasizes geography-related events
+notes	-	D004822	NLMClassificationNumber	WJ 800
+notes	-	D005058	NLMClassificationNumber	WJ 840
+notes	-	D005102	HistoryNote	92; was EXPENDITURES, HEALTH 1968-91
+notes	-	D005102	PublicMeSHNote	92; was EXPENDITURES, HEALTH 1968-91
+notes	-	D005159	HistoryNote	98; use explode
+notes	-	D005159	PublicMeSHNote	98
+notes	-	D005260	Annotation	check tag only for female organs, diseases, physiologic processes, genetics, etc.; do not confuse with WOMEN as a social, cultural, political, economic force; CATALOGER: Do not use
+notes	-	D005334	Annotation	/ther = treatment of FEVER: differentiate from FEVER THERAPY see HYPERTHERMIA, INDUCED; /‌chem ind: consider also HYPERTHERMIA, INDUCED or PYROGENS
+notes	-	D005348	NLMClassificationNumber	WP 840
+notes	-	D005350	Annotation	not for uterine fibroma ( = LEIOMYOMA + UTERINE NEOPLASMS); note entry term FIBROMATOSIS but FIBROMATOSIS, ABDOMINAL; FIBROMATOSIS, AGGRESSIVE, and FIBROMATOSIS, GINGIVAL are available; coord IM with precoord organ/neopl term (IM)
+notes	-	D005457	Annotation	‌/‌adv ‌eff permitted but more likely is FLUORIDES ‌/‌adv ‌eff or specific fluoride term /adv eff; coordinate with substance fluoridated
+notes	-	D005502	Annotation	/‌adv ‌eff = probably FOOD HYPERSENSITIVITY or FOOD POISONING; ‌/‌rad ‌eff = probably FOOD IRRADIATION or FOOD CONTAMINATION, RADIOACTIVE; food consumption = FOOD or EATING or FOOD SUPPLY; food for animals = ANIMAL FEED; refeeding after starvation goes here; differentiate from DIET & other NUTRITIONAL PHYSIOLOGIC PHENOMENA
+notes	-	D005718	NLMClassificationNumber	WQ 205
+notes	-	D005834	NLMClassificationNumber	WJ 706
+notes	-	D006080	HistoryNote	99
+notes	-	D006080	PublicMeSHNote	99; see GRAAFIAN FOLLICLE 1966-98
+notes	-	D006177	NLMClassificationNumber	WP 840
+notes	-	D006201	HistoryNote	80; was HAIR FOLLICLE DISEASES (NON MESH) before 1980; HAIR FOLLICLE DISEASES was see HAIR DISEASES 1993-95
+notes	-	D006201	OnlineNote	use HAIR DISEASES to search HAIR FOLLICLE DISEASES 1993-95
+notes	-	D006201	PublicMeSHNote	80; HAIR FOLLICLE DISEASES was see HAIR DISEASES 1993-95
+notes	-	D006339	Annotation	chronotropic action of drugs = HEART RATE /‌drug eff + drug with /‌pharmacol + STIMULATION, CHEMICAL for positive chronotropic action & DEPRESSION, CHEMICAL for negative; for inotropic action see note on MYOCARDIAL CONTRACTION
+notes	-	D006417	NLMClassificationNumber	WJ 344
+notes	-	D006456	NLMClassificationNumber	WJ 344
+notes	-	D006457	NLMClassificationNumber	WJ 344
+notes	-	D006467	HistoryNote	99(66)
+notes	-	D006467	PublicMeSHNote	99; see HEMOPHILIA 1966-98; for HEMOPHILIA A see HEMOPHILIA 1993-98
+notes	-	D006474	HistoryNote	99(63)
+notes	-	D006474	PublicMeSHNote	99; see HEMORRHAGIC DIATHESIS 1963-98
+notes	-	D006589	NLMClassificationNumber	WP 522
+notes	-	D006828	NLMClassificationNumber	WP 465
+notes	-	D006848	NLMClassificationNumber	WJ 800
+notes	-	D006869	NLMClassificationNumber	WJ 300
+notes	-	D007172	NLMClassificationNumber	WJ 709
+notes	-	D007247	NLMClassificationNumber	WP 570
+notes	-	D007248	NLMClassificationNumber	WJ 709
+notes	-	D007326	Annotation	coord IM with type of institution (IM) if pertinent; institutionalization of mentally ill: consider also COMMITMENT OF MENTALLY ILL
+notes	-	D007436	NLMClassificationNumber	WP 640
+notes	-	D007468	NLMClassificationNumber	WJ 141
+notes	-	D007486	HistoryNote	99(63)
+notes	-	D007486	PublicMeSHNote	99; see IPECAC (SYRUP) 1995-98; see IPECAC 1963-94
+notes	-	D007511	Annotation	general or unspecified; prefer specifics; coordinate with specific organ /‌blood supply; for prevention and control, consider ISCHEMIC PRECONDITIONING; note ISCHEMIA-REPERFUSION INJURY is available
+notes	-	D007670	NLMClassificationNumber	WJ 301
+notes	-	D007671	NLMClassificationNumber	WJ 303
+notes	-	D007672	NLMClassificationNumber	WJ 301
+notes	-	D007681	NLMClassificationNumber	WJ 351
+notes	-	D007724	NLMClassificationNumber	WP 200
+notes	-	D008055	Annotation	general or unspecified; prefer specifics; differentiate from FATS; /‌blood: consider also HYPERLIPIDEMIAS & specifics; dyslipidemia, especially in foreign literature, is probably HYPERLIPIDEMIAS or its specifics; DIETARY FATS is also available
+notes	-	D008297	Annotation	check tag only for male organs, diseases, physiol processes, genetics, etc.; do not confuse with MEN as a social, cultural, political, economic force; CATALOGER: Do not use
+notes	-	D008418	NLMClassificationNumber	WM 620
+notes	-	D008514	Annotation	not for medicine in Arab countries ( = MEDICINE + specific country); MEDICINE, PERSIAN is also available; follow author's terminology; Avicenna (also called Ibn Sina) is indexed as Avicenna + BIOGRAPHY + HISTORY OF MEDICINE, MEDIEVAL
+notes	-	D008542	Annotation	a group of islands northeast of Australia; includes, in addition to indentions & X refs, Norfolk Island; Melanesians are of Negroid race unless otherwise specified
+notes	-	D008593	NLMClassificationNumber	WP 580
+notes	-	D008607	Annotation	do not equate /rehabil with EDUCATION OF INTELLECTUALLY DISABLED
+notes	-	D008796	NLMClassificationNumber	WP 555
+notes	-	D008849	Annotation	a group of islands east of the Philippines; includes Christmas Island; of the entry term MARIANA ISLANDS; GUAM is available; PALAU is also available
+notes	-	D008889	Annotation	their physiology & diseases go here: reserve MILITARY MEDICINE for the specialty; includes all uniformed personnel: note entry terms; /‌psychol: consider also the specialties PSYCHOLOGY, MILITARY & MILITARY PSYCHIATRY; specify country
+notes	-	D008892	Annotation	assume to be cow's milk & do not coordinate with CATTLE; coordinate with other animal source (NIM); MILK SECRETION see LACTATION is also available; /‌adv ‌eff; consider also MILK HYPERSENSITIVITY
+notes	-	D008993	Annotation	infection = MPOX (MONKEYPOX)
+notes	-	D009111	HistoryNote	99; was MUNICIPAL GOVERNMENT 1966-98
+notes	-	D009111	PublicMeSHNote	99; was MUNICIPAL GOVERNMENT 1966-98
+notes	-	D009212	NLMClassificationNumber	WJ 344
+notes	-	D009235	HistoryNote	99(63)
+notes	-	D009235	PublicMeSHNote	99; see MYXOMYCOTA 1986-98, see MYXOMYCETES 1963-85
+notes	-	D009318	NLMClassificationNumber	WJ 303
+notes	-	D009397	NLMClassificationNumber	WJ 356
+notes	-	D009493	NLMClassificationNumber	WL 368
+notes	-	D009865	NLMClassificationNumber	WQ 205
+notes	-	D009910	Annotation	differentiate from ORAL HEALTH; oral hyg is care toward maintaining good oral health performed by the person himself or a caregiver in the case of invalid or disabled persons; differentiate also from DENTAL CARE, care by professionals; for oral hyg using dental floss, water picks, etc. use DENTAL DEVICES, HOME CARE or TOOTHBRUSHING
+notes	-	D009919	NLMClassificationNumber	WJ 868
+notes	-	D009920	NLMClassificationNumber	WJ 830
+notes	-	D009948	NLMClassificationNumber	WM 620
+notes	-	D010050	NLMClassificationNumber	WP 520
+notes	-	D010249	NLMClassificationNumber	WP 275
+notes	-	D010263	NLMClassificationNumber	WJ 790
+notes	-	D010300	Annotation	‌/‌chem‌ ind = PARKINSON DISEASE, SECONDARY ‌/‌chem‌ ind
+notes	-	D010410	NLMClassificationNumber	WJ 790
+notes	-	D010411	NLMClassificationNumber	WJ 790
+notes	-	D010412	NLMClassificationNumber	WJ 790
+notes	-	D010413	NLMClassificationNumber	WJ 790
+notes	-	D010531	NLMClassificationNumber	WJ 378
+notes	-	D010688	NLMClassificationNumber	WJ 790
+notes	-	D010698	OnlineNote	use PHOBIC DISORDERS to search PHOBIAS 1966-80, PHOBIC NEUROSES 1969-80, & CLAUSTROPHOBIA 1968-78
+notes	-	D010795	HistoryNote	75; was PHTHALIC ACID 1963-74
+notes	-	D010795	OnlineNote	use PHTHALIC ACIDS to search PHTHALIC ACID 1966-74
+notes	-	D010795	PublicMeSHNote	75; was PHTHALIC ACID 1963-74
+notes	-	D010842	HistoryNote	72(68)
+notes	-	D010842	PublicMeSHNote	72
+notes	-	D011076	HistoryNote	91(72); was see under DENTAL CEMENTS 1982-90; was see under ACRYLIC RESINS 1977-81; was see under ACRYLATES 1975-76
+notes	-	D011076	PublicMeSHNote	91; was see under DENTAL CEMENTS 1982-90; was see under ACRYLIC RESINS 1977-81; was see under ACRYLATES 1975-76
+notes	-	D011247	Annotation	"IM for articles on normal pregnancy, NIM as check tag; in children or adolescents, see note under PREGNANCY IN ADOLESCENCE; surrogate pregnancy = SURROGATE MOTHERS; for ""pregnancy"" in non-placental organisms (fish, reptiles, monotremes for example): use OVIPARITY; OVOVIVIPARITY; or VIVIPARITY, NONMAMMALIAN"
+notes	-	D011317	NLMClassificationNumber	WJ 790
+notes	-	D011468	NLMClassificationNumber	WJ 768
+notes	-	D011471	NLMClassificationNumber	WJ 762
+notes	-	D011472	NLMClassificationNumber	WJ 752
+notes	-	D011507	NLMClassificationNumber	WJ 343
+notes	-	D011539	NLMClassificationNumber	WP 200
+notes	-	D011584	Annotation	"specialty; prefer /‌psychol; may be used NIM for ""psychological aspects of"" terms which do not permit /psychol"
+notes	-	D011643	Annotation	the industry & the dissemination of knowledge & research; printing & disseminating textual material: do not confuse with WRITING (the act, profession or product) or with AUTHORSHIP (identity as author); med publishing: do not coord with MEDICINE; RETRACTION OF PUBLICATION AS TOPIC is also available
+notes	-	D011702	NLMClassificationNumber	WJ 351
+notes	-	D011883	Annotation	/ther ‌use: consider CURIETHERAPY see BRACHYTHERAPY
+notes	-	D012078	NLMClassificationNumber	WJ 300
+notes	-	D012180	Annotation	for publication retraction as a subject; do not confuse with the Publication Type RETRACTION OF PUBLICATION; do not confuse with the Publication Type RETRACTED PUBLICATION which identifies an article or book cited in an NLM database as having been retracted; do not use for authors' or editors' errata
+notes	-	D012285	HistoryNote	99(66)
+notes	-	D012285	PublicMeSHNote	99; see RICKETTSIA TSUTSUGAMUSHI 1966-98
+notes	-	D012294	HistoryNote	73; was RIFOMYCIN 1963-72
+notes	-	D012294	PublicMeSHNote	73; was RIFOMYCIN 1963-72
+notes	-	D012611	NLMClassificationNumber	WJ 800
+notes	-	D012669	NLMClassificationNumber	WJ 750
+notes	-	D012671	NLMClassificationNumber	WJ 830
+notes	-	D012707	NLMClassificationNumber	WJ 858
+notes	-	D012733	NLMClassificationNumber	QS 640
+notes	-	D012734	NLMClassificationNumber	WJ 712
+notes	-	D012906	Annotation	smoke in any environment, not restricted to industrial smoke; can refer to smoke-filled rooms, elevators, trains, aircraft, from any source including fires, tobacco, etc.; coordinate with source of smoke (tobacco smoke = TOBACCO + SMOKE but note TOBACCO SMOKE POLLUTION is available); ‌/‌adv ‌eff: consider also SMOKE INHALATION INJURY
+notes	-	D012907	Annotation	note specific types of smoking are available; smokers' patches, smokers' tongue = LEUKOPLAKIA, ORAL; cancer caused by smoking = neoplasm term with /etiol (not ‌/‌chem‌ ind) + SMOKING ‌/‌adv ‌eff (not TOBACCO USE DISORDER); behavioral and psychological aspects of smoking = SMOKING /psychol
+notes	-	D013074	NLMClassificationNumber	WJ 24.5
+notes	-	D013085	NLMClassificationNumber	WJ 780
+notes	-	D013086	NLMClassificationNumber	WJ 780
+notes	-	D013090	NLMClassificationNumber	WJ 834
+notes	-	D013091	NLMClassificationNumber	WJ 834
+notes	-	D013093	NLMClassificationNumber	WJ 834
+notes	-	D013094	NLMClassificationNumber	WJ 834
+notes	-	D013175	HistoryNote	99(63)
+notes	-	D013175	PublicMeSHNote	99; see SPOROTRICHUM 1963-98; for SPOROTHRIX see SPOROTRICHUM 1974-98
+notes	-	D013246	NLMClassificationNumber	WP 660
+notes	-	D013270	Annotation	‌/‌blood ‌supply: gastric varix or varices = ESOPHAGEAL AND GASTRIC VARICES & see note there; perforation = STOMACH /inj, not STOMACH RUPTURE; gastric secretion: index GASTRIC JUICE or GASTRIC MUCOSA, not STOMACH; /surg: consider also GASTRECTOMY; GASTROENTEROSTOMY & GASTROSTOMY; inflammation = GASTRITIS; Heidenhain pouch: index STOMACH /physiol; gastric hyperacidity: index GASTRIC ACID /metab; mucosal prolapse = GASTRIC MUCOSA + STOMACH DISEASES + PROLAPSE
+notes	-	D013514	Annotation	not the field nor specialty ( = GENERAL SURGERY); only the surgery patient or surgical procedures; prefer /‌surg with organs or disease; /‌instrum = SURGICAL INSTRUMENTS or SURGICAL EQUIPMENT; surgical injury = SURGICAL INJURIES see INTRAOPERATIVE COMPLICATIONS; unnecessary surgery = SURGERY, UNNECESSARY see UNNECESSARY PROCEDURES + specific surgical procedure; SECOND-LOOK SURGERY and REOPERATION are also available
+notes	-	D013533	HistoryNote	90(86); was see under MOTHERS 1986-89
+notes	-	D013533	PublicMeSHNote	90; was see under MOTHERS 1986-89
+notes	-	D013734	NLMClassificationNumber	WJ 712
+notes	-	D013736	NLMClassificationNumber	WJ 858
+notes	-	D014029	Annotation	includes cigarettes, cigars, chewing tobacco & snuff; a psychiatric diagnosis: do not confuse with SMOKING /‌adv eff; note entry term NICOTINE DEPENDENCE: do not coordinate with NICOTINE unless nicotine is substantially discussed as a chemical
+notes	-	D014320	HistoryNote	74
+notes	-	D014320	PublicMeSHNote	74
+notes	-	D014398	NLMClassificationNumber	WJ 351
+notes	-	D014424	NLMClassificationNumber	QS 677
+notes	-	D014463	Annotation	IM general only; coordinate NIM with anatomical term or disease term ‌/‌diag ‌image; note many specific ultrasonographic techniques are available
+notes	-	D014516	NLMClassificationNumber	WJ 504
+notes	-	D014523	NLMClassificationNumber	WJ 504
+notes	-	D014556	NLMClassificationNumber	WJ 146
+notes	-	D014562	HistoryNote	81; was SALAMANDERS 1963-80
+notes	-	D014562	OnlineNote	use URODELA to search SALAMANDERS 1966-80
+notes	-	D014562	PublicMeSHNote	81; was SALAMANDERS 1963-80
+notes	-	D014626	NLMClassificationNumber	WP 141
+notes	-	D014646	NLMClassificationNumber	WJ 780
+notes	-	D014649	NLMClassificationNumber	WJ 780
+notes	-	D014659	NLMClassificationNumber	WJ 780
+notes	-	D014803	Annotation	‌/‌ther ‌use: coordinate disease with /‌drug ‌ther, not /‌diet ‌ther
+notes	-	D014847	NLMClassificationNumber	WP 200
+notes	-	D014905	HistoryNote	99; was WESTERN SAMOA 1975-98
+notes	-	D014984	NLMClassificationNumber	WP 815
+notes	-	D015053	NLMClassificationNumber	WQ 205
+notes	-	D015409	NLMClassificationNumber	WP 910
+notes	-	D015411	NLMClassificationNumber	WP 910
+notes	-	D015417	HistoryNote	2000(1989)
+notes	-	D015417	PublicMeSHNote	2000; see NEUROPATHIES, HEREDITARY MOTOR AND SENSORY 1988-1999
+notes	-	D015499	NLMClassificationNumber	WJ 301
+notes	-	D016358	Annotation	coordinate with disease /‌epidemiol or /‌transm
+notes	-	D016417	Annotation	This heading is used as a Publication Type. Bibliographies as a subject are indexed under the main heading BIBLIOGRAPHIES AS TOPIC. CATALOGER: Use for lists of print or non-print materials. For annotated bibliographies use Publication Type ABSTRACTS
+notes	-	D016418	Annotation	this heading is used as a Publication Type
+notes	-	D016424	Annotation	This heading is used as a Publication Type. CATALOGER: do not use
+notes	-	D016426	Annotation	this heading is used as a Publication Type; for reports of questionable data identified by the UNITED STATES OFFICE OF RESEARCH INTEGRITY and carried in the NIH Guide to Grants and Contracts; not a review article; for scientific integrity as a subject, consider the main heading SCIENTIFIC MISCONDUCT
+notes	-	D016427	Annotation	this heading is used as a Publication Type
+notes	-	D016435	Annotation	this heading is used as a Publication Type; for directories & lists of members of societies & academies, etc.; index under specialty (IM) + SOCIETIES or other specific corporate heading (IM) + geographic term (NIM) + Publication Type DIRECTORY; directories as a subject are indexed under main heading DIRECTORIES AS TOPIC
+notes	-	D016437	Annotation	this heading is used as a Publication Type. Works on Dictionaries as a subject are indexed under the main heading DICTIONARIES AS TOPIC. INDEXER: Do not use
+notes	-	D016440	Annotation	This heading is used as a Publication Type. Do not confuse with the Publication Type RETRACTED PUBLICATION which labels the article being retracted. Do not confuse with the Publication Type PUBLISHED ERRATUM. Publication retraction as a subject is indexed under the main heading RETRACTION OF PUBLICATION AS TOPIC. CATALOGER: Do not use
+notes	-	D016440	HistoryNote	2008(1991)
+notes	-	D016441	Annotation	this heading is used as a Publication Type; designates an article or book cited by the author or author's representative as having been retracted after formal notice by the publication type RETRACTION OF PUBLICATION
+notes	-	D016447	Annotation	this heading is used as a Publication Type; used for any article in any publication of the NIH Office of Medical Applications of Research (OMAR); considered as a type of review; a different main heading CONSENSUS DEVELOPMENT CONFERENCES, NIH AS TOPIC is used for NIH consensus conferences as a subject or means of scientific communication; add United States; the Publication Type CONSENSUS DEVELOPMENT CONFERENCE is also available
+notes	-	D016453	Annotation	this heading is used as a Publication Type
+notes	-	D017024	Annotation	coordinate with disease /‌drug ther and specific drug or drugs /‌ther use and other form of therapy to which this is adjuvant
+notes	-	D017280	Annotation	CONDOMS, FEMALE is also available
+notes	-	D017280	NLMClassificationNumber	WJ 710
+notes	-	D017430	NLMClassificationNumber	WJ 762
+notes	-	D017564	Annotation	assume to be caused by radiotherapy so do not coordinate routinely with RADIOTHERAPY /‌adv eff; coordinate with other type or source of radiation with /‌adv eff if pertinent
+notes	-	D017619	Annotation	in radiotherapy, coordinate with disease /radiother; for hemibody irradiation experiments, coordinate with organ or process /‌rad eff
+notes	-	D017698	NLMClassificationNumber	WP 580
+notes	-	D017699	NLMClassificationNumber	WP 155
+notes	-	D018153	HistoryNote	94
+notes	-	D018153	OnlineNote	use CZECHOSLOVAKIA to search CZECH REPUBLIC 1966-93
+notes	-	D018190	HistoryNote	94
+notes	-	D018190	PublicMeSHNote	94
+notes	-	D018222	HistoryNote	94; DESMOID was see FIBROMA 1991-93
+notes	-	D018222	PublicMeSHNote	94; DESMOID was see FIBROMA 1991-93
+notes	-	D018239	NLMClassificationNumber	WJ 858
+notes	-	D018431	Annotation	This heading is used as a Publication Type. For items indexed from newspapers or newsletters: do not confuse with the Publication Type NEWS used for news items indexed from journals. CATALOGER: Do not use for current materials or for reprints of newspaper articles.
+notes	-	D018567	NLMClassificationNumber	WP 870
+notes	-	D018720	Annotation	àinfection: coord IM with BACTEROIDACEAE INFECTIONS (IM); named for the French microbiologist A. R. Prévot, pioneer in anaerobic microbiol
+notes	-	D019111	HistoryNote	96
+notes	-	D019111	PublicMeSHNote	96
+notes	-	D019266	Annotation	/‌adv ‌eff: coordinate with disease /etiol, not ‌/‌chem‌ ind; ‌/‌ther ‌use: coordinate with disease ‌/‌diet ‌ther
+notes	-	D019477	Annotation	this heading is used as a Publication Type; used for individual or group portraits in an article; portraits as a subject are indexed under the main heading PORTRAITS AS TOPIC
+notes	-	D019584	NLMClassificationNumber	WP 580
+notes	-	D019687	NLMClassificationNumber	WP 454
+notes	-	D019724	HistoryNote	99
+notes	-	D019724	PublicMeSHNote	99
+notes	-	D019726	HistoryNote	99
+notes	-	D019726	PublicMeSHNote	99
+notes	-	D019727	HistoryNote	99
+notes	-	D019727	PublicMeSHNote	99
+notes	-	D019826	HistoryNote	99; use CHOLIC ACID (NM) 1981-98
+notes	-	D019826	PublicMeSHNote	99; CHOLIC ACID was indexed under CHOLIC ACIDS 1983-98
+notes	-	D019849	NLMClassificationNumber	QS 638
+notes	-	D019924	HistoryNote	99
+notes	-	D019924	PublicMeSHNote	99
+notes	-	D019986	HistoryNote	98
+notes	-	D019986	PublicMeSHNote	98
+notes	-	D019987	HistoryNote	98
+notes	-	D019987	PublicMeSHNote	98
+notes	-	D019988	HistoryNote	98
+notes	-	D019988	PublicMeSHNote	98
+notes	-	D019989	HistoryNote	98
+notes	-	D019989	PublicMeSHNote	98
+notes	-	D020013	HistoryNote	99
+notes	-	D020013	PublicMeSHNote	99
+notes	-	D020014	HistoryNote	99
+notes	-	D020014	PublicMeSHNote	99
+notes	-	D020016	HistoryNote	99
+notes	-	D020016	PublicMeSHNote	99
+notes	-	D020022	HistoryNote	99
+notes	-	D020022	PublicMeSHNote	99
+notes	-	D020024	HistoryNote	99
+notes	-	D020024	PublicMeSHNote	99
+notes	-	D020025	HistoryNote	99
+notes	-	D020025	PublicMeSHNote	99
+notes	-	D020027	HistoryNote	99
+notes	-	D020027	PublicMeSHNote	99
+notes	-	D020029	HistoryNote	99; use BASE COMPOSITION 1980-98
+notes	-	D020029	PublicMeSHNote	99; see BASE COMPOSITION 1980-98
+notes	-	D020030	HistoryNote	99
+notes	-	D020030	PublicMeSHNote	99
+notes	-	D020031	HistoryNote	99
+notes	-	D020031	PublicMeSHNote	99
+notes	-	D020032	HistoryNote	99
+notes	-	D020032	PublicMeSHNote	99
+notes	-	D020033	HistoryNote	99
+notes	-	D020033	PublicMeSHNote	99
+notes	-	D020034	HistoryNote	99
+notes	-	D020034	PublicMeSHNote	99
+notes	-	D020035	HistoryNote	99; use COENZYMES 1996-98
+notes	-	D020035	PublicMeSHNote	99; see COENZYMES 1996-98
+notes	-	D020036	HistoryNote	99
+notes	-	D020036	PublicMeSHNote	99
+notes	-	D020037	HistoryNote	99
+notes	-	D020037	PublicMeSHNote	99
+notes	-	D020038	HistoryNote	99
+notes	-	D020038	PublicMeSHNote	99
+notes	-	D020040	HistoryNote	99
+notes	-	D020040	PublicMeSHNote	99
+notes	-	D020043	HistoryNote	99
+notes	-	D020043	PublicMeSHNote	99
+notes	-	D020045	HistoryNote	99
+notes	-	D020045	PublicMeSHNote	99
+notes	-	D020047	HistoryNote	99
+notes	-	D020047	PublicMeSHNote	99
+notes	-	D020048	HistoryNote	99
+notes	-	D020048	PublicMeSHNote	99
+notes	-	D020049	HistoryNote	99
+notes	-	D020049	PublicMeSHNote	99
+notes	-	D020050	HistoryNote	99; for MANTIDS & PRAYING MANTIS use ORTHOPTERA 1986-98
+notes	-	D020050	PublicMeSHNote	99; for MANTIDS & PRAYING MANTIS see ORTHOPTERA 1986-98
+notes	-	D020051	HistoryNote	99; for ARYLSULFATASE B use CHONDRO-4-SULFATASE 1975-98; use N-ACETYLGALACTOSAMINE-4-SULFATASE (NM) 1988-98
+notes	-	D020051	PublicMeSHNote	99; for ARYLSULFATASE B see CHONDRO-4-SULFATASE 1975-98; N-ACETYLGALACTOSAMINE-4-SULFATE SULFATASE (now N-ACETYLGALACTOSAMINE-4-SULFATASE) was indexed under SULFATASES 1988-98
+notes	-	D020058	HistoryNote	99; use STYRENE (NM) 1981-98
+notes	-	D020058	PublicMeSHNote	99; STYRENE was indexed under STYRENES 1981-98
+notes	-	D020059	HistoryNote	99; use CATHEPSIN E (NM) 1980-98
+notes	-	D020059	PublicMeSHNote	99; CATHEPSIN E & ERYTHROCYTE MEMBRANE ASPARTIC PROTEINASE were indexed under CATHEPSINS 1980-98
+notes	-	D020061	HistoryNote	99
+notes	-	D020061	PublicMeSHNote	99
+notes	-	D020062	HistoryNote	99
+notes	-	D020062	PublicMeSHNote	99
+notes	-	D020063	HistoryNote	99
+notes	-	D020063	PublicMeSHNote	99
+notes	-	D020064	HistoryNote	99; use TRIATOMINAE 1979-98
+notes	-	D020064	PublicMeSHNote	99; see TRIATOMINAE 1979-98
+notes	-	D020065	HistoryNote	99
+notes	-	D020065	PublicMeSHNote	99
+notes	-	D020066	HistoryNote	99; use PLASMODIUM FALCIPARUM MEROZOITE PRECURSOR SURFACE COAT PROTEIN (NM) 1987-98
+notes	-	D020066	PublicMeSHNote	99; PLASMODIUM FALCIPARUM MEROZOITE PRECURSOR SURFACE COAT PROTEIN (now MEROZOITE SURFACE PROTEIN 1) was indexed under PROTOZOAN PROTEINS 1990-98 and ANTIGENS, PROTOZOAN 1987-89
+notes	-	D020068	HistoryNote	99
+notes	-	D020068	PublicMeSHNote	99
+notes	-	D020069	HistoryNote	99
+notes	-	D020069	PublicMeSHNote	99
+notes	-	D020070	HistoryNote	99
+notes	-	D020070	PublicMeSHNote	99
+notes	-	D020071	HistoryNote	99; for MOBILE GENETIC ELEMENTS use DNA TRANSPOSABLE ELEMENTS 1986-98; for SELFISH DNA use DNA (1983-2003)
+notes	-	D020071	PublicMeSHNote	99; for MOBILE GENETIC ELEMENTS see DNA INSERTION ELEMENTS 1986-98; for SELFISH DNA see DNA (1983-2003)
+notes	-	D020073	HistoryNote	99
+notes	-	D020073	PublicMeSHNote	99
+notes	-	D020074	HistoryNote	2005 (1999); use POLYPORACEAE 1986-98
+notes	-	D020074	PublicMeSHNote	2005; see LENTINUS 1999-2004, see POLYPORACEAE 1986-98
+notes	-	D020075	HistoryNote	99
+notes	-	D020075	PublicMeSHNote	99
+notes	-	D020076	HistoryNote	99
+notes	-	D020076	PublicMeSHNote	99
+notes	-	D020077	HistoryNote	99
+notes	-	D020077	PublicMeSHNote	99
+notes	-	D020078	HistoryNote	99
+notes	-	D020078	PublicMeSHNote	99
+notes	-	D020079	HistoryNote	99; for DELTA ELEMENTS use DNA TRANSPOSABLE ELEMENTS 1988-98; for INVERTED TERMINAL REPEAT use REPETITIVE SEQUENCE, NUCLEIC ACID 1988-98; for LONG TERMINAL REPEAT, TERMINAL REPEAT & R REPETITIVE SEQUENCE use REPETITIVE SEQUENCE, NUCLEIC ACID 1990-98
+notes	-	D020079	PublicMeSHNote	99; for DELTA ELEMENTS see DNA INSERTION ELEMENTS 1988-98; for INVERTED TERMINAL REPEAT see REPETITIVE SEQUENCE, NUCLEIC ACID 1988-98; for LONG TERMINAL REPEAT, TERMINAL REPEAT & R REPETITIVE SEQUENCE see REPETITIVE SEQUENCE, NUCLEIC ACID 1990-98
+notes	-	D020080	HistoryNote	99; for TANDEM REPEAT use REPETITIVE SEQUENCE, NUCLEIC ACID 1990-98
+notes	-	D020080	PublicMeSHNote	99; for TANDEM REPEAT see REPETITIVE SEQUENCE, NUCLEIC ACID 1990-98
+notes	-	D020081	HistoryNote	99
+notes	-	D020081	PublicMeSHNote	99
+notes	-	D020082	HistoryNote	99
+notes	-	D020082	PublicMeSHNote	99
+notes	-	D020083	HistoryNote	99
+notes	-	D020083	PublicMeSHNote	99
+notes	-	D020084	HistoryNote	99
+notes	-	D020084	PublicMeSHNote	99
+notes	-	D020086	HistoryNote	99
+notes	-	D020086	PublicMeSHNote	99
+notes	-	D020087	HistoryNote	99; use REPETITIVE SEQUENCES, NUCLEIC ACID 1988-98; for ALU REPETITIVE SEQUENCE, ALU FAMILY, and ALU-LIKE REPETITIVE SEQUENCE use REPETITIVE SEQUENCES, NUCLEIC ACID 1988-98
+notes	-	D020087	PublicMeSHNote	99; see REPETITIVE SEQUENCES, NUCLEIC ACID 1988-98; for ALU REPETITIVE SEQUENCE, ALU FAMILY, and ALU-LIKE REPETITIVE SEQUENCE see REPETITIVE SEQUENCES, NUCLEIC ACID 1988-98
+notes	-	D020088	HistoryNote	99
+notes	-	D020088	PublicMeSHNote	99
+notes	-	D020090	HistoryNote	99
+notes	-	D020090	PublicMeSHNote	99
+notes	-	D020091	HistoryNote	99
+notes	-	D020091	PublicMeSHNote	99
+notes	-	D020092	HistoryNote	99
+notes	-	D020092	PublicMeSHNote	99
+notes	-	D020093	HistoryNote	99
+notes	-	D020093	PublicMeSHNote	99
+notes	-	D020094	HistoryNote	99
+notes	-	D020094	PublicMeSHNote	99
+notes	-	D020095	HistoryNote	99
+notes	-	D020095	PublicMeSHNote	99
+notes	-	D020096	HistoryNote	99; use MUCORMYCOSIS 1989-98
+notes	-	D020096	PublicMeSHNote	99; see MUCORMYCOSIS 1989-98
+notes	-	D020098	HistoryNote	99; use C-TYPE NATRIURETIC PEPTIDE (NM) 1990-98
+notes	-	D020098	PublicMeSHNote	99; C-TYPE NATRIURETIC PEPTIDE was indexed under PROTEINS 1995-98 & NERVE TISSUE PROTEINS 1990-94
+notes	-	D020099	HistoryNote	99
+notes	-	D020099	PublicMeSHNote	99
+notes	-	D020100	HistoryNote	99
+notes	-	D020100	PublicMeSHNote	99
+notes	-	D020101	HistoryNote	99
+notes	-	D020101	PublicMeSHNote	99
+notes	-	D020102	HistoryNote	99
+notes	-	D020102	PublicMeSHNote	99
+notes	-	D020103	HistoryNote	99
+notes	-	D020103	PublicMeSHNote	99
+notes	-	D020105	HistoryNote	99; use MILRINONE (NM) 1983-98
+notes	-	D020105	PublicMeSHNote	99; MILRINONE was indexed under PYRIDONES 1983-98
+notes	-	D020106	HistoryNote	99; use ACRYLAMIDE (NM) 1982-98
+notes	-	D020106	PublicMeSHNote	99; ACRYLAMIDE was indexed under ACRYLAMIDES 1982-98
+notes	-	D020107	HistoryNote	99; use TROPONIN T (NM) 1981-98
+notes	-	D020107	PublicMeSHNote	99; TROPONIN T was indexed under TROPONIN 1981-98
+notes	-	D020108	HistoryNote	99; use NICORANDIL (NM) 1978-98
+notes	-	D020108	PublicMeSHNote	99; NICORANDIL was indexed under NIACINAMIDE 1983-98 & NITRATES 1978-82
+notes	-	D020109	HistoryNote	99; use DEVAZEPIDE (NM) 1986-98
+notes	-	D020109	PublicMeSHNote	99; DEVAZEPIDE was indexed under BENZODIAZEPINONES 1986-98
+notes	-	D020112	HistoryNote	99; use RHODAMINE 123 (NM) 1982-98
+notes	-	D020112	PublicMeSHNote	99; RHODAMINE 123 was indexed under RHODAMINES 1982-98
+notes	-	D020113	HistoryNote	99; use PHENOLPHTHALEIN (NM) 1983-98
+notes	-	D020113	PublicMeSHNote	99; PHENOLPHTHALEIN was indexed under PHENOLPHTHALEINS 1983-98
+notes	-	D020114	HistoryNote	99
+notes	-	D020114	PublicMeSHNote	99
+notes	-	D020115	HistoryNote	99; use PEPSINOGENS 1987-98
+notes	-	D020115	PublicMeSHNote	99
+notes	-	D020116	HistoryNote	99; for PEPSINOGEN use PEPSINOGENS 1972-98; for UROPEPSINOGEN use PEPSINOGEN A (NM) 1978-98
+notes	-	D020116	PublicMeSHNote	99; for PEPSINOGEN see PEPSINOGEN 1972-98; UROPEPSINOGEN was indexed under PEPSINOGEN 1978-98
+notes	-	D020117	HistoryNote	99; use CISAPRIDE (NM) 1984-98
+notes	-	D020117	PublicMeSHNote	99; CISAPRIDE was indexed under PIPERIDINES 1984-98
+notes	-	D020120	HistoryNote	99; use IODOCYANOPINDOLOL (NM) 1981-98
+notes	-	D020120	PublicMeSHNote	99; IODOCYANOPINDOLOL was indexed under PINDOLOL/analogs & derivatives 1981-98
+notes	-	D020121	HistoryNote	99
+notes	-	D020121	PublicMeSHNote	99
+notes	-	D020122	HistoryNote	99; use TERT-BUTYLHYDROPEROXIDE (NM) 1980-98
+notes	-	D020122	PublicMeSHNote	99; TERT-BUTYLHYDROPEROXIDE was indexed under PEROXIDES 1976-98
+notes	-	D020123	HistoryNote	99; use SIROLIMUS (NM) 1980-97
+notes	-	D020123	PublicMeSHNote	99; RAPAMYCIN (now SIROLIMUS) was indexed under POLYENES 1976-98
+notes	-	D020124	HistoryNote	99
+notes	-	D020124	PublicMeSHNote	99
+notes	-	D020125	HistoryNote	99
+notes	-	D020125	PublicMeSHNote	99
+notes	-	D020126	HistoryNote	99; use BREFELDIN A (NM) 1980-98
+notes	-	D020126	PublicMeSHNote	99; BREFELDIN A was indexed under CYCLOPENTANES 1974-98
+notes	-	D020127	HistoryNote	99
+notes	-	D020127	PublicMeSHNote	99
+notes	-	D020128	HistoryNote	99
+notes	-	D020128	PublicMeSHNote	99
+notes	-	D020131	HistoryNote	99
+notes	-	D020131	PublicMeSHNote	99
+notes	-	D020132	HistoryNote	99
+notes	-	D020132	PublicMeSHNote	99
+notes	-	D020133	HistoryNote	99
+notes	-	D020133	PublicMeSHNote	99
+notes	-	D020135	HistoryNote	99
+notes	-	D020135	PublicMeSHNote	99
+notes	-	D020137	HistoryNote	99
+notes	-	D020137	PublicMeSHNote	99
+notes	-	D020147	HistoryNote	99
+notes	-	D020147	PublicMeSHNote	99
+notes	-	D020148	HistoryNote	99; use BUTYRIC ACID (NM) 1981-98
+notes	-	D020148	PublicMeSHNote	99; BUTYRIC ACID was indexed under BUTYRIC ACIDS 1981-98
+notes	-	D020151	HistoryNote	99
+notes	-	D020151	PublicMeSHNote	99
+notes	-	D020152	HistoryNote	99
+notes	-	D020152	PublicMeSHNote	99
+notes	-	D020155	HistoryNote	99; use 3-HYDROXYBUTYRIC ACID (NM) 1980-98
+notes	-	D020155	PublicMeSHNote	99; 3-HYDROXYBUTYRIC ACID was indexed under HYDROXYBUTYRATES 1966-98
+notes	-	D020156	HistoryNote	99; use SALICYLIC ACID (NM) 1981-98
+notes	-	D020156	PublicMeSHNote	99; SALICYLIC ACID was indexed under SALICYLIC ACIDS 1981-98
+notes	-	D020160	HistoryNote	99; for SODIUM BENZOATE use BENZOIC ACID (NM) 1980-98
+notes	-	D020160	PublicMeSHNote	99; SODIUM BENZOATE was indexed under BENZOATES 1980-98
+notes	-	D020161	HistoryNote	99; for PHYSICAL MAPPING (GENETICS) use RESTRICTION MAPPING 1997-98
+notes	-	D020161	PublicMeSHNote	99; for PHYSICAL MAPPING (GENETICS) see RESTRICTION MAPPING 1997-98
+notes	-	D020164	HistoryNote	99
+notes	-	D020164	PublicMeSHNote	99
+notes	-	D020169	HistoryNote	99
+notes	-	D020169	PublicMeSHNote	99
+notes	-	D020170	HistoryNote	99; use CASPASE 1 (NM) 1989-98
+notes	-	D020170	PublicMeSHNote	99; INTERLEUKIN 1BETA CONVERTING ENZYME (now CASPASE 1) was indexed under CYSTEINE PROTEINASES 1995-98 & METALLOPROTEINASES 1989-94
+notes	-	D020171	HistoryNote	99; use MITOSPORIC FUNGI 1975-98
+notes	-	D020171	PublicMeSHNote	99; see HYPHOMYCETES 1986-98, see MONILIALES 1975-85
+notes	-	D020172	HistoryNote	99; use MITOSPORIC FUNGI 1975-98
+notes	-	D020172	PublicMeSHNote	99; see HYPHOMYCETES 1986-98, see MONILIALES 1975-85
+notes	-	D020180	HistoryNote	99
+notes	-	D020180	PublicMeSHNote	99
+notes	-	D020218	HistoryNote	99
+notes	-	D020218	PublicMeSHNote	99
+notes	-	D020219	HistoryNote	99
+notes	-	D020219	PublicMeSHNote	99
+notes	-	D020223	HistoryNote	99
+notes	-	D020223	PublicMeSHNote	99
+notes	-	D020224	HistoryNote	99
+notes	-	D020224	PublicMeSHNote	99
+notes	-	D020230	HistoryNote	99
+notes	-	D020230	PublicMeSHNote	99
+notes	-	D020231	HistoryNote	99
+notes	-	D020231	PublicMeSHNote	99
+notes	-	D020239	HistoryNote	99
+notes	-	D020239	PublicMeSHNote	99
+notes	-	D020245	HistoryNote	99; use P-CHLOROMERCURIBENZOIC ACID (NM) 1980-98
+notes	-	D020245	PublicMeSHNote	99; 4-CHLOROMERCURIBENZOIC ACID (now P-CHLOROMERCURIBENZOIC ACID) was indexed under CHLOROMERCURIBENZOATES 1980-98
+notes	-	D020246	HistoryNote	99; use THROMBOPHLEBITIS 1963-98
+notes	-	D020246	PublicMeSHNote	99; see THROMBOPHLEBITIS 1963-98
+notes	-	D020249	HistoryNote	99
+notes	-	D020249	PublicMeSHNote	99
+notes	-	D020250	HistoryNote	99
+notes	-	D020250	PublicMeSHNote	99
+notes	-	D020252	HistoryNote	99
+notes	-	D020252	PublicMeSHNote	99
+notes	-	D020254	HistoryNote	99
+notes	-	D020254	PublicMeSHNote	99
+notes	-	D020255	HistoryNote	99
+notes	-	D020255	PublicMeSHNote	99
+notes	-	D020256	HistoryNote	99
+notes	-	D020256	PublicMeSHNote	99
+notes	-	D020257	HistoryNote	99
+notes	-	D020257	PublicMeSHNote	99
+notes	-	D020266	HistoryNote	99
+notes	-	D020266	PublicMeSHNote	99
+notes	-	D020273	HistoryNote	99
+notes	-	D020273	PublicMeSHNote	99
+notes	-	D020276	HistoryNote	99
+notes	-	D020276	PublicMeSHNote	99
+notes	-	D020283	HistoryNote	99
+notes	-	D020283	PublicMeSHNote	99
+notes	-	D020285	HistoryNote	99
+notes	-	D020285	PublicMeSHNote	99
+notes	-	D020286	HistoryNote	99
+notes	-	D020286	PublicMeSHNote	99
+notes	-	D020287	HistoryNote	99
+notes	-	D020287	PublicMeSHNote	99
+notes	-	D020296	HistoryNote	99
+notes	-	D020296	PublicMeSHNote	99
+notes	-	D020297	HistoryNote	99
+notes	-	D020297	PublicMeSHNote	99
+notes	-	D020298	HistoryNote	99
+notes	-	D020298	PublicMeSHNote	99
+notes	-	D020302	HistoryNote	99
+notes	-	D020302	PublicMeSHNote	99
+notes	-	D020303	HistoryNote	99
+notes	-	D020303	PublicMeSHNote	99
+notes	-	D020304	HistoryNote	99
+notes	-	D020304	PublicMeSHNote	99
+notes	-	D020318	HistoryNote	99
+notes	-	D020318	PublicMeSHNote	99
+notes	-	D020319	HistoryNote	99; was OLIGONUCLEOTIDES, ANTISENSE 1991-98
+notes	-	D020319	PublicMeSHNote	99; see OLIGONUCLEOTIDES, ANTISENSE 1991-98
+notes	-	D020320	HistoryNote	99; was OLIGONUCLEOTIDES, ANTISENSE 1991-98
+notes	-	D020320	PublicMeSHNote	99; see OLIGONUCLEOTIDES, ANTISENSE 1991-98
+notes	-	D020327	HistoryNote	99; for AQUEOUS SHUNTS use MOLTENO IMPLANTS 1995-98
+notes	-	D020327	PublicMeSHNote	99; for AQUEOUS SHUNTS see MOLTENO IMPLANTS 1995-98
+notes	-	D020332	HistoryNote	99
+notes	-	D020332	PublicMeSHNote	99
+notes	-	D020334	HistoryNote	99
+notes	-	D020334	PublicMeSHNote	99
+notes	-	D020340	HistoryNote	99
+notes	-	D020340	PublicMeSHNote	99
+notes	-	D020341	HistoryNote	99
+notes	-	D020341	PublicMeSHNote	99
+notes	-	D020342	HistoryNote	99
+notes	-	D020342	PublicMeSHNote	99
+notes	-	D020345	HistoryNote	99; use ENTEROCOLITIS, PSEUDOMEMBRANOUS 1980-98
+notes	-	D020345	PublicMeSHNote	99; see ENTEROCOLITIS, PSEUDOMEMBRANOUS 1980-98
+notes	-	D020346	HistoryNote	99
+notes	-	D020346	PublicMeSHNote	99
+notes	-	D020347	HistoryNote	99
+notes	-	D020347	PublicMeSHNote	99
+notes	-	D020349	HistoryNote	99
+notes	-	D020349	PublicMeSHNote	99
+notes	-	D020350	HistoryNote	99
+notes	-	D020350	PublicMeSHNote	99
+notes	-	D020355	HistoryNote	99; for CHOLATE use CHOLIC ACIDS (NM) 1981-98
+notes	-	D020355	PublicMeSHNote	99; CHOLATE was indexed under CHOLIC ACIDS 1983-98
+notes	-	D020357	HistoryNote	99
+notes	-	D020357	PublicMeSHNote	99
+notes	-	D020358	HistoryNote	99; use SODIUM CHOLATE (NM) 1981-98
+notes	-	D020358	PublicMeSHNote	99; SODIUM CHOLATE was indexed under CHOLIC ACIDS 1983-98
+notes	-	D020360	HistoryNote	99
+notes	-	D020360	PublicMeSHNote	99
+notes	-	D020365	HistoryNote	99; for RNA HELICASE use RNA HELICASES 1989-98
+notes	-	D020365	PublicMeSHNote	99; RNA HELICASE was indexed under RNA NUCLEOTIDYLTRANSFERASES 1992-98
+notes	-	D020366	HistoryNote	99; use METHYLMETHACRYLATE (NM) 1980-98
+notes	-	D020366	PublicMeSHNote	99; METHYLMETHACRYLATE was indexed under METHYLMETHACRYLATES 1974-98
+notes	-	D020369	HistoryNote	99
+notes	-	D020369	PublicMeSHNote	99
+notes	-	D020370	HistoryNote	99
+notes	-	D020370	PublicMeSHNote	99
+notes	-	D020374	HistoryNote	99
+notes	-	D020374	PublicMeSHNote	99
+notes	-	D020375	HistoryNote	99; for CORRESPONDENCE COURSES see EDUCATION 1978-98
+notes	-	D020375	PublicMeSHNote	99; for CORRESPONDENCE COURSES see EDUCATION 1978-98
+notes	-	D020376	HistoryNote	99
+notes	-	D020376	PublicMeSHNote	99
+notes	-	D020377	HistoryNote	99
+notes	-	D020377	PublicMeSHNote	99
+notes	-	D020378	HistoryNote	99
+notes	-	D020378	PublicMeSHNote	99
+notes	-	D020379	HistoryNote	99
+notes	-	D020379	PublicMeSHNote	99
+notes	-	D020380	HistoryNote	99; ASSESSMENT OF HEALTH CARE NEEDS & DETERMINATION OF HEALTH CARE NEEDS use HEALTH SERVICES NEEDS AND DEMAND 1980-98
+notes	-	D020380	PublicMeSHNote	99; ASSESSMENT OF HEALTH CARE NEEDS & DETERMINATION OF HEALTH CARE NEEDS see HEALTH SERVICES NEEDS AND DEMAND 1980-98
+notes	-	D020382	HistoryNote	99; use INTERLEUKIN-18 (NM) 1995-98
+notes	-	D020382	PublicMeSHNote	99; INTERFERON-GAMMA INDUCING FACTOR (now INTERLEUKIN-18) was indexed under CYTOKINES 1995-98
+notes	-	D020383	HistoryNote	99
+notes	-	D020383	PublicMeSHNote	99
+notes	-	D020384	HistoryNote	99
+notes	-	D020384	PublicMeSHNote	99
+notes	-	D020387	HistoryNote	99
+notes	-	D020387	PublicMeSHNote	99
+notes	-	D020390	HistoryNote	99
+notes	-	D020390	PublicMeSHNote	99
+notes	-	D020394	HistoryNote	99
+notes	-	D020394	PublicMeSHNote	99
+notes	-	D020395	HistoryNote	1999; use RECEPTORS, INTERLEUKIN-7 (NM) 1990-98
+notes	-	D020395	PublicMeSHNote	1999; INTERLEUKIN 7 RECEPTOR (now RECEPTORS, INTERLEUKIN-7) was indexed under RECEPTORS, INTERLEUKIN 1994-98, ANTIGENS, CD 1991-98, & RECEPTORS, IMMUNOLOGIC 1990-93
+notes	-	D020397	HistoryNote	99
+notes	-	D020397	PublicMeSHNote	99
+notes	-	D020398	HistoryNote	99
+notes	-	D020398	PublicMeSHNote	99
+notes	-	D020399	HistoryNote	99
+notes	-	D020399	PublicMeSHNote	99
+notes	-	D020400	HistoryNote	99
+notes	-	D020400	PublicMeSHNote	99
+notes	-	D020401	HistoryNote	99
+notes	-	D020401	PublicMeSHNote	99
+notes	-	D020402	HistoryNote	99
+notes	-	D020402	PublicMeSHNote	99
+notes	-	D020403	HistoryNote	99
+notes	-	D020403	PublicMeSHNote	99
+notes	-	D020404	HistoryNote	99; for PHOSPHOGLYCERIDES use GLYCEROPHOSPHATES 1977-98
+notes	-	D020404	PublicMeSHNote	99; for PHOSPHOGLYCERIDES see GLYCEROPHOSPHATES 1977-98
+notes	-	D020405	HistoryNote	99
+notes	-	D020405	PublicMeSHNote	99
+notes	-	D020406	HistoryNote	99
+notes	-	D020406	PublicMeSHNote	99
+notes	-	D020407	HistoryNote	99; see COMPUTER COMMUNICATION NETWORKS 1996-98
+notes	-	D020407	PublicMeSHNote	99; use COMPUTER COMMUNICATION NETWORKS 1996-98
+notes	-	D020408	HistoryNote	99
+notes	-	D020408	PublicMeSHNote	99
+notes	-	D020411	HistoryNote	99
+notes	-	D020411	PublicMeSHNote	99
+notes	-	D020412	HistoryNote	99
+notes	-	D020412	PublicMeSHNote	99
+notes	-	D020413	HistoryNote	99
+notes	-	D020413	PublicMeSHNote	99
+notes	-	D020414	HistoryNote	99
+notes	-	D020414	PublicMeSHNote	99
+notes	-	D020415	HistoryNote	99
+notes	-	D020415	PublicMeSHNote	99
+notes	-	D020416	HistoryNote	99
+notes	-	D020416	PublicMeSHNote	99
+notes	-	D020418	HistoryNote	99
+notes	-	D020418	PublicMeSHNote	99
+notes	-	D020420	HistoryNote	99
+notes	-	D020420	PublicMeSHNote	99
+notes	-	D020439	HistoryNote	99
+notes	-	D020439	PublicMeSHNote	99
+notes	-	D020440	HistoryNote	99; use MULTIGENE FAMILY 1987-98
+notes	-	D020440	PublicMeSHNote	99; see MULTIGENE FAMILY 1987-98
+notes	-	D020441	HistoryNote	99; for GINKGOPHYTA see GYMNOSPERMS 1998
+notes	-	D020441	PublicMeSHNote	99; for GINKGOPHYTA use GYMNOSPERMS 1998
+notes	-	D020442	HistoryNote	99; for POLOXAMERS use POLOXALENE 1974-98
+notes	-	D020442	PublicMeSHNote	99; for POLOXAMERS see POLOXALENE 1974-98
+notes	-	D020443	HistoryNote	99
+notes	-	D020443	PublicMeSHNote	99
+notes	-	D020444	HistoryNote	99
+notes	-	D020444	PublicMeSHNote	99
+notes	-	D020445	HistoryNote	99
+notes	-	D020445	PublicMeSHNote	99
+notes	-	D020446	HistoryNote	99
+notes	-	D020446	PublicMeSHNote	99
+notes	-	D020449	HistoryNote	99
+notes	-	D020449	PublicMeSHNote	99
+notes	-	D020450	HistoryNote	99
+notes	-	D020450	PublicMeSHNote	99
+notes	-	D020451	HistoryNote	99
+notes	-	D020451	PublicMeSHNote	99
+notes	-	D020452	HistoryNote	99; see JOURNALISM, MEDICAL 1994-97
+notes	-	D020452	PublicMeSHNote	99; JOURNALISM was heading 1994-97
+notes	-	D020453	HistoryNote	99; 63-97; use MAMMALS 1998; use SIRENIA 1963-67
+notes	-	D020453	PublicMeSHNote	99; see MAMMALS 1998; see SIRENIA 1963-67
+notes	-	D020454	HistoryNote	99; for DUGONGS & SEA COWS use MAMMALS 1998
+notes	-	D020454	PublicMeSHNote	99; for DUGONGS & SEA COWS see MAMMALS 1998
+notes	-	D020455	HistoryNote	99; for MANATEES use MAMMALS 1998
+notes	-	D020455	PublicMeSHNote	99; for MANATEES see MAMMALS 1998
+notes	-	D020456	HistoryNote	99
+notes	-	D020456	PublicMeSHNote	99
+notes	-	D020457	HistoryNote	99
+notes	-	D020457	PublicMeSHNote	99
+notes	-	D020459	HistoryNote	99; use rRNA OPERON 1988-98; for rRNA GENES use rRNA OPERON 1988-98
+notes	-	D020459	PublicMeSHNote	99; see rRNA OPERON 1988-98; for rRNA GENES see rRNA OPERON 1988-98
+notes	-	D020460	HistoryNote	99
+notes	-	D020460	PublicMeSHNote	99
+notes	-	D020461	HistoryNote	99, 63-85; use MITOSPORIC FUNGI 1963-98
+notes	-	D020461	PublicMeSHNote	99; see HYPHOMYCETES 1986-98, see MADURELLA 1963-85
+notes	-	D020462	HistoryNote	99; use MITOSPORIC FUNGI 1975-98
+notes	-	D020462	PublicMeSHNote	99; see HYPHOMYCETES 1986-98, see MONILIALES 1975-85
+notes	-	D020485	Annotation	This heading is used as a Publication Type. CATALOGER: Use when 20% or more of the content consists of the text of laws, statutes, ordinances, or government regulations. Do not use for works that are merely discussion of law, etc. Legislation as a subject is indexed under the main heading LEGISLATION AS TOPIC
+notes	-	D020493	Annotation	This heading is used as a Publication Type. used for autobiographies of persons; includes memoirs; Autobiographies as a subject are indexed under the main heading AUTOBIOGRAPHIES AS TOPIC. CATALOGER: Use for single as well as for collections of autobiographical accounts and personal reminiscences.
+notes	-	D020506	HistoryNote	99
+notes	-	D020506	PublicMeSHNote	99
+notes	-	D020508	HistoryNote	99
+notes	-	D020508	PublicMeSHNote	99
+notes	-	D020728	NLMClassificationNumber	WJ 768
+notes	-	D022903	Annotation	This heading is used as a Publication Type. Government publications as a subject are indexed under the main heading GOVERNMENT PUBLICATIONS AS TOPIC. CATALOGER: Used by collaborating partners only
+notes	-	D028642	HistoryNote	2002
+notes	-	D028642	PublicMeSHNote	2002
+notes	-	D030016	HistoryNote	2002; for ENTEROVIRUS-70 use ENTEROVIRUS 1992-2001
+notes	-	D030016	PublicMeSHNote	2002; for ENTEROVIRUS-70 see ENTEROVIRUS 1992-2001
+notes	-	D031901	NLMClassificationNumber	WP 465
+notes	-	D032487	Annotation	SEQUOIA, GIANT see SEQUOIADENDRON is also available
+notes	-	D033441	NLMClassificationNumber	WJ 700
+notes	-	D034161	NLMClassificationNumber	WP 155
+notes	-	D037841	HistoryNote	2003
+notes	-	D037841	PublicMeSHNote	2003
+notes	-	D044468	HistoryNote	2022
+notes	-	D044468	PublicMeSHNote	2022
+notes	-	D045685	Annotation	infection: coordinate with PNEUMONIA, MYCOPLASMA /‌vet + CATTLE DISEASES or MYCOPLASMA INFECTIONS /‌vet + CATTLE DISEASES + RESPIRATORY TRACT INFECTIONS /vet
+notes	-	D045908	HistoryNote	2023 (2004)
+notes	-	D045908	PublicMeSHNote	2023; see MONKEYPOX 2004-2023
+notes	-	D047648	NLMClassificationNumber	WP 580
+notes	-	D047649	NLMClassificationNumber	WJ 702
+notes	-	D047688	NLMClassificationNumber	WP 840
+notes	-	D047808	NLMClassificationNumber	WJ 712
+notes	-	D051436	NLMClassificationNumber	WJ 342
+notes	-	D052816	NLMClassificationNumber	WJ 790
+notes	-	D053565	NLMClassificationNumber	WJ 141
+notes	-	D054541	HistoryNote	2008
+notes	-	D054710	Annotation	This heading is used as a Publication Type. CATALOGER: do not use
+notes	-	D056887	NLMClassificationNumber	WP 155
+notes	-	D057829	HistoryNote	2011
+notes	-	D057829	PublicMeSHNote	2011
+notes	-	D057830	HistoryNote	2011
+notes	-	D057830	PublicMeSHNote	2011
+notes	-	D059270	HistoryNote	2012; for GRADENIGO'S SYNDROME see under OTITIS MEDIA 1963-81, use OTITIS MEDIA 1982-92
+notes	-	D059270	PublicMeSHNote	2012; for GRADENIGO'S SYNDROME see under OTITIS MEDIA 1963-81, see OTITIS MEDIA 1982-92
+notes	-	D060329	HistoryNote	2012
+notes	-	D060329	PublicMeSHNote	2012
+notes	-	D060345	HistoryNote	2012
+notes	-	D060345	PublicMeSHNote	2012
+notes	-	D060728	NLMClassificationNumber	WQ 200
+notes	-	D061325	NLMClassificationNumber	WP 870
+notes	-	D061686	NLMClassificationNumber	WJ 709
+notes	-	D063130	Annotation	do not confuse with MATERNAL MORTALITY, a statistical concept
+notes	-	D064592	Annotation	use for the autograft itself; use AUTOGRAFTING see TRANSPLANTATION, AUTOLOGOUS for the surgical procedure
+notes	-	D065667	NLMClassificationNumber	WJ 303
+registry_numbers	+	D000097797	M0056912	RelatedRegistryNumber	34494-03-6
+registry_numbers	+	D000097797	M0056912	RelatedRegistryNumber	39600-56-1
+registry_numbers	+	D000097797	M0056912	RelatedRegistryNumber	40465-59-6
+registry_numbers	+	D000097797	M0056912	RelatedRegistryNumber	40465-91-6
+registry_numbers	+	D000097797	M0056912	RelatedRegistryNumber	70393-85-0
+registry_numbers	+	D000097797	M0311309	RelatedRegistryNumber	39600-42-5
+registry_numbers	+	D000097797	M0311310	RelatedRegistryNumber	39600-55-0
+registry_numbers	+	D000097797	M0311312	RelatedRegistryNumber	39600-58-3
+registry_numbers	+	D000097797	M0311314	RelatedRegistryNumber	40465-64-3
+registry_numbers	+	D000097797	M0311315	RelatedRegistryNumber	40465-66-5
+registry_numbers	+	D000097797	M0311316	RelatedRegistryNumber	40465-67-6
+registry_numbers	+	D000097797	M0311318	RelatedRegistryNumber	40465-90-5
+registry_numbers	+	D000098544	M000766826	RegistryNumber	txid7374
+registry_numbers	+	D000098546	M0373673	RegistryNumber	MKM3CA6LT1
+registry_numbers	+	D000098550	M0440544	RegistryNumber	0
+registry_numbers	+	D000098551	M0267739	RegistryNumber	0
+registry_numbers	+	D000098552	M0303649	RegistryNumber	R6FXH13RRC
+registry_numbers	+	D000098553	M0077275	RegistryNumber	EC 2.4.2.19
+registry_numbers	+	D000098554	M000766850	RegistryNumber	txid13632
+registry_numbers	+	D000098555	M000766851	RegistryNumber	txid7375
+registry_numbers	+	D000098556	M0077170	RegistryNumber	EC 2.7.7.50
+registry_numbers	+	D000098563	M0202593	RegistryNumber	EC 2.3.2.27
+registry_numbers	+	D000098682	M0238840	RegistryNumber	0
+registry_numbers	+	D000098704	M000767147	RegistryNumber	0
+registry_numbers	+	D000098706	M0361031	RegistryNumber	0
+registry_numbers	+	D000098742	M000767307	RegistryNumber	0
+registry_numbers	+	D000098783	M000767329	RegistryNumber	0
+registry_numbers	+	D000098815	M000767379	RegistryNumber	0
+registry_numbers	+	D000098825	M000767389	RegistryNumber	0
+registry_numbers	+	D000098826	M000767391	RegistryNumber	0
+registry_numbers	+	D000098827	M000767394	RegistryNumber	0
+registry_numbers	+	D000098830	M000767398	RegistryNumber	EC 3.5.4.-
+registry_numbers	+	D000098830	M000767398	RelatedRegistryNumber	EC 3.5.4.1
+registry_numbers	+	D000098831	M000767399	RegistryNumber	0
+registry_numbers	+	D000098832	M0149366	RegistryNumber	0
+registry_numbers	+	D000098832	M0149367	RegistryNumber	0
+registry_numbers	+	D000098832	M0149368	RegistryNumber	0
+registry_numbers	+	D000098832	M0149373	RegistryNumber	0
+registry_numbers	+	D000098833	M000767401	RegistryNumber	0
+registry_numbers	+	D000098843	M0240822	RegistryNumber	EC 6.3.2.-
+registry_numbers	+	D000098851	M000767421	RegistryNumber	0
+registry_numbers	+	D000098852	M000767422	RegistryNumber	0
+registry_numbers	+	D000098853	M000767423	RegistryNumber	0
+registry_numbers	+	D000098854	M000767442	RegistryNumber	0
+registry_numbers	+	D000098855	M000767443	RegistryNumber	0
+registry_numbers	+	D000098859	M000767447	RegistryNumber	EC 6.2.1.3
+registry_numbers	+	D000098859	M000767447	RelatedRegistryNumber	9013-18-7
+registry_numbers	+	D000098859	M0071365	RegistryNumber	0
+registry_numbers	+	D000098859	M0465051	RegistryNumber	EC 6.2.1.3
+registry_numbers	+	D000098859	M0465051	RelatedRegistryNumber	EC 6.2.1.3
+registry_numbers	+	D000098859	M0465054	RegistryNumber	0
+registry_numbers	+	D000098859	M0465055	RegistryNumber	0
+registry_numbers	+	D000098860	M000646993	RegistryNumber	0
+registry_numbers	+	D000098860	M000646994	RegistryNumber	OYN3CCI6QE
+registry_numbers	+	D000098860	M000766691	RegistryNumber	0
+registry_numbers	+	D000098860	M000767450	RegistryNumber	0
+registry_numbers	+	D000098862	M000767455	RegistryNumber	0
+registry_numbers	+	D000098882	M000767457	RegistryNumber	0
+registry_numbers	+	D000098902	M000767468	RegistryNumber	0
+registry_numbers	+	D000098902	M0377638	RegistryNumber	0
+registry_numbers	+	D000098907	M000767477	RegistryNumber	0
+registry_numbers	+	D000098908	M0204396	RegistryNumber	0
+registry_numbers	+	D000098923	M000767526	RegistryNumber	0
+registry_numbers	+	D000098984	M000767707	RegistryNumber	0
+registry_numbers	+	D000099052	M0266138	RegistryNumber	5CLY6W2H1M
+registry_numbers	+	D000099053	M000767887	RegistryNumber	0
+registry_numbers	+	D000099054	M000767924	RegistryNumber	EC 2.4.1.223
+registry_numbers	+	D000099054	M000767924	RegistryNumber	EC 2.4.1.224
+registry_numbers	+	D000099058	M0274532	RegistryNumber	EC 2.4.1.224
+registry_numbers	+	D000099058	M0274532	RegistryNumber	EC 2.4.1.225
+registry_numbers	+	D000099065	M0265859	RegistryNumber	EC 2.4.1.224
+registry_numbers	+	D000099065	M0265859	RegistryNumber	EC 2.4.1.225
+registry_numbers	+	D000559	M0000875	RelatedRegistryNumber	txid8306
+registry_numbers	+	D001203	M0001795	RelatedRegistryNumber	txid5179
+registry_numbers	+	D001559	M000767448	RegistryNumber	0
+registry_numbers	+	D003883	M0006063	RelatedRegistryNumber	txid63399
+registry_numbers	+	D003883	M0006064	RelatedRegistryNumber	txid37238
+registry_numbers	+	D003883	M0514640	RelatedRegistryNumber	txid310491
+registry_numbers	+	D003932	M0006166	RelatedRegistryNumber	561-27-3
+registry_numbers	+	D003932	M0330523	RelatedRegistryNumber	8H672SHT8E
+registry_numbers	+	D009235	M0014387	RelatedRegistryNumber	txid435411
+registry_numbers	+	D011280	M000650135	RelatedRegistryNumber	S39XZ5QV8Y
+registry_numbers	+	D011280	M0017510	RelatedRegistryNumber	4406-37-5
+registry_numbers	+	D011280	M0017512	RelatedRegistryNumber	4406-35-3
+registry_numbers	+	D011280	M0367230	RelatedRegistryNumber	21788-58-9
+registry_numbers	+	D011280	M0367231	RelatedRegistryNumber	24557-99-1
+registry_numbers	+	D011280	M0367232	RelatedRegistryNumber	26961-00-2
+registry_numbers	+	D011280	M0367233	RelatedRegistryNumber	36027-63-1
+registry_numbers	+	D011280	M0367234	RelatedRegistryNumber	39845-99-3
+registry_numbers	+	D011280	M0367235	RelatedRegistryNumber	40135-22-6
+registry_numbers	+	D011280	M0367236	RelatedRegistryNumber	4469-03-8
+registry_numbers	+	D012455	M0019353	RelatedRegistryNumber	txid8320
+registry_numbers	+	D016285	M000767396	RegistryNumber	0
+registry_numbers	+	D018884	M000767711	RegistryNumber	txid35565
+registry_numbers	+	D018884	M0028243	RelatedRegistryNumber	txid35565
+registry_numbers	+	D019826	M0029428	RelatedRegistryNumber	81-25-4
+registry_numbers	+	D020050	M0029761	RelatedRegistryNumber	txid7507
+registry_numbers	+	D020050	M0029762	RelatedRegistryNumber	txid7505
+registry_numbers	+	D020058	M0029766	RelatedRegistryNumber	100-42-5
+registry_numbers	+	D020061	M0029769	RelatedRegistryNumber	txid121228
+registry_numbers	+	D020075	M0029788	RelatedRegistryNumber	txid5306
+registry_numbers	+	D020076	M0029790	RelatedRegistryNumber	txid5322
+registry_numbers	+	D020077	M0029792	RelatedRegistryNumber	txid206037
+registry_numbers	+	D020081	M0029801	RelatedRegistryNumber	txid5455
+registry_numbers	+	D020091	M0029819	RelatedRegistryNumber	txid4859
+registry_numbers	+	D020091	M0029820	RelatedRegistryNumber	txid39186
+registry_numbers	+	D020091	M0029821	RelatedRegistryNumber	txid34482
+registry_numbers	+	D020105	M0029839	RelatedRegistryNumber	78415-72-2
+registry_numbers	+	D020105	M0029840	RelatedRegistryNumber	9K8XR81MO8
+registry_numbers	+	D020106	M0029842	RelatedRegistryNumber	79-06-1
+registry_numbers	+	D020108	M0029846	RelatedRegistryNumber	65141-46-0
+registry_numbers	+	D020109	M0029847	RelatedRegistryNumber	103420-77-5
+registry_numbers	+	D020112	M0029850	RelatedRegistryNumber	62669-70-9
+registry_numbers	+	D020113	M0029852	RelatedRegistryNumber	77-09-8
+registry_numbers	+	D020117	M0029858	RelatedRegistryNumber	81098-60-4
+registry_numbers	+	D020122	M0029862	RelatedRegistryNumber	75-91-2
+registry_numbers	+	D020123	M0029863	RelatedRegistryNumber	53123-88-9
+registry_numbers	+	D020148	M0585209	RelatedRegistryNumber	556-45-6
+registry_numbers	+	D020155	M0029884	RelatedRegistryNumber	300-85-6
+registry_numbers	+	D020156	M0029886	RelatedRegistryNumber	69-72-7
+registry_numbers	+	D020160	M0029887	RelatedRegistryNumber	532-32-1
+registry_numbers	+	D020357	M0029994	RelatedRegistryNumber	txid971
+registry_numbers	+	D020358	M0029995	RelatedRegistryNumber	361-09-1
+registry_numbers	+	D020366	M0029998	RelatedRegistryNumber	80-62-6
+registry_numbers	+	D020376	M0444308	RelatedRegistryNumber	txid869
+registry_numbers	+	D020441	M0030085	RelatedRegistryNumber	txid58021
+registry_numbers	+	D020454	M0030120	RelatedRegistryNumber	txid29137
+registry_numbers	+	D020461	M0030132	RelatedRegistryNumber	txid100816
+registry_numbers	+	D029631	M000766389	RegistryNumber	txid290979
+registry_numbers	+	D029631	M0385072	RelatedRegistryNumber	txid290979
+registry_numbers	+	D029743	M0589085	RegistryNumber	txid173701
+registry_numbers	+	D030016	M000598546	RelatedRegistryNumber	txid42789
+registry_numbers	+	D030016	M0007490	RelatedRegistryNumber	txid12090
+registry_numbers	+	D030016	M000751146	RelatedRegistryNumber	txid2015550
+registry_numbers	+	D032488	M000767245	RegistryNumber	txid99814
+registry_numbers	+	D032488	M0400617	RelatedRegistryNumber	txid99814
+registry_numbers	+	D037462	M000767910	RegistryNumber	txid45396
+registry_numbers	+	D041964	M0005609	RelatedRegistryNumber	txid2762284
+registry_numbers	+	D041964	M000766435	RegistryNumber	txid2762284
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	39600-42-5
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	39600-55-0
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	39600-58-3
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	40465-64-3
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	40465-66-5
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	40465-67-6
+registry_numbers	-	D000097797	M0056912	RelatedRegistryNumber	40465-90-5
+registry_numbers	-	D000559	M0000874	RelatedRegistryNumber	txid8306
+registry_numbers	-	D001203	M0001793	RelatedRegistryNumber	txid5179
+registry_numbers	-	D003404	M0005300	CASN1Name	4H-Imidazol-4-one, 2-amino-1,5-dihydro-1-methyl-
+registry_numbers	-	D003633	M0005687	CASN1Name	Benzene, 1,1'-(dichloroethenylidene)bis(4-chloro-)
+registry_numbers	-	D003883	M0006062	RelatedRegistryNumber	txid310491
+registry_numbers	-	D003883	M0006062	RelatedRegistryNumber	txid37238
+registry_numbers	-	D003883	M0006062	RelatedRegistryNumber	txid63399
+registry_numbers	-	D003932	M0006166	RelatedRegistryNumber	1502-95-0 (HCl)
+registry_numbers	-	D003932	M0006166	RelatedRegistryNumber	561-27-3 (Heroin)
+registry_numbers	-	D003932	M0006166	RelatedRegistryNumber	8H672SHT8E
+registry_numbers	-	D007335	M0011435	RelatedRegistryNumber	9038-70-4 (somatomedin)
+registry_numbers	-	D009235	M0014386	RelatedRegistryNumber	txid435411
+registry_numbers	-	D011280	M0017509	RelatedRegistryNumber	21788-58-9
+registry_numbers	-	D011280	M0017509	RelatedRegistryNumber	24557-99-1
+registry_numbers	-	D011280	M0017509	RelatedRegistryNumber	26961-00-2
+registry_numbers	-	D011280	M0017509	RelatedRegistryNumber	36027-63-1
+registry_numbers	-	D011280	M0017509	RelatedRegistryNumber	39845-99-3
+registry_numbers	-	D011280	M0017509	RelatedRegistryNumber	40135-22-6
+registry_numbers	-	D011280	M0017509	RelatedRegistryNumber	4406-35-3
+registry_numbers	-	D011280	M0017509	RelatedRegistryNumber	4406-37-5
+registry_numbers	-	D011280	M0017509	RelatedRegistryNumber	4469-03-8
+registry_numbers	-	D011280	M0017509	RelatedRegistryNumber	S39XZ5QV8Y
+registry_numbers	-	D011883	M0018449	RelatedRegistryNumber	7440-14-4 (Radium)
+registry_numbers	-	D012455	M0019352	RelatedRegistryNumber	txid8320
+registry_numbers	-	D013002	M0020150	RegistryNumber	0
+registry_numbers	-	D016285	M0024894	RelatedRegistryNumber	78919-13-8 (Iloprost)
+registry_numbers	-	D017438	M0361919	RegistryNumber	0
+registry_numbers	-	D017819	M0026924	RelatedRegistryNumber	txid31155
+registry_numbers	-	D017819	M0026924	RelatedRegistryNumber	txid31156
+registry_numbers	-	D019826	M0029428	RelatedRegistryNumber	81-25-4 (Cholic Acid)
+registry_numbers	-	D020050	M0029760	RelatedRegistryNumber	txid7505
+registry_numbers	-	D020050	M0029760	RelatedRegistryNumber	txid7507
+registry_numbers	-	D020058	M0029766	RelatedRegistryNumber	100-42-5 (Styrene)
+registry_numbers	-	D020061	M0029768	RelatedRegistryNumber	txid121228
+registry_numbers	-	D020075	M0029789	RelatedRegistryNumber	txid5306
+registry_numbers	-	D020076	M0029791	RelatedRegistryNumber	txid5322
+registry_numbers	-	D020077	M0029793	RelatedRegistryNumber	txid206037
+registry_numbers	-	D020081	M0029802	RelatedRegistryNumber	txid5455
+registry_numbers	-	D020091	M0029818	RelatedRegistryNumber	txid34482
+registry_numbers	-	D020091	M0029818	RelatedRegistryNumber	txid39186
+registry_numbers	-	D020091	M0029818	RelatedRegistryNumber	txid4859
+registry_numbers	-	D020105	M0029839	RelatedRegistryNumber	78415-72-2 (Milrinone)
+registry_numbers	-	D020105	M0029839	RelatedRegistryNumber	9K8XR81MO8
+registry_numbers	-	D020106	M0029842	RelatedRegistryNumber	79-06-1 (Acrylamide)
+registry_numbers	-	D020108	M0029846	RelatedRegistryNumber	65141-46-0 (Nicorandil)
+registry_numbers	-	D020109	M0029847	RelatedRegistryNumber	103420-77-5 (Devazepide)
+registry_numbers	-	D020112	M0029850	RelatedRegistryNumber	62669-70-9 (Rhodamine 123)
+registry_numbers	-	D020113	M0029852	RelatedRegistryNumber	77-09-8 (Phenolphthalein)
+registry_numbers	-	D020117	M0029858	RelatedRegistryNumber	81098-60-4 (Cisapride)
+registry_numbers	-	D020122	M0029862	RelatedRegistryNumber	75-91-2 (tert-Butylhydroperoxide)
+registry_numbers	-	D020123	M0029863	RelatedRegistryNumber	53123-88-9 (Sirolimus)
+registry_numbers	-	D020148	M0029881	RelatedRegistryNumber	556-45-6
+registry_numbers	-	D020155	M0029884	RelatedRegistryNumber	300-85-6 (3-Hydroxybutyric Acid)
+registry_numbers	-	D020156	M0029886	RelatedRegistryNumber	69-72-7 (Salicylic Acid)
+registry_numbers	-	D020160	M0029887	RelatedRegistryNumber	532-32-1 (Sodium Benzoate)
+registry_numbers	-	D020357	M0029993	RelatedRegistryNumber	txid971
+registry_numbers	-	D020358	M0029995	RelatedRegistryNumber	361-09-1 (Sodium Cholate)
+registry_numbers	-	D020366	M0029998	RelatedRegistryNumber	80-62-6 (Methylmethacrylate)
+registry_numbers	-	D020376	M0030016	RelatedRegistryNumber	txid869
+registry_numbers	-	D020441	M0030084	RelatedRegistryNumber	txid58021
+registry_numbers	-	D020454	M0030121	RelatedRegistryNumber	txid29137
+registry_numbers	-	D020461	M0030130	RelatedRegistryNumber	txid100816
+registry_numbers	-	D029743	M0589086	RegistryNumber	txid173701
+registry_numbers	-	D030016	M0385628	RelatedRegistryNumber	txid12090
+registry_numbers	-	D030016	M0385628	RelatedRegistryNumber	txid2015550
+registry_numbers	-	D030016	M0385628	RelatedRegistryNumber	txid42789
+registry_numbers	-	D032487	M0400615	RelatedRegistryNumber	txid28980
+registry_numbers	-	D037462	M0412878	RelatedRegistryNumber	txid45395
+registry_numbers	-	D037462	M0412878	RelatedRegistryNumber	txid78581

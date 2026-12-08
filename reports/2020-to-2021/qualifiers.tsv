@@ -1,0 +1,41 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000069537	Adult Day Care Centers	J03, N02		MT
+D000071182	Autophagosomes	A11	GE	
+D000076624	Built Environment	N06	PX	
+D000076783	Adverse Childhood Experiences	I01	EH,PC,PX	ED,MT,OG,SD,ST
+D000078202	Systematic Reviews as Topic	L01	MT,ST	
+D000080424	Cytokine Release Syndrome	C23	CI	
+D000080442	Social Integration	F01	EH	
+D001523	Mental Disorders	F03		CN,EM,RT,VE
+D001751	Blade Implantation	E04, E06	ED	MI,PS,VI
+D002213	Capsid	A21		MI,PS,TR,VI
+D003758	Dental Implantation, Endosseous	E04, E06		MI,PS,VI
+D003759	Dental Implantation, Endosseous, Endodontic	E04, E06	ED	MI,PS,VI
+D005227	Fatty Acids	D10	DF	
+D005495	Folklore	I01, K01	PX	
+D006806	Human Rights	I01, N03	MT	EC,ED,IN,PX
+D009229	Mythology	I01, K01	HI	
+D009927	Tissue and Organ Procurement	N02	SD	
+D011553	Pseudomyxoma Peritonei	C04	BS,CH,SC,UL	
+D011652	Pulmonary Circulation	G09		ES
+D011991	Receptors, Virus	D12		DF
+D012938	Social Perception	F02	DE,EH,ES,PX	
+D013026	Space Flight	J01	PX	
+D014727	Vestibuloplasty	E04, E06	ED	
+D014759	Viral Envelope Proteins	D09, D12		DF
+D016299	Dental Implantation, Subperiosteal	E04, E06	ED	MI,PS,VI
+D018782	Maze Learning	F02		CL,ES
+D019022	Almshouses	I01, J03		MT
+D019065	Virus Assembly	G06		ES
+D020446	Fitness Centers	J03, N02		MT
+D020949	Usnea	B01		TU
+D021041	Placental Circulation	G09		ES
+D023642	Rudiviridae	B04	PH	
+D023801	Directly Observed Therapy	F01, N05	DE,PH,RE	AE,EC,HI,IS,LJ,MO,MT,NU,PX,SN,ST,TD,VE
+D025962	Septo-Optic Dysplasia	C10, C16		CN
+D052580	Muscle Stretching Exercises	E02, G11, I03	PH,PX	AE,CL,EC,ED,ES,HI,IS,LJ,MT,OG,SN,ST,TD
+D053586	Virus Internalization	G06		ES
+D054802	Molecular Imprinting	E05, J01	VE	ED,LJ,OG
+D055909	Magnetic Field Therapy	E02		DE,RE
+D056653	Rheumatoid Vasculitis	C05, C14, C17, C20	CO	
+D057893	Immediate Dental Implant Loading	E04, E06	ED	MI,PS,VI

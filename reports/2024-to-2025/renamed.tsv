@@ -1,0 +1,33 @@
+DescriptorUI	OldName	NewName	Categories	TreeNumbers
+D000024	Abortion, Criminal	Abortion, Illegal	I01	I01.198.240.089
+D000071076	Network Meta-Analysis	Network Meta-Analysis as Topic	E05	E05.318.370.500.501
+D000079262	Obesity, Maternal	Pregnancy in Obesity	C12, C18, C23	C12.050.703.417, C18.654.726.750.500.633, C23.888.144.699.500.125
+D000084002	Tinea cruris	Tinea Cruris	C01, C17	C01.150.703.302.720.745, C01.800.200.720.745, C17.800.174.640.500, C17.800.815.650.500, C17.800.838.208.883.608
+D000091182	Medicine, Persian	Medicine, Iranian Traditional	E02, I01	E02.190.488.708, I01.076.201.450.654.694
+D000095982	Channa punctatus	Channa punctata	B01	B01.050.150.900.493.105
+D003134	Commitment of Mentally Ill	Commitment of Persons with Psychiatric Disorders	F04, N03	F04.096.544.335.200, N03.706.535.351.200
+D003143	Communication Aids for Disabled	Communication Devices for People with Disabilities	E07	E07.796.250
+D003730	Dental Care for Disabled	Dental Care for Persons with Disabilities	E06, N02	E06.170.310, N02.421.240.190.230
+D004495	Education of Intellectually Disabled	Education of Persons with Intellectual Disabilities	F02, I02	F02.784.629.375, I02.233.213.400
+D005159	Health Care Facilities, Manpower, and Services	Health Care Facilities Workforce and Services	N02	N02
+D006233	Disabled Persons	Persons with Disabilities	M01	M01.150
+D013533	Surrogate Mothers	Gestational Carriers	F01, I01, M01	F01.829.263.875.892, I01.880.853.150.688.892, M01.620.892
+D014320	Trityl Compounds	Triphenylmethyl Compounds	D02	D02.455.426.559.389.884
+D014562	Urodela	Caudata	B01	B01.050.150.900.090.608
+D016440	Retraction of Publication	Retraction Notice	V01, V02	V01.775, V02.825
+D018190	Lymphatic Vessel Tumors	Neoplasm, Lymphatic Tissue	C04	C04.557.375
+D018222	Fibromatosis, Aggressive	Desmoid Tumors	C04	C04.557.450.565.590.340.410
+D019111	Condoms, Female	Single-Use Internal Condom	E07	E07.190.250.260
+D019986	Persons With Hearing Impairments	Persons with Hearing Disabilities	M01	M01.150.750
+D019987	Visually Impaired Persons	Persons with Visual Disabilities	M01	M01.150.850
+D019988	Disabled Children	Children with Disabilities	M01	M01.150.200
+D019989	Persons with Mental Disabilities	Persons with Intellectual Disabilities	M01	M01.150.600
+D028642	Mentally Ill Persons	Persons with Psychiatric Disorders	M01	M01.150.725
+D037841	Pregnant Women	Pregnant People	M01	M01.975.807
+D038901	Mental Retardation, X-Linked	X-Linked Intellectual Disability	C10, C16	C10.597.606.360.455, C16.320.322.500, C16.320.400.525
+D044468	Native Hawaiian or Other Pacific Islander	Native Hawaiian or Pacific Islander	M01	M01.270.906.750, M01.270.968.750, M01.686.477.625.594.625, M01.686.493.500.800.500
+D045908	Mpox (monkeypox)	Mpox, Monkeypox	C01, C22	C01.925.256.743.615, C22.735.750, C22.795.600
+D057829	Sex Reassignment Procedures	Gender-Affirming Procedures	E02, N04, N05	E02.906, N04.590.374.268.500, N05.300.361.500
+D057830	Sex Reassignment Surgery	Gender-Affirming Surgery	E02, E04, N04, N05	E02.906.500, E04.617.750, E04.950.449, N04.590.374.268.500.500, N05.300.361.500.500
+D060329	Education of Visually Disabled	Education of Persons with Visual Disabilities	I02	I02.233.213.500
+D060345	Education of Hearing Disabled	Education of Persons with Hearing Disabilities	I02	I02.233.213.199

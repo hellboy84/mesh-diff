@@ -1,0 +1,81 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000067450	Psychology, Sports	F04		TD
+D000069350	Telerehabilitation	E02, H02, L01, N02, N04		MT
+D000071064	Alert Fatigue, Health Personnel	C23, F01, N04, N05		EH
+D000071836	Professional Practice Gaps	N04, N05		MT
+D000072696	High-Intensity Interval Training	G11, I03		OG
+D000074823	One Health	N01		TD
+D000076663	Endurance Training	E02, G11, I03		OG
+D000081013	Suicide, Completed	F01, I01		PC
+D000085402	Gender Role	F01	EH,HI,PX,TD	
+D000085762	Physical Distancing	N06	EC,LJ,MT,PX,TD	
+D000090382	Prolonged Grief Disorder	F01, F03	BL,CF,CI,CL,CO,DG,DH,DI,DT,EC,EH,EN,EP,ET,GE,HI,IM,ME,MI,MO,NU,PA,PC,PP,PS,PX,RH,SU,TH,UR,VI	
+D000161	Acoustic Stimulation	E02, E05		OG
+D000529	Complementary Therapies	E02		OG
+D003190	Comprehensive Dental Care	N04		MT
+D003191	Comprehensive Health Care	N04		MT
+D003695	Delivery of Health Care	N04, N05		MT
+D004335	Drug and Narcotic Control	I01, N03, N04		TD
+D005081	Exercise Therapy	E02		OG
+D005192	Family Health	N01		TD
+D005653	Fund Raising	N03		MT
+D006302	Health Services Research	H01, N03, N05		MT
+D006694	Holistic Health	E02, K01, N01		TD
+D006705	Homeopathy	E02		OG
+D008405	Massage	E02		OG
+D008523	MEDLARS	L01		OG
+D008603	Mental Health	F02, N01		TD
+D009613	Nobel Prize	K01	HI	
+D009862	Online Systems	L01		OG
+D009909	Oral Health	N01		TD
+D010559	Personnel Management	N04		TD
+D010562	Personnel Staffing and Scheduling Information Systems	N04		OG
+D011320	Primary Health Care	N04		MT
+D011383	Progressive Patient Care	N04		MT
+D012064	Relaxation Therapy	E02, F04		OG
+D012423	Rural Health	N01		TD
+D013406	Suicide, Attempted	F01, I01		PC
+D013663	Teaching	I02		TD
+D014504	Urban Health	N01		TD
+D014943	Global Health	H02, N01		TD
+D016239	MEDLINE	L01		OG
+D016240	Grateful Med	L01		OG
+D016272	Occupational Health	N01		TD
+D017127	Glycation End Products, Advanced	D09, D23	DE	
+D017216	Telemedicine	H02, L01, N04		MT
+D017277	Drug Approval	E05, I01		SN
+D017387	Investigational New Drug Application	E05		SN
+D017749	Total Quality Management	N04, N05		MT
+D018802	Patient-Centered Care	N04		MT
+D018860	Sneddon Syndrome	C10, C14, C17		CN
+D018881	Suburban Health	N01		TD
+D019033	Delivery of Health Care, Integrated	N04, N05		MT
+D019112	Teleradiology	E05, H02, L01, N04		MT
+D019113	Telepathology	H02, L01, N04		MT
+D019114	Remote Consultation	L01, N04		MT
+D019982	Organizational Case Studies	N03, N05		MT
+D026201	Musculoskeletal Manipulations	E02		OG
+D026241	Exercise Movement Techniques	E02		OG
+D026301	Manipulation, Osteopathic	E02		OG
+D026421	Sensory Art Therapies	E02		OG
+D026441	Mind-Body Therapies	E02		OG
+D026443	Spiritual Therapies	E02		OG
+D029221	Faith Healing	E02		OG
+D039781	PubMed	L01		OG
+D054314	Drug Inverse Agonism	G07	EH,GE,IM,PH,RE	
+D054525	Minority Health	N01		TD
+D055097	Auriculotherapy	E02		OG
+D055812	Community-Based Participatory Research	H01, N05		MT
+D056736	Drug Recalls	I01, N04, N06		TD
+D056737	Safety-Based Drug Withdrawals	I01, N04, N06		TD
+D057186	Comparative Effectiveness Research	H01, N05		MT
+D057748	Mesotherapy	E02		OG
+D058014	Veterans Health	N01		TD
+D062526	Patient Navigation	N04		MT
+D063127	Secondary Care	N04, N05		MT
+D063128	Tertiary Healthcare	N04, N05		MT
+D064086	Medical Marijuana	D26	LJ	
+D064746	Therapy, Soft Tissue	E02		OG
+D064876	Safety-net Providers	N04		MT
+D065246	Culturally Competent Care	N04, N05		MT
+D065327	Circuit-Based Exercise	G11, I03		OG

@@ -1,0 +1,15 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000067757	Glucagon-Like Peptide-1 Receptor	D12		AG
+D000094902	Blood Banking	E02, E05, N02	IS	
+D000095488	Nicotine Replacement Therapy	E02		AE
+D000096482	Angiogenesis	G09	GE	AB,AH,CH,CY,DG,EM,EN,GD,IN,IR,ME,MI,PA,PP,PS,TR,UL,VI
+D005219	Father-Child Relations	F01	PX	
+D008426	Maternal Deprivation	F01	PX	
+D010287	Parent-Child Relations	F01	PX	
+D010333	Paternal Deprivation	F01	PX	
+D012801	Sibling Relations	F01	PX	
+D016901	Intergenerational Relations	F01	PX	
+D044463	Receptor, PAR-1	D09, D12		AI
+D055118	Medication Adherence	F01, N05		SN
+D057185	Sedentary Behavior	F01		EH
+D066330	Printing, Three-Dimensional	J01, L01	MT	

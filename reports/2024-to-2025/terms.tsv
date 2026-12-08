@@ -1,0 +1,712 @@
+DescriptorUI	Name	Categories	Change	Term
+D000047	Academies and Institutes	N03	+	Tank, Think
+D000047	Academies and Institutes	N03	+	Tanks, Think
+D000047	Academies and Institutes	N03	+	Think Tank
+D000047	Academies and Institutes	N03	+	Think Tanks
+D000067250	Psychiatric Rehabilitation	E02, H02, N02	+	Psychological Rehabilitation
+D000067250	Psychiatric Rehabilitation	E02, H02, N02	+	Rehabilitation, Social-Psychological
+D000067250	Psychiatric Rehabilitation	E02, H02, N02	+	Social Psychological Rehabilitation
+D000067250	Psychiatric Rehabilitation	E02, H02, N02	+	Social-Psychological Rehabilitation
+D000067250	Psychiatric Rehabilitation	E02, H02, N02	+	Social-Psychological Rehabilitations
+D000067250	Psychiatric Rehabilitation	E02, H02, N02	-	Cares, Psychosocial
+D000067570	Social Learning	F02	+	Learning Theories, Social
+D000067570	Social Learning	F02	+	Learning Theory, Social
+D000067570	Social Learning	F02	+	Social Learning Theories
+D000067570	Social Learning	F02	+	Social Learning Theory
+D000067570	Social Learning	F02	+	Theories, Social Learning
+D000067570	Social Learning	F02	+	Theory, Social Learning
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Enteric Microbiota
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Enteric Microbiotas
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Enteric Microflora Flora
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Enteric Microflora Floras
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Flora, Enteric Microflora
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Floras, Enteric Microflora
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	GI Microbiome
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	GI Microbiomes
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	GI Microflora
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	GI Microfloras
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microbiome, GI
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microbiomes, GI
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microbiota, Enteric
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microbiotas, Enteric
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microflora
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microflora Flora, Enteric
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microflora Floras, Enteric
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microflora, GI
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microfloras
+D000069196	Gastrointestinal Microbiome	G06, G16, N06	+	Microfloras, GI
+D000071076	Network Meta-Analysis as Topic	E05	+	Network Meta-Analysis as Topic
+D000071076	Network Meta-Analysis as Topic	E05	-	Meta-Analyses, Mixed Treatment
+D000071076	Network Meta-Analysis as Topic	E05	-	Meta-Analyses, Network
+D000071076	Network Meta-Analysis as Topic	E05	-	Meta-Analysis, Mixed Treatment
+D000071076	Network Meta-Analysis as Topic	E05	-	Meta-Analysis, Network
+D000071076	Network Meta-Analysis as Topic	E05	-	Mixed Treatment Meta Analysis
+D000071076	Network Meta-Analysis as Topic	E05	-	Mixed Treatment Meta-Analyses
+D000071076	Network Meta-Analysis as Topic	E05	-	Multiple Treatment Comparison Meta Analysis
+D000071076	Network Meta-Analysis as Topic	E05	-	Network Meta Analysis
+D000071076	Network Meta-Analysis as Topic	E05	-	Network Meta-Analyses
+D000071076	Network Meta-Analysis as Topic	E05	-	Network Meta-Analysis
+D000072339	Sexual and Gender Minorities	M01	+	Asexual
+D000072339	Sexual and Gender Minorities	M01	+	Asexuals
+D000072358	Work-Life Balance	I01, I03, N04	+	Conflict, Work-Family
+D000072358	Work-Life Balance	I01, I03, N04	+	Conflicts, Work-Family
+D000072358	Work-Life Balance	I01, I03, N04	+	Imbalance, Work Life
+D000072358	Work-Life Balance	I01, I03, N04	+	Imbalances, Work Life
+D000072358	Work-Life Balance	I01, I03, N04	+	Life Imbalance, Work
+D000072358	Work-Life Balance	I01, I03, N04	+	Life Imbalances, Work
+D000072358	Work-Life Balance	I01, I03, N04	+	Work Family Conflict
+D000072358	Work-Life Balance	I01, I03, N04	+	Work Life Imbalance
+D000072358	Work-Life Balance	I01, I03, N04	+	Work Life Imbalances
+D000072358	Work-Life Balance	I01, I03, N04	+	Work-Family Conflict
+D000072358	Work-Life Balance	I01, I03, N04	+	Work-Family Conflicts
+D000073278	Self-Management	N02	+	Program, Self-Management
+D000073278	Self-Management	N02	+	Self Management Programs
+D000073278	Self-Management	N02	+	Self-Management Program
+D000073278	Self-Management	N02	+	Self-Management Programs
+D000073397	Occupational Stress	C24, F01, F02	+	Job Strain
+D000073397	Occupational Stress	C24, F01, F02	+	Job Strains
+D000073397	Occupational Stress	C24, F01, F02	+	Occupational Strain
+D000073397	Occupational Stress	C24, F01, F02	+	Occupational Strains
+D000073397	Occupational Stress	C24, F01, F02	+	Strain, Job
+D000073397	Occupational Stress	C24, F01, F02	+	Strain, Occupational
+D000073397	Occupational Stress	C24, F01, F02	+	Strain, Work
+D000073397	Occupational Stress	C24, F01, F02	+	Work Strain
+D000073397	Occupational Stress	C24, F01, F02	+	Work Strains
+D000073397	Occupational Stress	C24, F01, F02	-	Stresses, Workplace
+D000074222	Rumination, Cognitive	F02	+	Brooding Rumination
+D000074222	Rumination, Cognitive	F02	+	Cognitive Perseveration
+D000074222	Rumination, Cognitive	F02	+	Perseverative Cognition
+D000074222	Rumination, Cognitive	F02	+	Reflective Rumination
+D000074222	Rumination, Cognitive	F02	+	Rumination, Brooding
+D000074222	Rumination, Cognitive	F02	+	Rumination, Reflective
+D000075923	Wildfires	G16, N06	+	Brushfire
+D000075923	Wildfires	G16, N06	+	Brushfires
+D000075923	Wildfires	G16, N06	+	Bush Fires
+D000075923	Wildfires	G16, N06	+	Bushfire
+D000075923	Wildfires	G16, N06	+	Bushfires
+D000075923	Wildfires	G16, N06	+	Fires, Wildland
+D000075923	Wildfires	G16, N06	-	Brush Fire
+D000075923	Wildfires	G16, N06	-	Fire, Brush
+D000075923	Wildfires	G16, N06	-	Fires, Brush
+D000076783	Adverse Childhood Experiences	I01	+	Abuse Experience, Early
+D000076783	Adverse Childhood Experiences	I01	+	Early Abuse Experience
+D000076783	Adverse Childhood Experiences	I01	+	Early Abuse Experiences
+D000076783	Adverse Childhood Experiences	I01	+	Experience, Early Abuse
+D000076783	Adverse Childhood Experiences	I01	-	Childhood Experiences, Adverse
+D000076783	Adverse Childhood Experiences	I01	-	Childhood Experiences, Traumatic
+D000076783	Adverse Childhood Experiences	I01	-	Experiences, Traumatic Childhood
+D000076783	Adverse Childhood Experiences	I01	-	Life Stresses, Early
+D000076783	Adverse Childhood Experiences	I01	-	Stresses, Early Life
+D000076783	Adverse Childhood Experiences	I01	-	Stresses, Early-Life
+D000076783	Adverse Childhood Experiences	I01	-	Traumas, Childhood
+D000077488	Data Science	L01	-	Analytic, Data
+D000077488	Data Science	L01	-	Analytics, Data
+D000077488	Data Science	L01	-	Data Analytic
+D000077488	Data Science	L01	-	Data Analytics
+D000077522	Clinical Trial, Veterinary	V03	+	Veterinary Clinical Trial
+D000078383	Conscientious Refusal to Treat	N04, N05	+	Conscientious Objection to Treat
+D000079262	Pregnancy in Obesity	C12, C18, C23	+	Pregnancy in Obesity
+D000080027	Cyclams	D02, D04	-	1,4,8,11-Tetraazacyclotetradecane
+D000080242	8-Hydroxy-2'-Deoxyguanosine	D03, D13	+	8-OHdG
+D000083342	Health Belief Model	E05	+	Health Beliefs
+D000083342	Health Belief Model	E05	+	Patient Beliefs
+D000084002	Tinea Cruris	C01, C17	+	Tinea Cruris
+D000084002	Tinea Cruris	C01, C17	-	Tinea cruris
+D000084803	Gender Equity	I01, N01	+	Gender Mainstreaming
+D000085202	Emotional Abuse	I01	+	Psychological Violence
+D000085202	Emotional Abuse	I01	+	Psychological Violences
+D000085202	Emotional Abuse	I01	+	Violence, Psychological
+D000085202	Emotional Abuse	I01	-	Abuses, Emotional
+D000085202	Emotional Abuse	I01	-	Abuses, Psychological
+D000088343	Respiratory Aerosols and Droplets	A12	+	Expiratory Aerosols
+D000088343	Respiratory Aerosols and Droplets	A12	+	Expiratory Droplets
+D000088343	Respiratory Aerosols and Droplets	A12	+	Infectious Respiratory Particle
+D000088343	Respiratory Aerosols and Droplets	A12	+	Infectious Respiratory Particles
+D000088343	Respiratory Aerosols and Droplets	A12	+	Particle, Infectious Respiratory
+D000088343	Respiratory Aerosols and Droplets	A12	+	Respiratory Particle, Infectious
+D000088343	Respiratory Aerosols and Droplets	A12	-	Aerosol, Respiratory
+D000088343	Respiratory Aerosols and Droplets	A12	-	Droplet, Respiratory
+D000088343	Respiratory Aerosols and Droplets	A12	-	Respiratory Droplets and Aerosols
+D000088662	Adolescent Mothers	F01, I01, M01	+	Mother, Teenager
+D000088662	Adolescent Mothers	F01, I01, M01	+	Mothers, Teenager
+D000088662	Adolescent Mothers	F01, I01, M01	+	Teenager Mother
+D000088662	Adolescent Mothers	F01, I01, M01	+	Teenager Mothers
+D000088662	Adolescent Mothers	F01, I01, M01	-	Mother, Teen
+D000091182	Medicine, Iranian Traditional	E02, I01	+	Iranian Medicine, Traditional
+D000091182	Medicine, Iranian Traditional	E02, I01	+	Iranian Medicines, Traditional
+D000091182	Medicine, Iranian Traditional	E02, I01	+	Medicine, Iranian Traditional
+D000091182	Medicine, Iranian Traditional	E02, I01	+	Medicine, Traditional Iranian
+D000091182	Medicine, Iranian Traditional	E02, I01	+	Medicines, Traditional Iranian
+D000091182	Medicine, Iranian Traditional	E02, I01	+	Traditional Iranian Medicine
+D000091182	Medicine, Iranian Traditional	E02, I01	+	Traditional Iranian Medicines
+D000091485	Social Structure	I01	+	Social System
+D000091485	Social Structure	I01	+	Social Systems
+D000091485	Social Structure	I01	+	System, Social
+D000091485	Social Structure	I01	-	Structures, Social
+D000091762	Ethnic and Racial Minorities	I01, M01, N01	+	BIPOC
+D000091762	Ethnic and Racial Minorities	I01, M01, N01	+	Black, Indigenous, and People of Color
+D000091762	Ethnic and Racial Minorities	I01, M01, N01	+	People of Color
+D000093102	Motorized Mobility Scooter	E07	-	Motorized Scooter
+D000093102	Motorized Mobility Scooter	E07	-	Motorized Scooters
+D000093102	Motorized Mobility Scooter	E07	-	Motorized, Scooter
+D000093102	Motorized Mobility Scooter	E07	-	Scooter Motorized
+D000093102	Motorized Mobility Scooter	E07	-	Scooter Motorizeds
+D000093102	Motorized Mobility Scooter	E07	-	Scooter, Motorized
+D000093102	Motorized Mobility Scooter	E07	-	Scooters, Motorized
+D000094024	Post-Acute COVID-19 Syndrome	C01, C08, C23	+	Post COVID-19 Syndrome
+D000094024	Post-Acute COVID-19 Syndrome	C01, C08, C23	+	Post-Acute COVID-19 Sequelae
+D000094024	Post-Acute COVID-19 Syndrome	C01, C08, C23	+	Post-COVID-19 Syndrome
+D000095225	East Asian People	M01	-	Chinese
+D000095225	East Asian People	M01	-	Japanese
+D000095225	East Asian People	M01	-	Koreans
+D000095494	Lacanian Theory	F02	+	Lacanian Psychoanalysis
+D000095494	Lacanian Theory	F02	+	Lacanianism
+D000095494	Lacanian Theory	F02	+	Psychoanalysis, Lacanian
+D000095494	Lacanian Theory	F02	-	Lacanian Theories
+D000095494	Lacanian Theory	F02	-	Theories, Lacanian
+D000097244	Percutaneous Collagen Induction	E02	-	Needling
+D000097573	Red Fluorescent Protein	D12	-	FP593
+D000097573	Red Fluorescent Protein	D12	-	drFP583
+D000097573	Red Fluorescent Protein	D12	-	ds red protein
+D000097573	Red Fluorescent Protein	D12	-	dsFP593
+D000097789	Glucagon-Like Peptide-1 Receptor Agonists	D27	+	Agonists, GLP-1
+D000097789	Glucagon-Like Peptide-1 Receptor Agonists	D27	+	Agonists, GLP-1R
+D000097789	Glucagon-Like Peptide-1 Receptor Agonists	D27	+	Agonists, GLP1
+D000097789	Glucagon-Like Peptide-1 Receptor Agonists	D27	+	Agonists, GLP1R
+D000097789	Glucagon-Like Peptide-1 Receptor Agonists	D27	+	GLP 1 Agonists
+D000097789	Glucagon-Like Peptide-1 Receptor Agonists	D27	+	GLP 1R Agonists
+D000097789	Glucagon-Like Peptide-1 Receptor Agonists	D27	+	GLP-1 Agonists
+D000097789	Glucagon-Like Peptide-1 Receptor Agonists	D27	+	GLP-1R Agonists
+D000097789	Glucagon-Like Peptide-1 Receptor Agonists	D27	+	GLP1 Agonists
+D000097789	Glucagon-Like Peptide-1 Receptor Agonists	D27	+	GLP1R Agonists
+D000097813	Coping Skills	F01, F04	+	Coping Potential
+D000097870	Geriatric Anesthesia	E03	-	Anesthesia, Geriatrics
+D000097870	Geriatric Anesthesia	E03	-	Anesthesias, Geriatrics
+D000097870	Geriatric Anesthesia	E03	-	Geriatrics Anesthesia
+D000097870	Geriatric Anesthesia	E03	-	Geriatrics Anesthesias
+D000529	Complementary Therapies	E02	+	Complementary Therapy
+D001288	Attention	F02	+	Concentration, Mental
+D001288	Attention	F02	+	Mental Concentration
+D001288	Attention	F02	-	Selective Attentions
+D001315	Australia	Z01	-	Christmas Island
+D001521	Behavior Therapy	F04	+	Behavior-Change Interventions
+D001521	Behavior Therapy	F04	+	Behavioral Counseling
+D001521	Behavior Therapy	F04	+	Behavioral Support
+D001521	Behavior Therapy	F04	+	Behavioral Techniques
+D001601	Bereavement	F01	+	Ambiguous Loss
+D001601	Bereavement	F01	+	Ambiguous Losses
+D001601	Bereavement	F01	+	Loss, Ambiguous
+D001601	Bereavement	F01	+	Losses, Ambiguous
+D001632	Bibenzyls	D02	+	1,2 Diphenylethane Compounds
+D001632	Bibenzyls	D02	+	1,2-Diphenylethane Compounds
+D001632	Bibenzyls	D02	+	Compounds, 1,2-Diphenylethane
+D001632	Bibenzyls	D02	+	Compounds, Dihydrostilbene
+D001632	Bibenzyls	D02	+	Dihydrostilbene Compounds
+D001759	Blastomycosis	C01, C08, C17	+	Blastomyces Infection
+D001759	Blastomycosis	C01, C08, C17	+	Blastomyces Infections
+D001759	Blastomycosis	C01, C08, C17	+	Blastomyces dermatitidis Infection
+D001759	Blastomycosis	C01, C08, C17	+	Blastomyces dermatitidis Infections
+D001759	Blastomycosis	C01, C08, C17	+	Infection, Blastomyces
+D001759	Blastomycosis	C01, C08, C17	+	Infection, Blastomyces dermatitidis
+D001942	Breast Feeding	F01, G07	+	Breast Feedings
+D001942	Breast Feeding	F01, G07	+	Chestfeeding
+D001942	Breast Feeding	F01, G07	+	Chestfeedings
+D002138	Calibration	E05	+	Calibration, Model
+D002138	Calibration	E05	+	Calibration, Sensor
+D002138	Calibration	E05	+	Calibrations, Sensor
+D002138	Calibration	E05	+	Model Calibration
+D002138	Calibration	E05	+	Model Calibrations
+D002138	Calibration	E05	+	Sensor Calibration
+D002138	Calibration	E05	+	Sensor Calibrations
+D003071	Cognition	F02	+	Insight
+D003071	Cognition	F02	+	Insights
+D003134	Commitment of Persons with Psychiatric Disorders	F04, N03	+	Commitment of Persons with Mental Illness
+D003134	Commitment of Persons with Psychiatric Disorders	F04, N03	+	Commitment of Persons with Psychiatric Disorders
+D003143	Communication Devices for People with Disabilities	E07	+	Communication Aids for Persons with Disabilities
+D003143	Communication Devices for People with Disabilities	E07	+	Communication Devices for People with Disabilities
+D003213	Conditioning, Psychological	F02	-	Social Learning Theories
+D003213	Conditioning, Psychological	F02	-	Social Learning Theory
+D003213	Conditioning, Psychological	F02	-	Theory, Social Learning
+D003404	Creatinine	D03	+	2-Amino-1-methyl-1,5-dihydro-4H-imidazol-4-one
+D003469	Culture	I01	+	Cultural Beliefs
+D003469	Culture	I01	-	Belief
+D003469	Culture	I01	-	Beliefs
+D003633	Dichlorodiphenyl Dichloroethylene	D02	+	Benzene, 1,1'-(dichloroethenylidene)bis(4-chloro-)
+D003730	Dental Care for Persons with Disabilities	E06, N02	+	Dental Care for Persons with Disabilities
+D003865	Depressive Disorder, Major	F03	+	Clinical Depression
+D003906	Developing Countries	I01	+	Countries, Developing
+D003906	Developing Countries	I01	+	Countries, Least Developed
+D003906	Developing Countries	I01	+	Countries, Less-Developed
+D003906	Developing Countries	I01	+	Countries, Lower-Middle-Income
+D003906	Developing Countries	I01	+	Countries, Under-Developed
+D003906	Developing Countries	I01	+	Country, Developing
+D003906	Developing Countries	I01	+	Developed Countries, Least
+D003906	Developing Countries	I01	+	Income Countries, Middle
+D003906	Developing Countries	I01	+	Income Country, Middle
+D003906	Developing Countries	I01	+	Nation, Developing
+D003906	Developing Countries	I01	+	Nations, Developing
+D003906	Developing Countries	I01	+	Nations, Less-Developed
+D003906	Developing Countries	I01	+	Nations, Third-World
+D003906	Developing Countries	I01	+	Nations, Under-Developed
+D003906	Developing Countries	I01	-	Country, Low Income
+D003906	Developing Countries	I01	-	Low Income Country
+D004434	Early Ambulation	E02	+	Early Mobilities
+D004434	Early Ambulation	E02	+	Early Mobility
+D004434	Early Ambulation	E02	+	Mobility, Early
+D004495	Education of Persons with Intellectual Disabilities	F02, I02	+	Education of Persons with Intellectual Disabilities
+D004631	Emergency Medical Service Communication Systems	N02	+	Emergency Medical Communication Centers
+D004992	Ethics, Medical	K01, N05	+	Clinical Pragmatism
+D004992	Ethics, Medical	K01, N05	+	Clinical Pragmatisms
+D004992	Ethics, Medical	K01, N05	+	Pragmatism, Clinical
+D004992	Ethics, Medical	K01, N05	+	Pragmatisms, Clinical
+D005159	Health Care Facilities Workforce and Services	N02	+	Health Care Facilities Workforce and Services
+D005159	Health Care Facilities Workforce and Services	N02	+	Health Care Facilities, Womanpower and Services
+D005201	Fantasy	F01, F02	+	Daydreaming, Maladaptive
+D005201	Fantasy	F01, F02	+	Daydreamings, Maladaptive
+D005201	Fantasy	F01, F02	+	Maladaptive Daydreaming
+D005201	Fantasy	F01, F02	+	Maladaptive Daydreamings
+D005201	Fantasy	F01, F02	-	Dream, Day
+D005997	Glycerylphosphorylcholine	D02, D09, D10	+	Glycerophosphocholine
+D006201	Hair Diseases	C17	+	Plica neuropathica
+D006201	Hair Diseases	C17	+	Plica neuropathicas
+D006201	Hair Diseases	C17	+	Plica polonica
+D006201	Hair Diseases	C17	+	neuropathica, Plica
+D006201	Hair Diseases	C17	+	neuropathicas, Plica
+D006280	Health Workforce	N02, N04, N05	+	Health Occupations Womanpower
+D006280	Health Workforce	N02, N04, N05	+	Health Womanpower
+D006280	Health Workforce	N02, N04, N05	+	Womanpower, Health
+D006280	Health Workforce	N02, N04, N05	+	Womanpower, Health Occupations
+D006708	Homicide	I01	+	Femicide
+D006708	Homicide	I01	+	Femicides
+D007116	Immunization, Passive	E02, E05	+	Immunizations, Passive
+D007116	Immunization, Passive	E02, E05	+	Passive Immunizations
+D007389	Internal-External Control	F01	+	Control Belief, External
+D007389	Internal-External Control	F01	+	Control Belief, Internal
+D007389	Internal-External Control	F01	+	Control Beliefs, External
+D007389	Internal-External Control	F01	+	Control Beliefs, Internal
+D007389	Internal-External Control	F01	+	External Control Belief
+D007389	Internal-External Control	F01	+	External Control Beliefs
+D007389	Internal-External Control	F01	+	Internal Control Belief
+D007389	Internal-External Control	F01	+	Internal Control Beliefs
+D007389	Internal-External Control	F01	-	Controls, External-Internal
+D007389	Internal-External Control	F01	-	Controls, Internal-External
+D007389	Internal-External Control	F01	-	Sense of Control
+D008059	Mucopolysaccharidosis I	C16, C17, C18	-	Mucopolysaccharidosis Is
+D008088	Listeriosis	C01	+	Infection, Listeria monocytogenes
+D008088	Listeriosis	C01	+	Listeria monocytogenes Infection
+D008088	Listeriosis	C01	+	Listeria monocytogenes Infections
+D008411	Chytridiomycota	B01	+	Chytrid
+D008411	Chytridiomycota	B01	+	Chytrid Fungus
+D008411	Chytridiomycota	B01	+	Chytrids
+D008411	Chytridiomycota	B01	+	Fungus, Chytrid
+D008428	Maternal Mortality	E05, N01, N06	+	Mortality, Pregnancy-Related
+D008428	Maternal Mortality	E05, N01, N06	+	Pregnancy Related Mortality
+D008428	Maternal Mortality	E05, N01, N06	+	Pregnancy-Related Mortality
+D008493	Medical Missions	I01	+	Medical Mission, Short-term
+D008493	Medical Missions	I01	+	Medical Missions, Short term
+D008493	Medical Missions	I01	+	Medical Missions, Short-term
+D008493	Medical Missions	I01	+	Mission, Short-term Medical
+D008493	Medical Missions	I01	+	Missions, Short-term Medical
+D008493	Medical Missions	I01	+	Short term Medical Missions
+D008493	Medical Missions	I01	+	Short-term Medical Mission
+D008493	Medical Missions	I01	+	Short-term Medical Missions
+D008515	Medicine, Ayurvedic	E02, I01	+	Panchakarma
+D008519	Medicine, Traditional	E02, I01	+	Healing, Traditional
+D008519	Medicine, Traditional	E02, I01	+	Traditional Healing
+D008849	Micronesia	Z01	-	Gilbert Islands
+D008849	Micronesia	Z01	-	Kiribati
+D009035	Mothers	F01, I01, M01	-	Club, Mothers'
+D009035	Mothers	F01, I01, M01	-	Clubs, Mothers'
+D009035	Mothers	F01, I01, M01	-	Mother Clubs
+D009035	Mothers	F01, I01, M01	-	Mother's Clubs
+D009035	Mothers	F01, I01, M01	-	Mothers Clubs
+D009035	Mothers	F01, I01, M01	-	Mothers' Club
+D009035	Mothers	F01, I01, M01	-	Mothers' Clubs
+D009042	Motivation	F01	-	Expectation
+D009042	Motivation	F01	-	Expectations
+D009051	Mountaineering	I03	+	Climbing, Rock
+D009051	Mountaineering	I03	+	Rock Climbing
+D009051	Mountaineering	I03	-	Mountaineerings
+D009198	Myiasis	C01	+	Flystrike
+D009198	Myiasis	C01	+	Flystrikes
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Acid Sphingomyelinase Deficient Niemann Pick Disease
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	+	Acid Sphingomyelinase-Deficient Niemann-Pick Disease
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	-	ASM-Deficient Niemann-Pick Diseases
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	-	Acid Sphingomyelinase deficient Niemann Pick Disease
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	-	Acid Sphingomyelinase-deficient Niemann-Pick Disease
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	-	Deficiencies, ASM
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	-	Deficiencies, Acid Sphingomyelinase
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	-	Diseases, ASM-Deficient Niemann-Pick
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	-	Niemann-Pick Diseases, ASM-Deficient
+D009542	Niemann-Pick Diseases	C10, C15, C16, C18	-	Sphingomyelinase Deficiencies, Acid
+D009917	Orbital Fractures	C10, C26	+	Blowout Fracture
+D009917	Orbital Fractures	C10, C26	+	Blowout Fractures
+D009917	Orbital Fractures	C10, C26	+	Fracture, Blowout
+D009917	Orbital Fractures	C10, C26	+	Fractures, Blowout
+D010166	Palliative Care	E02, N02	+	Care, Supportive
+D010166	Palliative Care	E02, N02	+	Cares, Supportive
+D010166	Palliative Care	E02, N02	+	Supportive Care
+D010166	Palliative Care	E02, N02	+	Supportive Cares
+D010375	Pedigree	E05	+	Genogram
+D010375	Pedigree	E05	+	Genograms
+D010698	Phobic Disorders	F03	-	Claustrophobia
+D010698	Phobic Disorders	F03	-	Phobia, School
+D010698	Phobic Disorders	F03	-	School Phobia
+D010698	Phobic Disorders	F03	-	Scolionophobia
+D010795	Phthalic Acids	D02	+	Phthalates
+D010795	Phthalic Acids	D02	-	Acids, Phthalic
+D010842	Pica	C23, F03	+	Pagophagia
+D010842	Pica	C23, F03	+	Trichophagia
+D011076	Polycarboxylate Cement	D05, D25, J01	+	Cements, Polycarboxylate
+D011076	Polycarboxylate Cement	D05, D25, J01	+	Cements, Zinc Polycarboxylate
+D011076	Polycarboxylate Cement	D05, D25, J01	+	Polycarboxylate Cements
+D011076	Polycarboxylate Cement	D05, D25, J01	+	Polycarboxylate Cements, Zinc
+D011076	Polycarboxylate Cement	D05, D25, J01	+	Zinc Polycarboxylate Cements
+D011422	Propionates	D02, D10	-	Acid, Propanoic
+D011422	Propionates	D02, D10	-	Propanoic Acid
+D011559	Pseudotumor Cerebri	C10	+	Fulminant Intracranial Hypertension
+D011559	Pseudotumor Cerebri	C10	+	Secondary Intracranial Hypertension
+D011584	Psychology	F04	-	Psychologist
+D011584	Psychology	F04	-	Psychologists
+D011615	Psychotherapy, Group	F04	+	Family Therapies, Multiple
+D011615	Psychotherapy, Group	F04	+	Family Therapy, Multiple
+D011615	Psychotherapy, Group	F04	+	Multi Family Therapy
+D011615	Psychotherapy, Group	F04	+	Multi-Family Therapies
+D011615	Psychotherapy, Group	F04	+	Multi-Family Therapy
+D011615	Psychotherapy, Group	F04	+	Multifamily Therapies
+D011615	Psychotherapy, Group	F04	+	Multifamily Therapy
+D011615	Psychotherapy, Group	F04	+	Multiple Family Therapies
+D011615	Psychotherapy, Group	F04	+	Multiple Family Therapy
+D011615	Psychotherapy, Group	F04	+	Therapies, Multi-Family
+D011615	Psychotherapy, Group	F04	+	Therapies, Multifamily
+D011615	Psychotherapy, Group	F04	+	Therapies, Multiple Family
+D011615	Psychotherapy, Group	F04	+	Therapy, Multi-Family
+D011615	Psychotherapy, Group	F04	+	Therapy, Multifamily
+D011615	Psychotherapy, Group	F04	+	Therapy, Multiple Family
+D012068	Religion and Medicine	K01	+	Religious and Spiritual Coping
+D012294	Rifamycins	D03, D04	-	Rifamycin
+D012294	Rifamycins	D03, D04	-	Rifomycin
+D013636	Tanzania	Z01	+	Dar es Salaam capital until 1996.
+D013636	Tanzania	Z01	+	Dodoma
+D014430	Twins, Monozygotic	M01	+	Diamniotic Twin, Monochorionic
+D014430	Twins, Monozygotic	M01	+	Monoamniotic Twin, Monochorionic
+D014430	Twins, Monozygotic	M01	+	Monochorionic Diamniotic Twin
+D014430	Twins, Monozygotic	M01	+	Monochorionic Diamniotic Twins
+D014430	Twins, Monozygotic	M01	+	Monochorionic Monoamniotic Twin
+D014430	Twins, Monozygotic	M01	+	Monochorionic Monoamniotic Twins
+D014430	Twins, Monozygotic	M01	+	Twin, Monochorionic Diamniotic
+D014430	Twins, Monozygotic	M01	+	Twin, Monochorionic Monoamniotic
+D014562	Caudata	B01	+	Newts and Salamanders
+D014562	Caudata	B01	+	Salamanders and Newts
+D014562	Caudata	B01	+	Urodele
+D014562	Caudata	B01	+	Urodeles
+D014770	Virilism	C23	+	Masculinization
+D014897	Spinal Muscular Atrophies of Childhood	C10, C16	-	HMN (Hereditary Motor Neuropathy) Proximal Type I
+D014897	Spinal Muscular Atrophies of Childhood	C10, C16	-	Proximal Hereditary Motor Neuropathy Type I
+D015201	Meta-Analysis as Topic	E05, N05, N06	-	Data Pooling
+D015201	Meta-Analysis as Topic	E05, N05, N06	-	Data Poolings
+D015417	Hereditary Sensory and Motor Neuropathy	C10, C16	+	HMN (Hereditary Motor Neuropathy) Proximal Type I
+D015417	Hereditary Sensory and Motor Neuropathy	C10, C16	+	Proximal Hereditary Motor Neuropathy Type I
+D015419	Spastic Paraplegia, Hereditary	C10, C16	+	Autosomal Recessive Spastic Paraplegia
+D015419	Spastic Paraplegia, Hereditary	C10, C16	+	Spastic Paraplegia Type 5A, Recessive
+D015438	Health Behavior	F01	+	Behavior, Health-Promoting
+D015438	Health Behavior	F01	+	Behavior, Health-Seeking
+D015438	Health Behavior	F01	+	Health Promoting Behaviors
+D015438	Health Behavior	F01	+	Health Seeking Behavior
+D015438	Health Behavior	F01	+	Health-Promoting Behavior
+D015438	Health Behavior	F01	+	Health-Promoting Behaviors
+D015438	Health Behavior	F01	+	Health-Seeking Behavior
+D015438	Health Behavior	F01	+	Health-Seeking Behaviors
+D015438	Health Behavior	F01	-	Behavior, Health
+D015438	Health Behavior	F01	-	Behaviors, Health
+D015438	Health Behavior	F01	-	Behaviors, Health-Related
+D015509	Developmental Biology	H01	+	Evolutionary Developmental Biology
+D015865	Racquet Sports	I03	+	Squashs (Sport)
+D015865	Racquet Sports	I03	-	Lacrosse
+D016116	Piebaldism	C16, C17, C18	+	Piebald Traits
+D016116	Piebaldism	C16, C17, C18	+	Trait, Piebald
+D016116	Piebaldism	C16, C17, C18	+	Traits, Piebald
+D016265	Conflict of Interest	K01, N05	+	Conflicts of Interest
+D016285	Iloprost	D10, D23	+	Aurlumyn
+D016440	Retraction Notice	V01, V02	+	Notice of Retraction
+D016440	Retraction Notice	V01, V02	+	Retraction Notice
+D016440	Retraction Notice	V01, V02	+	Retraction Statement
+D016440	Retraction Notice	V01, V02	+	Statement of Retraction
+D017065	Practice Guideline	V02	+	Clinical Guideline
+D017065	Practice Guideline	V02	+	Intervention Guideline
+D017065	Practice Guideline	V02	+	Therapeutic Guideline
+D017065	Practice Guideline	V02	+	Treatment Guideline
+D017281	Cost of Illness	N03, N05, N06	+	Burden, Pill
+D017281	Cost of Illness	N03, N05, N06	+	Burden, Therapeutic
+D017281	Cost of Illness	N03, N05, N06	+	Pill Burden
+D017281	Cost of Illness	N03, N05, N06	+	Therapeutic Burden
+D017281	Cost of Illness	N03, N05, N06	+	Therapeutic Burdens
+D017438	Bisphenol A-Glycidyl Methacrylate	D02, D05, D25, J01	-	Delton
+D017495	Hyperpigmentation	C17	+	Hyperpigmentation, Post-Inflammatory
+D017495	Hyperpigmentation	C17	+	Hyperpigmentations, Post-Inflammatory
+D017495	Hyperpigmentation	C17	+	Post Inflammatory Hyperpigmentation
+D017495	Hyperpigmentation	C17	+	Post-Inflammatory Hyperpigmentation
+D017533	Marital Status	F01, I01, N01	+	Currently Married
+D017533	Marital Status	F01, I01, N01	+	Ever Married
+D017533	Marital Status	F01, I01, N01	+	Married, Currently
+D017819	Viperidae	B01	-	Bushmaster
+D017819	Viperidae	B01	-	Bushmasters
+D018153	Czech Republic	Z01	+	Bohemia
+D018153	Czech Republic	Z01	+	Czechia
+D018153	Czech Republic	Z01	+	Moravia
+D018190	Neoplasm, Lymphatic Tissue	C04	+	Neoplasm, Lymphatic Tissue
+D018190	Neoplasm, Lymphatic Tissue	C04	-	Lymphatic Vessel Tumor
+D018190	Neoplasm, Lymphatic Tissue	C04	-	Tumor, Lymphatic Vessel
+D018190	Neoplasm, Lymphatic Tissue	C04	-	Tumors, Lymphatic Vessel
+D018222	Desmoid Tumors	C04	+	Deep Fibromatose
+D018222	Desmoid Tumors	C04	+	Deep Fibromatoses
+D018222	Desmoid Tumors	C04	+	Deep Fibromatosis
+D018222	Desmoid Tumors	C04	+	Desmoid Fibromatoses
+D018222	Desmoid Tumors	C04	+	Desmoid Fibromatosis
+D018222	Desmoid Tumors	C04	+	Desmoid Tumor
+D018222	Desmoid Tumors	C04	+	Desmoid Tumors
+D018222	Desmoid Tumors	C04	+	Desmoid type Fibromatosis
+D018222	Desmoid Tumors	C04	+	Desmoid-type Fibromatoses
+D018222	Desmoid Tumors	C04	+	Desmoid-type Fibromatosis
+D018222	Desmoid Tumors	C04	+	Extra Abdominal Desmoid Tumor
+D018222	Desmoid Tumors	C04	+	Fibromatose, Deep
+D018222	Desmoid Tumors	C04	+	Fibromatoses, Deep
+D018222	Desmoid Tumors	C04	+	Fibromatoses, Desmoid
+D018222	Desmoid Tumors	C04	+	Fibromatoses, Desmoid-type
+D018222	Desmoid Tumors	C04	+	Fibromatoses, Musculoaponeurotic
+D018222	Desmoid Tumors	C04	+	Fibromatosis, Deep
+D018222	Desmoid Tumors	C04	+	Fibromatosis, Desmoid
+D018222	Desmoid Tumors	C04	+	Fibromatosis, Desmoid-type
+D018222	Desmoid Tumors	C04	+	Fibromatosis, Musculoaponeurotic
+D018222	Desmoid Tumors	C04	+	Musculoaponeurotic Fibromatoses
+D018222	Desmoid Tumors	C04	+	Musculoaponeurotic Fibromatosis
+D018222	Desmoid Tumors	C04	+	Tumor, Desmoid
+D018222	Desmoid Tumors	C04	+	Tumors, Desmoid
+D018222	Desmoid Tumors	C04	-	Desmoid
+D018222	Desmoid Tumors	C04	-	Desmoids
+D018810	Magnetic Resonance Angiography	E01	+	Contrast Enhanced MRA
+D018810	Magnetic Resonance Angiography	E01	+	Enhanced MRA, Contrast
+D018810	Magnetic Resonance Angiography	E01	+	MRA, Contrast Enhanced
+D018810	Magnetic Resonance Angiography	E01	+	MRA, Time-of-Flight
+D018810	Magnetic Resonance Angiography	E01	+	MRAs, Time-of-Flight
+D018810	Magnetic Resonance Angiography	E01	+	TOF MRA
+D018810	Magnetic Resonance Angiography	E01	+	TOF-MRA
+D018810	Magnetic Resonance Angiography	E01	+	TOF-MRAs
+D018810	Magnetic Resonance Angiography	E01	+	Time Of Flight (TOF) MRA
+D018810	Magnetic Resonance Angiography	E01	+	Time Of Flight MRA
+D018810	Magnetic Resonance Angiography	E01	+	Time-of-Flight MRA
+D018810	Magnetic Resonance Angiography	E01	+	Time-of-Flight MRAs
+D018810	Magnetic Resonance Angiography	E01	-	MRI, Perfusion Weighted
+D018810	Magnetic Resonance Angiography	E01	-	Perfusion Magnetic Resonance Imaging
+D018810	Magnetic Resonance Angiography	E01	-	Perfusion Weighted MRI
+D018870	Endoplasmic Reticulum, Rough	A11	+	ER, Rough
+D018870	Endoplasmic Reticulum, Rough	A11	+	ERs, Rough
+D018870	Endoplasmic Reticulum, Rough	A11	+	Rough ER
+D018870	Endoplasmic Reticulum, Rough	A11	+	Rough ERs
+D018884	Ixodes	B01	+	Ixodes cookei
+D019986	Persons with Hearing Disabilities	M01	+	Deaf and Hard of Hearing Persons
+D019986	Persons with Hearing Disabilities	M01	+	Persons with Hearing Disabilities
+D019986	Persons with Hearing Disabilities	M01	-	Deaf Person
+D019986	Persons with Hearing Disabilities	M01	-	Disabled Persons, Hearing
+D019986	Persons with Hearing Disabilities	M01	-	Hearing Disabled Person
+D019986	Persons with Hearing Disabilities	M01	-	Hearing Impaired Person
+D019986	Persons with Hearing Disabilities	M01	-	Person, Deaf
+D019986	Persons with Hearing Disabilities	M01	-	Person, Hearing Disabled
+D019986	Persons with Hearing Disabilities	M01	-	Person, Hearing Impaired
+D019986	Persons with Hearing Disabilities	M01	-	Persons, Deaf
+D019986	Persons with Hearing Disabilities	M01	-	Persons, Hearing Disabled
+D019986	Persons with Hearing Disabilities	M01	-	Persons, Hearing Impaired
+D019987	Persons with Visual Disabilities	M01	+	Persons with Visual Disabilities
+D019988	Children with Disabilities	M01	+	Child, Handicapped
+D019988	Children with Disabilities	M01	+	Handicapped Child
+D019989	Persons with Intellectual Disabilities	M01	+	Persons with Intellectual Disabilities
+D020177	Idiopathic Hypersomnia	C10, F03	+	Inertia, Sleep
+D020177	Idiopathic Hypersomnia	C10, F03	+	Inertias, Sleep
+D020177	Idiopathic Hypersomnia	C10, F03	+	Sleep Inertia
+D020177	Idiopathic Hypersomnia	C10, F03	+	Sleep Inertias
+D020247	Myofunctional Therapy	E02, E06	+	F.O.T.T.
+D020247	Myofunctional Therapy	E02, E06	+	Facial-Oral Tract Therapy
+D020389	Muscular Dystrophy, Emery-Dreifuss	C05, C10, C16	+	Myopathy, Hyaline Body, Autosomal Dominant
+D020389	Muscular Dystrophy, Emery-Dreifuss	C05, C10, C16	+	Myopathy, Myosin Storage
+D020389	Muscular Dystrophy, Emery-Dreifuss	C05, C10, C16	+	Myosin Storage Myopathies
+D020389	Muscular Dystrophy, Emery-Dreifuss	C05, C10, C16	+	Myosin Storage Myopathy
+D020389	Muscular Dystrophy, Emery-Dreifuss	C05, C10, C16	+	Storage Myopathy, Myosin
+D020402	Medical Savings Accounts	N03	+	Flexible Spending Accounts
+D020878	Device Removal	E04	+	Device Extraction
+D020878	Device Removal	E04	+	Device Retrieval
+D020878	Device Removal	E04	+	Extraction, Device
+D020878	Device Removal	E04	+	Extraction, Implant
+D020878	Device Removal	E04	+	Implant Extraction
+D020878	Device Removal	E04	+	Implant Removal
+D020878	Device Removal	E04	+	Implant Retrieval
+D020878	Device Removal	E04	+	Removal, Implant
+D020878	Device Removal	E04	+	Retrieval, Device
+D020878	Device Removal	E04	+	Retrieval, Implant
+D020878	Device Removal	E04	-	Device Removals
+D020878	Device Removal	E04	-	Removals, Device
+D023822	Tissue Engineering	E05	+	Biofabrication
+D023822	Tissue Engineering	E05	+	Biofabrications
+D027641	Laughter Therapy	E02	+	Clown Therapies
+D027641	Laughter Therapy	E02	+	Clown Therapy
+D027641	Laughter Therapy	E02	+	Therapies, Clown
+D027641	Laughter Therapy	E02	+	Therapy, Clown
+D028642	Persons with Psychiatric Disorders	M01	+	Mental Patient
+D028642	Persons with Psychiatric Disorders	M01	+	Patient, Mental
+D028642	Persons with Psychiatric Disorders	M01	+	Patients, Mental
+D028642	Persons with Psychiatric Disorders	M01	+	Persons with Mentai Illness
+D028642	Persons with Psychiatric Disorders	M01	+	Persons with Mental Disorders
+D028642	Persons with Psychiatric Disorders	M01	+	Persons with Psychiatric Disorders
+D028642	Persons with Psychiatric Disorders	M01	-	Ill, Mentally
+D029631	Sapindaceae	B01	+	Nephelium mutabiles
+D029631	Sapindaceae	B01	+	mutabile, Nephelium
+D029631	Sapindaceae	B01	+	mutabiles, Nephelium
+D031424	Liriope Plant	B01	+	Big Blue Lilyturf
+D031424	Liriope Plant	B01	+	Big Blue Lilyturfs
+D031424	Liriope Plant	B01	+	Lilyturf, Big Blue
+D031424	Liriope Plant	B01	+	Liriope platyphylla
+D032487	Sequoia	B01	+	California Redwood
+D032487	Sequoia	B01	+	Coast Redwood
+D032487	Sequoia	B01	+	Coast Redwoods
+D032487	Sequoia	B01	+	Redwood, California
+D032487	Sequoia	B01	+	Redwood, Coast
+D032487	Sequoia	B01	+	Sequoia sempervirens
+D032487	Sequoia	B01	+	Taxodium sempervirens
+D032488	Sequoiadendron	B01	+	Sequoiadendron giganteum
+D032488	Sequoiadendron	B01	+	Wellingtonia gigantea
+D032488	Sequoiadendron	B01	-	Sequoiadendrons
+D033283	Patient Access to Records	I01, N03	+	Note, Open
+D033283	Patient Access to Records	I01, N03	+	Notes, Open
+D033283	Patient Access to Records	I01, N03	+	Open Note
+D033283	Patient Access to Records	I01, N03	+	Open Notes
+D033283	Patient Access to Records	I01, N03	+	OpenNote
+D033283	Patient Access to Records	I01, N03	+	OpenNotes
+D034462	Dissent and Disputes	F01, F02	+	Conflict, Interpersonal
+D034462	Dissent and Disputes	F01, F02	+	Conflicts, Interpersonal
+D034462	Dissent and Disputes	F01, F02	+	Dissents, Political
+D034462	Dissent and Disputes	F01, F02	+	Interpersonal Conflict
+D034462	Dissent and Disputes	F01, F02	+	Interpersonal Conflicts
+D034462	Dissent and Disputes	F01, F02	+	Political Dissents
+D037462	Cubozoa	B01	+	Chironex fleckeri
+D037462	Cubozoa	B01	-	Box Jellyfishs
+D037462	Cubozoa	B01	-	Carybdeas
+D037462	Cubozoa	B01	-	Chironices
+D037462	Cubozoa	B01	-	Cubozoas
+D037462	Cubozoa	B01	-	Jellyfishs, Box
+D037462	Cubozoa	B01	-	Wasps, Sea
+D037841	Pregnant People	M01	+	People, Pregnant
+D037841	Pregnant People	M01	+	Pregnant People
+D037841	Pregnant People	M01	+	Pregnant Peoples
+D037841	Pregnant People	M01	+	Pregnant Person
+D038062	Upper Extremity Deformities, Congenital	C05, C16	+	Congenital Hand and Upper-Limb Anomalies
+D038062	Upper Extremity Deformities, Congenital	C05, C16	+	Congenital Hand and Upper-Limb Anomaly
+D038062	Upper Extremity Deformities, Congenital	C05, C16	+	Congenital Upper Extremity Deformities
+D038062	Upper Extremity Deformities, Congenital	C05, C16	+	Congenital Upper Limb Difference
+D038062	Upper Extremity Deformities, Congenital	C05, C16	+	Congenital Upper Limb Differences
+D038062	Upper Extremity Deformities, Congenital	C05, C16	+	Upper Limb Difference, Congenital
+D038901	X-Linked Intellectual Disability	C10, C16	+	Disabilities, X-Linked Intellectual
+D038901	X-Linked Intellectual Disability	C10, C16	+	Disability, X-Linked Intellectual
+D038901	X-Linked Intellectual Disability	C10, C16	+	Intellectual Disabilities, X-Linked
+D038901	X-Linked Intellectual Disability	C10, C16	+	Intellectual Disability, X-Linked
+D038901	X-Linked Intellectual Disability	C10, C16	+	X Linked Intellectual Disability
+D038901	X-Linked Intellectual Disability	C10, C16	+	X-Linked Intellectual Disabilities
+D038901	X-Linked Intellectual Disability	C10, C16	+	X-Linked Intellectual Disability
+D043844	Crown Ethers	D02, D04	-	Crown Ethers, Aza-Oxa
+D043844	Crown Ethers	D02, D04	-	Crown Ethers, Oxa-Thia
+D043844	Crown Ethers	D02, D04	-	Ether, Crown
+D043844	Crown Ethers	D02, D04	-	Ethers, Aza-Oxa Crown
+D043844	Crown Ethers	D02, D04	-	Ethers, Crown
+D043844	Crown Ethers	D02, D04	-	Ethers, Oxa-Thia Crown
+D044468	Native Hawaiian or Pacific Islander	M01	+	Native Hawaiian or Pacific Islander
+D044483	Intestinal Polyposis	C06	-	Cronkhite-Canada Syndrome
+D044483	Intestinal Polyposis	C06	-	Polyposis, Skin Pigmentation, Alopecia, And Fingernail Changes
+D045908	Mpox, Monkeypox	C01, C22	+	MPOXs
+D045908	Mpox, Monkeypox	C01, C22	+	MPOXs, Monkeypox
+D045908	Mpox, Monkeypox	C01, C22	+	MPOXs, Monkeypoxs
+D045908	Mpox, Monkeypox	C01, C22	+	Monkey Poxs
+D045908	Mpox, Monkeypox	C01, C22	+	Monkeypoxs
+D045908	Mpox, Monkeypox	C01, C22	+	Mpox
+D045908	Mpox, Monkeypox	C01, C22	+	Mpox, Monkeypox
+D047248	Crown Compounds	D04	-	Compounds, Aza Crown
+D047248	Crown Compounds	D04	-	Compounds, Aza-Thia Crown
+D047248	Crown Compounds	D04	-	Compounds, Crown
+D047248	Crown Compounds	D04	-	Compounds, Thia Crown
+D047248	Crown Compounds	D04	-	Crown Compounds, Aza
+D047248	Crown Compounds	D04	-	Crown Compounds, Aza-Thia
+D047248	Crown Compounds	D04	-	Crown Compounds, Thia
+D054541	Family Conflict	F01	-	Currently Married
+D054541	Family Conflict	F01	-	Ever Married
+D054541	Family Conflict	F01	-	Married, Currently
+D054648	Protein Phosphatase 2	D08, D12	+	Protein Phosphatase 2A, Regulatory Subunit A, alpha Isoform
+D054648	Protein Phosphatase 2	D08, D12	-	Protein Phosphatase 2A, Regulatory Subunit A , alpha Isoform
+D055118	Medication Adherence	F01, N05	+	Adherence, Prescription
+D055118	Medication Adherence	F01, N05	+	Prescription Adherence
+D055118	Medication Adherence	F01, N05	+	Prescription Adherences
+D055656	Prescriptions	N02	+	Medical Regimen
+D055656	Prescriptions	N02	+	Medical Regimens
+D055656	Prescriptions	N02	+	Medication Regimen
+D055656	Prescriptions	N02	+	Medication Regimens
+D055656	Prescriptions	N02	+	Prescribed Regimen
+D055656	Prescriptions	N02	+	Prescribed Regimens
+D055656	Prescriptions	N02	+	Regimen, Medical
+D055656	Prescriptions	N02	+	Regimen, Medication
+D055656	Prescriptions	N02	+	Regimen, Prescribed
+D055656	Prescriptions	N02	+	Regimens, Medication
+D055656	Prescriptions	N02	-	Prescriptions, Non Drug
+D055874	Extreme Heat	G16, N06	+	Extreme Heat Wave
+D055874	Extreme Heat	G16, N06	+	Extreme Heat Waves
+D055874	Extreme Heat	G16, N06	+	Heat Wave, Extreme
+D055874	Extreme Heat	G16, N06	+	Heat Waves, Extreme
+D055874	Extreme Heat	G16, N06	+	Waves, Extreme Heat
+D056784	Leukoencephalopathies	C10	+	Leukoencephalopathy VWM1
+D056784	Leukoencephalopathies	C10	+	Leukoencephalopathy VWM5
+D056784	Leukoencephalopathies	C10	+	Leukoencephalopathy With Vanishing White Matter 1
+D056784	Leukoencephalopathies	C10	+	Leukoencephalopathy With Vanishing White Matter 5
+D057187	Independent Living	I03, N01, N06	-	Aging in Place
+D057187	Independent Living	I03, N01, N06	-	Community Dwelling
+D057187	Independent Living	I03, N01, N06	-	Dwelling, Community
+D057187	Independent Living	I03, N01, N06	-	Dwellings, Community
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Affirmation Procedure, Gender
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Affirmation Procedures, Gender
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Affirming Procedure, Gender
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Affirming Procedures, Gender
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Gender Affirmation Procedure
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Gender Affirmation Procedures
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Gender Affirming Procedure
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Gender Affirming Procedures
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Gender-Affirming Procedures
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Procedure, Gender Affirmation
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Procedure, Gender Affirming
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Procedures, Gender Affirmation
+D057829	Gender-Affirming Procedures	E02, N04, N05	+	Procedures, Gender Affirming
+D057830	Gender-Affirming Surgery	E02, E04, N04, N05	+	Gender-Affirmation Surgery
+D057830	Gender-Affirming Surgery	E02, E04, N04, N05	-	Gender-Affirming Surgeries
+D057830	Gender-Affirming Surgery	E02, E04, N04, N05	-	Sex Change Surgeries
+D057830	Gender-Affirming Surgery	E02, E04, N04, N05	-	Sex Change Surgery
+D057830	Gender-Affirming Surgery	E02, E04, N04, N05	-	Sex Reassignment Surgeries
+D057830	Gender-Affirming Surgery	E02, E04, N04, N05	-	Surgeries, Gender-Affirming
+D057830	Gender-Affirming Surgery	E02, E04, N04, N05	-	Surgery, Gender-Affirming
+D059865	Endoplasmic Reticulum Stress	G04	+	ER Stress
+D059865	Endoplasmic Reticulum Stress	G04	+	ER Stresses
+D059865	Endoplasmic Reticulum Stress	G04	+	Stress, ER
+D059865	Endoplasmic Reticulum Stress	G04	+	Stresses, ER
+D060329	Education of Persons with Visual Disabilities	I02	+	Education of Persons with Visual Disabilities
+D060345	Education of Persons with Hearing Disabilities	I02	+	Education of Persons with Hearing Disabilities
+D060388	Support Vector Machine	G17, L01	-	Machines, Support Vector
+D060388	Support Vector Machine	G17, L01	-	Networks, Support Vector
+D060388	Support Vector Machine	G17, L01	-	Vector Machines, Support
+D060388	Support Vector Machine	G17, L01	-	Vector Networks, Support
+D062207	Brain-Computer Interfaces	E07	+	Interface Technologies, Neural
+D062207	Brain-Computer Interfaces	E07	+	Interface Technology, Neural
+D062207	Brain-Computer Interfaces	E07	+	Neural Interface Technologies
+D062207	Brain-Computer Interfaces	E07	+	Neural Interface Technology
+D062207	Brain-Computer Interfaces	E07	+	Technologies, Neural Interface
+D062207	Brain-Computer Interfaces	E07	+	Technology, Neural Interface
+D063129	Parental Death	C23, I01	-	Death, Paternal
+D063129	Parental Death	C23, I01	-	Deaths, Paternal
+D063129	Parental Death	C23, I01	-	Paternal Death
+D063129	Parental Death	C23, I01	-	Paternal Deaths
+D064209	Phytochemicals	D23	+	Biologically Active Compounds, Plant
+D064209	Phytochemicals	D23	-	Biologically Active Coumpounds, Plant
+D064866	Mindfulness	F02, F04	+	Meditation, Mindfulness
+D064866	Mindfulness	F02, F04	+	Mindfulness Meditation
+D064866	Mindfulness	F02, F04	+	Mindfulness Meditations

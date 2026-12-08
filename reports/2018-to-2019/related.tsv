@@ -1,0 +1,50 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000068580	Varenicline	D03		Tobacco Use Cessation Products
+D000068818	Cetuximab	D12	ErbB Receptors	Receptor, Epidermal Growth Factor
+D000072669	Gene Editing	E05	CRISPR-Associated Protein 9	
+D000073847	Smoking, Non-Tobacco Products	F01	Heroin Dependence	
+D000074285	Smokers	M01	Ex-Smokers; Non-Smokers	
+D000464	Alginates	D09		Dental Impression Materials
+D000949	Histocompatibility Antigens Class II	D12, D23	Genes, MHC Class II	
+D001335	Vehicle Emissions	D20	Traffic-Related Pollution	
+D002045	Bupivacaine	D02	Ropivacaine	
+D003561	Cytarabine	D03, D13	Decitabine	
+D003724	Dental Arch	A02, A14	Stomatognathic System	
+D004815	Epidermal Growth Factor	D06, D12, D23	ErbB Receptors	Receptor, Epidermal Growth Factor
+D005080	Exercise Test	E01, E05	Physical Fitness	
+D005571	Formularies, Homeopathic as Topic	L01		Pharmacopoeias, Homeopathic
+D005802	Genes, MHC Class II	G05, G12	Histocompatibility Antigens Class II	
+D005805	Genes, MHC Class I	G05, G12	Histocompatibility Antigens Class I	
+D006280	Health Workforce	N02, N04, N05	Medicine	
+D006556	Heroin Dependence	C25, F03	Smoking, Non-Tobacco Products	
+D006632	Histamine	D02, D03, D23	Histamine Release	
+D006801	Humans	B01	Human Development	
+D008422	Materials Testing	E05	Flexural Strength	
+D009294	Narcotics	D27		Analgesics, Opioid
+D010710	Phosphates	D01	Hyperphosphatemia; Phosphorous Acids; Phosphorus	
+D010757	Phosphorous Acids	D01	Organophosphates; Phosphates; Phosphorus	
+D010758	Phosphorus	D01	Organophosphates; Phosphates; Phosphorous Acids	Organophosphorus Compounds; Organothiophosphorus Compounds
+D010807	Physical Endurance	G11, I03	Endurance Training	
+D010809	Physical Fitness	G11, I03, N01	Exercise Test	
+D010870	Pineal Gland	A06, A08	Pinealectomy	
+D010871	Pinealoma	C04, C10	Pinealectomy	
+D012503	Saponins	D09	Saporins	
+D013284	Stomatognathic System	A14	Dental Arch	
+D014131	Trace Elements	D27, G07, J02		Micronutrients
+D014935	Wool	A13, A17	Wool Fiber	
+D015395	Histocompatibility Antigens Class I	D12, D23	Genes, MHC Class I	
+D016055	Urinary Retention	C12, C13	Urinary Bladder, Underactive	
+D016219	Immunotherapy, Adoptive	E02, E05	Receptors, Chimeric Antigen	
+D016348	Osseointegration	G11, G16	Bone-Anchored Prosthesis	
+D018572	Disease-Free Survival	E01, E05, N05, N06	Progression-Free Survival	
+D018734	Genes, erbB-2	G05	ErbB Receptors	Receptor, Epidermal Growth Factor
+D018773	Genes, erbB-1	G05	ErbB Receptors	Receptor, Epidermal Growth Factor
+D018796	Immunoconjugates	D12, D27	Molecular Targeted Therapy	
+D018869	Heat-Shock Response	G07		Thermotolerance
+D018977	Micronutrients	D27, G07, J02		Trace Elements
+D019546	Couples Therapy	F04		Marital Therapy
+D044968	Regenerative Medicine	H02	Regenerative Endodontics	
+D058990	Molecular Targeted Therapy	E02	Immunoconjugates	
+D061485	Tobacco Use Cessation Devices	E02	Smoking Cessation Agents	Varenicline
+D064113	CRISPR-Cas Systems	G05	CRISPR-Associated Protein 9	
+D065907	Karoshi Death	C14, C23	Burnout, Psychological	

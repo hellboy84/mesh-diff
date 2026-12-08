@@ -15,6 +15,16 @@ MeSH（Medical Subject Headings）の主標目が、各年版のあいだでど�
 | 差分のまとめ | 旧版（サーバーの最終更新） | 新版（サーバーの最終更新） |
 |---|---|---|
 | [2026年版 → 2027年版](reports/2026-to-2027/README.md) | `desc2026.xml`（2026-08-12） | `desc2027.xml`（2026-12-01） |
+| [2025年版 → 2026年版](reports/2025-to-2026/README.md) | `desc2025.xml`（2026-01-08） | `desc2026.xml`（2026-08-12） |
+| [2024年版 → 2025年版](reports/2024-to-2025/README.md) | `desc2024.xml`（2024-08-12） | `desc2025.xml`（2026-01-08） |
+| [2023年版 → 2024年版](reports/2023-to-2024/README.md) | `desc2023.xml`（2023-07-31） | `desc2024.xml`（2024-08-12） |
+| [2022年版 → 2023年版](reports/2022-to-2023/README.md) | `desc2022.xml`（2022-08-29） | `desc2023.xml`（2023-07-31） |
+| [2021年版 → 2022年版](reports/2021-to-2022/README.md) | `desc2021.xml`（2021-07-13） | `desc2022.xml`（2022-08-29） |
+| [2020年版 → 2021年版](reports/2020-to-2021/README.md) | `desc2020.xml`（2020-12-07） | `desc2021.xml`（2021-07-13） |
+| [2019年版 → 2020年版](reports/2019-to-2020/README.md) | `desc2019.xml`（2019-07-11） | `desc2020.xml`（2020-12-07） |
+| [2018年版 → 2019年版](reports/2018-to-2019/README.md) | `desc2018.xml`（2018-07-16） | `desc2019.xml`（2019-07-11） |
+| [2017年版 → 2018年版](reports/2017-to-2018/README.md) | `desc2017.xml`（2017-07-17） | `desc2018.xml`（2018-07-16） |
+| [2016年版 → 2017年版](reports/2016-to-2017/README.md) | `desc2016.xml`（2016-07-18） | `desc2017.xml`（2017-07-17） |
 
 ## 差分の見方
 
@@ -135,6 +145,21 @@ python3 scripts/report.py mesh-2027 data --out reports/2027-to-2028
 ```bash
 git add README.md data reports && git commit -m "MeSH 2028年版" && git tag mesh-2028
 ```
+
+### 過去の年版
+
+2025年版以前の XML は、NLM のアーカイブ（`https://nlmpubs.nlm.nih.gov/projects/mesh/YYYY/xmlmesh/descYYYY.xml`）から取得しています。
+`data/` とタグは 2026年版からなので、過去の年版は `build/` に変換してから比べます（例：2024年版 → 2025年版）。
+
+```bash
+python3 scripts/fetch.py 2024 --url https://nlmpubs.nlm.nih.gov/projects/mesh/2024/xmlmesh/desc2024.xml
+python3 scripts/normalize.py raw/desc2024.xml build/2024
+python3 scripts/report.py build/2024 build/2025 --out reports/2024-to-2025
+```
+
+2023年版以前の XML は登録番号（RegistryNumber）の書き方が違います（`RegistryNumberList` で囲まれていない）。`normalize.py` はどちらの形も読めます。
+
+### 年版ファイルの作り直し
 
 年の途中で同じ年版のファイルが作り直されることがあります。
 `fetch.py` を同じ年で実行すると、サーバー上の更新日が変わっていたときだけ取り直します。

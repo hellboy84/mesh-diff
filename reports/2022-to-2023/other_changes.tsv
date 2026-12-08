@@ -1,0 +1,3229 @@
+Table	Change	Columns...
+concepts	+	D000068338	M000752918	N	Zortress
+concepts	+	D000069036	M000751185	N	Semglee
+concepts	+	D000069036	M000754114	N	Insulin Glargine-aglr
+concepts	+	D000069980	M000608763	Y	Lacticaseibacillus paracasei
+concepts	+	D000069996	M000608825	Y	Ligilactobacillus salivarius
+concepts	+	D000070256	M000609732	Y	Latilactobacillus sakei
+concepts	+	D000070380	M000610182	Y	Asphodelaceae
+concepts	+	D000070380	M000751108	N	Asphodeloideae
+concepts	+	D000070380	M000751109	N	Asphodelus
+concepts	+	D000071081	M000752289	N	Minimal Clinically Important Improvement
+concepts	+	D000072358	M000753565	N	Work-Family Balance
+concepts	+	D000072669	M000756922	N	Base Editing
+concepts	+	D000072957	M000619305	Y	Alaska Natives
+concepts	+	D000073359	M000621353	N	Whole Exome Sequencing
+concepts	+	D000073359	M000751463	Y	Exome Sequencing
+concepts	+	D000079690	M000752532	N	Postoperative Cognitive Disorders
+concepts	+	D000079690	M000752533	N	Postoperative Dementia
+concepts	+	D000082182	M000753236	N	Clonal Cytopenia of Undetermined Significance
+concepts	+	D000082882	M000751606	N	Two-Raphe Bicuspid Aortic Valve
+concepts	+	D000082882	M000751607	N	Single Raphe Bicuspid Aortic Valve
+concepts	+	D000082882	M000751608	N	Purely Bicuspid Aortic Valve
+concepts	+	D000084462	M000751531	N	Hyperpyrexia
+concepts	+	D000084803	M000754967	N	Gender Inequity
+concepts	+	D000084803	M000754968	N	Gender Inequality
+concepts	+	D000085143	M000756563	N	Health Administrative Data
+concepts	+	D000085143	M000756564	N	Registry Data
+concepts	+	D000085143	M000756565	N	Wearable Device Data
+concepts	+	D000087603	M000751837	N	Scaffold Cell Culture Techniques
+concepts	+	D000087983	M000752614	N	Audiobooks
+concepts	+	D000090522	M000752847	N	Public Demonstrations
+concepts	+	D000090983	M000754130	N	Spikevax
+concepts	+	D000090983	M000757296	N	M-1273
+concepts	+	D000090983	M000757647	N	CX-024414
+concepts	+	D000090983	M000757965	N	Elasomeran
+concepts	+	D000090985	M000754006	N	Vaxzevria
+concepts	+	D000091003	M000754986	N	Housing Eviction
+concepts	+	D000091202	M000748125	Y	Health Disparate, Minority and Vulnerable Populations
+concepts	+	D000091202	M000757189	N	Minority Populations
+concepts	+	D000091202	M000757190	N	Health Disparate Populations
+concepts	+	D000091542	M000752780	N	Neighborhood Effects
+concepts	+	D000091542	M000752781	N	Neighborhood Environment
+concepts	+	D000091782	M000752732	N	Sense of Community
+concepts	+	D000091782	M000752733	N	Shared Commitment
+concepts	+	D000091902	M000750910	Y	Drought Resistance
+concepts	+	D000091902	M000750911	N	Drought Tolerance
+concepts	+	D000091902	M000750940	N	Drought Injury
+concepts	+	D000091902	M000751849	N	Drought Avoidence
+concepts	+	D000091902	M000751850	N	Drought Recovery
+concepts	+	D000091942	M000750945	Y	Cognitive Training
+concepts	+	D000091942	M0576176	N	Memory Training
+concepts	+	D000091982	M000751025	Y	Dental Care Team
+concepts	+	D000092002	M000751056	Y	Document Analysis
+concepts	+	D000092003	M000751061	Y	Artificial Life
+concepts	+	D000092004	M000751063	Y	Tyrosine Protein Kinase Inhibitors
+concepts	+	D000092005	M000751064	Y	Insulin Secretagogues
+concepts	+	D000092005	M000752041	N	Hypoglycemic Sulfonylureas
+concepts	+	D000092005	M000752869	N	Meglitinide Analogues
+concepts	+	D000092024	M000751101	Y	Information Motivation Behavioral Skills Model
+concepts	+	D000092025	M000751107	Y	Rapid Diagnostic Tests
+concepts	+	D000092122	M000751450	Y	Bronchiolitis Obliterans Syndrome
+concepts	+	D000092124	M000751452	Y	Organizing Pneumonia
+concepts	+	D000092124	M000751453	N	Secondary Organizing Pneumonia
+concepts	+	D000092126	M000751456	Y	PPAR-gamma Agonists
+concepts	+	D000092129	M000751464	Y	Platypnea Orthodeoxia Syndrome
+concepts	+	D000092129	M000751569	N	Orthodeoxia
+concepts	+	D000092130	M000751466	Y	Urticaria, Solar
+concepts	+	D000092142	M000751485	Y	Pancreas Divisum
+concepts	+	D000092142	M000751486	N	Reverse Pancreas Divisum
+concepts	+	D000092142	M000751487	N	Dominant Dorsal Duct Syndrome
+concepts	+	D000092142	M000751488	N	Incomplete Pancreas Divisum
+concepts	+	D000092142	M000751489	N	Complete Pancreas Divisum
+concepts	+	D000092162	M000751499	Y	Crystalluria
+concepts	+	D000092163	M000751500	N	Intratympanic Tympanosclerosis
+concepts	+	D000092163	M0573033	Y	Tympanosclerosis
+concepts	+	D000092164	M000751501	Y	Lagophthalmos
+concepts	+	D000092164	M000751502	N	Nocturnal Lagophthalmos
+concepts	+	D000092164	M000751503	N	Paralytic Lagophthalmos
+concepts	+	D000092164	M000751504	N	Cicatricial Lagophthalmos
+concepts	+	D000092164	M000751505	N	Blink Lagophthalmos
+concepts	+	D000092164	M000751506	N	Iatrogenic Lagophthalmos
+concepts	+	D000092165	M000751507	Y	Pharmacophore
+concepts	+	D000092182	M000751533	Y	Calcinosis Cutis
+concepts	+	D000092182	M000751534	N	Dystrophic Calcinosis Cutis
+concepts	+	D000092182	M000751535	N	Metastatic Calcinosis Cutis
+concepts	+	D000092182	M000751536	N	Idiopathic Calcinosis Cutis
+concepts	+	D000092182	M000751537	N	Iatrogenic Calcinosis Cutis
+concepts	+	D000092183	M000751539	Y	Apical Hypertrophic Cardiomyopathy
+concepts	+	D000092183	M000751540	N	Left Ventricular Apical Hypertrophic Cardiomyopathy
+concepts	+	D000092184	M000751542	Y	Nerve Conduction Studies
+concepts	+	D000092184	M000751543	N	Nerve Conduction Velocity Tests
+concepts	+	D000092184	M000751544	N	F-Wave Recording, Electroneurographic
+concepts	+	D000092202	M000751551	Y	Exercise-Induced Allergies
+concepts	+	D000092202	M000751556	N	Exercise-Induced Anaphylaxis
+concepts	+	D000092202	M000751558	N	Exercise-Induced Urticaria
+concepts	+	D000092202	M000751560	N	Exercise-Induced Anaphylaxis and Urticaria
+concepts	+	D000092202	M000751561	N	Food-Dependent Exercise-Induced Allergies
+concepts	+	D000092202	M000751566	N	Wheat-Dependent Exercise-Induced Anaphylaxis
+concepts	+	D000092222	M000751586	Y	Focal Cortical Dysplasia
+concepts	+	D000092222	M000751588	N	Taylor Dysplasia
+concepts	+	D000092223	M000751589	Y	Hippocampal Sclerosis
+concepts	+	D000092223	M000751590	N	Endfolium Sclerosis
+concepts	+	D000092223	M000751592	N	CA1 Hippocampal Sclerosis
+concepts	+	D000092223	M000751593	N	Hippocampal Sclerosis of Aging
+concepts	+	D000092224	M000751591	Y	Dopaminergic Imaging
+concepts	+	D000092224	M000751596	N	Dopamine Transporter Imaging
+concepts	+	D000092224	M000751597	N	Vesicular Monoamine Transporter Type 2 Imaging
+concepts	+	D000092224	M000751598	N	Dopamine Receptor Imaging
+concepts	+	D000092225	M000751595	Y	Tuberculosis, Extrapulmonary
+concepts	+	D000092242	M000751615	N	Dynamic LVOT Obstruction
+concepts	+	D000092242	M0022596	Y	Ventricular Outflow Obstruction, Left
+concepts	+	D000092243	M000751618	N	Dynamic RVOT Obstruction
+concepts	+	D000092243	M0022597	Y	Ventricular Outflow Obstruction, Right
+concepts	+	D000092244	M000751621	Y	Isolated Systolic Hypertension
+concepts	+	D000092244	M000751622	N	Systolic Hypertension
+concepts	+	D000092262	M000751625	Y	Ultrasonography, Carotid Arteries
+concepts	+	D000092283	M000751646	Y	Multiple Amputations, Traumatic
+concepts	+	D000092283	M000751647	N	Multiple Limb Amputations, Traumatic
+concepts	+	D000092302	M000751700	Y	MDA-MB-231 Cells
+concepts	+	D000092303	M000751701	Y	M Cells
+concepts	+	D000092303	M000751969	N	M Cells, Intestinal
+concepts	+	D000092303	M000751975	N	Airway M Cells
+concepts	+	D000092303	M000751987	N	M Cells, Bronchiolar
+concepts	+	D000092303	M000751992	N	Nasopharynx-Associated Lymphoid Tissue M Cells
+concepts	+	D000092303	M000752016	N	Mucosa-Associated Lymphoid Tissue M Cells
+concepts	+	D000092303	M000752017	N	Bronchus-Associated Lymphoid Tissue M Cells
+concepts	+	D000092303	M000752018	N	Peyer's Patch M Cells
+concepts	+	D000092303	M000752019	N	Gut-Associated Lymphoid Tissue M Cells
+concepts	+	D000092303	M000752020	N	Colonic M Cells
+concepts	+	D000092303	M000752021	N	Intestinal Villous M Cells
+concepts	+	D000092303	M000752022	N	Tonsillar M Cells
+concepts	+	D000092342	M000751948	Y	Polypoidal Choroidal Vasculopathy
+concepts	+	D000092342	M000751949	N	Idiopathic Polypoidal Choroidal Vasculopathy
+concepts	+	D000092342	M000751950	N	Polypoidal Choroidal Neovascularization
+concepts	+	D000092386	M000752121	Y	Single-Cell Gene Expression Analysis
+concepts	+	D000092386	M000753285	N	Single-Cell RNA-Seq
+concepts	+	D000092422	M000752165	Y	Venom Hypersensitivity
+concepts	+	D000092422	M000752168	N	Arthropod Venom Allergy
+concepts	+	D000092422	M000752170	N	Fire Ant Sting Allergy
+concepts	+	D000092422	M000752171	N	Bee Sting Allergy
+concepts	+	D000092422	M000752172	N	Wasp Sting Allergy
+concepts	+	D000092422	M000752174	N	Insect Bite Papular Urticaria
+concepts	+	D000092422	M000757599	N	Hornet Sting Hypersensitivity
+concepts	+	D000092422	M000757600	N	Jellyfish Sting Allergy
+concepts	+	D000092423	M000752173	Y	Limbal Stem Cell Deficiency
+concepts	+	D000092442	M000752185	Y	Kinesiophobia
+concepts	+	D000092443	M000752191	Y	Knee Fractures
+concepts	+	D000092443	M000752195	N	Femoral Condyle Fractures
+concepts	+	D000092443	M000752196	N	Tibial Eminence Fractures
+concepts	+	D000092443	M000752197	N	Tibial Tuberosity Fractures
+concepts	+	D000092443	M000752223	N	Tibial Spine Fractures
+concepts	+	D000092443	M000752291	N	Fractured Knee
+concepts	+	D000092462	M000752193	Y	Patella Fracture
+concepts	+	D000092463	M000752198	Y	Tibial Plateau Fractures
+concepts	+	D000092463	M000752214	N	Bicondylar Tibial Plateau Fractures
+concepts	+	D000092463	M000752215	N	Lateral Tibial Plateau Fracture
+concepts	+	D000092463	M000752216	N	Medial Tibial Plateau Fractures
+concepts	+	D000092464	M000752224	Y	Elbow Injuries
+concepts	+	D000092464	M000752225	N	Elbow Joint Injuries
+concepts	+	D000092467	M000752230	Y	Radial Head and Neck Fractures
+concepts	+	D000092467	M000752232	N	Radial Neck Fractures
+concepts	+	D000092467	M000752233	N	Radial Head Fractures
+concepts	+	D000092468	M000752234	Y	Bromodomain Containing Proteins
+concepts	+	D000092470	M000752236	Y	Olecranon Fracture
+concepts	+	D000092482	M000752245	Y	Elbow Fractures
+concepts	+	D000092482	M000752250	N	Proximal Radial Fractures
+concepts	+	D000092482	M000752251	N	Proximal Ulna Fractures
+concepts	+	D000092483	M000752247	N	Lateral Condyle Fracture of Humerus
+concepts	+	D000092483	M000752249	N	Lateral Epicondyle Fracture of Humerus
+concepts	+	D000092483	M000752252	Y	Humeral Fractures, Distal
+concepts	+	D000092483	M000752253	N	Intercondylar Humerus Fractures
+concepts	+	D000092483	M000752254	N	Supracondylar Distal Humerus Fractures
+concepts	+	D000092483	M000752255	N	Humeral Trochlear Fractures
+concepts	+	D000092483	M000752256	N	Humeral Capitellar Fractures
+concepts	+	D000092483	M000752262	N	Hahn-Steinthal Fracture
+concepts	+	D000092483	M000752263	N	Kocher-Lorenz Fracture
+concepts	+	D000092502	M000752259	Y	Renin Inhibitors
+concepts	+	D000092503	M000752261	Y	Wrist Fractures
+concepts	+	D000092503	M000752265	N	Distal Radius Fractures
+concepts	+	D000092503	M000752267	N	Smith Fracture
+concepts	+	D000092503	M000752268	N	Distal Ulna and Radius Fractures
+concepts	+	D000092503	M000752269	N	Distal Ulna Fractures
+concepts	+	D000092503	M000752270	N	Radial Styloid Fractures
+concepts	+	D000092504	M000752275	Y	Fibula Fractures
+concepts	+	D000092504	M000752276	N	Maisonneuve Fracture
+concepts	+	D000092522	M000752290	Y	Clinical Relevance
+concepts	+	D000092524	M000752295	Y	Femoral Fractures, Distal
+concepts	+	D000092524	M000752303	N	Lateral Femoral Condyle Fractures
+concepts	+	D000092524	M000752304	N	Medial Femoral Condyle Fractures
+concepts	+	D000092525	M000752296	Y	Hoffa Fracture
+concepts	+	D000092525	M000752299	N	Bicondylar Hoffa Fractures
+concepts	+	D000092526	M000752305	Y	Proximal Femoral Fractures
+concepts	+	D000092542	M000752167	Y	Dust Mite Allergy
+concepts	+	D000092542	M000752329	N	Dermatophagoides farinae Allergy
+concepts	+	D000092542	M000752330	N	Dermatophagoides pteronyssinus Allergy
+concepts	+	D000092562	M000752331	Y	Allergic Fungal Sinusitis
+concepts	+	D000092562	M000752332	N	Sphenoid Allergic Fungal Sinusitis
+concepts	+	D000092562	M000752333	N	Allergic Fungal Rhinosinusitis
+concepts	+	D000092562	M000752334	N	Allergic Aspergillus Sinusitis
+concepts	+	D000092582	M000752391	Y	Drug Fever
+concepts	+	D000092622	M000752433	Y	FODMAP Diet
+concepts	+	D000092622	M000752453	N	Low FODMAP Diet
+concepts	+	D000092622	M000752454	N	FODMAP-Containing Diet
+concepts	+	D000092662	M000752489	Y	Schlemm's Canal
+concepts	+	D000092663	M000752492	Y	Meibomitis
+concepts	+	D000092664	M000752493	Y	Sigesbeckia
+concepts	+	D000092682	M000752494	Y	Motion Capture
+concepts	+	D000092682	M000752495	N	Biomechanical Movement Capture
+concepts	+	D000092682	M000752496	N	Optical Motion Capture
+concepts	+	D000092682	M000752497	N	Magnetic Motion Capture
+concepts	+	D000092702	M000752531	Y	Chronic Kidney Diseases of Uncertain Etiology
+concepts	+	D000092722	M000752587	Y	Electroporation Therapies
+concepts	+	D000092723	M000752588	Y	Irreversible Electroporation Therapy
+concepts	+	D000092723	M000752589	N	Pulse Field Ablation
+concepts	+	D000092724	M000752592	Y	Elimination Diets
+concepts	+	D000092783	M000752687	Y	Diversity, Equity, Inclusion
+concepts	+	D000092783	M000758145	N	Diversity, Equality, Inclusion, and Accessibility
+concepts	+	D000092783	M000758146	N	Diversity, Equity, Inclusion, and Belonging
+concepts	+	D000092802	M000752734	Y	Family Support
+concepts	+	D000092822	M000752738	Y	Family Structure
+concepts	+	D000092822	M0008186	N	Family, Reconstituted
+concepts	+	D000092822	M0008187	N	Stepfamily
+concepts	+	D000092822	M0008204	N	Matriarchy
+concepts	+	D000092822	M0008205	N	Patriarchy
+concepts	+	D000092842	M0008179	Y	Extended Family
+concepts	+	D000092843	M000752782	Y	Tobacco Control
+concepts	+	D000092843	M000752785	N	Tobacco Policy
+concepts	+	D000092843	M000752786	N	Tobacco Regulation
+concepts	+	D000092843	M000752787	N	Tobacco Program
+concepts	+	D000092862	M000752789	Y	Psychological Well-Being
+concepts	+	D000092862	M000752790	N	Psychological Wellness
+concepts	+	D000092862	M000752791	N	Psychological Ill-Being
+concepts	+	D000092863	M000752796	Y	Access to Primary Care
+concepts	+	D000092863	M000752797	N	Accessible Primary Care
+concepts	+	D000092864	M000752798	Y	Suicide Prevention
+concepts	+	D000092864	M000752800	N	Suicide Awareness
+concepts	+	D000092882	M000752845	Y	Social Group
+concepts	+	D000092885	M000752855	Y	Collective Efficacy
+concepts	+	D000092885	M000752872	N	Group Potency
+concepts	+	D000092886	M000752858	Y	Low Socioeconomic Status
+concepts	+	D000092922	M000752866	N	Workplace Environment
+concepts	+	D000092922	M000752868	Y	Working Conditions
+concepts	+	D000092923	M000752850	Y	Group Dynamics
+concepts	+	D000092923	M000752851	N	Group Interaction
+concepts	+	D000092923	M000752852	N	Group Pressures
+concepts	+	D000092923	M000752853	N	Social Loafing
+concepts	+	D000092923	M000752856	N	Organizational Behavior
+concepts	+	D000092923	M000752857	N	Organizational Dynamics
+concepts	+	D000092923	M000752870	N	Social Dynamics
+concepts	+	D000092923	M000752871	N	Groupthink
+concepts	+	D000092943	M000752952	Y	Resource-Limited Settings
+concepts	+	D000092945	M000752954	Y	Tattoo Removal
+concepts	+	D000092963	M000752979	Y	Theory of Planned Behavior
+concepts	+	D000092963	M000754071	N	Theory of Reasoned Action
+concepts	+	D000092965	M000752981	Y	Food, Processed
+concepts	+	D000092965	M000753047	N	Food, Ultra-Processed
+concepts	+	D000093002	M000753027	Y	Partial Weight-Bearing
+concepts	+	D000093102	M000753124	Y	Motorized Mobility Scooter
+concepts	+	D000093142	M000753165	Y	Bridge Therapy
+concepts	+	D000093182	M000753205	Y	Comprehensive Metabolic Panel
+concepts	+	D000093222	M000753342	Y	Cytology
+concepts	+	D000093222	M000753827	N	Cytopathology
+concepts	+	D000093242	M000753365	Y	Interleukin-6 Inhibitors
+concepts	+	D000093282	M000753428	Y	Limbal Stem Cells
+concepts	+	D000093284	M000753433	Y	Non-Muscle Invasive Bladder Neoplasms
+concepts	+	D000093322	M000753735	Y	Lymphocyte Activation Gene 3 Protein
+concepts	+	D000093342	M000753787	Y	Prorenin Receptor
+concepts	+	D000093362	M000753830	Y	Dietary Advanced Glycation End Products
+concepts	+	D000093382	M000753955	N	Peppertree, Brazilian
+concepts	+	D000093382	M000753956	N	Peppertree, California
+concepts	+	D000093382	M0396447	Y	Schinus
+concepts	+	D000093422	M000754074	Y	Glycated Serum Proteins
+concepts	+	D000093422	M000754075	N	Glycated Blood Proteins
+concepts	+	D000093423	M000754076	Y	Glycated Serum Albumin
+concepts	+	D000093485	M000754170	Y	COVID-19 Drug Treatment
+concepts	+	D000093522	M000731045	N	COVID-19 Convalescent Serum Treatment
+concepts	+	D000093522	M000731265	N	COVID-19 Convalescent Plasma Treatment
+concepts	+	D000093522	M000731460	N	COVID-19 Hyperimmune Globulin Therapy
+concepts	+	D000093522	M000754225	Y	COVID-19 Serotherapy
+concepts	+	D000093542	M000754277	Y	Gemcitabine
+concepts	+	D000093542	M0158474	N	Gemzar
+concepts	+	D000093542	M0158475	N	LY 188011
+concepts	+	D000093542	M0323771	N	Gemcitabine, (beta-D-threo-pentafuranosyl)-Isomer
+concepts	+	D000093542	M0323772	N	Gemcitabine, (alpha-D-threo-pentofuranosyl)-Isomer
+concepts	+	D000093542	M0323773	N	Gemcitabine, (D-threo-pentafuranosyl)-Isomer
+concepts	+	D000093542	M0373925	N	2'-Deoxy-2',2''-Difluorocytidine-5'-O-Monophosphate
+concepts	+	D000093542	M0585172	N	Gemcitabine Hydrochloride
+concepts	+	D000093562	M000754285	Y	Phalloplasty
+concepts	+	D000093562	M000754286	N	Neophalloplasty
+concepts	+	D000093622	M000754424	Y	Lacticaseibacillus
+concepts	+	D000093642	M000754456	Y	Uterine Didelphys
+concepts	+	D000093642	M000754458	N	Double Uterus with Imperforated Vagina
+concepts	+	D000093662	M000754460	Y	Uterine Duplication Anomalies
+concepts	+	D000093663	M000754461	Y	Bicornuate Uterus
+concepts	+	D000093663	M000754462	N	Bicornuate Unicollis Uterus
+concepts	+	D000093663	M000754463	N	Bicornuate Bicollis
+concepts	+	D000093663	M000757602	N	Double Uterus and Longitudinal Vaginal Septum
+concepts	+	D000093665	M000754466	Y	Septate Uterus
+concepts	+	D000093665	M000754467	N	Subseptate Uterus
+concepts	+	D000093665	M000754468	N	Complete Septate Uterus
+concepts	+	D000093665	M000754469	N	Septate Uterus and Vagina
+concepts	+	D000093667	M000754471	Y	Penile Transplantation
+concepts	+	D000093683	M000754495	Y	Value-Based Health Care
+concepts	+	D000093702	M000754510	N	Immunonutrition
+concepts	+	D000093702	M000756116	Y	Immunonutrition Diet
+concepts	+	D000093742	M000754610	Y	Breakthrough Infections
+concepts	+	D000093742	M000754614	N	Treatment Emergent Infections
+concepts	+	D000093742	M000754615	N	Vaccine Breakthrough Infections
+concepts	+	D000093743	M000754621	Y	Random Forest
+concepts	+	D000093744	M000754645	Y	Antiglycation Agents
+concepts	+	D000093762	M000754665	Y	Correctional Facilities Personnel
+concepts	+	D000093762	M000754666	N	Correctional Officers
+concepts	+	D000093762	M000754667	N	Prison Guards
+concepts	+	D000093763	M000643099	N	Time Restricted Feeding
+concepts	+	D000093763	M000643100	Y	Intermittent Fasting
+concepts	+	D000093763	M000754671	N	Time Restricted Fasting
+concepts	+	D000093763	M000754672	N	Time Restricted Eating
+concepts	+	D000093782	M000754698	N	Lysimachia vulgaris
+concepts	+	D000093782	M0448352	Y	Lysimachia
+concepts	+	D000093842	M000754745	Y	Matrines
+concepts	+	D000093842	M0105670	N	Matrine
+concepts	+	D000093842	M0320043	N	Sophoridine
+concepts	+	D000093843	M000754736	Y	Quinolizidine Alkaloids
+concepts	+	D000093843	M000754737	N	Lupine Quinolizidine Alkaloids
+concepts	+	D000093844	M000753435	Y	Glycated Proteins
+concepts	+	D000093845	M000754748	Y	Sophora flavescens
+concepts	+	D000093845	M000754749	N	Sophora angustifolia
+concepts	+	D000093846	M000754750	Y	Sophora japonica
+concepts	+	D000093862	M000754965	N	Socioeconomic Disparities
+concepts	+	D000093862	M000754966	Y	Socioeconomic Disparities in Health
+concepts	+	D000093862	M000754969	N	Socioeconomic Disadvantage
+concepts	+	D000093862	M000754970	N	Socioeconomic Disadvantage in Health
+concepts	+	D000093862	M000754971	N	Social Disparities in Health
+concepts	+	D000093862	M000754972	N	Social Disadvantage in Health
+concepts	+	D000093862	M000754973	N	Economic Disadvantage in Health
+concepts	+	D000093862	M000754975	N	Economic Disparities in Health
+concepts	+	D000093863	M000754976	Y	Residential Segregation
+concepts	+	D000093863	M000754977	N	Neighborhood Racial Composition
+concepts	+	D000093863	M000754978	N	Neighborhood Ethnic Composition
+concepts	+	D000093863	M000754979	N	Neighborhood Ethnic Racial Composition
+concepts	+	D000093863	M000754981	N	Gentrification
+concepts	+	D000093882	M000755048	N	Electrostatic Assembly Nanoparticles
+concepts	+	D000093882	M000755049	Y	Layer-by-Layer Nanoparticles
+concepts	+	D000093902	M000755050	Y	Mixed Dementias
+concepts	+	D000093922	M000755105	Y	Congenital Cranial Dysinnervation Disorders
+concepts	+	D000093983	M0005668	N	Data Sources
+concepts	+	D000093983	M000755227	Y	Information Sources
+concepts	+	D000094024	M000755511	Y	Post-Acute COVID-19 Syndrome
+concepts	+	D000094025	M000755513	Y	Post-Infectious Disorders
+concepts	+	D000094042	M000650141	Y	Lupanes
+concepts	+	D000094062	M000607440	N	3-Epi-betulinic Acid
+concepts	+	D000094062	M0042534	Y	Betulinic Acid
+concepts	+	D000094122	M000755605	Y	Polyhydroxybutyrates
+concepts	+	D000094122	M000755606	N	Poly(3-hydroxybutyrates)
+concepts	+	D000094123	M000755607	Y	Low Anterior Resection Syndrome
+concepts	+	D000094142	M000755642	Y	Plant Systemic Acquired Resistance
+concepts	+	D000094142	M000755735	N	Induced Systemic Resistance
+concepts	+	D000094143	M000755648	Y	Case Reports as Topic
+concepts	+	D000094162	M000755654	Y	Phytoalexins
+concepts	+	D000094162	M000755705	N	Indole Phytoalexins
+concepts	+	D000094162	M000755706	N	Flavonoid Phytoalexins
+concepts	+	D000094162	M000755707	N	Sesquiterpene Phytoalexins
+concepts	+	D000094162	M000755708	N	Terpenoid Phytoalexins
+concepts	+	D000094162	M000755709	N	Diterpenoid Phytoalexins
+concepts	+	D000094162	M000755710	N	Isoflavonoid Phytoalexins
+concepts	+	D000094182	M000755665	Y	Microphysiological Systems
+concepts	+	D000094202	M000755685	Y	Asian American Native Hawaiian and Pacific Islander
+concepts	+	D000094222	M000755711	Y	Dropped Head Syndrome
+concepts	+	D000094242	M000755725	Y	Medium Spiny Neurons
+concepts	+	D000094243	M000755726	Y	Proteolysis Targeting Chimera
+concepts	+	D000094243	M000755727	N	Phospho-Dependent PROTACs
+concepts	+	D000094243	M000755728	N	Cereblon-Based Small-Molecule Compounds
+concepts	+	D000094243	M000755729	N	VHL-Based PROTACs
+concepts	+	D000094243	M000755730	N	MDM2 Protein-Based PROTACs
+concepts	+	D000094243	M000755731	N	IAP-Based PROTACs
+concepts	+	D000094282	M0593315	Y	Schaffer Collaterals
+concepts	+	D000094302	M000598251	Y	Human Papillomavirus Viruses
+concepts	+	D000094322	M0507094	Y	Piwi-Interacting RNA
+concepts	+	D000094323	M000755842	Y	Sperm Proteins
+concepts	+	D000094323	M000755992	N	Sperm Tail Proteins
+concepts	+	D000094342	M000755852	Y	Carbohydrate Binding Modules
+concepts	+	D000094342	M000757198	N	Cellulose Bnding Domain
+concepts	+	D000094342	M000757642	N	Chitin Binding Domain
+concepts	+	D000094342	M000757643	N	Xylan Binding Domain
+concepts	+	D000094343	M000755853	Y	Anabolic Androgenic Steroids
+concepts	+	D000094345	M0002687	Y	Blood Donation
+concepts	+	D000094345	M000756559	N	Plasma Donation
+concepts	+	D000094345	M000756560	N	Platelet Donation
+concepts	+	D000094362	M000755885	Y	Sleep Duration
+concepts	+	D000094363	M000755886	Y	Epigenetic Memory
+concepts	+	D000094363	M000755887	N	Epigenetic Cellular Memory
+concepts	+	D000094363	M000755888	N	Epigenetic Transcriptional Memory
+concepts	+	D000094363	M000755889	N	Transgenerational Epigenetic Memory
+concepts	+	D000094364	M000755890	Y	Myotendinous Junction
+concepts	+	D000094365	M000755891	Y	Hypothalamic-Pituitary-Gonadal Axis
+concepts	+	D000094382	M000755905	Y	Local Field Potential Measurement
+concepts	+	D000094383	M000755906	Y	T-Cell Exhaustion
+concepts	+	D000094383	M000755907	N	T-Cell Senescence
+concepts	+	D000094384	M000755908	Y	Trained Immunity
+concepts	+	D000094402	M000755926	Y	Symbiont Induced Cytoplasmic Incompatibility
+concepts	+	D000094403	M000755932	Y	Proteotoxic Stress
+concepts	+	D000094404	M000755933	Y	Ocean Acidification
+concepts	+	D000094405	M000755934	Y	RNA Replication
+concepts	+	D000094406	M000755935	N	Effector Triggered Immunity
+concepts	+	D000094406	M000755936	N	Pattern-Triggered Immunity
+concepts	+	D000094406	M000755937	Y	Innate Immunity Recognition
+concepts	+	D000094406	M000755938	N	Surveillance Immunity
+concepts	+	D000094407	M000755939	Y	Chronotype
+concepts	+	D000094408	M000755940	Y	Obesity Paradox
+concepts	+	D000094408	M000755941	N	Body Mass Index Paradox
+concepts	+	D000094409	M000755942	Y	Ribosome Shunting
+concepts	+	D000094422	M000755945	Y	Secondary Data Analysis
+concepts	+	D000094443	M000755966	Y	Volume Electron Microscopy
+concepts	+	D000094443	M000755967	N	Serial Sectioning Transmission Electron Microscopy
+concepts	+	D000094443	M000755968	N	Serial Block-Face Scanning Electron Microscopy
+concepts	+	D000094443	M000755969	N	Focused Ion Beam Scanning Electron Microscopy
+concepts	+	D000094462	M000755985	Y	Wildlife Trade
+concepts	+	D000094462	M000757604	N	Wildlife Poaching
+concepts	+	D000094463	M000755989	Y	Transurethral Resection of Bladder
+concepts	+	D000094482	M000646534	Y	Chronic Inducible Urticaria
+concepts	+	D000094482	M000756486	N	Vibratory Urticaria
+concepts	+	D000094482	M0562781	N	Urticaria, Aquagenic
+concepts	+	D000094502	M000756010	Y	Gynecologists
+concepts	+	D000094503	M000756011	Y	Obstetricians
+concepts	+	D000094504	M000756016	Y	Corneal Cross-Linking
+concepts	+	D000094504	M000756017	N	Epithelium-off CXL
+concepts	+	D000094504	M000756018	N	Epithelium-on CXL
+concepts	+	D000094504	M000756019	N	Transepithelial CXL
+concepts	+	D000094505	M000756024	Y	Evidence Gaps
+concepts	+	D000094505	M000756201	N	Research Gaps
+concepts	+	D000094505	M000756562	N	Evidence Practice Gaps
+concepts	+	D000094506	M000756030	Y	Ribosome Profiling
+concepts	+	D000094522	M000756049	Y	Infant, Large for Gestational Age
+concepts	+	D000094523	M000756050	Y	Combined Antibody Therapeutics
+concepts	+	D000094524	M000756051	Y	Gasdermins
+concepts	+	D000094542	M000756069	Y	Capillary Isoelectric Focusing
+concepts	+	D000094542	M000756070	N	Imaged Capillary Isoelectric Focusing
+concepts	+	D000094562	M000756088	Y	Olfactory Training
+concepts	+	D000094582	M000756105	Y	Global Longitudinal Strain
+concepts	+	D000094582	M000756106	N	Left Ventricular Global Longitudinal Strain
+concepts	+	D000094582	M000756107	N	Right Ventricular Global Longitudinal Strain
+concepts	+	D000094602	M000756108	Y	Developmental Defects of Enamel
+concepts	+	D000094603	M000756109	Y	Dental Enamel Hypomineralization
+concepts	+	D000094604	M000756113	Y	Molar Hypomineralization
+concepts	+	D000094604	M000756115	N	Incisor Hypomineralization
+concepts	+	D000094604	M0517971	N	Molar Incisor Hypomineralization
+concepts	+	D000094622	M000756145	Y	Popliteal Artery Aneurysm
+concepts	+	D000094623	M0501042	Y	Ehlers-Danlos Syndrome, Type IV
+concepts	+	D000094624	M0508108	Y	Aortic Aneurysm, Thoracoabdominal
+concepts	+	D000094625	M000756146	Y	Aneurysm, Ascending Aorta
+concepts	+	D000094626	M000756147	Y	Aneurysm, Aortic Arch
+concepts	+	D000094627	M000756148	Y	Descending Thoracic Aortic Aneurysm
+concepts	+	D000094628	M000756149	Y	Aortic Root Aneurysm
+concepts	+	D000094629	M000756150	Y	Dissection, Thoracic Aorta
+concepts	+	D000094629	M000756153	N	Dissection, Aortic Arch
+concepts	+	D000094629	M000756154	N	Dissection, Descending Thoracic Aorta
+concepts	+	D000094630	M000756151	Y	Dissection, Ascending Aorta
+concepts	+	D000094630	M000756152	N	Dissection, Aortic Root
+concepts	+	D000094631	M000756155	Y	Dissection, Abdominal Aorta
+concepts	+	D000094631	M000756156	N	Dissection, Thoracoabdominal Aorta
+concepts	+	D000094632	M0300353	Y	Thymic Stromal Lymphopoietin
+concepts	+	D000094663	M000756410	N	ST3Gal I
+concepts	+	D000094663	M0104087	N	ST3Gal III
+concepts	+	D000094663	M0104088	N	ST3Gal IV
+concepts	+	D000094663	M0104089	N	ST3Gal VI
+concepts	+	D000094663	M0104092	N	Asialofetuin Sialyltransferase
+concepts	+	D000094663	M0104094	Y	beta-Galactoside alpha-2,3-Sialyltransferase
+concepts	+	D000094663	M0404078	N	ST3Gal II
+concepts	+	D000094664	M000756207	Y	Seminal Proteins
+concepts	+	D000094665	M000613323	Y	Dissection, Blood Vessel
+concepts	+	D000094665	M000756208	N	Arterial Dissection
+concepts	+	D000094666	M000756209	Y	Aortic Intramural Hematoma
+concepts	+	D000094667	M000756210	Y	Penetrating Atherosclerotic Ulcer
+concepts	+	D000094682	M000756225	Y	Endovascular Aneurysm Repair
+concepts	+	D000094682	M000756226	N	Thoracic Endovascular Aortic Repair
+concepts	+	D000094682	M000756666	N	Fenestrated Endovascular Aneurysm Repair
+concepts	+	D000094682	M000756667	N	Branched Endovascular Aneurysm Repair
+concepts	+	D000094683	M000756227	Y	Acute Aortic Syndrome
+concepts	+	D000094684	M000756228	Y	Navajo People
+concepts	+	D000094685	M000756229	Y	Pima People
+concepts	+	D000094703	M0005236	N	Cost Effectiveness
+concepts	+	D000094703	M000756250	N	Cost Effectiveness Ratio
+concepts	+	D000094703	M0589239	Y	Cost-Effectiveness Analysis
+concepts	+	D000094704	M000756254	Y	RNA, Guide, CRISPR-Cas Systems
+concepts	+	D000094704	M000756255	N	RNA, CRISPR Guide
+concepts	+	D000094704	M000756256	N	RNA, Single Guide
+concepts	+	D000094704	M000756258	N	crRNA, Transactivating
+concepts	+	D000094723	M000756326	Y	Sinistral Portal Hypertension
+concepts	+	D000094724	M000756327	Y	Idiopathic Noncirrhotic Portal Hypertension
+concepts	+	D000094724	M000756328	N	Porto-Sinusoidal Vascular Diseases
+concepts	+	D000094725	M000756329	Y	Processing Speed
+concepts	+	D000094725	M000757606	N	Psychomotor Processing Speed
+concepts	+	D000094742	M000756345	Y	Secreted Frizzled-Related Proteins
+concepts	+	D000094762	M000756365	Y	Subgenomic RNA
+concepts	+	D000094762	M000756465	N	Subgenomic Replicon RNA
+concepts	+	D000094764	M000756368	Y	Phytosomes
+concepts	+	D000094765	M0300991	Y	Glutathione Peroxidase GPX1
+concepts	+	D000094767	M000756371	Y	Combat Medics
+concepts	+	D000094769	M0372410	Y	DNA Polymerase iota
+concepts	+	D000094782	M000756406	Y	Paramedicine
+concepts	+	D000094782	M000756467	N	Community Paramedicine
+concepts	+	D000094782	M000756468	N	Emergency Paramedicine
+concepts	+	D000094783	M0000734	Y	Paramedics
+concepts	+	D000094783	M000756408	N	Paramedics, Emergency
+concepts	+	D000094783	M000756466	N	Community Paramedics
+concepts	+	D000094802	M000756527	N	CMP-Sialic Acid-N-Acetyllactosaminide alpha (2-6)-Sialyltransferase
+concepts	+	D000094802	M0096156	N	CMP-N-Acetylneuraminic Acid-Lactose Sialytransferase
+concepts	+	D000094802	M0096160	N	Gal-1-4-GlcNAc alpha(2-6)-Sialyltransferase
+concepts	+	D000094802	M0096171	Y	beta-D-Galactoside alpha 2-6-Sialyltransferase
+concepts	+	D000094842	M000756545	Y	African People
+concepts	+	D000094843	M000756546	Y	North African People
+concepts	+	D000094843	M000756605	N	Maghrebians
+concepts	+	D000094844	M000756547	Y	Sub-Saharan African People
+concepts	+	D000094845	M000756548	Y	Central African People
+concepts	+	D000094846	M000756549	Y	East African People
+concepts	+	D000094847	M000756550	Y	Southern African People
+concepts	+	D000094848	M000756551	Y	West African People
+concepts	+	D000094850	M000756553	Y	Central Asian People
+concepts	+	D000094852	M000756555	Y	North Asian People
+concepts	+	D000094852	M000756556	N	Siberians
+concepts	+	D000094853	M000756557	Y	South Asian People
+concepts	+	D000094854	M000756558	Y	European People
+concepts	+	D000094855	M000756561	Y	Eastern European People
+concepts	+	D000094855	M000757167	N	Slavic People
+concepts	+	D000094857	M000756568	Y	Scandinavians and Nordic People
+concepts	+	D000094857	M000756569	N	Scandinavians
+concepts	+	D000094857	M000756570	N	Nordic People
+concepts	+	D000094858	M000756571	Y	North American People
+concepts	+	D000094859	M000756572	Y	Caribbean People
+concepts	+	D000094859	M000757168	N	West Indian People
+concepts	+	D000094860	M000756573	Y	South American People
+concepts	+	D000094861	M000756574	Y	Australasian People
+concepts	+	D000094862	M000756575	Y	Oceanians
+concepts	+	D000094862	M000757751	N	Oceanic Ancestry Group
+concepts	+	D000094863	M000756576	Y	Middle Eastern and North Africans
+concepts	+	D000094864	M000756577	Y	Middle Eastern People
+concepts	+	D000094865	M000756578	Y	West Asian People
+concepts	+	D000094866	M000756579	Y	Central American People
+concepts	+	D000094902	M000616095	Y	Blood Banking
+concepts	+	D000094942	M000756805	Y	Nociceptin Receptor
+concepts	+	D000094963	M000756826	Y	Axl Receptor Tyrosine Kinase
+concepts	+	D000094964	M000756851	Y	Military Sexual Trauma
+concepts	+	D000094982	M000756865	Y	Synthetic Cathinone
+concepts	+	D000094982	M0553192	N	3,4-Methylenedioxypyrovalerone
+concepts	+	D000095002	M000756880	Y	Delta Catenin
+concepts	+	D000095002	M000757608	N	CTNND1 Protein
+concepts	+	D000095002	M0543145	N	Catenin Delta-1
+concepts	+	D000095002	M0543146	N	Catenin Delta-2
+concepts	+	D000095022	M000756910	Y	Interferon Lambda
+concepts	+	D000095024	M000756925	Y	Forensic Microbiology
+concepts	+	D000095024	M000757145	N	Postmortem Microbiology
+concepts	+	D000095025	M000756926	Y	Urinary Sediment Analysis
+concepts	+	D000095026	M000756955	Y	Antiracism
+concepts	+	D000095027	M000756958	Y	Overtraining Syndrome
+concepts	+	D000095027	M000756959	N	Exercise Overtraining
+concepts	+	D000095028	M000756961	Y	Multiomics
+concepts	+	D000095043	M0181430	N	P34CDC2 Activating Kinase
+concepts	+	D000095043	M0181432	Y	Cyclin-Dependent Kinase-Activating Kinase
+concepts	+	D000095062	M000757043	Y	Anticoagulation Bridge
+concepts	+	D000095083	M000757174	Y	Traditional Medicine Practitioners
+concepts	+	D000095083	M000757175	N	Complementary and Alternative Medicine Practitioners
+concepts	+	D000095083	M000757176	N	Herbalists
+concepts	+	D000095083	M000757201	N	Indigenous Medicine Practitioners
+concepts	+	D000095083	M000757202	N	Alternative Medicine Practitioners
+concepts	+	D000095083	M000757203	N	Complementary Medicine Practitioners
+concepts	+	D000095083	M000757204	N	Phytotherapists
+concepts	+	D000095083	M000757205	N	Ethnobotanists
+concepts	+	D000095083	M000757206	N	Complementary Health Practitioners
+concepts	+	D000095083	M000757556	N	Medicine Men
+concepts	+	D000095083	M000757557	N	Shamans
+concepts	+	D000095083	M0025172	N	African Witch Doctor
+concepts	+	D000095143	M0000537	N	British Indian Ocean Territory
+concepts	+	D000095143	M0001806	Y	Asia, Southern
+concepts	+	D000095164	M0011214	Y	Maldives
+concepts	+	D000095165	M000757505	Y	Population Groups, US
+concepts	+	D000095188	M000757547	Y	Pacific Island People
+concepts	+	D000095188	M000757548	N	Micronesian People
+concepts	+	D000095188	M000757549	N	Melanesian People
+concepts	+	D000095188	M000757550	N	Polynesian People
+concepts	+	D000095223	M000757641	Y	White
+concepts	+	D000095224	M000757644	Y	Southeast Asian People
+concepts	+	D000095224	M0568526	N	Vietnamese
+concepts	+	D000095224	M0568527	N	Burmese
+concepts	+	D000095224	M0568528	N	Thai
+concepts	+	D000095224	M0568529	N	Cambodians
+concepts	+	D000095225	M000757645	Y	East Asian People
+concepts	+	D000095225	M0014012	N	Chinese
+concepts	+	D000095225	M0450499	N	Japanese
+concepts	+	D000095225	M0450500	N	Koreans
+concepts	+	D000095283	M000757748	Y	Australian Aboriginal and Torres Strait Islander Peoples
+concepts	+	D000095283	M000757749	N	Australian Aboriginal Peoples
+concepts	+	D000095283	M000757750	N	Australoid Race
+concepts	+	D000095283	M000757790	N	Torres Strait Islanders
+concepts	+	D000095284	M000757753	Y	Maori People
+concepts	+	D000665	M0003008	N	Ampholytes
+concepts	+	D000665	M000756074	N	Pharmalytes
+concepts	+	D000665	M0093227	N	Servalyte
+concepts	+	D000671	M0001033	Y	Amputation, Surgical
+concepts	+	D000671	M000752586	N	Amputation, Multiple, Surgical
+concepts	+	D000674	M000752585	N	Multiple Amputees
+concepts	+	D000784	M000622249	Y	Aortic Dissection
+concepts	+	D001013	M0001540	N	Ascending Aorta
+concepts	+	D001013	M000756906	N	Aortic Root
+concepts	+	D001013	M000756907	N	Sinotubular Junction
+concepts	+	D001157	M000752149	N	Arterial Occlusion
+concepts	+	D001168	M000751581	N	Oligoarthritis
+concepts	+	D001171	M000754578	N	Polyarticular Juvenile Idiopathic Arthritis
+concepts	+	D001202	M000751241	N	Peritoneal Effusion
+concepts	+	D001202	M000753239	N	Peritoneal Fluid
+concepts	+	D001213	M0001811	Y	Asian
+concepts	+	D001251	M000751496	N	Corneal Astigmatism
+concepts	+	D001251	M000751497	N	Lenticular Astigmatism
+concepts	+	D001251	M000751832	N	Oblique Astigmatism
+concepts	+	D001251	M000751833	N	Myopic Astigmatism
+concepts	+	D001251	M000751834	N	Hyperopic Astigmatism
+concepts	+	D001251	M000751835	N	Mixed Astigmatism
+concepts	+	D001516	M000755892	N	Honey Bee Drone
+concepts	+	D001714	M000756067	N	Bipolar Disorder Type 1
+concepts	+	D001714	M000756068	N	Bipolar Disorder Type 2
+concepts	+	D001741	M0002626	N	African Americans
+concepts	+	D001741	M000757636	N	Black Americans
+concepts	+	D001741	M000757637	Y	Black or African American
+concepts	+	D001741	M000757646	N	Negroes
+concepts	+	D001787	M000755928	N	Blood Group ABO Incompatibility
+concepts	+	D001787	M000755929	N	Rh Incompatibility
+concepts	+	D001787	M000756487	N	ABO Compatibility
+concepts	+	D001787	M000756488	N	Rh Compatibility
+concepts	+	D001987	M000755290	N	Cylindrical Bronchiectasis
+concepts	+	D001987	M000755291	N	Varicose Bronchiectasis
+concepts	+	D001987	M000755292	N	Saccular Bronchiectasis
+concepts	+	D002115	M000751538	N	Calcific Uraemic Arteriolopathy
+concepts	+	D002318	M000756090	N	Cardiac Events
+concepts	+	D002318	M000756091	N	Major Adverse Cardiac Events
+concepts	+	D002578	M0027523	N	Cervical Intraepithelial Neoplasia, Grade III
+concepts	+	D002584	M000751527	N	Ectocervix
+concepts	+	D002584	M000751528	N	Endocervix
+concepts	+	D002584	M000751529	N	External Os of the Cervix
+concepts	+	D002967	M000745425	N	Claviceps purpurea
+concepts	+	D003414	M000756172	N	Crigler Najjar Syndrome, Type 1
+concepts	+	D003586	M000751572	N	Cytomegalovirus Colitis
+concepts	+	D003586	M000751573	N	Severe Cytomegalovirus Infection
+concepts	+	D003586	M000751574	N	Renal Tubular Cytomegalovirus Inclusions
+concepts	+	D003586	M000751575	N	Cytomegalovirus Inclusion
+concepts	+	D003586	M000751577	N	Congenital Cytomegalovirus Infection
+concepts	+	D003586	M000751578	N	Perinatal Cytomegalovirus Infection
+concepts	+	D003657	M000754163	N	Credit Assignment
+concepts	+	D003791	M000756847	N	Dental Pulp Sensibility Test
+concepts	+	D003791	M000756848	N	Electric Pulp Test
+concepts	+	D003791	M000756849	N	Thermal Pulp Test
+concepts	+	D003791	M000756850	N	Dental Pulp Vitality Test
+concepts	+	D003791	M000757166	N	Endo-Ice Test
+concepts	+	D003906	M000757695	N	Low Income Countries
+concepts	+	D003906	M000757696	N	Middle Income Countries
+concepts	+	D003906	M000757697	N	Lower-Middle-Income Country
+concepts	+	D004417	M000751458	N	Orthopnea
+concepts	+	D004417	M000751459	N	Trepopnea
+concepts	+	D004417	M000751461	N	Platypnea
+concepts	+	D004417	M000751467	N	Rest Dyspnea
+concepts	+	D004418	M000752610	N	Paroxysmal Nocturnal Dyspnea
+concepts	+	D004442	M000751065	N	Echidna
+concepts	+	D004442	M000751066	N	Spiny Ant-Eater
+concepts	+	D004442	M000751067	N	Spiny Anteater
+concepts	+	D004634	M000756409	N	Advanced EMT
+concepts	+	D004681	M000755308	N	Encephalomyelitis, Allergic
+concepts	+	D004930	M0007739	Y	Inuit
+concepts	+	D005202	M0008231	Y	Asia, Eastern
+concepts	+	D005433	M000754496	N	Wheat Flour
+concepts	+	D005433	M000754497	N	Rice Flour
+concepts	+	D005433	M000754498	N	Corn Flour
+concepts	+	D005433	M000754499	N	Almond Flour
+concepts	+	D005433	M000754500	N	Soybean Flour
+concepts	+	D005433	M000754501	N	Potato Flour
+concepts	+	D005433	M000754502	N	Grain Meal
+concepts	+	D005433	M000755405	N	Nut Flour
+concepts	+	D005466	M000753488	N	Perfluoroalkyl Carboxylates
+concepts	+	D005466	M000753491	N	Perfluoroalkane Sulfonamides
+concepts	+	D005466	M000753492	N	N-Alkyl Perfluoroalkyl Sulfonamido Carboxylates
+concepts	+	D005466	M000753493	N	Perfluoroalkyl Ether Carboxylates
+concepts	+	D005466	M000753494	N	Fluorotelomer Phosphate Esters
+concepts	+	D005466	M000753495	N	Perfluoroalkyl Polyether Carboxylates
+concepts	+	D005466	M000753682	N	Perfluoropolyether Carboxylic Acids
+concepts	+	D005865	M000751927	N	Embryologic Age
+concepts	+	D005865	M000751929	N	Chronologic Fetal Maturity
+concepts	+	D006023	M000756121	N	Glycosylated Proteins
+concepts	+	D006023	M000756122	N	C-Glycosylated Proteins
+concepts	+	D006023	M000756123	N	N-Glycosylated Proteins
+concepts	+	D006023	M000756124	N	O-Glycosylated Proteins
+concepts	+	D006087	M000755931	N	Human Leukocyte Antigen Sensitization
+concepts	+	D006262	M000752840	N	Individual Health
+concepts	+	D006304	M000752837	N	General Health Status
+concepts	+	D006304	M000752838	N	General Health
+concepts	+	D006310	M000755644	N	Ear Molds, Hearing Aid
+concepts	+	D006442	M000754055	N	Fructated Hemoglobins
+concepts	+	D006442	M0010112	Y	Glycated Hemoglobin
+concepts	+	D006442	M0010114	N	Glycated Hemoglobin A
+concepts	+	D006476	M0010159	Y	Orthohantavirus
+concepts	+	D006477	M000757052	N	Tacaribe virus
+concepts	+	D006620	M000752257	N	Trochlear Fractures, Femur
+concepts	+	D006630	M000751366	N	Latinx
+concepts	+	D006630	M000757627	N	Latin Americans, US
+concepts	+	D006648	M000755914	N	Histoincompatibility
+concepts	+	D006648	M000755930	N	HLA Incompatibility
+concepts	+	D006660	M000751525	N	Disseminated Histoplasmosis
+concepts	+	D006660	M000751564	N	Pulmonary Histoplasmosis
+concepts	+	D006660	M000751568	N	Histoplasma duboisii Infection
+concepts	+	D006703	M0010501	Y	Ill-Housed Persons
+concepts	+	D006952	M000749425	N	Autosomal Recessive Hypercholesterolemia
+concepts	+	D007052	M000753434	N	Advil
+concepts	+	D007361	M000752834	N	Raven's Progressive Matrices
+concepts	+	D007418	M000753237	N	Congenital Short Bowel Syndrome
+concepts	+	D007418	M000753238	N	Enteric Neuropathy
+concepts	+	D007640	M000756489	N	Pellucid Marginal Degeneration
+concepts	+	D007640	M000756490	N	Keratoglobus
+concepts	+	D007739	M000751699	N	L929 Cells
+concepts	+	D007780	M0012164	Y	Lacticaseibacillus casei
+concepts	+	D007795	M000751175	N	Saccharina
+concepts	+	D007795	M0445665	N	Saccharina japonica
+concepts	+	D008254	M000647789	N	Macaca pagensis
+concepts	+	D008399	M000752849	N	Collective Behavior
+concepts	+	D008487	M000752611	N	Previous Medical History
+concepts	+	D008722	M000751054	N	Techniques
+concepts	+	D008869	M000757605	N	Microtubule Associated Protein 4
+concepts	+	D008869	M0222758	N	Microtubule-Associated Protein 7
+concepts	+	D008933	M000751613	N	Mitochondrial Hypertrophy
+concepts	+	D008933	M000751614	N	Giant Mitochondria
+concepts	+	D009232	M000756173	N	Angiomyxoma
+concepts	+	D009404	M000751582	N	Steroid-Dependent Nephrotic Syndrome
+concepts	+	D009404	M000751583	N	Steroid-Resistant Nephrotic Syndrome
+concepts	+	D009404	M000751584	N	Childhood Idiopathic Nephrotic Syndrome
+concepts	+	D009404	M000751585	N	Frequently Relapsing Nephrotic Syndrome
+concepts	+	D009404	M000752285	N	Steroid-Sensitive Nephrotic Syndrome
+concepts	+	D009404	M000752286	N	Multi-Drug Resistant Nephrotic Syndrome
+concepts	+	D009845	M000755127	N	Cryptozoospermia
+concepts	+	D009927	M000753230	N	Tissue Shortage
+concepts	+	D010058	M000757485	N	Larviposition
+concepts	+	D010163	M000754987	N	Taphonomy
+concepts	+	D010936	M000757240	N	Herbal Medicines
+concepts	+	D010989	M000751848	N	Play-based Mental Health Intervention
+concepts	+	D011017	M000751545	N	Exogenous Lipoid Pneumonia
+concepts	+	D011017	M000751546	N	Endogenous Lipid Pneumonia
+concepts	+	D011790	M000752598	N	Travel Restriction, Health
+concepts	+	D011790	M000752599	N	Border Closing, Health-Related
+concepts	+	D011790	M000752600	N	Travel Restrictions, Health-Related
+concepts	+	D011818	M000752542	N	Paralytic Rabies
+concepts	+	D011818	M000752543	N	Encephalitic Rabies
+concepts	+	D011818	M000757053	N	Furious Rabies
+concepts	+	D011885	M000752260	N	Galeazzi Fracture
+concepts	+	D012068	M000753121	N	Spiritual Coping
+concepts	+	D012371	M000751365	N	Socially Assistive Robots
+concepts	+	D012424	M000752793	N	Rural Residence
+concepts	+	D012653	M000751367	N	Intracranial Self Stimulation
+concepts	+	D012784	M000752264	N	Humeral Head Fracture
+concepts	+	D012923	M000752839	N	Social Gradients
+concepts	+	D012933	M000751379	N	Professional Identification
+concepts	+	D012933	M000753606	N	Professional Identity Formation
+concepts	+	D012947	M000752792	N	Social Intervention
+concepts	+	D013285	M000751579	N	Heterophoria
+concepts	+	D013285	M000751580	N	Heterotropias
+concepts	+	D013285	M000752288	N	Dissociated Horizontal Deviation
+concepts	+	D013383	M000752795	N	Suburban Residence
+concepts	+	D013518	M000756120	N	Reconstructive Surgery
+concepts	+	D013518	M0020880	N	Cosmetic Surgery
+concepts	+	D013702	M000756171	N	Brodmann Area 37
+concepts	+	D014077	M000756111	N	Dental Enamel Erosion
+concepts	+	D014187	M000755045	N	Access to Transportation
+concepts	+	D014188	M000755138	N	Levotransposition of Great Vessels
+concepts	+	D014188	M000755139	N	Dextrotransposition of Great Vessels
+concepts	+	D014200	M000753245	N	Aspidogastrea
+concepts	+	D014200	M000753246	N	Digenea
+concepts	+	D014202	M000752612	N	Pill Rolling Tremor
+concepts	+	D014202	M000757966	N	Intention Tremor
+concepts	+	D014505	M000752794	N	Urban Residence
+concepts	+	D014718	M000751570	N	Primary Vesicoureteral Reflux
+concepts	+	D014718	M000751571	N	Secondary Vesicoureteral Reflux
+concepts	+	D014754	M000752865	N	Interpersonal Violence
+concepts	+	D014918	M0022979	N	Inheritance, Legal
+concepts	+	D015416	M000753439	N	Protein Glycation
+concepts	+	D015416	M000754047	N	Glycation
+concepts	+	D015416	M000754048	N	Lipid Glycation
+concepts	+	D015416	M000754052	N	Fructation
+concepts	+	D015416	M000754053	N	Ribation
+concepts	+	D015416	M000754054	N	Glucation
+concepts	+	D015432	M000756166	N	Complement 3 Glomerulopathies
+concepts	+	D015653	M000755987	N	Radical Cystectomy
+concepts	+	D015653	M000755988	N	Partial Cystectomy
+concepts	+	D016175	M000756165	N	Tumor-Infiltrating B Cells
+concepts	+	D016854	M000756167	N	Dental Phobia
+concepts	+	D017127	M000753441	N	Maillard Reaction Products
+concepts	+	D017127	M000753442	N	Glycated Lipids
+concepts	+	D017159	M0026059	N	Dioctophyme
+concepts	+	D017216	M000751305	N	Tele-Intensive Care
+concepts	+	D017294	M000754320	N	Zofran ODT
+concepts	+	D017332	M000756178	N	Aller-Tec
+concepts	+	D017367	M0026372	N	Serotonin Uptake Inhibitors
+concepts	+	D017367	M0556972	Y	Selective Serotonin Reuptake Inhibitors
+concepts	+	D017394	M000756252	N	Trypanosoma Guide RNA
+concepts	+	D017394	M000756253	N	Leishmania Guide RNA
+concepts	+	D017394	M0026408	Y	RNA, Guide, Kinetoplastida
+concepts	+	D017445	M000752603	N	Cutaneous Vasculitis
+concepts	+	D017539	M000756211	N	Internal Elastic Lamella
+concepts	+	D018274	M000752590	N	Irreversible Electroporation
+concepts	+	D018274	M000752591	N	Reversible Electroporation
+concepts	+	D018297	M000751609	N	Neoplasms, Mucinous
+concepts	+	D018297	M000751610	N	Serous Neoplasms
+concepts	+	D018297	M000751611	N	Neoplasms, Cystic
+concepts	+	D018450	M000752686	N	Clinical Course
+concepts	+	D018487	M000751619	N	Left Ventricular Diastolic Dysfunction
+concepts	+	D018487	M000751620	N	Left Ventricular Systolic Dysfunction
+concepts	+	D018551	M0027814	Y	Solanum lycopersicum
+concepts	+	D018915	M000752541	N	Access Cavity Preparation
+concepts	+	D019052	M000751836	N	Postnatal Dysphoria
+concepts	+	D019259	M000751242	N	Lamivudine, (+)-cis-
+concepts	+	D019259	M000751245	N	Lamivudine, (+-)-trans-
+concepts	+	D019651	M000756117	N	Reconstructive Surgical Procedures
+concepts	+	D019651	M000756118	N	Reconstructive Surgical Procedures, Esthetic
+concepts	+	D019651	M0029154	Y	Plastic Surgery Procedures
+concepts	+	D019651	M0328962	N	Cosmetic Surgical Procedures
+concepts	+	D019819	M000753994	N	Tarpeyo
+concepts	+	D019965	M000750943	N	Mild Neurocognitive Disorder
+concepts	+	D020274	M000751292	N	Autoimmune Encephalitis
+concepts	+	D020411	M000752120	N	Gene Expression Microarray Analysis
+concepts	+	D030016	M000751146	N	Enterovirus D94
+concepts	+	D030361	M000757603	N	Human Papillomavirus Infection
+concepts	+	D031561	M000754700	N	Lythrum salicaria
+concepts	+	D031561	M0448338	N	Lythrum virgatum
+concepts	+	D044383	M0002625	Y	Black People
+concepts	+	D044465	M0022972	Y	White People
+concepts	+	D044466	M0007879	Y	Asian People
+concepts	+	D044467	M000733046	N	Native Americans, Federally-Recognized
+concepts	+	D044467	M000757512	N	American Indians
+concepts	+	D044467	M0445141	Y	American Indian or Alaska Native
+concepts	+	D045473	M000756086	N	Sarbecovirus
+concepts	+	D045473	M000757601	N	SARS-CoV
+concepts	+	D045473	M0448382	Y	Severe acute respiratory syndrome-related coronavirus
+concepts	+	D046248	M0567030	N	Infantile Hypertrophic Pyloric Stenosis
+concepts	+	D052196	M0483647	Y	Levilactobacillus brevis
+concepts	+	D052197	M0483651	Y	Limosilactobacillus fermentum
+concepts	+	D052200	M0483654	Y	Limosilactobacillus reuteri
+concepts	+	D052201	M0483655	Y	Lacticaseibacillus rhamnosus
+concepts	+	D054220	M000751587	N	Generalized Cortical Dysplasia
+concepts	+	D054794	M000754747	N	Sugar Code
+concepts	+	D054804	M000646653	N	K9CATH
+concepts	+	D054804	M000751382	N	Cathelin-Like Protein
+concepts	+	D054804	M000751383	N	Cathelin-Related Antimicrobial Peptide
+concepts	+	D054804	M000751384	N	eCATH-1
+concepts	+	D054804	M000751385	N	hCAP-18
+concepts	+	D054804	M000757336	N	Cathelicidin 1
+concepts	+	D054804	M0192257	N	CAP-18
+concepts	+	D054804	M0286449	N	Bac4 Protein, Bos taurus
+concepts	+	D054804	M0366472	N	eCATH-1 protein, Equus caballus
+concepts	+	D054804	M0453506	N	ALL-38 Peptide
+concepts	+	D055370	M000755071	N	E-Cigarette or Vaping Product Use-Associated Lung Injury
+concepts	+	D055964	M000755140	Y	Alien Limb Phenomenon
+concepts	+	D055964	M000755141	N	Alien Leg Syndrome
+concepts	+	D055964	M0523647	N	Alien Hand Syndrome
+concepts	+	D056650	M000752613	N	Vulva Pain
+concepts	+	D056704	M000753868	N	Hybrid Immunity
+concepts	+	D057286	M000756566	N	Electronic Health Record Data
+concepts	+	D058443	M000752188	N	Scattershot Catastrophization
+concepts	+	D058471	M000755142	N	Intraretinal Fluid
+concepts	+	D060436	M000755913	N	Nuclear-Cytoplasmic Incompatibility in Plants
+concepts	+	D060436	M000755925	N	Cytoplasmic Male Sterility in Plants
+concepts	+	D062065	M0561433	Y	Wastewater
+concepts	+	D063507	M0011549	N	Gender Issues
+concepts	+	D063508	M000756305	N	Housing Discrimination
+concepts	+	D064386	M000752273	N	Bimalleolar Equivalent Fractures
+concepts	+	D065207	M000756087	N	Merbecovirus
+concepts	+	D065856	M000753240	N	Blackberry Plant
+concepts	+	D065856	M000753241	N	Raspberry Plant
+concepts	-	D000069980	M000608763	Y	Lactobacillus paracasei
+concepts	-	D000069996	M000608825	Y	Lactobacillus salivarius
+concepts	-	D000070256	M000609732	Y	Lactobacillus sakei
+concepts	-	D000070380	M000610182	Y	Xanthorrhoeaceae
+concepts	-	D000072957	M000619305	Y	Alaskan Natives
+concepts	-	D000073359	M000621353	Y	Whole Exome Sequencing
+concepts	-	D000077408	M0474362	N	Vigil
+concepts	-	D000080223	M000646534	N	Chronic Inducible Urticaria
+concepts	-	D000086562	M000732705	Y	American Indians or Alaska Natives
+concepts	-	D000086562	M000733046	N	Native Americans, Federally-recognized
+concepts	-	D000087983	M000739465	N	Sound Recording
+concepts	-	D000090522	M000746666	N	Collective Behavior
+concepts	-	D000090542	M000749425	N	Autosomal Recessive Hypercholesterolemia
+concepts	-	D000091202	M000748125	Y	Health Disparity, Minority and Vulnerable Populations
+concepts	-	D000351	M0000537	N	British Indian Ocean Territory
+concepts	-	D000488	M0000734	N	Paramedics
+concepts	-	D000671	M0001033	Y	Amputation
+concepts	-	D000784	M0001175	Y	Aneurysm, Dissecting
+concepts	-	D000784	M000613323	N	Dissection, Blood Vessel
+concepts	-	D000784	M000622249	N	Aortic Dissection
+concepts	-	D000974	M0001490	N	Fluorescent Antinuclear Antibodies
+concepts	-	D001011	M0001540	N	Ascending Aorta
+concepts	-	D001208	M0001806	N	Southern Asia
+concepts	-	D001213	M0001811	Y	Asian Americans
+concepts	-	D001741	M0002626	Y	African Americans
+concepts	-	D001771	M000616095	N	Blood Banking
+concepts	-	D001782	M0002687	N	Blood Donation
+concepts	-	D002021	M0003008	N	Ampholytes
+concepts	-	D002967	M0004544	N	Ergot Fungus
+concepts	-	D003362	M0005236	N	Cost Effectiveness
+concepts	-	D003362	M0589239	N	Cost-Effectiveness Analysis
+concepts	-	D003744	M0517971	N	Molar Incisor Hypomineralization
+concepts	-	D004418	M0502071	N	Dyspnea, Paroxysmal Nocturnal
+concepts	-	D004535	M0501042	N	Ehlers-Danlos Syndrome, Type IV
+concepts	-	D004930	M0007739	Y	Inuits
+concepts	-	D005190	M0008179	N	Extended Family
+concepts	-	D005190	M0008186	N	Family, Reconstituted
+concepts	-	D005190	M0008187	N	Stepfamily
+concepts	-	D005191	M0008204	N	Matriarchy
+concepts	-	D005191	M0008205	N	Patriarchy
+concepts	-	D005202	M0008231	Y	Far East
+concepts	-	D005215	M000643099	N	Time Restricted Feeding
+concepts	-	D005215	M000643100	N	Intermittent Fasting
+concepts	-	D006310	M0009924	N	Ear Molds
+concepts	-	D006442	M0010112	N	Glycated Hemoglobins
+concepts	-	D006442	M0010114	Y	Glycated Hemoglobin A
+concepts	-	D006476	M0010159	Y	Hantavirus
+concepts	-	D006477	M0578087	N	Tacaribe virus
+concepts	-	D006624	M0593315	N	Schaffer Collaterals
+concepts	-	D006703	M0010501	Y	Homeless Persons
+concepts	-	D007195	M0011214	N	Maldives
+concepts	-	D007398	M0011549	N	Gender Issues
+concepts	-	D007633	M0143311	N	Keratin, Glycosylated
+concepts	-	D007780	M0012164	Y	Lactobacillus casei
+concepts	-	D007795	M0445665	N	Laminaria japonica
+concepts	-	D007858	M0576176	N	Memory Training
+concepts	-	D008254	M000647789	N	Macaca nemestrina pagensis
+concepts	-	D010244	M0337042	N	Fazio-Londe Syndrome
+concepts	-	D012137	M0018914	N	Respiratory Tract
+concepts	-	D012720	M000677017	N	Disease Severity
+concepts	-	D013518	M0020880	N	Surgery, Cosmetic
+concepts	-	D013915	M0530979	N	Glanzmann Thrombasthenia, Type A
+concepts	-	D014202	M0337160	N	Pill Rolling Tremor
+concepts	-	D014694	M0022596	N	Ventricular Outflow Obstruction, Left
+concepts	-	D014694	M0022597	N	Ventricular Outflow Obstruction, Right
+concepts	-	D014918	M0022979	N	Inheritance
+concepts	-	D016247	M0005668	N	Data Sources
+concepts	-	D016488	M0025172	N	African Witch Doctor
+concepts	-	D017159	M0026059	N	Dioctophyma
+concepts	-	D017367	M0026372	Y	Serotonin Uptake Inhibitors
+concepts	-	D017367	M0556972	N	Selective Serotonin Reuptake Inhibitors
+concepts	-	D017394	M0026408	Y	RNA, Guide
+concepts	-	D017545	M0508108	N	Aortic Aneurysm, Thoracoabdominal
+concepts	-	D017812	M0026907	N	Water Moccasin
+concepts	-	D018290	M0027523	N	Cervical Intraepithelial Neoplasia, Grade III
+concepts	-	D018290	M0027524	Y	Cervical Intraepithelial Neoplasia
+concepts	-	D018551	M0027814	Y	Lycopersicon esculentum
+concepts	-	D019651	M0029154	Y	Reconstructive Surgical Procedures
+concepts	-	D019651	M0328962	N	Cosmetic Reconstructive Surgical Procedures
+concepts	-	D020954	M0008201	N	One-Parent Family
+concepts	-	D027383	M000598251	N	Human Papilloma Virus
+concepts	-	D027926	M0396447	N	Schinus
+concepts	-	D029623	M0448352	N	Lysimachia
+concepts	-	D029802	M0385376	N	Sangre de Drago
+concepts	-	D029802	M0399669	N	Croton tiglium
+concepts	-	D031561	M0448338	N	Loosestrife, Purple
+concepts	-	D034741	M0507094	N	Piwi-Interacting RNA
+concepts	-	D044383	M0002625	Y	Blacks
+concepts	-	D044465	M0022972	Y	Whites
+concepts	-	D044466	M0007879	Y	Asians
+concepts	-	D044466	M0014012	N	Chinese
+concepts	-	D044466	M0450499	N	Japanese
+concepts	-	D044466	M0450500	N	Koreans
+concepts	-	D044466	M0568526	N	Vietnamese
+concepts	-	D044466	M0568527	N	Burmese
+concepts	-	D044466	M0568528	N	Thai
+concepts	-	D044466	M0568529	N	Cambodians
+concepts	-	D044467	M0445141	Y	American Native Continental Ancestry Group
+concepts	-	D044468	M0001979	N	Australoid Race
+concepts	-	D044468	M000676377	N	Maori
+concepts	-	D044468	M0445142	N	Oceanic Ancestry Group
+concepts	-	D044468	M0489879	N	Aboriginal Australians
+concepts	-	D045473	M0448382	Y	SARS Virus
+concepts	-	D052196	M0483647	Y	Lactobacillus brevis
+concepts	-	D052197	M0483651	Y	Lactobacillus fermentum
+concepts	-	D052200	M0483654	Y	Lactobacillus reuteri
+concepts	-	D052201	M0483655	Y	Lactobacillus rhamnosus
+concepts	-	D052689	M0488656	N	Human papillomavirus 4
+concepts	-	D053978	M000650141	N	Lupanes
+concepts	-	D055964	M0523647	Y	Alien Hand Syndrome
+concepts	-	D062065	M0561433	Y	Waste Water
+concepts	-	D062065	M0568864	N	Wastewater
+concepts	-	D063371	M0573033	N	Tympanosclerosis
+concept_relations	+	D000068338	NRW	M000602394	M000752918
+concept_relations	+	D000069036	NRW	M0361589	M000754114
+concept_relations	+	D000069036	REL	M0361589	M000751185
+concept_relations	+	D000070380	NRW	M000610182	M000751108
+concept_relations	+	D000070380	NRW	M000610182	M000751109
+concept_relations	+	D000071081	NRW	M000613099	M000752289
+concept_relations	+	D000072358	NRW	M000616985	M000753565
+concept_relations	+	D000072669	NRW	M000617744	M000756922
+concept_relations	+	D000073359	NRW	M000751463	M000621353
+concept_relations	+	D000073359	REL	M000751463	M000621355
+concept_relations	+	D000079690	REL	M000645334	M000752532
+concept_relations	+	D000079690	REL	M000645334	M000752533
+concept_relations	+	D000082182	NRW	M000675997	M000753236
+concept_relations	+	D000082882	NRW	M000677837	M000751606
+concept_relations	+	D000082882	NRW	M000677837	M000751607
+concept_relations	+	D000082882	NRW	M000677837	M000751608
+concept_relations	+	D000084462	NRW	M000678021	M000751531
+concept_relations	+	D000084803	NRW	M000683357	M000754967
+concept_relations	+	D000084803	REL	M000683357	M000754968
+concept_relations	+	D000085143	BRD	M000683841	M000683842
+concept_relations	+	D000085143	REL	M000683841	M000756563
+concept_relations	+	D000085143	REL	M000683841	M000756564
+concept_relations	+	D000085143	REL	M000683841	M000756565
+concept_relations	+	D000087603	NRW	M000738668	M000751837
+concept_relations	+	D000087983	REL	M000739430	M000752614
+concept_relations	+	D000090522	REL	M000746665	M000752847
+concept_relations	+	D000090983	NRW	M000747630	M000753670
+concept_relations	+	D000090983	NRW	M000747630	M000754130
+concept_relations	+	D000090983	NRW	M000747630	M000757296
+concept_relations	+	D000090983	NRW	M000747630	M000757647
+concept_relations	+	D000090983	REL	M000747630	M000757965
+concept_relations	+	D000090985	NRW	M000747632	M000754006
+concept_relations	+	D000091003	REL	M000747668	M000754986
+concept_relations	+	D000091202	NRW	M000748125	M000757189
+concept_relations	+	D000091202	NRW	M000748125	M000757190
+concept_relations	+	D000091542	NRW	M000748989	M000752781
+concept_relations	+	D000091542	REL	M000748989	M000752780
+concept_relations	+	D000091782	REL	M000679402	M000752732
+concept_relations	+	D000091782	REL	M000679402	M000752733
+concept_relations	+	D000091902	NRW	M000750910	M000750911
+concept_relations	+	D000091902	NRW	M000750910	M000750940
+concept_relations	+	D000091902	NRW	M000750910	M000751849
+concept_relations	+	D000091902	REL	M000750910	M000751850
+concept_relations	+	D000091942	REL	M000750945	M0576176
+concept_relations	+	D000092005	NRW	M000751064	M000752041
+concept_relations	+	D000092005	NRW	M000751064	M000752869
+concept_relations	+	D000092124	NRW	M000751452	M000751453
+concept_relations	+	D000092129	REL	M000751464	M000751569
+concept_relations	+	D000092142	NRW	M000751485	M000751486
+concept_relations	+	D000092142	NRW	M000751485	M000751487
+concept_relations	+	D000092142	NRW	M000751485	M000751489
+concept_relations	+	D000092142	REL	M000751485	M000751488
+concept_relations	+	D000092163	NRW	M0573033	M000751500
+concept_relations	+	D000092164	NRW	M000751501	M000751502
+concept_relations	+	D000092164	NRW	M000751501	M000751503
+concept_relations	+	D000092164	NRW	M000751501	M000751504
+concept_relations	+	D000092164	NRW	M000751501	M000751505
+concept_relations	+	D000092164	NRW	M000751501	M000751506
+concept_relations	+	D000092182	NRW	M000751533	M000751534
+concept_relations	+	D000092182	NRW	M000751533	M000751535
+concept_relations	+	D000092182	NRW	M000751533	M000751536
+concept_relations	+	D000092182	NRW	M000751533	M000751537
+concept_relations	+	D000092183	NRW	M000751539	M000751540
+concept_relations	+	D000092184	NRW	M000751542	M000751543
+concept_relations	+	D000092184	NRW	M000751542	M000751544
+concept_relations	+	D000092202	NRW	M000751551	M000751556
+concept_relations	+	D000092202	NRW	M000751551	M000751558
+concept_relations	+	D000092202	NRW	M000751551	M000751560
+concept_relations	+	D000092202	NRW	M000751551	M000751561
+concept_relations	+	D000092202	NRW	M000751551	M000751566
+concept_relations	+	D000092222	NRW	M000751586	M000751588
+concept_relations	+	D000092223	NRW	M000751589	M000751590
+concept_relations	+	D000092223	NRW	M000751589	M000751592
+concept_relations	+	D000092223	NRW	M000751589	M000751593
+concept_relations	+	D000092224	NRW	M000751591	M000751596
+concept_relations	+	D000092224	NRW	M000751591	M000751597
+concept_relations	+	D000092224	NRW	M000751591	M000751598
+concept_relations	+	D000092242	NRW	M0022596	M000751615
+concept_relations	+	D000092243	NRW	M0022597	M000751618
+concept_relations	+	D000092244	REL	M000751621	M000751622
+concept_relations	+	D000092283	NRW	M000751646	M000751647
+concept_relations	+	D000092303	NRW	M000751701	M000751969
+concept_relations	+	D000092303	NRW	M000751701	M000751975
+concept_relations	+	D000092303	NRW	M000751701	M000751987
+concept_relations	+	D000092303	NRW	M000751701	M000751992
+concept_relations	+	D000092303	NRW	M000751701	M000752016
+concept_relations	+	D000092303	NRW	M000751701	M000752017
+concept_relations	+	D000092303	NRW	M000751701	M000752018
+concept_relations	+	D000092303	NRW	M000751701	M000752019
+concept_relations	+	D000092303	NRW	M000751701	M000752020
+concept_relations	+	D000092303	NRW	M000751701	M000752021
+concept_relations	+	D000092303	NRW	M000751701	M000752022
+concept_relations	+	D000092342	NRW	M000751948	M000751949
+concept_relations	+	D000092342	NRW	M000751948	M000751950
+concept_relations	+	D000092386	NRW	M000752121	M000753285
+concept_relations	+	D000092422	BRD	M000752165	M000752168
+concept_relations	+	D000092422	NRW	M000752165	M000752170
+concept_relations	+	D000092422	NRW	M000752165	M000752171
+concept_relations	+	D000092422	NRW	M000752165	M000752172
+concept_relations	+	D000092422	NRW	M000752165	M000757599
+concept_relations	+	D000092422	NRW	M000752165	M000757600
+concept_relations	+	D000092422	REL	M000752165	M000752174
+concept_relations	+	D000092443	NRW	M000752191	M000752195
+concept_relations	+	D000092443	NRW	M000752191	M000752196
+concept_relations	+	D000092443	NRW	M000752191	M000752197
+concept_relations	+	D000092443	NRW	M000752191	M000752223
+concept_relations	+	D000092443	REL	M000752191	M000752291
+concept_relations	+	D000092463	NRW	M000752198	M000752214
+concept_relations	+	D000092463	NRW	M000752198	M000752215
+concept_relations	+	D000092463	NRW	M000752198	M000752216
+concept_relations	+	D000092464	REL	M000752224	M000752225
+concept_relations	+	D000092467	NRW	M000752230	M000752232
+concept_relations	+	D000092467	NRW	M000752230	M000752233
+concept_relations	+	D000092482	NRW	M000752245	M000752250
+concept_relations	+	D000092482	NRW	M000752245	M000752251
+concept_relations	+	D000092483	NRW	M000752252	M000752247
+concept_relations	+	D000092483	NRW	M000752252	M000752249
+concept_relations	+	D000092483	NRW	M000752252	M000752253
+concept_relations	+	D000092483	NRW	M000752252	M000752254
+concept_relations	+	D000092483	NRW	M000752252	M000752255
+concept_relations	+	D000092483	NRW	M000752252	M000752256
+concept_relations	+	D000092483	NRW	M000752252	M000752262
+concept_relations	+	D000092483	NRW	M000752252	M000752263
+concept_relations	+	D000092503	NRW	M000752261	M000752265
+concept_relations	+	D000092503	NRW	M000752261	M000752267
+concept_relations	+	D000092503	NRW	M000752261	M000752269
+concept_relations	+	D000092503	NRW	M000752261	M000752270
+concept_relations	+	D000092503	REL	M000752261	M000752268
+concept_relations	+	D000092504	NRW	M000752275	M000752276
+concept_relations	+	D000092524	NRW	M000752295	M000752303
+concept_relations	+	D000092524	NRW	M000752295	M000752304
+concept_relations	+	D000092525	NRW	M000752296	M000752299
+concept_relations	+	D000092542	NRW	M000752167	M000752329
+concept_relations	+	D000092542	NRW	M000752167	M000752330
+concept_relations	+	D000092562	NRW	M000752331	M000752332
+concept_relations	+	D000092562	NRW	M000752331	M000752333
+concept_relations	+	D000092562	NRW	M000752331	M000752334
+concept_relations	+	D000092622	REL	M000752433	M000752453
+concept_relations	+	D000092622	REL	M000752433	M000752454
+concept_relations	+	D000092682	NRW	M000752494	M000752495
+concept_relations	+	D000092682	NRW	M000752494	M000752496
+concept_relations	+	D000092682	NRW	M000752494	M000752497
+concept_relations	+	D000092723	NRW	M000752588	M000752589
+concept_relations	+	D000092783	REL	M000752687	M000758145
+concept_relations	+	D000092783	REL	M000752687	M000758146
+concept_relations	+	D000092822	NRW	M000752738	M0008186
+concept_relations	+	D000092822	NRW	M000752738	M0008187
+concept_relations	+	D000092822	NRW	M000752738	M0008204
+concept_relations	+	D000092822	NRW	M000752738	M0008205
+concept_relations	+	D000092843	NRW	M000752782	M000752785
+concept_relations	+	D000092843	NRW	M000752782	M000752786
+concept_relations	+	D000092843	NRW	M000752782	M000752787
+concept_relations	+	D000092862	REL	M000752789	M000752790
+concept_relations	+	D000092862	REL	M000752789	M000752791
+concept_relations	+	D000092863	REL	M000752796	M000752797
+concept_relations	+	D000092864	REL	M000752798	M000752800
+concept_relations	+	D000092885	REL	M000752855	M000752872
+concept_relations	+	D000092922	NRW	M000752868	M000752866
+concept_relations	+	D000092923	NRW	M000752850	M000752851
+concept_relations	+	D000092923	NRW	M000752850	M000752852
+concept_relations	+	D000092923	NRW	M000752850	M000752853
+concept_relations	+	D000092923	REL	M000752850	M000752856
+concept_relations	+	D000092923	REL	M000752850	M000752857
+concept_relations	+	D000092923	REL	M000752850	M000752870
+concept_relations	+	D000092923	REL	M000752850	M000752871
+concept_relations	+	D000092963	BRD	M000752979	M000754071
+concept_relations	+	D000092965	NRW	M000752981	M000753047
+concept_relations	+	D000093222	NRW	M000753342	M000753827
+concept_relations	+	D000093382	NRW	M0396447	M000753955
+concept_relations	+	D000093382	NRW	M0396447	M000753956
+concept_relations	+	D000093422	BRD	M000754074	M000754075
+concept_relations	+	D000093522	NRW	M000754225	M000731045
+concept_relations	+	D000093522	NRW	M000754225	M000731265
+concept_relations	+	D000093522	NRW	M000754225	M000731460
+concept_relations	+	D000093542	NRW	M000754277	M0158474
+concept_relations	+	D000093542	NRW	M000754277	M0158475
+concept_relations	+	D000093542	NRW	M000754277	M0323771
+concept_relations	+	D000093542	NRW	M000754277	M0323772
+concept_relations	+	D000093542	NRW	M000754277	M0323773
+concept_relations	+	D000093542	NRW	M000754277	M0373925
+concept_relations	+	D000093542	NRW	M000754277	M0585172
+concept_relations	+	D000093562	REL	M000754285	M000754286
+concept_relations	+	D000093642	NRW	M000754456	M000754458
+concept_relations	+	D000093663	NRW	M000754461	M000754462
+concept_relations	+	D000093663	NRW	M000754461	M000754463
+concept_relations	+	D000093663	NRW	M000754461	M000757602
+concept_relations	+	D000093665	NRW	M000754466	M000754467
+concept_relations	+	D000093665	NRW	M000754466	M000754468
+concept_relations	+	D000093665	NRW	M000754466	M000754469
+concept_relations	+	D000093702	REL	M000756116	M000754510
+concept_relations	+	D000093742	NRW	M000754610	M000754614
+concept_relations	+	D000093742	NRW	M000754610	M000754615
+concept_relations	+	D000093762	NRW	M000754665	M000754666
+concept_relations	+	D000093762	NRW	M000754665	M000754667
+concept_relations	+	D000093763	NRW	M000643100	M000643099
+concept_relations	+	D000093763	NRW	M000643100	M000754671
+concept_relations	+	D000093763	NRW	M000643100	M000754672
+concept_relations	+	D000093782	NRW	M0448352	M000754698
+concept_relations	+	D000093842	NRW	M000754745	M0105670
+concept_relations	+	D000093842	NRW	M000754745	M0320043
+concept_relations	+	D000093843	NRW	M000754736	M000754737
+concept_relations	+	D000093845	REL	M000754748	M000754749
+concept_relations	+	D000093862	BRD	M000754966	M000754965
+concept_relations	+	D000093862	NRW	M000754966	M000754971
+concept_relations	+	D000093862	NRW	M000754966	M000754972
+concept_relations	+	D000093862	NRW	M000754966	M000754973
+concept_relations	+	D000093862	NRW	M000754966	M000754975
+concept_relations	+	D000093862	REL	M000754966	M000754969
+concept_relations	+	D000093862	REL	M000754966	M000754970
+concept_relations	+	D000093863	NRW	M000754976	M000754978
+concept_relations	+	D000093863	REL	M000754976	M000754977
+concept_relations	+	D000093863	REL	M000754976	M000754979
+concept_relations	+	D000093863	REL	M000754976	M000754981
+concept_relations	+	D000093882	REL	M000755049	M000755048
+concept_relations	+	D000093983	REL	M000755227	M0005668
+concept_relations	+	D000094062	NRW	M0042534	M000607440
+concept_relations	+	D000094122	NRW	M000755605	M000755606
+concept_relations	+	D000094142	REL	M000755642	M000755735
+concept_relations	+	D000094162	NRW	M000755654	M000755705
+concept_relations	+	D000094162	NRW	M000755654	M000755706
+concept_relations	+	D000094162	NRW	M000755654	M000755707
+concept_relations	+	D000094162	NRW	M000755654	M000755708
+concept_relations	+	D000094162	NRW	M000755654	M000755709
+concept_relations	+	D000094162	NRW	M000755654	M000755710
+concept_relations	+	D000094243	NRW	M000755726	M000755727
+concept_relations	+	D000094243	NRW	M000755726	M000755728
+concept_relations	+	D000094243	NRW	M000755726	M000755729
+concept_relations	+	D000094243	NRW	M000755726	M000755730
+concept_relations	+	D000094243	NRW	M000755726	M000755731
+concept_relations	+	D000094323	NRW	M000755842	M000755992
+concept_relations	+	D000094342	BRD	M000755852	M000757198
+concept_relations	+	D000094342	NRW	M000755852	M000757642
+concept_relations	+	D000094342	NRW	M000755852	M000757643
+concept_relations	+	D000094345	REL	M0002687	M000756559
+concept_relations	+	D000094345	REL	M0002687	M000756560
+concept_relations	+	D000094363	NRW	M000755886	M000755887
+concept_relations	+	D000094363	NRW	M000755886	M000755888
+concept_relations	+	D000094363	NRW	M000755886	M000755889
+concept_relations	+	D000094383	REL	M000755906	M000755907
+concept_relations	+	D000094406	NRW	M000755937	M000755935
+concept_relations	+	D000094406	NRW	M000755937	M000755936
+concept_relations	+	D000094406	REL	M000755937	M000755938
+concept_relations	+	D000094408	REL	M000755940	M000755941
+concept_relations	+	D000094443	NRW	M000755966	M000755967
+concept_relations	+	D000094443	NRW	M000755966	M000755968
+concept_relations	+	D000094443	NRW	M000755966	M000755969
+concept_relations	+	D000094462	REL	M000755985	M000757604
+concept_relations	+	D000094482	NRW	M000646534	M000756486
+concept_relations	+	D000094482	NRW	M000646534	M0562781
+concept_relations	+	D000094504	NRW	M000756016	M000756017
+concept_relations	+	D000094504	NRW	M000756016	M000756018
+concept_relations	+	D000094504	NRW	M000756016	M000756019
+concept_relations	+	D000094505	NRW	M000756024	M000756562
+concept_relations	+	D000094505	REL	M000756024	M000756201
+concept_relations	+	D000094542	NRW	M000756069	M000756070
+concept_relations	+	D000094582	NRW	M000756105	M000756106
+concept_relations	+	D000094582	NRW	M000756105	M000756107
+concept_relations	+	D000094604	NRW	M000756113	M000756115
+concept_relations	+	D000094604	NRW	M000756113	M0517971
+concept_relations	+	D000094629	NRW	M000756150	M000756153
+concept_relations	+	D000094629	NRW	M000756150	M000756154
+concept_relations	+	D000094630	NRW	M000756151	M000756152
+concept_relations	+	D000094631	NRW	M000756155	M000756156
+concept_relations	+	D000094663	NRW	M0104094	M000756410
+concept_relations	+	D000094663	NRW	M0104094	M0104092
+concept_relations	+	D000094663	NRW	M0104094	M0404078
+concept_relations	+	D000094663	REL	M0104094	M0104087
+concept_relations	+	D000094663	REL	M0104094	M0104088
+concept_relations	+	D000094663	REL	M0104094	M0104089
+concept_relations	+	D000094665	NRW	M000613323	M000756208
+concept_relations	+	D000094682	NRW	M000756225	M000756226
+concept_relations	+	D000094682	NRW	M000756225	M000756666
+concept_relations	+	D000094682	NRW	M000756225	M000756667
+concept_relations	+	D000094703	REL	M0589239	M0005236
+concept_relations	+	D000094703	REL	M0589239	M000756250
+concept_relations	+	D000094704	NRW	M000756254	M000756255
+concept_relations	+	D000094704	NRW	M000756254	M000756256
+concept_relations	+	D000094704	NRW	M000756254	M000756258
+concept_relations	+	D000094724	NRW	M000756327	M000756328
+concept_relations	+	D000094725	REL	M000756329	M000757606
+concept_relations	+	D000094762	REL	M000756365	M000756465
+concept_relations	+	D000094782	NRW	M000756406	M000756467
+concept_relations	+	D000094782	NRW	M000756406	M000756468
+concept_relations	+	D000094783	NRW	M0000734	M000756408
+concept_relations	+	D000094783	NRW	M0000734	M000756466
+concept_relations	+	D000094802	BRD	M0096171	M0096156
+concept_relations	+	D000094802	REL	M0096171	M000756527
+concept_relations	+	D000094802	REL	M0096171	M0096160
+concept_relations	+	D000094843	NRW	M000756546	M000756605
+concept_relations	+	D000094852	NRW	M000756555	M000756556
+concept_relations	+	D000094855	REL	M000756561	M000757167
+concept_relations	+	D000094857	NRW	M000756568	M000756569
+concept_relations	+	D000094857	NRW	M000756568	M000756570
+concept_relations	+	D000094859	REL	M000756572	M000757168
+concept_relations	+	D000094862	REL	M000756575	M000757751
+concept_relations	+	D000094982	NRW	M000756865	M0553192
+concept_relations	+	D000095002	NRW	M000756880	M000757608
+concept_relations	+	D000095002	NRW	M000756880	M0543145
+concept_relations	+	D000095002	NRW	M000756880	M0543146
+concept_relations	+	D000095024	REL	M000756925	M000757145
+concept_relations	+	D000095027	REL	M000756958	M000756959
+concept_relations	+	D000095043	NRW	M0181432	M0181430
+concept_relations	+	D000095083	NRW	M000757174	M000757201
+concept_relations	+	D000095083	NRW	M000757174	M000757202
+concept_relations	+	D000095083	NRW	M000757174	M000757203
+concept_relations	+	D000095083	NRW	M000757174	M000757204
+concept_relations	+	D000095083	NRW	M000757174	M000757205
+concept_relations	+	D000095083	NRW	M000757174	M000757206
+concept_relations	+	D000095083	NRW	M000757174	M000757556
+concept_relations	+	D000095083	NRW	M000757174	M000757557
+concept_relations	+	D000095083	REL	M000757174	M000757175
+concept_relations	+	D000095083	REL	M000757174	M000757176
+concept_relations	+	D000095083	REL	M000757174	M0025172
+concept_relations	+	D000095143	NRW	M0001806	M0000537
+concept_relations	+	D000095188	NRW	M000757547	M000757548
+concept_relations	+	D000095188	NRW	M000757547	M000757549
+concept_relations	+	D000095188	NRW	M000757547	M000757550
+concept_relations	+	D000095224	NRW	M000757644	M0568526
+concept_relations	+	D000095224	NRW	M000757644	M0568527
+concept_relations	+	D000095224	NRW	M000757644	M0568528
+concept_relations	+	D000095224	NRW	M000757644	M0568529
+concept_relations	+	D000095225	NRW	M000757645	M0014012
+concept_relations	+	D000095225	NRW	M000757645	M0450499
+concept_relations	+	D000095225	NRW	M000757645	M0450500
+concept_relations	+	D000095283	NRW	M000757748	M000757749
+concept_relations	+	D000095283	NRW	M000757748	M000757790
+concept_relations	+	D000095283	REL	M000757748	M000757750
+concept_relations	+	D000665	NRW	M0001020	M0003008
+concept_relations	+	D000665	NRW	M0001020	M000756074
+concept_relations	+	D000665	NRW	M0001020	M0093227
+concept_relations	+	D000671	NRW	M0001033	M000752586
+concept_relations	+	D000674	NRW	M0001036	M000752585
+concept_relations	+	D001013	NRW	M0001542	M0001540
+concept_relations	+	D001013	NRW	M0001542	M0001544
+concept_relations	+	D001013	NRW	M0001542	M000756906
+concept_relations	+	D001013	NRW	M0001542	M000756907
+concept_relations	+	D001157	REL	M0001730	M000752149
+concept_relations	+	D001168	NRW	M0001741	M000751581
+concept_relations	+	D001171	NRW	M0001748	M000754578
+concept_relations	+	D001202	REL	M0001792	M000751241
+concept_relations	+	D001202	REL	M0001792	M000753239
+concept_relations	+	D001251	NRW	M0001888	M000751496
+concept_relations	+	D001251	NRW	M0001888	M000751497
+concept_relations	+	D001251	NRW	M0001888	M000751832
+concept_relations	+	D001251	NRW	M0001888	M000751833
+concept_relations	+	D001251	NRW	M0001888	M000751834
+concept_relations	+	D001251	NRW	M0001888	M000751835
+concept_relations	+	D001516	NRW	M0002276	M000755892
+concept_relations	+	D001714	NRW	M0002571	M000756067
+concept_relations	+	D001714	NRW	M0002571	M000756068
+concept_relations	+	D001741	REL	M000757637	M0002626
+concept_relations	+	D001741	REL	M000757637	M000757636
+concept_relations	+	D001741	REL	M000757637	M000757646
+concept_relations	+	D001787	NRW	M0002697	M000755928
+concept_relations	+	D001787	NRW	M0002697	M000755929
+concept_relations	+	D001787	NRW	M0002697	M000756487
+concept_relations	+	D001787	REL	M0002697	M000756488
+concept_relations	+	D001987	NRW	M0002968	M000755290
+concept_relations	+	D001987	NRW	M0002968	M000755291
+concept_relations	+	D001987	NRW	M0002968	M000755292
+concept_relations	+	D002115	NRW	M0003144	M000751538
+concept_relations	+	D002318	NRW	M0003473	M000756090
+concept_relations	+	D002318	NRW	M0003473	M000756091
+concept_relations	+	D002578	REL	M0003937	M0027523
+concept_relations	+	D002584	NRW	M0003947	M000751527
+concept_relations	+	D002584	NRW	M0003947	M000751528
+concept_relations	+	D002584	NRW	M0003947	M000751529
+concept_relations	+	D002967	REL	M0004543	M000745425
+concept_relations	+	D003414	NRW	M0005322	M000756172
+concept_relations	+	D003586	NRW	M0005604	M000751572
+concept_relations	+	D003586	NRW	M0005604	M000751573
+concept_relations	+	D003586	NRW	M0005604	M000751577
+concept_relations	+	D003586	NRW	M0005604	M000751578
+concept_relations	+	D003586	REL	M0005604	M000751574
+concept_relations	+	D003586	REL	M0005604	M000751575
+concept_relations	+	D003657	NRW	M0005721	M000754163
+concept_relations	+	D003791	NRW	M0005935	M000756848
+concept_relations	+	D003791	NRW	M0005935	M000756849
+concept_relations	+	D003791	NRW	M0005935	M000756850
+concept_relations	+	D003791	NRW	M0005935	M000757166
+concept_relations	+	D003791	REL	M0005935	M000756847
+concept_relations	+	D003906	NRW	M0006098	M000757695
+concept_relations	+	D003906	NRW	M0006098	M000757696
+concept_relations	+	D003906	REL	M0006098	M000757697
+concept_relations	+	D004417	NRW	M0006931	M000751458
+concept_relations	+	D004417	NRW	M0006931	M000751459
+concept_relations	+	D004417	NRW	M0006931	M000751461
+concept_relations	+	D004417	NRW	M0006931	M000751467
+concept_relations	+	D004418	NRW	M0006932	M000752610
+concept_relations	+	D004442	NRW	M0006959	M000751065
+concept_relations	+	D004442	NRW	M0006959	M000751066
+concept_relations	+	D004442	NRW	M0006959	M000751067
+concept_relations	+	D004634	NRW	M0007274	M000756409
+concept_relations	+	D004681	REL	M0007370	M000755308
+concept_relations	+	D005433	NRW	M0008572	M000754496
+concept_relations	+	D005433	NRW	M0008572	M000754497
+concept_relations	+	D005433	NRW	M0008572	M000754498
+concept_relations	+	D005433	NRW	M0008572	M000754499
+concept_relations	+	D005433	NRW	M0008572	M000754500
+concept_relations	+	D005433	NRW	M0008572	M000754501
+concept_relations	+	D005433	NRW	M0008572	M000754502
+concept_relations	+	D005433	NRW	M0008572	M000755405
+concept_relations	+	D005466	NRW	M0008625	M000753488
+concept_relations	+	D005466	NRW	M0008625	M000753491
+concept_relations	+	D005466	NRW	M0008625	M000753492
+concept_relations	+	D005466	NRW	M0008625	M000753493
+concept_relations	+	D005466	NRW	M0008625	M000753494
+concept_relations	+	D005466	NRW	M0008625	M000753495
+concept_relations	+	D005466	NRW	M0008625	M000753682
+concept_relations	+	D005865	REL	M0009214	M000751927
+concept_relations	+	D005865	REL	M0009214	M000751929
+concept_relations	+	D006023	BRD	M0009493	M000756123
+concept_relations	+	D006023	BRD	M0009493	M000756124
+concept_relations	+	D006023	NRW	M0009493	M000756121
+concept_relations	+	D006023	NRW	M0009493	M000756122
+concept_relations	+	D006087	NRW	M0009579	M000755931
+concept_relations	+	D006262	NRW	M0009825	M000752840
+concept_relations	+	D006304	REL	M0009914	M000752837
+concept_relations	+	D006304	REL	M0009914	M000752838
+concept_relations	+	D006310	NRW	M0009925	M000755644
+concept_relations	+	D006442	NRW	M0010112	M000628242
+concept_relations	+	D006442	NRW	M0010112	M0010113
+concept_relations	+	D006442	NRW	M0010112	M0010114
+concept_relations	+	D006442	NRW	M0010112	M0010115
+concept_relations	+	D006442	NRW	M0010112	M0010116
+concept_relations	+	D006442	REL	M0010112	M000754055
+concept_relations	+	D006477	NRW	M0010166	M000757052
+concept_relations	+	D006620	NRW	M0010366	M000752257
+concept_relations	+	D006630	NRW	M000748085	M000751366
+concept_relations	+	D006630	NRW	M000748085	M000757627
+concept_relations	+	D006630	NRW	M000748085	M0010387
+concept_relations	+	D006630	NRW	M000748085	M0371370
+concept_relations	+	D006648	NRW	M0010408	M000755930
+concept_relations	+	D006648	REL	M0010408	M000755914
+concept_relations	+	D006660	NRW	M0010434	M000751525
+concept_relations	+	D006660	NRW	M0010434	M000751564
+concept_relations	+	D006660	NRW	M0010434	M000751568
+concept_relations	+	D006952	REL	M0010834	M000749425
+concept_relations	+	D007052	NRW	M0010965	M000753434
+concept_relations	+	D007361	NRW	M0011479	M000752834
+concept_relations	+	D007418	NRW	M0011580	M000753237
+concept_relations	+	D007418	REL	M0011580	M000753238
+concept_relations	+	D007640	REL	M0011968	M000756489
+concept_relations	+	D007640	REL	M0011968	M000756490
+concept_relations	+	D007739	REL	M0012095	M000751699
+concept_relations	+	D007795	REL	M0012191	M000751175
+concept_relations	+	D008399	REL	M0013075	M000752849
+concept_relations	+	D008487	REL	M0013209	M000752611
+concept_relations	+	D008722	REL	M0013587	M000751054
+concept_relations	+	D008869	NRW	M0013835	M000757605
+concept_relations	+	D008869	NRW	M0013835	M0222758
+concept_relations	+	D008933	REL	M0013943	M000751613
+concept_relations	+	D008933	REL	M0013943	M000751614
+concept_relations	+	D009232	REL	M0014383	M000756173
+concept_relations	+	D009404	NRW	M0014639	M000751582
+concept_relations	+	D009404	NRW	M0014639	M000751583
+concept_relations	+	D009404	NRW	M0014639	M000751584
+concept_relations	+	D009404	NRW	M0014639	M000751585
+concept_relations	+	D009404	NRW	M0014639	M000752285
+concept_relations	+	D009404	NRW	M0014639	M000752286
+concept_relations	+	D009845	NRW	M0015283	M000755127
+concept_relations	+	D009927	NRW	M0452803	M000753230
+concept_relations	+	D010058	REL	M0015600	M000757485
+concept_relations	+	D010163	REL	M0015770	M000754987
+concept_relations	+	D010936	REL	M0016957	M000757240
+concept_relations	+	D010989	NRW	M0017035	M000751848
+concept_relations	+	D011017	NRW	M0017070	M000751545
+concept_relations	+	D011017	NRW	M0017070	M000751546
+concept_relations	+	D011790	REL	M0018323	M000752598
+concept_relations	+	D011790	REL	M0018323	M000752599
+concept_relations	+	D011790	REL	M0018323	M000752600
+concept_relations	+	D011818	NRW	M0018366	M000752542
+concept_relations	+	D011818	NRW	M0018366	M000752543
+concept_relations	+	D011818	REL	M0018366	M000757053
+concept_relations	+	D011885	NRW	M0018451	M000752260
+concept_relations	+	D012068	NRW	M0018760	M000753121
+concept_relations	+	D012371	REL	M0019230	M000751365
+concept_relations	+	D012424	REL	M0019307	M000752793
+concept_relations	+	D012653	NRW	M0019618	M000751367
+concept_relations	+	D012784	NRW	M0019802	M000752264
+concept_relations	+	D012923	NRW	M0020011	M000752839
+concept_relations	+	D012933	BRD	M0020027	M000751379
+concept_relations	+	D012933	BRD	M0020027	M000753606
+concept_relations	+	D012947	REL	M0020063	M000752792
+concept_relations	+	D013285	NRW	M0020559	M000751579
+concept_relations	+	D013285	NRW	M0020559	M000751580
+concept_relations	+	D013285	NRW	M0020559	M000752288
+concept_relations	+	D013383	REL	M0020700	M000752795
+concept_relations	+	D013518	REL	M0020879	M000756120
+concept_relations	+	D013702	NRW	M0021149	M000756171
+concept_relations	+	D014077	NRW	M0021675	M000756111
+concept_relations	+	D014187	REL	M0021841	M000755045
+concept_relations	+	D014188	NRW	M0021842	M000755138
+concept_relations	+	D014188	NRW	M0021842	M000755139
+concept_relations	+	D014200	NRW	M0021864	M000753245
+concept_relations	+	D014200	NRW	M0021864	M000753246
+concept_relations	+	D014202	NRW	M0021869	M000752612
+concept_relations	+	D014202	NRW	M0021869	M000757966
+concept_relations	+	D014505	REL	M0022309	M000752794
+concept_relations	+	D014718	NRW	M0022634	M000751570
+concept_relations	+	D014718	NRW	M0022634	M000751571
+concept_relations	+	D014754	NRW	M0022687	M000752865
+concept_relations	+	D015416	NRW	M0023762	M000753439
+concept_relations	+	D015416	NRW	M0023762	M000754047
+concept_relations	+	D015416	NRW	M0023762	M000754048
+concept_relations	+	D015416	NRW	M0023762	M000754052
+concept_relations	+	D015416	NRW	M0023762	M000754053
+concept_relations	+	D015416	NRW	M0023762	M000754054
+concept_relations	+	D015432	REL	M0023780	M000756166
+concept_relations	+	D015653	NRW	M0023991	M000755987
+concept_relations	+	D015653	NRW	M0023991	M000755988
+concept_relations	+	D016175	NRW	M0024692	M000756165
+concept_relations	+	D016854	REL	M0025654	M000756167
+concept_relations	+	D017127	NRW	M0026021	M000753441
+concept_relations	+	D017127	NRW	M0026021	M000753442
+concept_relations	+	D017189	REL	M0026094	M0026093
+concept_relations	+	D017216	NRW	M0026126	M000751305
+concept_relations	+	D017294	NRW	M0026254	M000754320
+concept_relations	+	D017332	NRW	M0026321	M000756178
+concept_relations	+	D017367	BRD	M0556972	M0026372
+concept_relations	+	D017394	NRW	M0026408	M000756252
+concept_relations	+	D017394	NRW	M0026408	M000756253
+concept_relations	+	D017445	NRW	M0026469	M000752603
+concept_relations	+	D017539	NRW	M0026599	M000756211
+concept_relations	+	D018274	NRW	M0027505	M000752590
+concept_relations	+	D018274	NRW	M0027505	M000752591
+concept_relations	+	D018297	NRW	M0027531	M000751609
+concept_relations	+	D018297	NRW	M0027531	M000751610
+concept_relations	+	D018297	NRW	M0027531	M000751611
+concept_relations	+	D018450	REL	M0027676	M000752686
+concept_relations	+	D018487	NRW	M0027729	M000751619
+concept_relations	+	D018487	NRW	M0027729	M000751620
+concept_relations	+	D018915	NRW	M0028284	M000752541
+concept_relations	+	D019052	NRW	M0028442	M000751836
+concept_relations	+	D019259	NRW	M0028682	M000751242
+concept_relations	+	D019259	NRW	M0028682	M000751245
+concept_relations	+	D019651	NRW	M0029154	M000756118
+concept_relations	+	D019651	REL	M0029154	M000756117
+concept_relations	+	D019819	NRW	M0029420	M000753994
+concept_relations	+	D019965	NRW	M000601698	M000750943
+concept_relations	+	D020274	NRW	M0328129	M000751292
+concept_relations	+	D020411	NRW	M0030063	M000752120
+concept_relations	+	D030016	NRW	M0385628	M000751146
+concept_relations	+	D030361	NRW	M0387084	M000757603
+concept_relations	+	D031561	NRW	M0398348	M000754700
+concept_relations	+	D044383	REL	M0002625	M0014552
+concept_relations	+	D044467	BRD	M0445141	M000733046
+concept_relations	+	D044467	NRW	M0445141	M000757512
+concept_relations	+	D045473	BRD	M0448382	M000756086
+concept_relations	+	D045473	NRW	M0448382	M000757601
+concept_relations	+	D046248	NRW	M0453566	M0567030
+concept_relations	+	D054220	BRD	M0502926	M0502927
+concept_relations	+	D054220	NRW	M0502926	M000751587
+concept_relations	+	D054794	REL	M0507718	M000754747
+concept_relations	+	D054804	NRW	M0507778	M000646653
+concept_relations	+	D054804	NRW	M0507778	M000751382
+concept_relations	+	D054804	NRW	M0507778	M000751383
+concept_relations	+	D054804	NRW	M0507778	M000751384
+concept_relations	+	D054804	NRW	M0507778	M000751385
+concept_relations	+	D054804	NRW	M0507778	M000757336
+concept_relations	+	D054804	NRW	M0507778	M0192257
+concept_relations	+	D054804	NRW	M0507778	M0286449
+concept_relations	+	D054804	NRW	M0507778	M0366472
+concept_relations	+	D054804	NRW	M0507778	M0453506
+concept_relations	+	D055370	NRW	M0517345	M000755071
+concept_relations	+	D055964	NRW	M000755140	M0523647
+concept_relations	+	D055964	REL	M000755140	M000755141
+concept_relations	+	D056650	REL	M0528208	M000752613
+concept_relations	+	D056704	REL	M0528738	M000753868
+concept_relations	+	D057286	NRW	M0534986	M000756566
+concept_relations	+	D058443	NRW	M0542399	M000752188
+concept_relations	+	D058471	NRW	M0542640	M000755142
+concept_relations	+	D060436	REL	M0553986	M000755913
+concept_relations	+	D060436	REL	M0553986	M000755925
+concept_relations	+	D060436	REL	M0553986	M0554593
+concept_relations	+	D063507	REL	M0017528	M0011549
+concept_relations	+	D063508	NRW	M0017521	M000756305
+concept_relations	+	D064386	NRW	M0579710	M000752273
+concept_relations	+	D065207	BRD	M0588347	M000756087
+concept_relations	+	D065856	NRW	M0591503	M000753240
+concept_relations	+	D065856	NRW	M0591503	M000753241
+concept_relations	-	D000073359	REL	M000621353	M000621355
+concept_relations	-	D000077408	NRW	M0140282	M0474362
+concept_relations	-	D000080223	NRW	M000646532	M000646534
+concept_relations	-	D000085143	NRW	M000683841	M000683842
+concept_relations	-	D000086562	NRW	M000732705	M000733046
+concept_relations	-	D000087983	REL	M000739430	M000739465
+concept_relations	-	D000090522	BRD	M000746665	M000746666
+concept_relations	-	D000090542	NRW	M000746765	M000749425
+concept_relations	-	D000090983	REL	M000747630	M000753670
+concept_relations	-	D000351	NRW	M0000536	M0000537
+concept_relations	-	D000488	REL	M0000733	M0000734
+concept_relations	-	D000784	NRW	M0001175	M000622249
+concept_relations	-	D000784	REL	M0001175	M000613323
+concept_relations	-	D000974	NRW	M0001488	M0001490
+concept_relations	-	D001011	NRW	M0001539	M0001540
+concept_relations	-	D001013	BRD	M0001542	M0001544
+concept_relations	-	D001208	NRW	M0001805	M0001806
+concept_relations	-	D001771	REL	M0002673	M000616095
+concept_relations	-	D001782	REL	M0002688	M0002687
+concept_relations	-	D002021	NRW	M0003009	M0003008
+concept_relations	-	D002967	NRW	M0004543	M0004544
+concept_relations	-	D003362	REL	M0005235	M0005236
+concept_relations	-	D003362	REL	M0005235	M0589239
+concept_relations	-	D003744	NRW	M0005875	M0517971
+concept_relations	-	D004418	NRW	M0006932	M0502071
+concept_relations	-	D004535	NRW	M0007138	M0501042
+concept_relations	-	D005190	NRW	M0008180	M0008179
+concept_relations	-	D005190	NRW	M0008180	M0008186
+concept_relations	-	D005190	NRW	M0008180	M0008187
+concept_relations	-	D005191	NRW	M0008190	M0008204
+concept_relations	-	D005191	NRW	M0008190	M0008205
+concept_relations	-	D005215	NRW	M0008248	M000643099
+concept_relations	-	D005215	NRW	M0008248	M000643100
+concept_relations	-	D006310	NRW	M0009925	M0009924
+concept_relations	-	D006442	BRD	M0010114	M0010112
+concept_relations	-	D006442	NRW	M0010114	M000628242
+concept_relations	-	D006442	NRW	M0010114	M0010113
+concept_relations	-	D006442	NRW	M0010114	M0010115
+concept_relations	-	D006442	NRW	M0010114	M0010116
+concept_relations	-	D006477	NRW	M0010166	M0578087
+concept_relations	-	D006624	NRW	M0010374	M0593315
+concept_relations	-	D006630	REL	M000748085	M0010387
+concept_relations	-	D006630	REL	M000748085	M0371370
+concept_relations	-	D007195	NRW	M0011213	M0011214
+concept_relations	-	D007398	REL	M0011542	M0011549
+concept_relations	-	D007633	NRW	M0011957	M0143311
+concept_relations	-	D007858	REL	M0012272	M0576176
+concept_relations	-	D010244	NRW	M0015879	M0337042
+concept_relations	-	D012137	NRW	M0018913	M0018914
+concept_relations	-	D012720	REL	M0019706	M000677017
+concept_relations	-	D013915	NRW	M0021418	M0530979
+concept_relations	-	D014202	NRW	M0021869	M0337160
+concept_relations	-	D014694	NRW	M0022598	M0022596
+concept_relations	-	D014694	NRW	M0022598	M0022597
+concept_relations	-	D016247	REL	M0024811	M0005668
+concept_relations	-	D016488	REL	M0025170	M0025172
+concept_relations	-	D017189	NRW	M0026094	M0026093
+concept_relations	-	D017367	NRW	M0026372	M0556972
+concept_relations	-	D017545	NRW	M0026608	M0508108
+concept_relations	-	D017812	NRW	M0026908	M0026907
+concept_relations	-	D018290	NRW	M0027524	M0027523
+concept_relations	-	D020954	NRW	M0328107	M0008201
+concept_relations	-	D027383	NRW	M0380014	M000598251
+concept_relations	-	D027926	NRW	M0381135	M0396447
+concept_relations	-	D029623	NRW	M0385057	M0448352
+concept_relations	-	D029802	NRW	M0385375	M0385376
+concept_relations	-	D029802	NRW	M0385375	M0399669
+concept_relations	-	D034741	NRW	M0406100	M0507094
+concept_relations	-	D044383	NRW	M0002625	M0014552
+concept_relations	-	D044466	NRW	M0007879	M0014012
+concept_relations	-	D044466	NRW	M0007879	M0450499
+concept_relations	-	D044466	NRW	M0007879	M0450500
+concept_relations	-	D044466	NRW	M0007879	M0568526
+concept_relations	-	D044466	NRW	M0007879	M0568527
+concept_relations	-	D044466	NRW	M0007879	M0568528
+concept_relations	-	D044466	NRW	M0007879	M0568529
+concept_relations	-	D044468	NRW	M000748105	M0001979
+concept_relations	-	D044468	NRW	M000748105	M000676377
+concept_relations	-	D044468	NRW	M000748105	M0489879
+concept_relations	-	D044468	REL	M000748105	M0445142
+concept_relations	-	D052689	NRW	M0488654	M0488656
+concept_relations	-	D053978	NRW	M0499306	M000650141
+concept_relations	-	D054220	NRW	M0502926	M0502927
+concept_relations	-	D060436	NRW	M0553986	M0554593
+concept_relations	-	D062065	NRW	M0561433	M0568864
+concept_relations	-	D063371	REL	M0572585	M0573033
+entry_combinations	+	D000086382	Q000188	D000093485	
+entry_combinations	+	D000093222	Q000379	D003584	
+entry_combinations	+	D004550	Q000293	D000092464	
+entry_combinations	+	D004551	Q000293	D000092464	
+entry_combinations	+	D010413	Q000637	D000093667	
+entry_combinations	+	D013405	Q000517	D000092864	
+entry_combinations	-	D002136	Q000172	D002118	Q000172
+entry_combinations	-	D019266	Q000172	D007501	Q000172
+pharm_actions	+	D000068338	D000091203	MTOR Inhibitors
+pharm_actions	+	D000069503	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D000077152	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D000078784	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D000089983	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D000093542	D000964	Antimetabolites, Antineoplastic
+pharm_actions	+	D000094343	D045930	Anabolic Agents
+pharm_actions	+	D000094343	D058573	Performance-Enhancing Substances
+pharm_actions	+	D000094982	D000697	Central Nervous System Stimulants
+pharm_actions	+	D000657	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D002997	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D005277	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D005473	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D009642	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D010852	D058787	GABA-A Receptor Antagonists
+pharm_actions	+	D014196	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D015031	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D015283	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D016666	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D017294	D058831	Serotonin 5-HT3 Receptor Antagonists
+pharm_actions	+	D017374	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	+	D017829	D058831	Serotonin 5-HT3 Receptor Antagonists
+pharm_actions	+	D020280	D017367	Selective Serotonin Reuptake Inhibitors
+pharm_actions	-	D000068338	D000970	Antineoplastic Agents
+pharm_actions	-	D000069503	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D000077152	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D000078784	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D000089983	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D000657	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D002997	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D005277	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D005473	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D009642	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D010852	D018756	GABA Antagonists
+pharm_actions	-	D014196	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D015031	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D015283	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D016666	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D017294	D012702	Serotonin Antagonists
+pharm_actions	-	D017294	D014150	Antipsychotic Agents
+pharm_actions	-	D017294	D014151	Anti-Anxiety Agents
+pharm_actions	-	D017374	D017367	Serotonin Uptake Inhibitors
+pharm_actions	-	D017829	D012702	Serotonin Antagonists
+pharm_actions	-	D020280	D017367	Serotonin Uptake Inhibitors
+notes	+	D000067450	NLMClassificationNumber	QT 264
+notes	+	D000069996	HistoryNote	2023(2017)
+notes	+	D000069996	PublicMeSHNote	2023; see LACTOBACILLUS SALIVARIUS 2017-2022
+notes	+	D000070256	HistoryNote	2023(2017)
+notes	+	D000070256	PublicMeSHNote	2023; see LACTOBACILLUS SAKEI 2017-2022
+notes	+	D000070380	HistoryNote	2023; for Asphodelaceae use Xanthorrhoeaceae for PHORIUM use ASPARAGACEAE 2003-2016; for ASPHODELACEAE use LLILIACEAE 2007-2016; for BULBINE use LILIACEAE 2003-2016
+notes	+	D000070380	PublicMeSHNote	2023; for PHORIUM see AGAVACEAE 2003-2016; for ASPHODELACEAE see LLILIACEAE 2007-2016 and XANTHORRHOEACEAE 2017-2021; for BULBINE see LILIACEAE 2003-2016
+notes	+	D000070496	NLMClassificationNumber	WB 205
+notes	+	D000070660	HistoryNote	2017; for MACROHYPORIA COCOS EXTENSA use POLYPORALES 2021-2022
+notes	+	D000070660	PublicMeSHNote	2017; for MACROHYPORIA COCOS EXTENSA see POLYPORALES 2021-2022
+notes	+	D000072957	Annotation	specify ethnic group if pertinent; do not confuse with INUIT
+notes	+	D000073359	HistoryNote	2023 (2018)
+notes	+	D000073359	PublicMeSHNote	2023; see WHOLE EXOME SEQUENCING 2018-2022
+notes	+	D000077085	NLMClassificationNumber	WQ 155
+notes	+	D000088662	Annotation	human only
+notes	+	D000089122	Annotation	human only
+notes	+	D000089122	PreviousIndexing	Fathers (1981-2022)
+notes	+	D000091182	Annotation	traditional practice only; not for modern medicine in Iran (= MEDICINE + IRAN); MEDICINE, ARABIC is also available; follow author's terminology; Avicenna (also called Ibn Sina) is indexed as Avicenna + BIOGRAPHY + HISTORY OF MEDICINE, MEDIEVAL
+notes	+	D000091202	HistoryNote	2023; use Health Disparity, Minority and Vulnerable Populations 2022
+notes	+	D000091202	PublicMeSHNote	2023; see Health Disparity, Minority and Vulnerable Populations 2022
+notes	+	D000091444	Annotation	Note several more specific community health-related terms such as COMMUNITY HEALTH SERVICES and COMMUNITY HEALTH CENTERS are available
+notes	+	D000091902	HistoryNote	2023
+notes	+	D000091902	PreviousIndexing	Droughts (2009-2022)
+notes	+	D000091902	PublicMeSHNote	2023
+notes	+	D000091942	HistoryNote	2023
+notes	+	D000091942	PreviousIndexing	Cognitive Dysfunction (2012-2022)
+notes	+	D000091942	PublicMeSHNote	2023
+notes	+	D000091982	HistoryNote	2023
+notes	+	D000091982	PreviousIndexing	Patient Care Team (2000-2022)
+notes	+	D000091982	PublicMeSHNote	2023
+notes	+	D000092002	HistoryNote	2023
+notes	+	D000092002	PublicMeSHNote	2023
+notes	+	D000092003	HistoryNote	2023
+notes	+	D000092003	NLMClassificationNumber	QT 26.5
+notes	+	D000092003	PreviousIndexing	Synthetic Biology (1996-2022)
+notes	+	D000092003	PreviousIndexing	Synthetic Biology (2018-2022)
+notes	+	D000092003	PublicMeSHNote	2023
+notes	+	D000092004	HistoryNote	2023
+notes	+	D000092004	PreviousIndexing	Protein Kinase Inhibitors (1992-2022)
+notes	+	D000092004	PublicMeSHNote	2023
+notes	+	D000092005	HistoryNote	2023
+notes	+	D000092005	PreviousIndexing	Insulin (1971-2022)
+notes	+	D000092005	PublicMeSHNote	2023
+notes	+	D000092024	HistoryNote	2023
+notes	+	D000092024	PreviousIndexing	Models, Psychological (2010-2022)
+notes	+	D000092024	PublicMeSHNote	2023
+notes	+	D000092025	HistoryNote	2023
+notes	+	D000092025	PreviousIndexing	Clinical Laboratory Techniques (2020-2022)
+notes	+	D000092025	PublicMeSHNote	2023
+notes	+	D000092122	HistoryNote	2023
+notes	+	D000092122	PreviousIndexing	Bronchiolitis Obliterans (1995-2022)
+notes	+	D000092122	PublicMeSHNote	2023
+notes	+	D000092124	HistoryNote	2023
+notes	+	D000092124	PreviousIndexing	Cryptogenic Organizing Pneumonia (1995-2022)
+notes	+	D000092124	PublicMeSHNote	2023
+notes	+	D000092126	HistoryNote	2023
+notes	+	D000092126	PreviousIndexing	PPAR gamma (2004-2022)
+notes	+	D000092126	PublicMeSHNote	2023
+notes	+	D000092129	HistoryNote	2023
+notes	+	D000092129	PreviousIndexing	Dyspnea (1992-2022)
+notes	+	D000092129	PreviousIndexing	Hypoxia (1992-2022)
+notes	+	D000092129	PublicMeSHNote	2023
+notes	+	D000092130	HistoryNote	2023
+notes	+	D000092130	PreviousIndexing	Urticaria (1963-2022)
+notes	+	D000092130	PublicMeSHNote	2023
+notes	+	D000092142	HistoryNote	2023
+notes	+	D000092142	PreviousIndexing	Pancreas (1976-2022)
+notes	+	D000092142	PreviousIndexing	Pancreatic Ducts (1980-2022)
+notes	+	D000092142	PublicMeSHNote	2023
+notes	+	D000092162	HistoryNote	2023
+notes	+	D000092162	PreviousIndexing	Crystallization (1965-2022)
+notes	+	D000092162	PreviousIndexing	Urine (1965-2022)
+notes	+	D000092162	PublicMeSHNote	2023
+notes	+	D000092163	HistoryNote	2023(2013)
+notes	+	D000092163	PublicMeSHNote	2023; see MYRINGOSCLEROSIS 2013-2022
+notes	+	D000092164	HistoryNote	2023
+notes	+	D000092164	PreviousIndexing	Eyelid Diseases (1975-2022)
+notes	+	D000092164	PublicMeSHNote	2023
+notes	+	D000092165	HistoryNote	2023
+notes	+	D000092165	PublicMeSHNote	2023
+notes	+	D000092182	HistoryNote	2023
+notes	+	D000092182	PreviousIndexing	Calcinosis (1963-2022)
+notes	+	D000092182	PublicMeSHNote	2023
+notes	+	D000092183	HistoryNote	2023
+notes	+	D000092183	PreviousIndexing	Cardiomyopathy, Hypertrophic (1980-2022)
+notes	+	D000092183	PublicMeSHNote	2023
+notes	+	D000092184	HistoryNote	2023
+notes	+	D000092184	NLMClassificationNumber	WL 141.5.N3
+notes	+	D000092184	PreviousIndexing	Neural Conduction (1963-2022)
+notes	+	D000092184	PublicMeSHNote	2023
+notes	+	D000092202	HistoryNote	2023
+notes	+	D000092202	PreviousIndexing	Hypersensitivity (1971-2022)
+notes	+	D000092202	PreviousIndexing	Physical Exertion (1971-2022)
+notes	+	D000092202	PublicMeSHNote	2023
+notes	+	D000092222	HistoryNote	2023
+notes	+	D000092222	PreviousIndexing	Malformations of Cortical Development (2007-2022)
+notes	+	D000092222	PublicMeSHNote	2023
+notes	+	D000092223	HistoryNote	2023
+notes	+	D000092223	PreviousIndexing	Hippocampus (1975-2022)
+notes	+	D000092223	PreviousIndexing	Sclerosis (1975-2022)
+notes	+	D000092223	PublicMeSHNote	2023
+notes	+	D000092224	HistoryNote	2023
+notes	+	D000092224	PreviousIndexing	Brain/diagnostic imaging (1996-2022)
+notes	+	D000092224	PreviousIndexing	Dopamine (1996-2022)
+notes	+	D000092224	PublicMeSHNote	2023
+notes	+	D000092225	HistoryNote	2023
+notes	+	D000092225	PreviousIndexing	Tuberculosis (1963-2022)
+notes	+	D000092225	PublicMeSHNote	2023
+notes	+	D000092242	HistoryNote	2023(1988)
+notes	+	D000092242	PublicMeSHNote	2023; see Ventricular Outflow Obstruction 1988-2022
+notes	+	D000092243	HistoryNote	2023
+notes	+	D000092243	PublicMeSHNote	2023; see Ventricular Outflow Obstruction 1988-2022
+notes	+	D000092244	HistoryNote	2023
+notes	+	D000092244	PreviousIndexing	Hypertension (1981-2022)
+notes	+	D000092244	PublicMeSHNote	2023
+notes	+	D000092262	HistoryNote	2023
+notes	+	D000092262	PreviousIndexing	Carotid Arteries/diagnostic imaging (1996-2022)(2022)
+notes	+	D000092262	PreviousIndexing	Ultrasonography (1974-2022)
+notes	+	D000092262	PublicMeSHNote	2023
+notes	+	D000092283	Annotation	by accident or injury; do not confuse with MULTIPLE AMPUTATION, SURGICAL (see AMPUTATION, SURGICAL), a surgical procedure; /surg: consider also REPLANTATION
+notes	+	D000092283	HistoryNote	2023
+notes	+	D000092283	PublicMeSHNote	2023
+notes	+	D000092302	HistoryNote	2023
+notes	+	D000092302	PreviousIndexing	Breast Neoplasms (1989-2022)
+notes	+	D000092302	PreviousIndexing	Cell Line, Tumor (1989-2022)
+notes	+	D000092302	PublicMeSHNote	2023
+notes	+	D000092303	HistoryNote	2023
+notes	+	D000092303	PreviousIndexing	Intestinal Mucosa (1981-2022)
+notes	+	D000092303	PublicMeSHNote	2023
+notes	+	D000092342	HistoryNote	2023
+notes	+	D000092342	PreviousIndexing	Choroid Diseases (1990-2022)
+notes	+	D000092342	PreviousIndexing	Choroidal Neovascularization (2002-2022)
+notes	+	D000092342	PublicMeSHNote	2023
+notes	+	D000092386	Annotation	for entry term SINGLE-CELL RNA-SEQ, coordinate with RNA-SEQ
+notes	+	D000092386	HistoryNote	2023
+notes	+	D000092386	PreviousIndexing	Single-Cell Analysis (2010-2022)
+notes	+	D000092386	PublicMeSHNote	2023
+notes	+	D000092422	HistoryNote	2023
+notes	+	D000092422	PreviousIndexing	Hypersensitivity (1966-2022)
+notes	+	D000092422	PreviousIndexing	Insect Bites and Stings (1966-2022)
+notes	+	D000092422	PublicMeSHNote	2023
+notes	+	D000092423	HistoryNote	2023
+notes	+	D000092423	PreviousIndexing	Corneal Diseases (1997-2022)
+notes	+	D000092423	PublicMeSHNote	2023
+notes	+	D000092442	HistoryNote	2023
+notes	+	D000092442	PreviousIndexing	Phobic Disorders (2003-2022)
+notes	+	D000092442	PublicMeSHNote	2023
+notes	+	D000092443	HistoryNote	2023
+notes	+	D000092443	PreviousIndexing	Fractures, Bone (2006-2022)
+notes	+	D000092443	PreviousIndexing	Knee Injuries (1963-2022)
+notes	+	D000092443	PublicMeSHNote	2023
+notes	+	D000092462	HistoryNote	2023
+notes	+	D000092462	PublicMeSHNote	2023
+notes	+	D000092463	HistoryNote	2023
+notes	+	D000092463	PreviousIndexing	Knee Injuries (1988-2022)
+notes	+	D000092463	PreviousIndexing	Tibial Fractures (1988-2022)
+notes	+	D000092463	PublicMeSHNote	2023
+notes	+	D000092464	HistoryNote	2023
+notes	+	D000092464	PreviousIndexing	Arm Injuries (1963-2022)
+notes	+	D000092464	PreviousIndexing	Elbow (1963-2022)
+notes	+	D000092464	PreviousIndexing	Elbow Joint (1963-2022)
+notes	+	D000092464	PublicMeSHNote	2023
+notes	+	D000092467	HistoryNote	2023
+notes	+	D000092467	PreviousIndexing	Radius Fractures (1964-2022)
+notes	+	D000092467	PublicMeSHNote	2023
+notes	+	D000092468	HistoryNote	2023 (2001)
+notes	+	D000092468	PreviousIndexing	Nuclear Proteins (2001-2022)
+notes	+	D000092468	PublicMeSHNote	2023
+notes	+	D000092470	HistoryNote	2023
+notes	+	D000092470	PreviousIndexing	Elbow (1963-2022)
+notes	+	D000092470	PreviousIndexing	Olecranon Process (1963-2022)
+notes	+	D000092470	PreviousIndexing	Ulna (1963-2022)
+notes	+	D000092470	PreviousIndexing	Ulna Fractures (1963-2022)
+notes	+	D000092470	PublicMeSHNote	2023
+notes	+	D000092482	HistoryNote	2023
+notes	+	D000092482	PreviousIndexing	Elbow (1963-2022)
+notes	+	D000092482	PreviousIndexing	Elbow Joint (1963-2022)
+notes	+	D000092482	PreviousIndexing	Fractures, Bone (2006-2022)
+notes	+	D000092482	PublicMeSHNote	2023
+notes	+	D000092483	HistoryNote	2023
+notes	+	D000092483	PreviousIndexing	Elbow (1973-2022)
+notes	+	D000092483	PreviousIndexing	Elbow Joint(1973-2022)
+notes	+	D000092483	PreviousIndexing	Humeral Fractures (1994-2022)
+notes	+	D000092483	PreviousIndexing	Humerus (1994-2022)
+notes	+	D000092483	PublicMeSHNote	2023
+notes	+	D000092502	HistoryNote	2023
+notes	+	D000092502	PreviousIndexing	Renin (1967-2022)
+notes	+	D000092502	PublicMeSHNote	2023
+notes	+	D000092503	HistoryNote	2023
+notes	+	D000092503	PreviousIndexing	Fractures, Bone (2006-2022)
+notes	+	D000092503	PreviousIndexing	Wrist Injuries (1968-2022)
+notes	+	D000092503	PublicMeSHNote	2023
+notes	+	D000092504	HistoryNote	2023
+notes	+	D000092504	PreviousIndexing	Fibula (1963-2022)
+notes	+	D000092504	PreviousIndexing	Fractures, Bone (1963-2022)
+notes	+	D000092504	PublicMeSHNote	2023
+notes	+	D000092522	HistoryNote	2023
+notes	+	D000092522	NLMClassificationNumber	WB 142.5
+notes	+	D000092522	PublicMeSHNote	2023
+notes	+	D000092524	HistoryNote	2023
+notes	+	D000092524	PublicMeSHNote	2023
+notes	+	D000092525	HistoryNote	2023
+notes	+	D000092525	PreviousIndexing	Femoral Fractures (1994-2022)
+notes	+	D000092525	PublicMeSHNote	2023
+notes	+	D000092526	HistoryNote	2023
+notes	+	D000092526	PreviousIndexing	Hip Fractures (1965-2022)
+notes	+	D000092526	PublicMeSHNote	2023
+notes	+	D000092542	HistoryNote	2023
+notes	+	D000092542	PreviousIndexing	Dust (1967-2022)
+notes	+	D000092542	PreviousIndexing	Hypersensitivity (1967-2022)
+notes	+	D000092542	PreviousIndexing	Mites (1970-2022)
+notes	+	D000092542	PublicMeSHNote	2023
+notes	+	D000092562	Annotation	coordinate with specific fungal infection
+notes	+	D000092562	HistoryNote	2023
+notes	+	D000092562	PreviousIndexing	Hypersensitivity (1994-2022)
+notes	+	D000092562	PreviousIndexing	Mycoses (1994-2022)
+notes	+	D000092562	PreviousIndexing	Respiratory Hypersensitivity (1968-2022)
+notes	+	D000092562	PublicMeSHNote	2023
+notes	+	D000092582	HistoryNote	2023
+notes	+	D000092582	PreviousIndexing	Drug Hypersensitivity (1972-2022)
+notes	+	D000092582	PreviousIndexing	Fever (1964-2022)
+notes	+	D000092582	PublicMeSHNote	2023
+notes	+	D000092622	HistoryNote	2023
+notes	+	D000092622	PreviousIndexing	Diet, Carbohydrate-Restricted (2012-2022)
+notes	+	D000092622	PublicMeSHNote	2023
+notes	+	D000092662	HistoryNote	2023
+notes	+	D000092662	PreviousIndexing	Cornea (1966-2022)
+notes	+	D000092662	PublicMeSHNote	2023
+notes	+	D000092663	HistoryNote	2023
+notes	+	D000092663	PreviousIndexing	Blepharitis (1993-2022)
+notes	+	D000092663	PublicMeSHNote	2023
+notes	+	D000092664	HistoryNote	2023
+notes	+	D000092664	PreviousIndexing	Asteraceae (2002-2022)
+notes	+	D000092664	PublicMeSHNote	2023
+notes	+	D000092682	HistoryNote	2023
+notes	+	D000092682	PublicMeSHNote	2023
+notes	+	D000092702	HistoryNote	2023
+notes	+	D000092702	PreviousIndexing	Renal Insufficiency, Chronic (2014-2022)
+notes	+	D000092702	PublicMeSHNote	2023
+notes	+	D000092722	HistoryNote	2023
+notes	+	D000092722	PreviousIndexing	Electroporation (1998-2022)
+notes	+	D000092722	PublicMeSHNote	2023
+notes	+	D000092723	HistoryNote	2023
+notes	+	D000092723	PreviousIndexing	Electroporation (2010-2022)
+notes	+	D000092723	PublicMeSHNote	2023
+notes	+	D000092724	HistoryNote	2023
+notes	+	D000092724	PreviousIndexing	Diet (1963-2022)
+notes	+	D000092724	PreviousIndexing	Food Hypersensitivity (1963-2022)
+notes	+	D000092724	PublicMeSHNote	2023
+notes	+	D000092783	HistoryNote	2023
+notes	+	D000092783	PreviousIndexing	Cultural Diversity (1996-2022)
+notes	+	D000092783	PublicMeSHNote	2023
+notes	+	D000092802	HistoryNote	2023
+notes	+	D000092802	PreviousIndexing	Social Support (1983-2022)
+notes	+	D000092802	PublicMeSHNote	2023
+notes	+	D000092822	HistoryNote	2023; for STEPFAMILY and FAMILY, RECONSTITUTED use FAMILY 1996-2022; for MATRIARCHY and PATRIARCHY use FAMILY CHARACTERISTICS 1995-2022
+notes	+	D000092822	PreviousIndexing	Family (1963-2022)
+notes	+	D000092822	PreviousIndexing	Family Characteristics (1963-2022)
+notes	+	D000092822	PublicMeSHNote	2023; for STEPFAMILY and FAMILY, RECONSTITUTED see FAMILY 1996-2022; for MATRIARCHY and PATRIARCHY see FAMILY CHARACTERISTICS 1995-2022
+notes	+	D000092842	HistoryNote	2023; use FAMILY 1979-2022
+notes	+	D000092842	PublicMeSHNote	2023; see FAMILY 1979-2022
+notes	+	D000092843	HistoryNote	2023
+notes	+	D000092843	NLMClassificationNumber	WM 290
+notes	+	D000092843	PreviousIndexing	Smoking (1990-2022)
+notes	+	D000092843	PublicMeSHNote	2023
+notes	+	D000092862	HistoryNote	2023
+notes	+	D000092862	PreviousIndexing	Quality of Life (1992-2022)
+notes	+	D000092862	PublicMeSHNote	2023
+notes	+	D000092863	HistoryNote	2023
+notes	+	D000092863	NLMClassificationNumber	W 67
+notes	+	D000092863	PreviousIndexing	Health Services Accessibility (1979-2022)
+notes	+	D000092863	PreviousIndexing	Primary Health Care (1979-2022)
+notes	+	D000092863	PublicMeSHNote	2023
+notes	+	D000092864	HistoryNote	2023
+notes	+	D000092864	NLMClassificationNumber	WM 31.5
+notes	+	D000092864	PreviousIndexing	Suicide (1963-2022)
+notes	+	D000092864	PublicMeSHNote	2023
+notes	+	D000092882	HistoryNote	2023
+notes	+	D000092882	PreviousIndexing	Social Behavior (1968-2022)
+notes	+	D000092882	PublicMeSHNote	2023
+notes	+	D000092885	HistoryNote	2023
+notes	+	D000092885	PreviousIndexing	Residence Characteristics (1997-2022)
+notes	+	D000092885	PreviousIndexing	Self Efficacy (1999-2022)
+notes	+	D000092885	PublicMeSHNote	2023
+notes	+	D000092886	HistoryNote	2023
+notes	+	D000092886	PublicMeSHNote	2023
+notes	+	D000092922	HistoryNote	2023
+notes	+	D000092922	PreviousIndexing	Workplace (1993-2022)
+notes	+	D000092922	PublicMeSHNote	2023
+notes	+	D000092923	HistoryNote	2023
+notes	+	D000092923	PreviousIndexing	Group Processes (1963-2022)
+notes	+	D000092923	PublicMeSHNote	2023
+notes	+	D000092943	HistoryNote	2023
+notes	+	D000092943	NLMClassificationNumber	W 84
+notes	+	D000092943	PreviousIndexing	Health Resources (1990-2022)
+notes	+	D000092943	PublicMeSHNote	2023
+notes	+	D000092945	HistoryNote	2023
+notes	+	D000092945	PublicMeSHNote	2023
+notes	+	D000092963	HistoryNote	2023
+notes	+	D000092963	PublicMeSHNote	2023
+notes	+	D000092965	HistoryNote	2023
+notes	+	D000092965	NLMClassificationNumber	WA 708
+notes	+	D000092965	PreviousIndexing	Food (2010-2022)
+notes	+	D000092965	PublicMeSHNote	2023
+notes	+	D000093002	HistoryNote	2023
+notes	+	D000093002	PreviousIndexing	Weight-Bearing (2022)
+notes	+	D000093002	PublicMeSHNote	2023
+notes	+	D000093102	HistoryNote	2023
+notes	+	D000093102	PublicMeSHNote	2023
+notes	+	D000093142	HistoryNote	2023
+notes	+	D000093142	PreviousIndexing	Treatment Outcome (2000-2022)
+notes	+	D000093142	PublicMeSHNote	2023
+notes	+	D000093182	HistoryNote	2023
+notes	+	D000093182	PreviousIndexing	Diagnostic Tests, Routine (2012-2022)
+notes	+	D000093182	PublicMeSHNote	2023
+notes	+	D000093222	Annotation	the discipline only (education, history, etc); for cytological structures use the qualifer /cytol with specific anatomical term or organism; for pathological structures use the qualifer /pathol with specific anatomical term
+notes	+	D000093222	HistoryNote	2023 (1984)
+notes	+	D000093222	NLMClassificationNumber	QY 21
+notes	+	D000093222	PublicMeSHNote	2023; CYTOLOGY was indexed under CELL BIOLOGY 1984-2022
+notes	+	D000093242	HistoryNote	2023
+notes	+	D000093242	PreviousIndexing	Interleukin-6 (2008-2022)
+notes	+	D000093242	PublicMeSHNote	2023
+notes	+	D000093282	HistoryNote	2023
+notes	+	D000093282	PreviousIndexing	Limbus Corneae (1992-2022)
+notes	+	D000093282	PublicMeSHNote	2023
+notes	+	D000093284	HistoryNote	2023
+notes	+	D000093284	PreviousIndexing	Urinary Bladder Neoplasms (2004-2022)
+notes	+	D000093284	PublicMeSHNote	2023
+notes	+	D000093322	HistoryNote	2023 (1992)
+notes	+	D000093322	PreviousIndexing	Lymphocyte Activation (1998-2022)
+notes	+	D000093322	PublicMeSHNote	2023; LYMPHOCYTE ACTIVATION GENE 3 PROTEIN was indexed under ANTIGENS, CD 1993-2022
+notes	+	D000093342	HistoryNote	2023 (2002)
+notes	+	D000093342	PreviousIndexing	Receptors, Cell Surface (2002-2022)
+notes	+	D000093342	PublicMeSHNote	2023; PRORENIN RECEPTOR was indexed under RECEPTOR, CELL SURFACE 2002-2022
+notes	+	D000093362	HistoryNote	2023
+notes	+	D000093362	PreviousIndexing	Glycation End Products, Advanced (2004-2022)
+notes	+	D000093362	PublicMeSHNote	2023
+notes	+	D000093382	HistoryNote	2023(2003)
+notes	+	D000093382	PublicMeSHNote	2023; see ANACARDIACEAE 2003-2022
+notes	+	D000093422	HistoryNote	2023
+notes	+	D000093422	PublicMeSHNote	2023; GLYCOSYLATED SERUM PROTEIN now GLYCATED SERUM PROTEINS was indexed under BLOOD PROTEINS and GLYCOPROTEINS 1981-2022
+notes	+	D000093423	HistoryNote	2023
+notes	+	D000093423	PublicMeSHNote	2023; GLYCATED SERUM ALBUMIN was indexed under SERUM ALBUMIN 1981-2022 and GLYCATION END PRODUCTS, ADVANCED 2021-2022
+notes	+	D000093485	HistoryNote	2023 (2020)
+notes	+	D000093485	NLMClassificationNumber	WC 506.2
+notes	+	D000093485	PublicMeSHNote	2023; COVID19 DRUG TREATMENT was indexed under DRUG THERAPY 2020-2021, and under COVID-19 2020-2021
+notes	+	D000093522	HistoryNote	2023 (2020)
+notes	+	D000093522	PublicMeSHNote	2023; COVID-19 SEROTHERAPY was indexed under COVID-19 2020-2022, and IMMUNIZATION, PASSIVE 2020-2022
+notes	+	D000093542	HistoryNote	2023 (1988)
+notes	+	D000093542	PublicMeSHNote	2023; GEMCITABINE was indexed under DEOXYCYTIDINE 1988-2022
+notes	+	D000093562	HistoryNote	2023
+notes	+	D000093562	PreviousIndexing	Penis/surgery (1965-2022)
+notes	+	D000093562	PublicMeSHNote	2023
+notes	+	D000093622	HistoryNote	2023
+notes	+	D000093622	PreviousIndexing	Lactobacillus (1963-2022)
+notes	+	D000093622	PublicMeSHNote	2023
+notes	+	D000093642	HistoryNote	2023
+notes	+	D000093642	PreviousIndexing	Urogenital Abnormalities (1965-2022)
+notes	+	D000093642	PublicMeSHNote	2023
+notes	+	D000093662	HistoryNote	2023
+notes	+	D000093662	PreviousIndexing	Urogenital Abnormalities (1964-2022)
+notes	+	D000093662	PublicMeSHNote	2023
+notes	+	D000093663	HistoryNote	2023
+notes	+	D000093663	PreviousIndexing	Urogenital Abnormalities (1963-2022)
+notes	+	D000093663	PublicMeSHNote	2023
+notes	+	D000093665	HistoryNote	2023
+notes	+	D000093665	PreviousIndexing	Urogenital Abnormalities (2004-2022)
+notes	+	D000093665	PublicMeSHNote	2023
+notes	+	D000093667	HistoryNote	2023
+notes	+	D000093667	PreviousIndexing	Penis/transplantation (2003-2022)
+notes	+	D000093667	PublicMeSHNote	2023
+notes	+	D000093683	HistoryNote	2023
+notes	+	D000093683	PreviousIndexing	Delivery of Health Care (2016-2022)
+notes	+	D000093683	PublicMeSHNote	2023
+notes	+	D000093702	HistoryNote	2023
+notes	+	D000093702	PreviousIndexing	Enteral Nutrition (1992-2022)
+notes	+	D000093702	PublicMeSHNote	2023
+notes	+	D000093742	HistoryNote	2023
+notes	+	D000093742	PreviousIndexing	Infections (1963-2022)
+notes	+	D000093742	PublicMeSHNote	2023
+notes	+	D000093743	HistoryNote	2023
+notes	+	D000093743	PreviousIndexing	Algorithms (2004-2022)
+notes	+	D000093743	PublicMeSHNote	2023
+notes	+	D000093744	HistoryNote	2023
+notes	+	D000093744	PublicMeSHNote	2023
+notes	+	D000093762	HistoryNote	2023
+notes	+	D000093762	PreviousIndexing	Prisons (1986-2022)
+notes	+	D000093762	PublicMeSHNote	2023
+notes	+	D000093763	HistoryNote	2023; use FASTING 2019-2022; for TIME RESTRICTED FEEDING use FASTING 2019-2022
+notes	+	D000093763	PreviousIndexing	Fasting (1963-2022)
+notes	+	D000093763	PublicMeSHNote	2023; see FASTING 2019-2022; for TIME RESTRICTED FEEDING see FASTING 2019-2022
+notes	+	D000093782	HistoryNote	2023; use PRIMULACEAE 2004-2022
+notes	+	D000093782	PublicMeSHNote	2023; see PRIMULACEAE 2004-2022
+notes	+	D000093842	HistoryNote	2023(1982)
+notes	+	D000093842	PublicMeSHNote	2023; MATRINE was indexed under ALKALOIDS and QUINOLIZINES 1982-2022
+notes	+	D000093843	HistoryNote	2023
+notes	+	D000093843	PreviousIndexing	Quinolizidines (2008-2022)
+notes	+	D000093843	PublicMeSHNote	2023
+notes	+	D000093844	HistoryNote	2023
+notes	+	D000093844	PublicMeSHNote	2023
+notes	+	D000093845	HistoryNote	2023
+notes	+	D000093845	PreviousIndexing	Sophora (1995-2022)
+notes	+	D000093845	PublicMeSHNote	2023
+notes	+	D000093846	HistoryNote	2023
+notes	+	D000093846	PreviousIndexing	Sophora (2002-2022)
+notes	+	D000093846	PublicMeSHNote	2023
+notes	+	D000093862	Annotation	SOCIAL DETERMINANTS OF HEALTH is available
+notes	+	D000093862	HistoryNote	2023
+notes	+	D000093862	PreviousIndexing	Socioeconomic Factors (1986-2022)
+notes	+	D000093862	PublicMeSHNote	2023
+notes	+	D000093863	HistoryNote	2023
+notes	+	D000093863	PreviousIndexing	Residence Characteristics (1970-2022)
+notes	+	D000093863	PublicMeSHNote	2023
+notes	+	D000093882	HistoryNote	2023
+notes	+	D000093882	PreviousIndexing	Nanoparticles (2005-2022)
+notes	+	D000093882	PublicMeSHNote	2023
+notes	+	D000093902	HistoryNote	2023
+notes	+	D000093902	PreviousIndexing	Alzheimer Disease (1986-2022)
+notes	+	D000093902	PreviousIndexing	Dementia (1976-2022)
+notes	+	D000093902	PublicMeSHNote	2023
+notes	+	D000093922	HistoryNote	2023
+notes	+	D000093922	PreviousIndexing	Ocular Motility Disorders (2003-2022)
+notes	+	D000093922	PublicMeSHNote	2023
+notes	+	D000093983	HistoryNote	2023; for DATA SOURCES use INFORMATION STORAGE AND RETRIEVAL 1986-2022
+notes	+	D000093983	PublicMeSHNote	2023; for DATA SOURCES see INFORMATION STORAGE AND RETRIEVAL 1986-2022
+notes	+	D000094024	HistoryNote	2023(2020)
+notes	+	D000094024	NLMClassificationNumber	WC 506.5
+notes	+	D000094024	PublicMeSHNote	2023; see under COVID-19/complication (2020-2021)
+notes	+	D000094025	HistoryNote	2023
+notes	+	D000094025	PublicMeSHNote	2023
+notes	+	D000094042	HistoryNote	2023(2020)
+notes	+	D000094042	PublicMeSHNote	2023; see Pentacyclic Triterpenes 2020-2022
+notes	+	D000094062	HistoryNote	2023
+notes	+	D000094062	PublicMeSHNote	2023
+notes	+	D000094122	HistoryNote	2023
+notes	+	D000094122	PreviousIndexing	Biopolymers (1988-2022)
+notes	+	D000094122	PreviousIndexing	Butyric Acid (1988-2022)
+notes	+	D000094122	PublicMeSHNote	2023
+notes	+	D000094123	HistoryNote	2023
+notes	+	D000094123	PreviousIndexing	Postoperative Complications (2011-2022)
+notes	+	D000094123	PublicMeSHNote	2023
+notes	+	D000094142	HistoryNote	2023
+notes	+	D000094142	PreviousIndexing	Gene Expression Regulation, Plant (1996-2022)
+notes	+	D000094142	PublicMeSHNote	2023
+notes	+	D000094143	HistoryNote	2023
+notes	+	D000094143	PublicMeSHNote	2023
+notes	+	D000094162	HistoryNote	2023(1976)
+notes	+	D000094162	PublicMeSHNote	2023; see under SESQUITERPENES 1976-2022
+notes	+	D000094182	HistoryNote	2023
+notes	+	D000094182	PreviousIndexing	Lab-On-A-Chip Devices (2014-2022)
+notes	+	D000094182	PublicMeSHNote	2023
+notes	+	D000094202	HistoryNote	2023
+notes	+	D000094202	PreviousIndexing	Asian Americans (1997-2022)
+notes	+	D000094202	PreviousIndexing	Native Hawaiian or Other Pacific Islander (1997-2022)
+notes	+	D000094202	PublicMeSHNote	2023
+notes	+	D000094222	HistoryNote	2023
+notes	+	D000094222	PreviousIndexing	Muscle Weakness (1996-2022)
+notes	+	D000094222	PublicMeSHNote	2023
+notes	+	D000094242	HistoryNote	2023
+notes	+	D000094242	PreviousIndexing	Corpus Striatum (1983-2022)
+notes	+	D000094242	PreviousIndexing	Neurons (1983-2022)
+notes	+	D000094242	PublicMeSHNote	2023
+notes	+	D000094243	HistoryNote	2023
+notes	+	D000094243	PreviousIndexing	Proteolysis (2015-2022)
+notes	+	D000094243	PublicMeSHNote	2023
+notes	+	D000094282	HistoryNote	2023(2015)
+notes	+	D000094282	PublicMeSHNote	2023; see HIPPOCAMPUS 2015-2022
+notes	+	D000094302	Annotation	infection = HUMAN PAPILLOMAVIRUS INFECTION see PAPILLOMAVIRUS INFECTIONS
+notes	+	D000094302	HistoryNote	2023; use ALPHAPAPILLOMAVIRUS 2016-2022
+notes	+	D000094302	NLMClassificationNumber	QW 166
+notes	+	D000094302	PublicMeSHNote	2023; see ALPHAPAPILLOMAVIRUS 2016-2022
+notes	+	D000094322	HistoryNote	2023; use RNA,SMALL INTERFERING 2008-2022
+notes	+	D000094322	PreviousIndexing	RNA, Small Interfering (2006-2022)
+notes	+	D000094322	PublicMeSHNote	2023; see RNA,SMALL INTERFERING 2008-2022
+notes	+	D000094323	HistoryNote	2023
+notes	+	D000094323	PreviousIndexing	Spermatozoa (1972-2022)
+notes	+	D000094323	PublicMeSHNote	2023
+notes	+	D000094342	HistoryNote	2023
+notes	+	D000094342	PublicMeSHNote	2023
+notes	+	D000094343	HistoryNote	2023; for ANABOLIC STEROID use TESTOSTERONE CONGENERS 2017-2022
+notes	+	D000094343	PreviousIndexing	Anabolic Agents(1974-2022)
+notes	+	D000094343	PublicMeSHNote	2023; for ANABOLIC STEROIDS see TESTOSTERONE CONGENERS 2017-2022
+notes	+	D000094345	HistoryNote	2023; use BLOOD DONORS 1978-2022
+notes	+	D000094345	NLMClassificationNumber	WH 470
+notes	+	D000094345	PreviousIndexing	Blood Donors (1963-2022)
+notes	+	D000094345	PublicMeSHNote	2023; see BLOOD DONORS 1978-2022
+notes	+	D000094362	HistoryNote	2023
+notes	+	D000094362	PreviousIndexing	Sleep (1964-2022)
+notes	+	D000094362	PublicMeSHNote	2023
+notes	+	D000094363	HistoryNote	2023
+notes	+	D000094363	PreviousIndexing	Epigenesis, Genetic (2002-2022)
+notes	+	D000094363	PublicMeSHNote	2023
+notes	+	D000094364	HistoryNote	2023
+notes	+	D000094364	PreviousIndexing	Muscle, Skeletal (1973-2022)
+notes	+	D000094364	PreviousIndexing	Tendons (1970-2022)
+notes	+	D000094364	PublicMeSHNote	2023
+notes	+	D000094365	HistoryNote	2023
+notes	+	D000094365	PreviousIndexing	Hypothalamo-Hypophyseal System (1973-2022)
+notes	+	D000094365	PublicMeSHNote	2023
+notes	+	D000094382	HistoryNote	2023
+notes	+	D000094382	PreviousIndexing	Action Potentials (2001-2022)
+notes	+	D000094382	PublicMeSHNote	2023
+notes	+	D000094383	HistoryNote	2023
+notes	+	D000094383	PublicMeSHNote	2023
+notes	+	D000094384	HistoryNote	2023
+notes	+	D000094384	PreviousIndexing	Immunity, Innate (2011-2022)
+notes	+	D000094384	PublicMeSHNote	2023
+notes	+	D000094402	HistoryNote	2023
+notes	+	D000094402	PublicMeSHNote	2023
+notes	+	D000094403	HistoryNote	2023
+notes	+	D000094403	PreviousIndexing	Stress, Physiological (2005-2022)
+notes	+	D000094403	PublicMeSHNote	2023
+notes	+	D000094404	HistoryNote	2023
+notes	+	D000094404	PreviousIndexing	Hydrogen-Ion Concentration (2005-2022)
+notes	+	D000094404	PreviousIndexing	Seawater (2005-2022)
+notes	+	D000094404	PublicMeSHNote	2023
+notes	+	D000094405	Annotation	VIRUS REPLICATION is also available; consider also RNA, VIRAL /biosyn
+notes	+	D000094405	HistoryNote	2023
+notes	+	D000094405	PreviousIndexing	Virus Replication (1967-2022)
+notes	+	D000094405	PublicMeSHNote	2023
+notes	+	D000094406	HistoryNote	2023
+notes	+	D000094406	PreviousIndexing	Immunity, Innate (2006-2022)
+notes	+	D000094406	PublicMeSHNote	2023
+notes	+	D000094407	HistoryNote	2023
+notes	+	D000094407	PreviousIndexing	Circadian Rhythm (1990-2022)
+notes	+	D000094407	PublicMeSHNote	2023
+notes	+	D000094408	HistoryNote	2023
+notes	+	D000094408	PreviousIndexing	Body Mass Index (2002-2022)
+notes	+	D000094408	PreviousIndexing	Obesity (2002-2022)
+notes	+	D000094408	PublicMeSHNote	2023
+notes	+	D000094409	HistoryNote	2023
+notes	+	D000094409	PublicMeSHNote	2023
+notes	+	D000094422	HistoryNote	2023
+notes	+	D000094422	PreviousIndexing	Data Analysis (2017-2022)
+notes	+	D000094422	PublicMeSHNote	2023
+notes	+	D000094443	HistoryNote	2023
+notes	+	D000094443	PreviousIndexing	Microscopy, Electron (1983-2022)
+notes	+	D000094443	PublicMeSHNote	2023
+notes	+	D000094462	HistoryNote	2023
+notes	+	D000094462	PreviousIndexing	Animals, Wild (2002-2022)
+notes	+	D000094462	PreviousIndexing	Commerce (2002-2022)
+notes	+	D000094462	PublicMeSHNote	2023
+notes	+	D000094463	HistoryNote	2023
+notes	+	D000094463	PreviousIndexing	Urinary Bladder Neoplasms (1964-2022)
+notes	+	D000094463	PublicMeSHNote	2023
+notes	+	D000094482	HistoryNote	2023; use CHRONIC URTICARIA 2020-2022, for URTICARIA, AQUAGENIC use under UTTICARIA 2013-2022
+notes	+	D000094482	PublicMeSHNote	2023; see CHRONIC URTICARIA 2020-2022, for URTICARIA, AQUAGENIC see under UTTICARIA 2013-2022
+notes	+	D000094502	HistoryNote	2023
+notes	+	D000094502	PreviousIndexing	Gynecology (1963-2022)
+notes	+	D000094502	PublicMeSHNote	2023
+notes	+	D000094503	HistoryNote	2023
+notes	+	D000094503	PreviousIndexing	Obstetrics (1963-2022)
+notes	+	D000094503	PublicMeSHNote	2023
+notes	+	D000094504	HistoryNote	2023
+notes	+	D000094504	PreviousIndexing	Cross-Linking Reagents (2006-2022)
+notes	+	D000094504	PreviousIndexing	Photochemotherapy (2008-2022)
+notes	+	D000094504	PublicMeSHNote	2023
+notes	+	D000094505	Annotation	coordinate with specific field, disease, or topic if pertinent
+notes	+	D000094505	HistoryNote	2023
+notes	+	D000094505	NLMClassificationNumber	W 20.5
+notes	+	D000094505	PublicMeSHNote	2023
+notes	+	D000094506	HistoryNote	2023
+notes	+	D000094506	PreviousIndexing	Ribosomes (2009-2022)
+notes	+	D000094506	PublicMeSHNote	2023
+notes	+	D000094522	Annotation	check the tag INFANT, NEWBORN; do not confuse with FETAL MACROSOMIA or INFANT, POSTMATURE
+notes	+	D000094522	HistoryNote	2023
+notes	+	D000094522	PreviousIndexing	Fetal Macrosomia (1987-2022)
+notes	+	D000094522	PublicMeSHNote	2023
+notes	+	D000094523	HistoryNote	2023
+notes	+	D000094523	PreviousIndexing	Antibodies, Monoclonal (1987-2022)
+notes	+	D000094523	PublicMeSHNote	2023
+notes	+	D000094524	HistoryNote	2023
+notes	+	D000094524	PublicMeSHNote	2023
+notes	+	D000094542	HistoryNote	2023
+notes	+	D000094542	PreviousIndexing	Isoelectric Focusing (2011-2022)
+notes	+	D000094542	PublicMeSHNote	2023
+notes	+	D000094562	HistoryNote	2023
+notes	+	D000094562	PreviousIndexing	Olfaction Disorders (2009-2022)
+notes	+	D000094562	PublicMeSHNote	2023
+notes	+	D000094582	HistoryNote	2023
+notes	+	D000094582	PreviousIndexing	Ventricular Function, Left (2004-2022)
+notes	+	D000094582	PublicMeSHNote	2023
+notes	+	D000094602	HistoryNote	2023
+notes	+	D000094602	PreviousIndexing	Dental Enamel Hypoplasia (1963-2022)
+notes	+	D000094602	PublicMeSHNote	2023
+notes	+	D000094603	HistoryNote	2023; for TOOTH HYPOMINERALIZATION see TOOTH DEMINERALIZATION 1992-2022; for MOLAR INCISOR HYPOMINERALIZATION use DENTAL ENAMEL HYPOPLASIA 1966-2022
+notes	+	D000094603	PreviousIndexing	Dental Enamel Hypoplasia (1963-2022)
+notes	+	D000094603	PublicMeSHNote	2023; for TOOTH HYPOMINERALIZATION see TOOTH DEMINERALIZATION 1992-2022
+notes	+	D000094604	HistoryNote	2023; for MOLAR INCISOR HYPOMINERALIZATION use DENTAL ENAMEL HYPOPLASIA
+notes	+	D000094604	PublicMeSHNote	2023; for MOLAR INCISOR HYPOMINERALIZATION see DENTAL ENAMEL HYPOPLASIA
+notes	+	D000094622	Annotation	dissecting aneurysm: coordinate with DISSECTION, BLOOD VESSEL; rupture: coordinate with ANEURYSM, RUPTURED
+notes	+	D000094622	HistoryNote	2023
+notes	+	D000094622	PreviousIndexing	Aneurysm (1963-2022)
+notes	+	D000094622	PreviousIndexing	Popliteal Artery (1963-2022)
+notes	+	D000094622	PublicMeSHNote	2023
+notes	+	D000094623	HistoryNote	2023; see EHLERS-DANLOS SYNDROME 2008-2022
+notes	+	D000094623	PublicMeSHNote	2023; use EHLERS-DANLOS SYNDROME 2008-2022
+notes	+	D000094624	Annotation	dissecting aneurysm: coordinate with AORTIC DISSECTION; rupture: coordinate with AORTIC RUPTURE
+notes	+	D000094624	HistoryNote	2023; use AORTIC ANEURYSM, THORACIC 2008-2022
+notes	+	D000094624	PublicMeSHNote	2023; see AORTIC ANEURYSM, THORACIC 2008-2022
+notes	+	D000094625	Annotation	dissecting aneurysm: coordinate with AORTIC DISSECTION; rupture: coordinate with AORTIC RUPTURE
+notes	+	D000094625	HistoryNote	2023
+notes	+	D000094625	PreviousIndexing	Aortic Aneurysm (1964-2022)
+notes	+	D000094625	PublicMeSHNote	2023
+notes	+	D000094626	HistoryNote	2023
+notes	+	D000094626	PreviousIndexing	Aortic Aneurysm, Thoracic (1992-2022)
+notes	+	D000094626	PublicMeSHNote	2023
+notes	+	D000094627	Annotation	dissecting aneurysm: coordinate with AORTIC DISSECTION; rupture: coordinate with AORTIC RUPTURE
+notes	+	D000094627	HistoryNote	2023
+notes	+	D000094627	PreviousIndexing	Aortic Aneurysm, Thoracic (1993-2022)
+notes	+	D000094627	PublicMeSHNote	2023
+notes	+	D000094628	Annotation	dissecting aneurysm: coordinate with AORTIC DISSECTION; rupture: coordinate with AORTIC RUPTURE
+notes	+	D000094628	HistoryNote	2023
+notes	+	D000094628	PreviousIndexing	Aortic Aneurysm, Thoracic (1993-2022)
+notes	+	D000094628	PublicMeSHNote	2023
+notes	+	D000094629	HistoryNote	2023
+notes	+	D000094629	PreviousIndexing	Aortic Aneurysm, Thoracic (1992-2022)
+notes	+	D000094629	PreviousIndexing	Aortic Dissection (1979-2022)
+notes	+	D000094629	PublicMeSHNote	2023
+notes	+	D000094630	HistoryNote	2023
+notes	+	D000094630	PreviousIndexing	Aortic Aneurysm (1972-2022)
+notes	+	D000094630	PreviousIndexing	Aortic Dissection (1990-2022)
+notes	+	D000094630	PublicMeSHNote	2023
+notes	+	D000094631	HistoryNote	2023
+notes	+	D000094631	PreviousIndexing	Aortic Aneurysm, Abdominal (1993-2022)
+notes	+	D000094631	PreviousIndexing	Aortic Dissection (1981-2022)
+notes	+	D000094631	PublicMeSHNote	2023
+notes	+	D000094632	HistoryNote	2023
+notes	+	D000094632	PublicMeSHNote	2023
+notes	+	D000094663	HistoryNote	2023
+notes	+	D000094663	PublicMeSHNote	2023; was indexed as SIALYLTRANSFERASES 1982-2022
+notes	+	D000094664	HistoryNote	2023
+notes	+	D000094664	PreviousIndexing	Semen (1971-2022)
+notes	+	D000094664	PreviousIndexing	Seminal Plasma Proteins (2002-2022)
+notes	+	D000094664	PublicMeSHNote	2023
+notes	+	D000094665	Annotation	coordinate with specific aneurysm term if available; otherwise coordinate with specific vessel or precoordinated vascular disease
+notes	+	D000094665	HistoryNote	2023; use ANEURYSM, DISSECTING 2017-2022
+notes	+	D000094665	PublicMeSHNote	2023; see ANEURYSM, DISSECTING 2017-2022
+notes	+	D000094666	HistoryNote	2023
+notes	+	D000094666	PreviousIndexing	Aortic Dissection (1995-2022)
+notes	+	D000094666	PreviousIndexing	Hematoma (1995-2022)
+notes	+	D000094666	PublicMeSHNote	2023
+notes	+	D000094667	HistoryNote	2023
+notes	+	D000094667	PreviousIndexing	Aortic Diseases (2002-2022)
+notes	+	D000094667	PreviousIndexing	Penetrating Atherosclerotic Ulcer (1986-2022)
+notes	+	D000094667	PublicMeSHNote	2023
+notes	+	D000094682	HistoryNote	2023
+notes	+	D000094682	PreviousIndexing	Endovascular Aneurysm Repair (1998-2022)
+notes	+	D000094682	PreviousIndexing	Endovascular Procedures (1996-2022)
+notes	+	D000094682	PublicMeSHNote	2023
+notes	+	D000094683	HistoryNote	2023
+notes	+	D000094683	PreviousIndexing	Aortic Diseases (2001-2022)
+notes	+	D000094683	PublicMeSHNote	2023
+notes	+	D000094684	HistoryNote	2023
+notes	+	D000094684	PreviousIndexing	Indians, North American (1963-2022)
+notes	+	D000094684	PublicMeSHNote	2023
+notes	+	D000094685	HistoryNote	2023
+notes	+	D000094685	PreviousIndexing	Indians, North American (1966-2022)
+notes	+	D000094685	PublicMeSHNote	2023
+notes	+	D000094703	HistoryNote	2023; use COST-BENEFIT ANALYSIS 2015-2022
+notes	+	D000094703	PublicMeSHNote	2023; see COST-BENEFIT ANALYSIS 2015-2022
+notes	+	D000094704	Annotation	do not confuse with RNA, GUIDE, KINETOPLASTIDA; do not confuse sgRNA (SINGLE-GUIDE RNA) with sgRNA (SUBGENOMIC RNA)
+notes	+	D000094704	HistoryNote	2023
+notes	+	D000094704	PreviousIndexing	CRISPR-Cas Systems (2014-2022)
+notes	+	D000094704	PreviousIndexing	RNA, Guide, CRISPR-Cas Systems (2008-2022)
+notes	+	D000094704	PublicMeSHNote	2023
+notes	+	D000094723	HistoryNote	2023
+notes	+	D000094723	PreviousIndexing	Hypertension, Portal (1993-2022)
+notes	+	D000094723	PublicMeSHNote	2023
+notes	+	D000094724	HistoryNote	2023
+notes	+	D000094724	PreviousIndexing	Hypertension, Portal (1971-2022)
+notes	+	D000094724	PublicMeSHNote	2023
+notes	+	D000094725	HistoryNote	2023
+notes	+	D000094725	PreviousIndexing	Cognition (1985-2022)
+notes	+	D000094725	PreviousIndexing	Neuropsychological Tests (1987-2022)
+notes	+	D000094725	PreviousIndexing	Reaction Time (1972-2022)
+notes	+	D000094725	PublicMeSHNote	2023
+notes	+	D000094742	HistoryNote	2023
+notes	+	D000094742	PreviousIndexing	Intracellular Signaling Peptides and Proteins (1997-2022)
+notes	+	D000094742	PublicMeSHNote	2023
+notes	+	D000094762	Annotation	do not confuse sgRNA (SUBGENOMIC RNA) with sgRNA (SINGLE-GUIDE RNA see RNA, GUIDE, CRISPR-Cas SYSTEMS)
+notes	+	D000094762	HistoryNote	2023
+notes	+	D000094762	PreviousIndexing	RNA, Viral (1981-2022)
+notes	+	D000094762	PublicMeSHNote	2023
+notes	+	D000094764	HistoryNote	2023
+notes	+	D000094764	PublicMeSHNote	2023
+notes	+	D000094765	HistoryNote	2023 (1999)
+notes	+	D000094765	PublicMeSHNote	2023; was indexed as GLUTATHIONE PEROXIDASE 1999-2021
+notes	+	D000094767	HistoryNote	2023
+notes	+	D000094767	PreviousIndexing	Military Medicine (1982-2022)
+notes	+	D000094767	PreviousIndexing	Military Personnel (1987-2022)
+notes	+	D000094767	PublicMeSHNote	2023
+notes	+	D000094769	HistoryNote	2023 (2000)
+notes	+	D000094769	PublicMeSHNote	2023; was indexed as DNA-DIRECTED DNA POLYMERASE 2000-2022
+notes	+	D000094782	HistoryNote	2023
+notes	+	D000094782	NLMClassificationNumber	WA 290
+notes	+	D000094782	PreviousIndexing	Emergency Medical Services (2005-2022)
+notes	+	D000094782	PublicMeSHNote	2023
+notes	+	D000094783	HistoryNote	2023; use ALLIED HEALTH PERSONNEL 1984-2022
+notes	+	D000094783	PreviousIndexing	Allied Health Personnel (1971-2022)
+notes	+	D000094783	PublicMeSHNote	2023; see ALLIED HEALTH PERSONNEL 1984-2022
+notes	+	D000094802	HistoryNote	2023
+notes	+	D000094802	PublicMeSHNote	2023; was indexed as SIALYLTRANSFERASES 1981-2022
+notes	+	D000094842	HistoryNote	2023
+notes	+	D000094842	PublicMeSHNote	2023
+notes	+	D000094843	HistoryNote	2023
+notes	+	D000094843	PreviousIndexing	Africa, Northern (1963-2022)
+notes	+	D000094843	PublicMeSHNote	2023
+notes	+	D000094844	HistoryNote	2023
+notes	+	D000094844	PreviousIndexing	Africa South of the Sahara (1963-2022)
+notes	+	D000094844	PublicMeSHNote	2023
+notes	+	D000094845	HistoryNote	2023
+notes	+	D000094845	PreviousIndexing	Central African Republic (1964-2022)
+notes	+	D000094845	PublicMeSHNote	2023
+notes	+	D000094846	HistoryNote	2023
+notes	+	D000094846	PreviousIndexing	Africa, Eastern (1985-2022)
+notes	+	D000094846	PublicMeSHNote	2023
+notes	+	D000094847	HistoryNote	2023
+notes	+	D000094847	PreviousIndexing	Africa, Southern (1970-2022)
+notes	+	D000094847	PublicMeSHNote	2023
+notes	+	D000094848	HistoryNote	2023
+notes	+	D000094848	PreviousIndexing	Africa, Western (1971-2022)
+notes	+	D000094848	PublicMeSHNote	2023
+notes	+	D000094850	HistoryNote	2023
+notes	+	D000094850	PreviousIndexing	Asia, Central (1970-2022)
+notes	+	D000094850	PublicMeSHNote	2023
+notes	+	D000094852	HistoryNote	2023
+notes	+	D000094852	PublicMeSHNote	2023
+notes	+	D000094853	HistoryNote	2023
+notes	+	D000094853	PreviousIndexing	Asia (1980-2022)
+notes	+	D000094853	PublicMeSHNote	2023
+notes	+	D000094854	HistoryNote	2023
+notes	+	D000094854	PreviousIndexing	Europe (1963-2022)
+notes	+	D000094854	PublicMeSHNote	2023
+notes	+	D000094855	HistoryNote	2023
+notes	+	D000094855	PreviousIndexing	Europe, Eastern (1963-2022)
+notes	+	D000094855	PublicMeSHNote	2023
+notes	+	D000094857	HistoryNote	2023
+notes	+	D000094857	PreviousIndexing	Europe (1963-2022)
+notes	+	D000094857	PublicMeSHNote	2023
+notes	+	D000094858	HistoryNote	2023
+notes	+	D000094858	PreviousIndexing	North America (1963-2022)
+notes	+	D000094858	PublicMeSHNote	2023
+notes	+	D000094859	HistoryNote	2023
+notes	+	D000094859	PublicMeSHNote	2023
+notes	+	D000094860	HistoryNote	2023
+notes	+	D000094860	PreviousIndexing	South America (1963-2022)
+notes	+	D000094860	PublicMeSHNote	2023
+notes	+	D000094861	HistoryNote	2023
+notes	+	D000094861	PreviousIndexing	Australasia (1966-2022)
+notes	+	D000094861	PublicMeSHNote	2023
+notes	+	D000094862	HistoryNote	2023(2004)
+notes	+	D000094862	PreviousIndexing	Oceania (1963-2022)
+notes	+	D000094862	PublicMeSHNote	2023; OCEANIC ANCESTRY GROUP was a heading 2004-2021, see NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER 2022
+notes	+	D000094863	HistoryNote	2023
+notes	+	D000094863	PreviousIndexing	Africa, Northern (1987-2022)
+notes	+	D000094863	PreviousIndexing	Middle East (1987-2022)
+notes	+	D000094863	PublicMeSHNote	2023
+notes	+	D000094864	HistoryNote	2023
+notes	+	D000094864	PreviousIndexing	Middle East (1963-2022)
+notes	+	D000094864	PublicMeSHNote	2023
+notes	+	D000094865	HistoryNote	2023
+notes	+	D000094865	PreviousIndexing	Asia, Western (1966-2022)
+notes	+	D000094865	PublicMeSHNote	2023
+notes	+	D000094866	HistoryNote	2023
+notes	+	D000094866	PreviousIndexing	Central America (1978-2022)
+notes	+	D000094866	PublicMeSHNote	2023
+notes	+	D000094902	HistoryNote	2023; use BLOOD BANKS 1966-2022
+notes	+	D000094902	NLMClassificationNumber	WH 460
+notes	+	D000094902	PreviousIndexing	Blood Banks (1966-2022)
+notes	+	D000094902	PublicMeSHNote	2023; see BLOOD BANKS 1966-2022
+notes	+	D000094942	HistoryNote	2023 (1996)
+notes	+	D000094942	PreviousIndexing	Receptors, Opioid (1996-2022)
+notes	+	D000094942	PublicMeSHNote	2023; NOCICEPTIN RECEPTOR was indexed under RECEPTORS, OPIOID 1996-2022
+notes	+	D000094963	HistoryNote	2023 (1999)
+notes	+	D000094963	PublicMeSHNote	2023; AXL RECEPTOR TYROSINE KINASE was indexed under RECEPTOR PROTEIN-TYROSINE KINASES, PROTO-ONCOGENE PROTEINS 1999-2022
+notes	+	D000094964	HistoryNote	2023
+notes	+	D000094964	PreviousIndexing	Military Personnel (2006-2022)
+notes	+	D000094964	PreviousIndexing	Sex Offenses (2006-2022)
+notes	+	D000094964	PreviousIndexing	Sexual Trauma (2020-2022)
+notes	+	D000094964	PreviousIndexing	Stress Disorders, Post-Traumatic (2006-2022)
+notes	+	D000094964	PreviousIndexing	Veterans (2006-2022)
+notes	+	D000094964	PublicMeSHNote	2023
+notes	+	D000094982	HistoryNote	2023
+notes	+	D000094982	PreviousIndexing	Alkaloids (2011-2022)
+notes	+	D000094982	PublicMeSHNote	2023
+notes	+	D000095002	HistoryNote	2023 (1994)
+notes	+	D000095002	PublicMeSHNote	2023; DELTA CATENIN was indexed under CATENINS 1994-2022
+notes	+	D000095022	HistoryNote	2023 (2018)
+notes	+	D000095022	PublicMeSHNote	2023; INTERFERON TYPE III was indexed under INTERFERONS 2018-2022
+notes	+	D000095024	HistoryNote	2023
+notes	+	D000095024	NLMClassificationNumber	W 750
+notes	+	D000095024	PreviousIndexing	Forensic Sciences (2002-2022)
+notes	+	D000095024	PublicMeSHNote	2023
+notes	+	D000095025	HistoryNote	2023
+notes	+	D000095025	PublicMeSHNote	2023
+notes	+	D000095026	HistoryNote	2023
+notes	+	D000095026	PublicMeSHNote	2023
+notes	+	D000095027	HistoryNote	2023
+notes	+	D000095027	PublicMeSHNote	2023
+notes	+	D000095028	HistoryNote	2023
+notes	+	D000095028	PublicMeSHNote	2023
+notes	+	D000095043	HistoryNote	2023 (1990)
+notes	+	D000095043	PublicMeSHNote	2023; CYCLIN-DEPENDENT KINASE-ACTIVATING KINASE was indexed under CYCLIN-DEPENDENT KINASES 1990-2022
+notes	+	D000095062	HistoryNote	2023
+notes	+	D000095062	PreviousIndexing	Anticoagulants (2009-2022)
+notes	+	D000095062	PublicMeSHNote	2023
+notes	+	D000095083	HistoryNote	2023
+notes	+	D000095083	PreviousIndexing	Medicine, Traditional (1971-2022)
+notes	+	D000095083	PublicMeSHNote	2023
+notes	+	D000095143	HistoryNote	2023(1983); for BRITISH INDIAN OCEAN TERRITORY use AFRICA, EASTERN 1983-2022
+notes	+	D000095143	PreviousIndexing	Asia (1969-2022)
+notes	+	D000095164	HistoryNote	2023; use INDIAN OCEAN ISLANDS 1978-2022
+notes	+	D000095165	HistoryNote	2023
+notes	+	D000095165	PreviousIndexing	Population Groups (1963-2022)
+notes	+	D000095165	PublicMeSHNote	2023
+notes	+	D000095188	HistoryNote	2023
+notes	+	D000095188	PublicMeSHNote	2023
+notes	+	D000095223	HistoryNote	2023; use CAUCASIAN RACE 1963-1977, WHITES 1978-2003, CAUCASOID RACE 1978-2003, EUROPEAN CONTINENTAL ANCESTRY GROUP 2004-2021, WHITES 2022
+notes	+	D000095223	PublicMeSHNote	2023; see CAUCASIAN RACE 1963-1977, WHITES 1978-2003, CAUCASOID RACE 1978-2003, EUROPEAN CONTINENTAL ANCESTRY GROUP 2004-2021, WHITES 2022
+notes	+	D000095224	HistoryNote	2023; for BURMESE use ASIANS 2013-2022; for CAMBODIANS use ASIANS 2013-2022; for THAI use ASIANS 2013-2022; for VIETNAMESE use ASIANS 2013-2022
+notes	+	D000095224	PreviousIndexing	Asia, Southeastern (1964-2022)
+notes	+	D000095224	PublicMeSHNote	2023; for BURMESE see ASIANS 2013-2022; for CAMBODIANS see ASIANS 2013-2022; for THAI see ASIANS 2013-2022; for VIETNAMESE see ASIANS 2013-2022
+notes	+	D000095225	HistoryNote	2023; for CHINESE use ASIANS 1981-2022, for JAPANESE use ASIANS 2004-2022; for KOREANS use ASIANS 2004-2022
+notes	+	D000095225	PublicMeSHNote	2023; for CHINESE see ASIANS 1981-2022, for JAPANESE use ASIANS 2004-2022; for KOREANS use ASIANS 2004-2022
+notes	+	D000095283	HistoryNote	2023
+notes	+	D000095283	PublicMeSHNote	2023; for ABORIGINES, AUSTRALIAN see NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER 2022, see OCEANIC ANCESTRY GROUP 2006-2021; for AUSTRALOID RACE see NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER 2022, see OCEANIC ANCESTRY GROUP 2004-2021, see AUSTRALOID RACE 1978-2003, see AUSTRALIAN RACE 1963-1977
+notes	+	D000095284	HistoryNote	2023
+notes	+	D000095284	PublicMeSHNote	2023; see OCEANIC ANCESTRY GROUP 2021, see NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER 2022
+notes	+	D000142	NLMClassificationNumber	WF 140.5
+notes	+	D000403	NLMClassificationNumber	WF 102
+notes	+	D000472	NLMClassificationNumber	QU 274
+notes	+	D000542	NLMClassificationNumber	WF 654
+notes	+	D000665	HistoryNote	1991(1980); see under BUFFERS 1980-1990; for SERVALYTE see under ELECTROLYTES (1997-2022)
+notes	+	D000665	PublicMeSHNote	1991(1980); use under BUFFERS 1980-1990; for SERVALYTE use under ELECTROLYTES (1997-2022)
+notes	+	D000671	Annotation	a surgical procedure: do not confuse with AMPUTATION, TRAUMATIC OR MULTIPLE AMPUTATION, TRAUMATIC
+notes	+	D000671	HistoryNote	2023 (1966)
+notes	+	D000671	PublicMeSHNote	2023; see AMPUTATION 1966-2022
+notes	+	D000673	Annotation	by accident or injury: do not confuse with AMPUTATION (see AMPUTATION, SURGICAL), a surgical procedure; /surg: consider also REPLANTATION
+notes	+	D000755	NLMClassificationNumber	WH 173
+notes	+	D000784	Annotation	dissection of the ABDOMINAL AORTA: coordinate with AORTIC ANEURYSM, ABDOMINAL; dissection of the THORACIC AORTA: coordinate with AORTIC ANEURYSM, THORACIC
+notes	+	D000784	HistoryNote	2023; use ANEURYSM, DISSECTING 1977-2022
+notes	+	D000784	PublicMeSHNote	2023; see ANEURYSM, DISSECTING 1977-2022
+notes	+	D001013	HistoryNote	1963; for ASCENDING AORTA use AORTA 1963-2022
+notes	+	D001013	PublicMeSHNote	1963; for ASCENDING AORTA see AORTA 1963-2022
+notes	+	D001014	Annotation	general or unspecified; prefer specifics; ruptured aortic aneurysm = AORTIC RUPTURE; dissecting aneurysm of aorta = AORTIC DISSECTION
+notes	+	D001034	NLMClassificationNumber	WS 420
+notes	+	D001049	NLMClassificationNumber	WF 144
+notes	+	D001168	HistoryNote	1977(1966)
+notes	+	D001168	PublicMeSHNote	1977; see ARTHRITIS, RHEUMATOID 1975-1976
+notes	+	D001213	HistoryNote	2023; use ASIAN AMERICANS 1981-2022
+notes	+	D001213	PublicMeSHNote	2023; see ASIAN AMERICANS 1981-2022
+notes	+	D001402	NLMClassificationNumber	WH 220
+notes	+	D001741	HistoryNote	2023; use NEGROES 1963-1975, BLACKS 1976-2003, AFRICAN AMERICANS 2004-2022
+notes	+	D001741	PublicMeSHNote	2023; see NEGROES 1963-1975, BLACKS 1976-2003, AFRICAN AMERICANS 2004-2022
+notes	+	D001771	NLMClassificationNumber	WH 24.5
+notes	+	D001782	NLMClassificationNumber	WH 470
+notes	+	D001794	NLMClassificationNumber	WG 108
+notes	+	D001855	NLMClassificationNumber	WH 385
+notes	+	D001984	NLMClassificationNumber	WF 500
+notes	+	D002000	NLMClassificationNumber	WF 141.5.S8
+notes	+	D002099	HistoryNote	2019(1963)
+notes	+	D002099	PublicMeSHNote	2019(1963)
+notes	+	D002136	HistoryNote	1966
+notes	+	D002136	PublicMeSHNote	1966
+notes	+	D002149	HistoryNote	1997: was CALORIC INTAKE 1977-96 (see under DIET 1977-83)
+notes	+	D002149	PublicMeSHNote	1997: was CALORIC INTAKE 1977-96 (see under DIET 1977-83)
+notes	+	D002578	HistoryNote	2006; use CERVIX NEOPLASMS 1977-1983, CERVICAL INTRAEPITHELIAL NEOPLASM was a heading 1994-2022
+notes	+	D002578	NLMClassificationNumber	WP 480
+notes	+	D002578	PublicMeSHNote	2006; see CERVIX DYSPLASIA 1984-2005, see CERVIX NEOPLASMS 1977-1983, CERVICAL INTRAEPITHELIAL NEOPLASM was a heading 1994-2022
+notes	+	D004445	NLMClassificationNumber	WF 630
+notes	+	D004604	NLMClassificationNumber	WH 720
+notes	+	D004634	HistoryNote	1991(1979); was see under ALLIED HEALTH PERSONNEL 1979-1990
+notes	+	D004634	PublicMeSHNote	1991; was see under ALLIED HEALTH PERSONNEL 1979-1990
+notes	+	D004899	NLMClassificationNumber	WH 425
+notes	+	D004930	HistoryNote	2023; use ESKIMOS 1965-2003, INUITS 2004-2022
+notes	+	D004930	PublicMeSHNote	2023; see ESKIMOS 1965-2003, INUITS 2004-2022
+notes	+	D005164	NLMClassificationNumber	WH 310
+notes	+	D005169	NLMClassificationNumber	WH 310
+notes	+	D005202	HistoryNote	2023(1967)
+notes	+	D005342	NLMClassificationNumber	WH 311
+notes	+	D005433	Annotation	FISH FLOUR is available
+notes	+	D005751	NLMClassificationNumber	WI 300
+notes	+	D005925	HistoryNote	1991(1975); use PARAGANGLIOMA, NONCHROMAFFIN 1975-1990; for PARAGANGLIOMAS 1 use PARAGANGLIOMA 2013-2022
+notes	+	D005925	PublicMeSHNote	1991(1975); see PARAGANGLIOMA, NONCHROMAFFIN 1975-1990; for PARAGANGLIOMAS 1 see PARAGANGLIOMA 2013-2022
+notes	+	D006370	NLMClassificationNumber	WB 480
+notes	+	D006412	NLMClassificationNumber	WH 383
+notes	+	D006415	NLMClassificationNumber	WH 190
+notes	+	D006476	Annotation	infection = ORTHOHANTAVIRUS INFECTIONS or specifics
+notes	+	D006476	HistoryNote	2023; was HANTAVIRUS 1992-2022; was HEMORRHAGIC FEVER VIRUS, EPIDEMIC 1977-1991 (use RNA VIRUSES 1978-1986, use ARBOVIRUSES 1977); was EPIDEMIC HEMORRHAGIC FEVER VIRUS 1965-1976 (use ARBOVIRUSES 1975-1976, use ARBOVIRUS 1965-1974); use ARBORVIRUSES 1963-1964
+notes	+	D006476	PublicMeSHNote	2023; was HANTAVIRUS 1992-2022; HEMORRHAGIC FEVER VIRUS, EPIDEMIC 1977-1991 (see RNA VIRUSES 1978-1986, see ARBOVIRUSES 1977); was EPIDEMIC HEMORRHAGIC FEVER VIRUS see ARBOVIRUSES 1975-1976, see ARBOVIRUS 1965-1974, see ARBORVIRUSES 1963-1964
+notes	+	D006487	NLMClassificationNumber	WH 305
+notes	+	D006489	NLMClassificationNumber	WB 385
+notes	+	D006606	NLMClassificationNumber	WF 800
+notes	+	D006646	NLMClassificationNumber	WH 720
+notes	+	D006703	HistoryNote	2023 (1996)
+notes	+	D006703	PublicMeSHNote	2023; see HOMELESS PERSONS 1986-2022
+notes	+	D006935	NLMClassificationNumber	WF 143
+notes	+	D006952	HistoryNote	1980; for AUTOSOMAL RECESSIVE HYPERCHOLESTEROLEMIA use HOMOZYGOUS FAMILIAL HYPERCHOLESTEROLEMIA 2022
+notes	+	D006952	PublicMeSHNote	1980; for AUTOSOMAL RECESSIVE HYPERCHOLESTEROLEMIA see HOMOZYGOUS FAMILIAL HYPERCHOLESTEROLEMIA 2022
+notes	+	D007119	NLMClassificationNumber	WH 720
+notes	+	D007233	Annotation	check the tag INFANT, NEWBORN; do not confuse with FETAL MACROSOMIA or INFANT, LARGE FOR GESTATIONAL AGE
+notes	+	D007780	HistoryNote	2023(1974)
+notes	+	D007780	PublicMeSHNote	2023; see Lacticaseibacillus casei 1974-2022
+notes	+	D007781	NLMClassificationNumber	QU 55.8
+notes	+	D007829	NLMClassificationNumber	WV 485
+notes	+	D007945	NLMClassificationNumber	WH 260
+notes	+	D007948	NLMClassificationNumber	WH 265
+notes	+	D007951	NLMClassificationNumber	WH 265
+notes	+	D007960	NLMClassificationNumber	WH 200
+notes	+	D008050	HistoryNote	1984; use LIPOPOLYSACCHARIDES 1977-1983
+notes	+	D008173	NLMClassificationNumber	WF 648
+notes	+	D008174	NLMClassificationNumber	WF 630
+notes	+	D008176	NLMClassificationNumber	WF 141.5.L9
+notes	+	D008199	NLMClassificationNumber	WH 720
+notes	+	D008205	NLMClassificationNumber	WH 720
+notes	+	D008213	NLMClassificationNumber	QW 525.5.L9
+notes	+	D008399	HistoryNote	1974; for MASS BEHAVIOR use MASS GATHTERINGS 2022
+notes	+	D008399	PublicMeSHNote	1974; for MASS BEHAVIOR see MASS GATHTERINGS 2022
+notes	+	D008400	NLMClassificationNumber	WF 975
+notes	+	D008460	HistoryNote	1966
+notes	+	D008460	PublicMeSHNote	1966
+notes	+	D008537	Annotation	diseases: coordinate with EYELID DISEASES; neoplasms: coordinate with EYELID NEOPLASMS + histological type of neoplasm; inflammation = MEIBOMITIS
+notes	+	D008869	HistoryNote	1985; for MICROTUBULE-ASSOCIATED PROTEIN 7 use MICROTUBULE-ASSOCIATED PROTEINS 1993-2022
+notes	+	D008869	PublicMeSHNote	1985; for MICROTUBULE-ASSOCIATED PROTEIN 7 use MICROTUBULE-ASSOCIATED PROTEINS 1993-2022
+notes	+	D009080	NLMClassificationNumber	WH 720
+notes	+	D009196	NLMClassificationNumber	WH 385
+notes	+	D009305	NLMClassificationNumber	WV 410
+notes	+	D010102	NLMClassificationNumber	WF 148
+notes	+	D010852	HistoryNote	1966
+notes	+	D010852	PublicMeSHNote	1966
+notes	+	D010973	NLMClassificationNumber	WH 305
+notes	+	D010974	NLMClassificationNumber	WH 305
+notes	+	D010996	NLMClassificationNumber	WF 700
+notes	+	D011025	NLMClassificationNumber	WF 350
+notes	+	D011175	NLMClassificationNumber	WF 146
+notes	+	D011229	HistoryNote	1966
+notes	+	D011229	PublicMeSHNote	1966
+notes	+	D011300	HistoryNote	1966
+notes	+	D011300	PublicMeSHNote	1966
+notes	+	D011652	NLMClassificationNumber	WF 620
+notes	+	D011654	NLMClassificationNumber	WF 630
+notes	+	D011658	NLMClassificationNumber	WF 654
+notes	+	D011659	NLMClassificationNumber	WF 105
+notes	+	D011663	NLMClassificationNumber	QV 120
+notes	+	D011674	NLMClassificationNumber	WG 106
+notes	+	D012119	NLMClassificationNumber	WF 105
+notes	+	D012128	NLMClassificationNumber	WF 140.3
+notes	+	D012129	NLMClassificationNumber	WF 141
+notes	+	D012131	NLMClassificationNumber	WF 140.5
+notes	+	D012133	NLMClassificationNumber	WF 140.5
+notes	+	D012701	Annotation	/antag = SEROTONIN ANTAGONISTS but consider also SELECTIVE SEROTONIN REUPTAKE INHIBITORS
+notes	+	D012805	NLMClassificationNumber	WH 173
+notes	+	D012891	NLMClassificationNumber	WL 115
+notes	+	D013065	NLMClassificationNumber	WV 501
+notes	+	D013147	NLMClassificationNumber	WF 141.5.S8
+notes	+	D013154	NLMClassificationNumber	WH 600
+notes	+	D013216	NLMClassificationNumber	WL 106
+notes	+	D013300	NLMClassificationNumber	QU 136
+notes	+	D013518	HistoryNote	1966; for RECONSTRUCTIVE SURGERY use RECONSTRUCTIVE SURGICAL PROCEDURES 2017-2022
+notes	+	D013518	PublicMeSHNote	1966; for RECONSTRUCTIVE SURGERY see RECONSTRUCTIVE SURGICAL PROCEDURES 2017-2022
+notes	+	D013634	HistoryNote	2022 (1966)
+notes	+	D013754	NLMClassificationNumber	QV 360
+notes	+	D013903	NLMClassificationNumber	WO 21
+notes	+	D014388	NLMClassificationNumber	WH 700
+notes	+	D014395	NLMClassificationNumber	WI 575
+notes	+	D014464	HistoryNote	1966
+notes	+	D014464	PublicMeSHNote	1966
+notes	+	D014890	NLMClassificationNumber	WF 630
+notes	+	D015308	NLMClassificationNumber	WF 110
+notes	+	D015451	NLMClassificationNumber	WH 260
+notes	+	D015458	NLMClassificationNumber	WH 260
+notes	+	D015464	NLMClassificationNumber	WH 265
+notes	+	D015470	NLMClassificationNumber	WH 265
+notes	+	D015656	NLMClassificationNumber	WF 105
+notes	+	D016026	NLMClassificationNumber	WH 382
+notes	+	D016504	NLMClassificationNumber	WP 815
+notes	+	D016985	HistoryNote	1992; for STREPTOCOCCUS EQUINUS use under STREPTOCOCCUS BOVIS 2020-2022
+notes	+	D016985	PublicMeSHNote	1992; for STREPTOCOCCUS EQUINUS see under STREPTOCOCCUS BOVIS 2020-2022
+notes	+	D017214	NLMClassificationNumber	WO 240
+notes	+	D017394	Annotation	Do not confuse with RNA, GUIDE, CRISPR-Cas SYSTEMS
+notes	+	D017394	HistoryNote	use RNA, GUIDE 1990-2022
+notes	+	D017394	PublicMeSHNote	see RNA, GUIDE (1990-2022); was GUIDE RNA (NM) 1990-1992
+notes	+	D017543	Annotation	dissecting aneurysm: coordinate with DISSECTION BLOOD VESSEL; rupture: coordinate with ANEURYSM, RUPTURED or if spontaneous, with RUPTURE, SPONTANEOUS
+notes	+	D017544	Annotation	dissecting aneurysm: coordinate with AORTIC DISSECTION; rupture: coordinate with AORTIC RUPTURE
+notes	+	D017545	Annotation	dissecting aneurysm: coordinate with AORTIC DISSECTION; rupture: coordinate with AORTIC RUPTURE
+notes	+	D017563	NLMClassificationNumber	WF 654
+notes	+	D017836	HistoryNote	1994; for WATER MOCCASIN use COLUBRIDAE 1994-2022
+notes	+	D017836	PublicMeSHNote	1994; for WATER MOCCASIN see COLUBRIDAE 1994-2022
+notes	+	D018380	NLMClassificationNumber	WH 383
+notes	+	D018392	NLMClassificationNumber	QU 476
+notes	+	D018448	NLMClassificationNumber	QW 26.5
+notes	+	D018551	HistoryNote	2023(1965)
+notes	+	D018551	PublicMeSHNote	2023; SOLANUM LYCOPERSICUM was indexed under LYCOPERSICON ESCULENTUM 2003-2022, and under TOMATOES 1995-2002
+notes	+	D018660	NLMClassificationNumber	WG 140
+notes	+	D018737	NLMClassificationNumber	WE 830
+notes	+	D018893	NLMClassificationNumber	WF 630
+notes	+	D019651	HistoryNote	2023 (1998)
+notes	+	D019651	PublicMeSHNote	2023; see RECONSTRUCTIVE SURGICAL PROCEDURES 1998-2022
+notes	+	D019891	NLMClassificationNumber	WH 200
+notes	+	D019954	NLMClassificationNumber	WL 340.1
+notes	+	D020567	NLMClassificationNumber	WQ 210.5
+notes	+	D020868	NLMClassificationNumber	QU 476
+notes	+	D021621	HistoryNote	2000
+notes	+	D021621	PublicMeSHNote	2000
+notes	+	D023361	Annotation	This heading is used as a Publication Type for original report of the conduct or results of a specific validation study. A different heading VALIDATION STUDIES AS TOPIC is used for general design, methodology, economics, etc. of validation studies.
+notes	+	D023642	Annotation	coordinate with specific Archaea /virol
+notes	+	D027383	HistoryNote	2002; for HUMAN PAPILLOMA VIRUS use ALPHAPAPILLOMAVIRUS 2021-2022
+notes	+	D027383	PublicMeSHNote	2002; for HUMAN PAPILLOMA VIRUS see ALPHAPAPILLOMAVIRUS 2021-2022
+notes	+	D029424	NLMClassificationNumber	WF 648
+notes	+	D035423	NLMClassificationNumber	WF 970
+notes	+	D036102	NLMClassificationNumber	WH 383
+notes	+	D044127	NLMClassificationNumber	QU 476
+notes	+	D044148	NLMClassificationNumber	WH 720
+notes	+	D044383	HistoryNote	2023; use AFRICAN CONTINENTAL ANCESTRY GROUP 2004-2021, use BLACKS 2022
+notes	+	D044383	PublicMeSHNote	2023; see AFRICAN CONTINENTAL ANCESTRY GROUP 2004-2021, see BLACKS 2022
+notes	+	D044465	HistoryNote	2023; use CAUCASIAN RACE 1963-1977, WHITES 1978-2003, CAUCASOID RACE 1978-2003, EUROPEAN CONTINENTAL ANCESTRY GROUP 2004-2021, WHTIES 2022
+notes	+	D044465	PublicMeSHNote	2023; see CAUCASIAN RACE 1963-1977, WHITES 1978-2003, CAUCASOID RACE 1978-2003, EUROPEAN CONTINENTAL ANCESTRY GROUP 2004-2021, WHTIES 2022
+notes	+	D044466	HistoryNote	2023; use MONGOLOID RACE 1966-2003, ASIAN CONTINENTAL ANCESTRY GROUP 2004-2021, ASIANS 2022
+notes	+	D044466	PublicMeSHNote	2023; see MONGOLOID RACE 1966-2003, ASIAN CONTINENTAL ANCESTRY GROUP 2004-2021, ASIANS 2022
+notes	+	D044467	PublicMeSHNote	2004; see AMERICAN NATIVE CONTINENTAL ANCESTRY GROUP 2004-2022
+notes	+	D044468	PublicMeSHNote	2022
+notes	+	D045473	HistoryNote	2023; use SARS Virus 2003-2022
+notes	+	D045473	PublicMeSHNote	2023; see SARS Virus 2003-2022
+notes	+	D050218	NLMClassificationNumber	WB 286
+notes	+	D052196	HistoryNote	2023(2006)
+notes	+	D052196	PublicMeSHNote	2023; see LACTOBACILLUS BREVIS 2006-2022
+notes	+	D052197	HistoryNote	2023; use LACTOBACILLUS FERMENTUM 2006-2022
+notes	+	D052197	PublicMeSHNote	2023; see LACTOBACILLUS FERMENTUM 2006-2022
+notes	+	D052200	HistoryNote	2023(2006)
+notes	+	D052200	PublicMeSHNote	2023; see LACTOBACILLUS REUTERI 2006-2022
+notes	+	D052201	HistoryNote	2023(2006)
+notes	+	D052201	PublicMeSHNote	2023; see LACTOBACILLUS RHAMNOSUS 2006-2022
+notes	+	D054198	NLMClassificationNumber	WH 260
+notes	+	D054804	HistoryNote	2023 (2008)
+notes	+	D054804	PublicMeSHNote	2023; ROPOCAMPTIDE was indexed under ANTIMICROBIAL CATIONIC PEPTIDES 2008-2022
+notes	+	D055964	HistoryNote	2023(2010)
+notes	+	D055964	PublicMeSHNote	2023; see ALIEN HAND SYNDROME 2010-2022
+notes	+	D056152	NLMClassificationNumber	WB 284
+notes	+	D056692	Annotation	Do not confuse with PROBIOTICS; Do not confuse with PREBIOTIC CHEMICAL EVOLUTION see ORIGIN OF LIFE
+notes	+	D057141	NLMClassificationNumber	WA 710
+notes	+	D057890	NLMClassificationNumber	QU 476
+notes	+	D062065	PublicMeSHNote	2013; see WASTE WATER (2013-2022)
+notes	+	D063507	HistoryNote	2013; use PREJUDICE 1994-2012; for GENDER ISSUES use INTERPERSONAL RELATIONS 1996-2022
+notes	+	D063507	PublicMeSHNote	2013; see PREJUDICE 1994-2012; for GENDER ISSUES see INTERPERSONAL RELATIONS 1996-2022
+notes	-	D000069996	HistoryNote	2017
+notes	-	D000069996	PublicMeSHNote	2017
+notes	-	D000070256	HistoryNote	2017
+notes	-	D000070256	PublicMeSHNote	2017
+notes	-	D000070380	HistoryNote	2017; for PHORIUM use ASPARAGACEAE 2003-2016; for ASPHODELACEAE use LLILIACEAE 2007-2016; for BULBINE use LILIACEAE 2003-2016
+notes	-	D000070380	PublicMeSHNote	2017; for PHORIUM see AGAVACEAE 2003-2016; for ASPHODELACEAE see LLILIACEAE 2007-2016; for BULBINE see LILIACEAE 2003-2016
+notes	-	D000070496	NLMClassificationNumber	WB 286
+notes	-	D000070660	HistoryNote	2017
+notes	-	D000070660	PublicMeSHNote	2017
+notes	-	D000072957	Annotation	specify ethnic group if pertinent; do not confuse with INUITS
+notes	-	D000073359	HistoryNote	2018
+notes	-	D000073359	PublicMeSHNote	2018
+notes	-	D000086562	Annotation	specify geographic location if possible
+notes	-	D000086562	HistoryNote	Use INDIANS, NORTH AMERICAN 1990-2021
+notes	-	D000086562	PreviousIndexing	Indians, North American (1989-2020)
+notes	-	D000086562	PublicMeSHNote	See Indians, North American 1990-20212021
+notes	-	D000091182	Annotation	traditional practice only; not for modern medicine in Iran (= MEDICINE + IRAN); MEDICINE, ARABIC is also available; follow author's terminology; Avicenna (also called Ibn Sina)is indexed as Avicenna + BIOGRAPHY + HISTORY OF MEDICINE, MEDIEVAL
+notes	-	D000091202	HistoryNote	2022
+notes	-	D000091202	PublicMeSHNote	2022
+notes	-	D000142	NLMClassificationNumber	WF 140
+notes	-	D000472	NLMClassificationNumber	WF 140
+notes	-	D000542	NLMClassificationNumber	WF 600
+notes	-	D000665	HistoryNote	91(80); was see under BUFFERS 1980-90
+notes	-	D000665	PublicMeSHNote	91; was see under BUFFERS 1980-90
+notes	-	D000671	Annotation	a surgical procedure: do not confuse with AMPUTATION, TRAUMATIC
+notes	-	D000673	Annotation	by accident or inj: do not confuse with AMPUTATION, a surg procedure; /surg: consider also REPLANTATION
+notes	-	D000683	NLMClassificationNumber	WH 400
+notes	-	D000750	NLMClassificationNumber	WH 175
+notes	-	D000755	NLMClassificationNumber	WH 170
+notes	-	D000784	Annotation	coordinate with specific aneurysm term, often AORTIC ANEURYSM or its specifics; otherwise coordinate with specific vessel or precoordinated vascular disease
+notes	-	D000784	HistoryNote	77
+notes	-	D000784	PublicMeSHNote	77
+notes	-	D001014	Annotation	general or unspecified; prefer specifics; ruptured aortic aneurysm = AORTIC RUPTURE; for dissecting aneurysm of aorta, coordinate IM with ANEURYSM, DISSECTING (IM)
+notes	-	D001049	NLMClassificationNumber	WF 143
+notes	-	D001155	NLMClassificationNumber	WM 450.5.A8
+notes	-	D001168	PublicMeSHNote	ARTHRITIS, ADJUVANT was ADJUVANT ARTHRITIS see under ARTHRITIS, RHEUMATOID 1975-76
+notes	-	D001213	HistoryNote	81
+notes	-	D001213	PublicMeSHNote	81
+notes	-	D001402	NLMClassificationNumber	WH 200
+notes	-	D001457	NLMClassificationNumber	WH 400
+notes	-	D001607	NLMClassificationNumber	WF 654
+notes	-	D001638	NLMClassificationNumber	WM 450.5.B5
+notes	-	D001716	NLMClassificationNumber	WF 600
+notes	-	D001741	HistoryNote	2004(1963)
+notes	-	D001741	PublicMeSHNote	2004; see BLACKS 1976-2003; see NEGROES 1963-75
+notes	-	D001782	NLMClassificationNumber	WH 460
+notes	-	D001985	NLMClassificationNumber	WF 141.5.B8
+notes	-	D001992	NLMClassificationNumber	WF 600
+notes	-	D002000	NLMClassificationNumber	WB 284
+notes	-	D002099	HistoryNote	2019
+notes	-	D002099	PublicMeSHNote	2019
+notes	-	D002149	Annotation	"""total no. of calories taken in daily"""
+notes	-	D002149	HistoryNote	97: was CALORIC INTAKE 1977-96 (see under DIET 1977-83)
+notes	-	D002149	PublicMeSHNote	97: was CALORIC INTAKE 1977-96 (see under DIET 1977-83)
+notes	-	D002578	HistoryNote	2006(1984); use CERVIX NEOPLASMS 1977-1983
+notes	-	D002578	PublicMeSHNote	2006; see CERVIX DYSPLASIA 1984-2005, see CERVIX NEOPLASMS 1977-1983
+notes	-	D002916	NLMClassificationNumber	WF 700
+notes	-	D003371	NLMClassificationNumber	WF 143
+notes	-	D003379	NLMClassificationNumber	WM 62
+notes	-	D003584	NLMClassificationNumber	QY 95
+notes	-	D003911	NLMClassificationNumber	WH 450
+notes	-	D004445	NLMClassificationNumber	WF 600
+notes	-	D004604	NLMClassificationNumber	WH 700
+notes	-	D004634	HistoryNote	91(79); was see under ALLIED HEALTH PERSONNEL 1979-90
+notes	-	D004634	PublicMeSHNote	91; was see under ALLIED HEALTH PERSONNEL 1979-90
+notes	-	D004653	NLMClassificationNumber	WF 745
+notes	-	D004654	NLMClassificationNumber	WF 745
+notes	-	D005196	NLMClassificationNumber	WM 430.5.F2
+notes	-	D005202	HistoryNote	67
+notes	-	D005342	NLMClassificationNumber	WH 310
+notes	-	D005433	Annotation	restrict to wheat; FISH FLOUR is available
+notes	-	D005864	NLMClassificationNumber	WM 420.5.G3
+notes	-	D005925	HistoryNote	91(75); was see under PARAGANGLIOMA, NONCHROMAFFIN 1975-90
+notes	-	D005925	OnlineNote	search PARAGANGLIOMA, NONCHROMAFFIN 1968-74
+notes	-	D005925	PublicMeSHNote	91; was see under PARAGANGLIOMA, NONCHROMAFFIN 1975-90
+notes	-	D006412	NLMClassificationNumber	WH 380
+notes	-	D006427	NLMClassificationNumber	WH 190
+notes	-	D006434	NLMClassificationNumber	WH 140
+notes	-	D006458	NLMClassificationNumber	WH 400
+notes	-	D006476	Annotation	infection = HANTAVIRUS INFECTIONS or specifics
+notes	-	D006476	HistoryNote	92; was HEMORRHAGIC FEVER VIRUS, EPIDEMIC 1977-91 (see under RNA VIRUSES 1978-86, see under ARBOVIRUSES 1977); was EPIDEMIC HEMORRHAGIC FEVER VIRUS see under ARBOVIRUSES 1975-76, see under ARBOVIRUS 1965-74, see under ARBORVIRUSES 1963-64
+notes	-	D006476	PublicMeSHNote	92; was HEMORRHAGIC FEVER VIRUS, EPIDEMIC 1977-91 (see under RNA VIRUSES 1978-86, see under ARBOVIRUSES 1977); was EPIDEMIC HEMORRHAGIC FEVER VIRUS see under ARBOVIRUSES 1975-76, see under ARBOVIRUS 1965-74, & see under ARBOVIRUSES 1963-64
+notes	-	D006487	NLMClassificationNumber	WH 310
+notes	-	D006489	NLMClassificationNumber	WH 310
+notes	-	D006606	NLMClassificationNumber	WF 805
+notes	-	D006611	NLMClassificationNumber	WF 145
+notes	-	D006630	Annotation	does not include Brazilian Americans ( = UNITED STATES + BRAZIL /ethnol) nor Portuguese Americans ( = UNITED STATES + PORTUGAL /ethnol); despite entry terms, specify PUERTO RICO /ethnol, CUBA /ethnol or other Hispanic country with /ethnol when pertinent; MEXICAN AMERICANS is available
+notes	-	D006644	NLMClassificationNumber	WH 650
+notes	-	D006646	NLMClassificationNumber	WH 650
+notes	-	D006703	PublicMeSHNote	1986
+notes	-	D006935	NLMClassificationNumber	WF 140
+notes	-	D006952	HistoryNote	80
+notes	-	D006952	PublicMeSHNote	80
+notes	-	D007119	NLMClassificationNumber	WH 700
+notes	-	D007171	NLMClassificationNumber	WM 425.5.D4
+notes	-	D007214	Annotation	Indonesians are of MONGOLOID RACE unless otherwise specified
+notes	-	D007233	Annotation	"IM; born after 42 wks gestation: do not confuse with FETAL MACROSOMIA (fetus ""weighing more than 4000 grams""); qualif permitted as for INFANT, NEWBORN; check the tag INFANT, NEWBORN"
+notes	-	D007366	NLMClassificationNumber	WE 715
+notes	-	D007385	NLMClassificationNumber	WF 145
+notes	-	D007780	HistoryNote	74(72)
+notes	-	D007780	PublicMeSHNote	74
+notes	-	D007945	NLMClassificationNumber	WH 250
+notes	-	D007948	NLMClassificationNumber	WH 250
+notes	-	D007951	NLMClassificationNumber	WH 250
+notes	-	D007953	NLMClassificationNumber	WH 250
+notes	-	D008050	HistoryNote	84(77); was see under LIPOPOLYSACCHARIDES 1977-83
+notes	-	D008173	NLMClassificationNumber	WF 600
+notes	-	D008174	NLMClassificationNumber	WF 600
+notes	-	D008199	NLMClassificationNumber	WH 700
+notes	-	D008205	NLMClassificationNumber	WH 700
+notes	-	D008296	Annotation	a monarchy in southeast Asia; note X refs but Malay Archipelago = INDONESIA; Malaysians are of MONGOLOID RACE unless otherwise specified
+notes	-	D008388	NLMClassificationNumber	WM 430.5.M3
+notes	-	D008399	HistoryNote	74
+notes	-	D008399	PublicMeSHNote	74
+notes	-	D008400	NLMClassificationNumber	WF 225
+notes	-	D008449	NLMClassificationNumber	WF 102
+notes	-	D008460	PreviousIndexing	Red Meat (1963-2019)
+notes	-	D008537	Annotation	diseases: coordinate with EYELID DISEASES; neoplasms: coordinate with EYELID NEOPLASMS + histological type of neoplasm
+notes	-	D008869	HistoryNote	85
+notes	-	D008869	PublicMeSHNote	85
+notes	-	D009080	NLMClassificationNumber	WH 700
+notes	-	D009299	NLMClassificationNumber	WV 335
+notes	-	D009629	NLMClassificationNumber	WM 420.5.N8
+notes	-	D010102	NLMClassificationNumber	WF 145
+notes	-	D010178	NLMClassificationNumber	WF 658
+notes	-	D010973	NLMClassificationNumber	WH 310
+notes	-	D010974	NLMClassificationNumber	WH 310
+notes	-	D011025	NLMClassificationNumber	WF 668
+notes	-	D011205	NLMClassificationNumber	WH 450
+notes	-	D011614	NLMClassificationNumber	WM 420.5.P5
+notes	-	D011617	NLMClassificationNumber	WM 420.5.P8
+notes	-	D011649	NLMClassificationNumber	WF 600
+notes	-	D011652	NLMClassificationNumber	WF 600
+notes	-	D011653	NLMClassificationNumber	WF 141
+notes	-	D011654	NLMClassificationNumber	WF 600
+notes	-	D011658	NLMClassificationNumber	WF 600
+notes	-	D011663	NLMClassificationNumber	WF 600
+notes	-	D012128	NLMClassificationNumber	WF 140
+notes	-	D012131	NLMClassificationNumber	WF 140
+notes	-	D012133	NLMClassificationNumber	WF 140
+notes	-	D012381	NLMClassificationNumber	WM 430.5.P8
+notes	-	D012701	Annotation	/antag = SEROTONIN ANTAGONISTS but consider also SEROTONIN UPTAKE INHIBITORS
+notes	-	D012805	NLMClassificationNumber	WH 170
+notes	-	D012885	NLMClassificationNumber	WB 286
+notes	-	D012891	NLMClassificationNumber	WF 143
+notes	-	D013049	NLMClassificationNumber	WH 400
+notes	-	D013790	NLMClassificationNumber	WB 750
+notes	-	D013808	NLMClassificationNumber	WM 440
+notes	-	D014167	NLMClassificationNumber	WM 62
+notes	-	D014388	NLMClassificationNumber	WF 290
+notes	-	D014545	NLMClassificationNumber	WJ 140
+notes	-	D014548	NLMClassificationNumber	WJ 140
+notes	-	D014692	NLMClassificationNumber	WF 141
+notes	-	D014890	NLMClassificationNumber	WF 600
+notes	-	D015451	NLMClassificationNumber	WH 250
+notes	-	D015464	NLMClassificationNumber	WH 250
+notes	-	D015470	NLMClassificationNumber	WH 250
+notes	-	D015656	NLMClassificationNumber	WF 102
+notes	-	D015979	NLMClassificationNumber	WH 200
+notes	-	D016026	NLMClassificationNumber	WH 380
+notes	-	D016084	NLMClassificationNumber	WF 102
+notes	-	D016156	NLMClassificationNumber	WF 140
+notes	-	D016985	HistoryNote	92
+notes	-	D016985	PublicMeSHNote	92
+notes	-	D017394	HistoryNote	93; was GUIDE RNA (NM) 1990-92
+notes	-	D017394	PublicMeSHNote	93; GUIDE RNA was indexed under RNA 1990-92
+notes	-	D017543	Annotation	dissecting aneurysm: coordinate IM with ANEURYSM, DISSECTING (IM); rupture: coordinate with ANEURYSM, RUPTURED (IM) or if spontaneous, with RUPTURE, SPONTANEOUS (NIM)
+notes	-	D017544	Annotation	dissecting aneurysm: coordinate with ANEURYSM, DISSECTING; rupture: coordinate with AORTIC RUPTURE
+notes	-	D017545	Annotation	dissecting aneurysm: coordinate with ANEURYSM, DISSECTING; rupture: coordinate with AORTIC RUPTURE
+notes	-	D017563	NLMClassificationNumber	WF 600
+notes	-	D017836	HistoryNote	94
+notes	-	D017836	PublicMeSHNote	94
+notes	-	D018290	Annotation	coordinate with UTERINE CERVICAL NEOPLASMS
+notes	-	D018290	HistoryNote	94
+notes	-	D018290	NLMClassificationNumber	WP 480
+notes	-	D018290	PreviousIndexing	Carcinoma in Situ (1973-1993)
+notes	-	D018290	PreviousIndexing	Carcinoma, Squamous Cell (1966-1993)
+notes	-	D018290	PreviousIndexing	Cervix Dysplasia (1977-1993)
+notes	-	D018290	PreviousIndexing	Cervix Neoplasms (1966-1993)
+notes	-	D018290	PublicMeSHNote	94
+notes	-	D018380	NLMClassificationNumber	WH 380
+notes	-	D018392	NLMClassificationNumber	QU 475
+notes	-	D018551	Annotation	entry term SOLANUM LYCOPERSICUM: SOLANUM is also available
+notes	-	D018551	HistoryNote	2003(1995)
+notes	-	D018551	PublicMeSHNote	2003; see TOMATOES 1995-2002
+notes	-	D018660	NLMClassificationNumber	WB 280
+notes	-	D018893	NLMClassificationNumber	WF 600
+notes	-	D018921	NLMClassificationNumber	WH 200
+notes	-	D019018	NLMClassificationNumber	WM 420.5.I3
+notes	-	D019651	HistoryNote	98
+notes	-	D019651	PublicMeSHNote	98
+notes	-	D019954	NLMClassificationNumber	WL 340
+notes	-	D020708	NLMClassificationNumber	WF 26
+notes	-	D020868	NLMClassificationNumber	QU 475
+notes	-	D023361	Annotation	This heading is used as a Publication Type for original report of the conduct or results of a specific validation study. A different heading VALIDATION STUDIES AS TOPIC is used for general design, methodology, economics, etc. of validation studies. CATALOGER: Do not use
+notes	-	D023642	Annotation	coord with specific Archaea /virol
+notes	-	D027383	HistoryNote	2002
+notes	-	D027383	PublicMeSHNote	2002
+notes	-	D029424	NLMClassificationNumber	WF 600
+notes	-	D036102	NLMClassificationNumber	WH 380
+notes	-	D038041	NLMClassificationNumber	WH 140
+notes	-	D038042	NLMClassificationNumber	WH 140
+notes	-	D044127	NLMClassificationNumber	QU 475
+notes	-	D044148	NLMClassificationNumber	WH 700
+notes	-	D044383	HistoryNote	2022(2004)
+notes	-	D044383	PublicMeSHNote	2022; see AFRICAN CONTINENTAL ANCESTRY GROUP 2004-2021
+notes	-	D044465	HistoryNote	2022(1966)
+notes	-	D044465	PublicMeSHNote	2022; see EUROPEAN CONTINENTAL ANCESTRY GROUP 2004-2021; see WHITES 1978-2003; see CAUCASOID RACE 1978-2003; see CAUCASIAN RACE 1963-1977; see EUROPEAN CONTINENTAL ANCESTRY GROUP 2004-2021
+notes	-	D044466	Annotation	people of India are WHITES unless otherwise specified
+notes	-	D044466	HistoryNote	2004(1966)
+notes	-	D044466	PublicMeSHNote	2004; see Mongoloid Race 1966-2003
+notes	-	D044467	PublicMeSHNote	2004
+notes	-	D044468	PublicMeSHNote	2022; for ABORIGINES, AUSTRALIAN see OCEANIC ANCESTRY GROUP 2006-; see ABORIGINES 1991-2003; for AUSTRALOID RACE see AUSTRALOID RACE 1978-2003, see AUSTRALIAN RACE 1963-1977, see OCEANIC ANCESTRY GROUP 2004-2021
+notes	-	D045262	NLMClassificationNumber	WH 150
+notes	-	D045473	HistoryNote	2003
+notes	-	D045473	NLMClassificationNumber	QW 168.5.C8
+notes	-	D045473	PublicMeSHNote	2003
+notes	-	D052196	HistoryNote	2006
+notes	-	D052196	PublicMeSHNote	2006
+notes	-	D052197	HistoryNote	2006
+notes	-	D052197	PublicMeSHNote	2006
+notes	-	D052200	HistoryNote	2006
+notes	-	D052200	PublicMeSHNote	2006
+notes	-	D052201	HistoryNote	2006
+notes	-	D052201	PublicMeSHNote	2006
+notes	-	D054198	NLMClassificationNumber	WH 250
+notes	-	D054804	HistoryNote	2008
+notes	-	D054804	PublicMeSHNote	2008
+notes	-	D054874	NLMClassificationNumber	QT 260
+notes	-	D054969	Annotation	do not confuse entry term DYSAUTONOMIA with DYSAUTONOMIA, FAMILIAL
+notes	-	D055371	NLMClassificationNumber	WF 653
+notes	-	D055964	HistoryNote	2010
+notes	-	D055964	PublicMeSHNote	2010
+notes	-	D056692	Annotation	Do not confuse with PROBIOTICS; Do not confuse with prebiotic chemical evolution (= ORIGIN OF LIFE)
+notes	-	D058765	NLMClassificationNumber	WL 103.3
+notes	-	D062065	PublicMeSHNote	2013
+notes	-	D062525	NLMClassificationNumber	WM 420.5.N3
+notes	-	D063507	HistoryNote	2013; use PREJUDICE 1994-2012
+notes	-	D063507	PublicMeSHNote	2013; see PREJUDICE 1994-2012
+notes	-	D064889	NLMClassificationNumber	WM 420.5.P75
+registry_numbers	+	D000068338	M000752918	RegistryNumber	0
+registry_numbers	+	D000069036	M000751185	RegistryNumber	0
+registry_numbers	+	D000069036	M000754114	RegistryNumber	0
+registry_numbers	+	D000070380	M000610182	RelatedRegistryNumber	txid49697
+registry_numbers	+	D000070380	M000610182	RelatedRegistryNumber	txid703538
+registry_numbers	+	D000070380	M000751108	RegistryNumber	txid703538
+registry_numbers	+	D000070380	M000751109	RegistryNumber	txid49697
+registry_numbers	+	D000080526	M000647723	RelatedRegistryNumber	txid2715852
+registry_numbers	+	D000080526	M000647993	RegistryNumber	txid2715852
+registry_numbers	+	D000090983	M000754130	RegistryNumber	0
+registry_numbers	+	D000090983	M000757296	RegistryNumber	0
+registry_numbers	+	D000090983	M000757647	RegistryNumber	0
+registry_numbers	+	D000090983	M000757965	RegistryNumber	0
+registry_numbers	+	D000090985	M000754006	RegistryNumber	0
+registry_numbers	+	D000092004	M000751063	RegistryNumber	0
+registry_numbers	+	D000092005	M000751064	RegistryNumber	0
+registry_numbers	+	D000092005	M000752041	RegistryNumber	0
+registry_numbers	+	D000092005	M000752869	RegistryNumber	0
+registry_numbers	+	D000092126	M000751456	RegistryNumber	0
+registry_numbers	+	D000092468	M000752234	RegistryNumber	0
+registry_numbers	+	D000092502	M000752259	RegistryNumber	0
+registry_numbers	+	D000092664	M000752493	RegistryNumber	txid183075
+registry_numbers	+	D000093242	M000753365	RegistryNumber	0
+registry_numbers	+	D000093322	M000753735	RegistryNumber	0
+registry_numbers	+	D000093342	M000753787	RegistryNumber	0
+registry_numbers	+	D000093362	M000753830	RegistryNumber	0
+registry_numbers	+	D000093382	M0396447	RegistryNumber	txid43850
+registry_numbers	+	D000093422	M000754074	RegistryNumber	0
+registry_numbers	+	D000093422	M000754075	RegistryNumber	0
+registry_numbers	+	D000093423	M000754076	RegistryNumber	0
+registry_numbers	+	D000093542	M000754277	RegistryNumber	0
+registry_numbers	+	D000093542	M0158474	RegistryNumber	0
+registry_numbers	+	D000093542	M0158475	RegistryNumber	0
+registry_numbers	+	D000093542	M0323771	RegistryNumber	0
+registry_numbers	+	D000093542	M0323772	RegistryNumber	0
+registry_numbers	+	D000093542	M0323773	RegistryNumber	0
+registry_numbers	+	D000093542	M0373925	RegistryNumber	0
+registry_numbers	+	D000093542	M0585172	RegistryNumber	0
+registry_numbers	+	D000093744	M000754645	RegistryNumber	0
+registry_numbers	+	D000093782	M000754698	RegistryNumber	txid191068
+registry_numbers	+	D000093782	M0448352	RegistryNumber	txid59977
+registry_numbers	+	D000093782	M0448352	RelatedRegistryNumber	txid191068
+registry_numbers	+	D000093842	M000754745	RegistryNumber	0
+registry_numbers	+	D000093842	M000754745	RelatedRegistryNumber	519-02-8 (matrine)
+registry_numbers	+	D000093842	M000754745	RelatedRegistryNumber	6882-68-4 (matrine, (5beta)-isomer)
+registry_numbers	+	D000093842	M000754745	RelatedRegistryNumber	N390W430AC
+registry_numbers	+	D000093842	M000754745	RelatedRegistryNumber	W5S1M800J7
+registry_numbers	+	D000093842	M0105670	RegistryNumber	N390W430AC
+registry_numbers	+	D000093842	M0320043	RegistryNumber	W5S1M800J7
+registry_numbers	+	D000093843	M000754736	RegistryNumber	0
+registry_numbers	+	D000093843	M000754737	RegistryNumber	0
+registry_numbers	+	D000093844	M000753435	RegistryNumber	0
+registry_numbers	+	D000093845	M000754748	RegistryNumber	txid49840
+registry_numbers	+	D000093846	M000754750	RegistryNumber	txid3897
+registry_numbers	+	D000094042	M000650141	RegistryNumber	0
+registry_numbers	+	D000094062	M000607440	RegistryNumber	0
+registry_numbers	+	D000094062	M0042534	RegistryNumber	4G6A18707N
+registry_numbers	+	D000094122	M000755605	RegistryNumber	0
+registry_numbers	+	D000094122	M000755606	RegistryNumber	0
+registry_numbers	+	D000094162	M000755654	RegistryNumber	0
+registry_numbers	+	D000094162	M000755705	RegistryNumber	0
+registry_numbers	+	D000094162	M000755706	RegistryNumber	0
+registry_numbers	+	D000094162	M000755707	RegistryNumber	0
+registry_numbers	+	D000094162	M000755708	RegistryNumber	0
+registry_numbers	+	D000094162	M000755709	RegistryNumber	0
+registry_numbers	+	D000094162	M000755710	RegistryNumber	0
+registry_numbers	+	D000094243	M000755726	RegistryNumber	0
+registry_numbers	+	D000094243	M000755727	RegistryNumber	0
+registry_numbers	+	D000094243	M000755728	RegistryNumber	0
+registry_numbers	+	D000094243	M000755729	RegistryNumber	0
+registry_numbers	+	D000094243	M000755730	RegistryNumber	0
+registry_numbers	+	D000094243	M000755731	RegistryNumber	0
+registry_numbers	+	D000094302	M000598251	RegistryNumber	txid10566
+registry_numbers	+	D000094322	M0507094	RegistryNumber	0
+registry_numbers	+	D000094323	M000755842	RegistryNumber	0
+registry_numbers	+	D000094323	M000755992	RegistryNumber	0
+registry_numbers	+	D000094343	M000755853	RegistryNumber	0
+registry_numbers	+	D000094523	M000756050	RegistryNumber	0
+registry_numbers	+	D000094524	M000756051	RegistryNumber	0
+registry_numbers	+	D000094632	M0300353	RegistryNumber	GT0IL38SP4
+registry_numbers	+	D000094663	M000756410	RegistryNumber	EC 2.4.99.4
+registry_numbers	+	D000094663	M0104087	RegistryNumber	EC 2.4.99.-
+registry_numbers	+	D000094663	M0104088	RegistryNumber	EC 2.4.99.4
+registry_numbers	+	D000094663	M0104089	RegistryNumber	EC 2.4.99.9
+registry_numbers	+	D000094663	M0104092	RegistryNumber	EC 2.4.99.4
+registry_numbers	+	D000094663	M0104094	RegistryNumber	EC 2.4.99.4
+registry_numbers	+	D000094663	M0104094	RelatedRegistryNumber	EC 2.4.99.-
+registry_numbers	+	D000094663	M0104094	RelatedRegistryNumber	EC 2.4.99.4
+registry_numbers	+	D000094663	M0104094	RelatedRegistryNumber	EC 2.4.99.9
+registry_numbers	+	D000094663	M0404078	RegistryNumber	EC 2.4.99.4
+registry_numbers	+	D000094664	M000756207	RegistryNumber	0
+registry_numbers	+	D000094704	M000756254	RegistryNumber	0
+registry_numbers	+	D000094704	M000756255	RegistryNumber	0
+registry_numbers	+	D000094704	M000756256	RegistryNumber	0
+registry_numbers	+	D000094704	M000756258	RegistryNumber	0
+registry_numbers	+	D000094742	M000756345	RegistryNumber	0
+registry_numbers	+	D000094762	M000756365	RegistryNumber	0
+registry_numbers	+	D000094762	M000756465	RegistryNumber	0
+registry_numbers	+	D000094764	M000756368	RegistryNumber	0
+registry_numbers	+	D000094765	M0300991	RegistryNumber	EC 1.11.1.9
+registry_numbers	+	D000094765	M0300991	RelatedRegistryNumber	EC 1.11.1.9
+registry_numbers	+	D000094769	M0372410	RegistryNumber	EC 2.7.7.7
+registry_numbers	+	D000094802	M000756527	RegistryNumber	0
+registry_numbers	+	D000094802	M0096156	RegistryNumber	0
+registry_numbers	+	D000094802	M0096160	RegistryNumber	0
+registry_numbers	+	D000094802	M0096171	RegistryNumber	EC 2.4.99.1
+registry_numbers	+	D000094942	M000756805	RegistryNumber	0
+registry_numbers	+	D000094942	M000756805	RelatedRegistryNumber	DVO6VKD7IJ
+registry_numbers	+	D000094963	M000756826	RegistryNumber	0
+registry_numbers	+	D000094963	M000756826	RelatedRegistryNumber	EC 2.7.10.1
+registry_numbers	+	D000094982	M000756865	RegistryNumber	0
+registry_numbers	+	D000094982	M000756865	RelatedRegistryNumber	E7LD6JMR0L
+registry_numbers	+	D000094982	M0553192	RegistryNumber	E7LD6JMR0L
+registry_numbers	+	D000095002	M000756880	RegistryNumber	0
+registry_numbers	+	D000095002	M000757608	RegistryNumber	0
+registry_numbers	+	D000095002	M0543145	RegistryNumber	0
+registry_numbers	+	D000095002	M0543146	RegistryNumber	0
+registry_numbers	+	D000095022	M000756910	RegistryNumber	0
+registry_numbers	+	D000095043	M0181430	RegistryNumber	EC 2.7.1.22
+registry_numbers	+	D000095043	M0181432	RegistryNumber	EC 2.7.11.22
+registry_numbers	+	D000665	M0001020	RelatedRegistryNumber	70322-21-3
+registry_numbers	+	D000665	M0003008	RegistryNumber	0
+registry_numbers	+	D000665	M000756074	RegistryNumber	0
+registry_numbers	+	D000665	M0093227	RegistryNumber	70322-21-3
+registry_numbers	+	D001407	M0002102	RelatedRegistryNumber	txid1409
+registry_numbers	+	D001407	M000683839	RegistryNumber	txid1409
+registry_numbers	+	D002967	M0004543	RelatedRegistryNumber	txid5111
+registry_numbers	+	D002967	M000745425	RegistryNumber	txid5111
+registry_numbers	+	D005452	M0007728	RegistryNumber	15905-32-5
+registry_numbers	+	D005452	M0008602	RelatedRegistryNumber	15905-32-5
+registry_numbers	+	D005466	M000753488	RegistryNumber	0
+registry_numbers	+	D005466	M000753491	RegistryNumber	0
+registry_numbers	+	D005466	M000753492	RegistryNumber	0
+registry_numbers	+	D005466	M000753493	RegistryNumber	0
+registry_numbers	+	D005466	M000753494	RegistryNumber	0
+registry_numbers	+	D005466	M000753495	RegistryNumber	0
+registry_numbers	+	D005466	M000753682	RegistryNumber	0
+registry_numbers	+	D006023	M000756121	RegistryNumber	0
+registry_numbers	+	D006023	M000756122	RegistryNumber	0
+registry_numbers	+	D006023	M000756123	RegistryNumber	0
+registry_numbers	+	D006023	M000756124	RegistryNumber	0
+registry_numbers	+	D006442	M000754055	RegistryNumber	0
+registry_numbers	+	D007052	M000753434	RegistryNumber	0
+registry_numbers	+	D007795	M000751175	RegistryNumber	txid309357
+registry_numbers	+	D007795	M0012191	RelatedRegistryNumber	txid309357
+registry_numbers	+	D008869	M000757605	RegistryNumber	0
+registry_numbers	+	D008869	M0222758	RegistryNumber	0
+registry_numbers	+	D010852	M0016843	RegistryNumber	ZLT174DL7U
+registry_numbers	+	D010852	M0016843	RelatedRegistryNumber	124-87-8
+registry_numbers	+	D010936	M000757240	RegistryNumber	0
+registry_numbers	+	D014200	M000753245	RegistryNumber	txid27867
+registry_numbers	+	D014200	M000753246	RegistryNumber	txid6179
+registry_numbers	+	D014200	M0021864	RelatedRegistryNumber	txid27867
+registry_numbers	+	D014200	M0021864	RelatedRegistryNumber	txid6179
+registry_numbers	+	D017127	M000753441	RegistryNumber	0
+registry_numbers	+	D017127	M000753442	RegistryNumber	0
+registry_numbers	+	D017159	M0026059	RegistryNumber	txid513042
+registry_numbers	+	D017159	M0026060	RelatedRegistryNumber	txid513042
+registry_numbers	+	D017294	M000754320	RegistryNumber	0
+registry_numbers	+	D017332	M000756178	RegistryNumber	0
+registry_numbers	+	D017394	M000756252	RegistryNumber	0
+registry_numbers	+	D017394	M000756253	RegistryNumber	0
+registry_numbers	+	D017829	M0026935	RegistryNumber	0
+registry_numbers	+	D017829	M0329234	RegistryNumber	0
+registry_numbers	+	D019259	M000751242	RegistryNumber	H6S9D88T3D
+registry_numbers	+	D019259	M000751245	RegistryNumber	77ANF82R6X
+registry_numbers	+	D019259	M0028682	RelatedRegistryNumber	77ANF82R6X
+registry_numbers	+	D019259	M0028682	RelatedRegistryNumber	H6S9D88T3D
+registry_numbers	+	D019819	M000753994	RegistryNumber	0
+registry_numbers	+	D020081	M0029801	RegistryNumber	txid5455
+registry_numbers	+	D020081	M0029802	RelatedRegistryNumber	txid5455
+registry_numbers	+	D030001	M0385595	RelatedRegistryNumber	txid2849586
+registry_numbers	+	D030001	M0385596	RegistryNumber	txid2849586
+registry_numbers	+	D030016	M000751146	RegistryNumber	txid2015550
+registry_numbers	+	D030016	M0385628	RelatedRegistryNumber	txid2015550
+registry_numbers	+	D031561	M000754700	RegistryNumber	txid13129
+registry_numbers	+	D031561	M0398348	RelatedRegistryNumber	txid13129
+registry_numbers	+	D045473	M000756086	RegistryNumber	txid2509511
+registry_numbers	+	D045473	M000757601	RegistryNumber	txid2901879
+registry_numbers	+	D045473	M0448382	RelatedRegistryNumber	txid2509511
+registry_numbers	+	D045473	M0448382	RelatedRegistryNumber	txid2901879
+registry_numbers	+	D052678	M0488550	RelatedRegistryNumber	txid1678144
+registry_numbers	+	D052678	M0488551	RegistryNumber	txid1678144
+registry_numbers	+	D054804	M000646653	RegistryNumber	0
+registry_numbers	+	D054804	M000751382	RegistryNumber	0
+registry_numbers	+	D054804	M000751383	RegistryNumber	0
+registry_numbers	+	D054804	M000751384	RegistryNumber	0
+registry_numbers	+	D054804	M000751385	RegistryNumber	0
+registry_numbers	+	D054804	M000757336	RegistryNumber	0
+registry_numbers	+	D054804	M0192257	RegistryNumber	0
+registry_numbers	+	D054804	M0286449	RegistryNumber	0
+registry_numbers	+	D054804	M0366472	RegistryNumber	0
+registry_numbers	+	D054804	M0453506	RegistryNumber	0
+registry_numbers	+	D054804	M0507778	RelatedRegistryNumber	143108-26-3
+registry_numbers	+	D065207	M000756087	RegistryNumber	txid2509494
+registry_numbers	+	D065207	M0588347	RelatedRegistryNumber	txid2509494
+registry_numbers	-	D000077408	M0474362	RegistryNumber	0
+registry_numbers	-	D000080526	M000647723	RelatedRegistryNumber	txid1737458
+registry_numbers	-	D000080526	M000647993	RegistryNumber	txid1737458
+registry_numbers	-	D000974	M0001490	RegistryNumber	0
+registry_numbers	-	D001407	M0002102	RelatedRegistryNumber	txid2053512
+registry_numbers	-	D001407	M000683839	RegistryNumber	txid2053512
+registry_numbers	-	D002021	M0003008	RegistryNumber	0
+registry_numbers	-	D002103	M0003130	CASN1Name	1,5-Pentanediamine
+registry_numbers	-	D005452	M0007728	RegistryNumber	1590-32-5
+registry_numbers	-	D005452	M0008602	RelatedRegistryNumber	1590-32-5
+registry_numbers	-	D006477	M0010166	RelatedRegistryNumber	txid11631
+registry_numbers	-	D006477	M0578087	RegistryNumber	txid11631
+registry_numbers	-	D007052	M0010965	CASN1Name	Benzeneacetic acid, alpha-methyl-4-(2-methylpropyl)-
+registry_numbers	-	D007633	M0143311	RegistryNumber	0
+registry_numbers	-	D008135	M0012687	CASN1Name	Thyroid stimulator, long-acting
+registry_numbers	-	D008622	M0013442	CASN1Name	Mercury, (2',7'-dibromo-3',6'-dihydroxy-3-oxospiro(isobenzofuran-1(3H),9'-(9H)xanthen)-4'-yl)hydroxy-, disodium salt
+registry_numbers	-	D010852	M0016843	CASN1Name	3,6-Methano-8H-1,5,7-trioxacyclopenta(ij)cycloprop(a)azulene-4,8(3H)-dione, hexahydro-2a-hydroxy-9-(1-hydroxy-1-methylethyl)-8b-methyl-, (1aR-(1aalpha,2abeta,3beta,6beta,6abeta,8aS*,8bbeta,9S*))-, compd. with (1aR-(1aalpha,2abeta,3beta,6beta,6abeta,8aS*,8bbeta,9R*))-hexahydro-2a-hydroxy-8b-methyl-9-(1-methylethenyl)-3,6-methano-8H-1,5,7-trioxacyclopenta(ij)cycloprop(a)azulene-4,8(3H)-dione (1:1)
+registry_numbers	-	D010852	M0016843	RegistryNumber	124-87-8
+registry_numbers	-	D013034	M0020199	CASN1Name	7,14-Methano-2H,6H-dipyrido(1,2-a:1',2'-e)(1,5)diazocine, dodecahydro-, (7S-(7alpha,7aalpha,14alpha,14abeta))-
+registry_numbers	-	D017829	M0026935	CASN1Name	1H-Indazole-3-carboxamide, 1-methyl-N-(9-methyl-9-azabicyclo(3.3.1)non-3-yl)-, endo-
+registry_numbers	-	D017829	M0026935	RegistryNumber	WZG3J2MCOL
+registry_numbers	-	D017829	M0026935	RelatedRegistryNumber	107007-99-8 (mono-HCl)
+registry_numbers	-	D017829	M0026935	RelatedRegistryNumber	109889-09-0 (Granisetron)
+registry_numbers	-	D017829	M0026935	RelatedRegistryNumber	318F6L70J8
+registry_numbers	-	D017829	M0329234	RegistryNumber	318F6L70J8
+registry_numbers	-	D019259	M0028682	CASN1Name	2(1H)-Pyrimidinone, 4-amino-1-(2-(hydroxymethyl)-1,3-oxathiolan-5-yl)-, (2R-cis)-
+registry_numbers	-	D020081	M0029801	RegistryNumber	txid13548
+registry_numbers	-	D020081	M0029802	RelatedRegistryNumber	txid13548
+registry_numbers	-	D027383	M000598251	RegistryNumber	txid10566
+registry_numbers	-	D027383	M0380014	RelatedRegistryNumber	txid10566
+registry_numbers	-	D027926	M0381135	RelatedRegistryNumber	txid43850
+registry_numbers	-	D027926	M0396447	RegistryNumber	txid43850
+registry_numbers	-	D029623	M0385057	RelatedRegistryNumber	txid59977
+registry_numbers	-	D029623	M0448352	RegistryNumber	txid59977
+registry_numbers	-	D029802	M0385375	RelatedRegistryNumber	txid330896
+registry_numbers	-	D029802	M0385375	RelatedRegistryNumber	txid497687
+registry_numbers	-	D029802	M0385376	RegistryNumber	txid330896
+registry_numbers	-	D029802	M0399669	RegistryNumber	txid497687
+registry_numbers	-	D030001	M0385595	RelatedRegistryNumber	txid48038
+registry_numbers	-	D030001	M0385596	RegistryNumber	txid48038
+registry_numbers	-	D034741	M0507094	RegistryNumber	0
+registry_numbers	-	D052678	M0488550	RelatedRegistryNumber	txid172851
+registry_numbers	-	D052678	M0488551	RegistryNumber	txid172851
+registry_numbers	-	D052689	M0488654	RelatedRegistryNumber	txid10617
+registry_numbers	-	D052689	M0488656	RegistryNumber	txid10617
+registry_numbers	-	D053978	M000650141	RegistryNumber	0
+registry_numbers	-	D062065	M0568864	RegistryNumber	0

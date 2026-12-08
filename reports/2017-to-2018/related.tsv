@@ -1,0 +1,110 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000067759	Receptor for Advanced Glycation End Products	D12	Advanced Oxidation Protein Products	
+D000068258	Bevacizumab	D12	Receptors, Vascular Endothelial Growth Factor	
+D000068582	Certolizumab Pegol	D05, D12	Tumor Necrosis Factor-alpha	
+D000068818	Cetuximab	D12	Receptor, Epidermal Growth Factor	
+D000068878	Trastuzumab	D12	Receptor, ErbB-2	
+D000068879	Adalimumab	D12	Tumor Necrosis Factor-alpha	
+D000069283	Rituximab	D12	Antigens, CD20	
+D000069285	Infliximab	D12	Tumor Necrosis Factor-alpha	
+D000069448	Denosumab	D12	RANK Ligand	
+D000069549	Ustekinumab	D12	Interleukin-12; Interleukin-23	
+D000069579	Ranibizumab	D12	Vascular Endothelial Growth Factor A	
+D000069594	Abatacept	D12	CTLA-4 Antigen	
+D000071199	NLR Family, Pyrin Domain-Containing 3 Protein	D12	Cryopyrin-Associated Periodic Syndromes; Inflammasomes	
+D000072137	Vaping	F01		Electronic Cigarettes; Smoking
+D000072339	Sexual and Gender Minorities	M01	Bisexuality; Homosexuality; Homosexuality, Female; Homosexuality, Male	
+D000072861	Phobia, Social	F03	Anxiety	
+D000337	Aerospace Medicine	H02		Air Travel
+D000758	Anesthesia	E03	Anesthetics	
+D000777	Anesthetics	D27	Anesthesia	
+D001007	Anxiety	F01	Phobia, Social	
+D001247	Asthenia	C23	Frailty	
+D001656	Biliary Atresia	C06, C16	Portoenterostomy, Hepatic	
+D001727	Bisexuality	F01, G08	Sexual and Gender Minorities	
+D001800	Blood Specimen Collection	E01, E04, E05	Liquid Biopsy	
+D004240	Diverticulum	C01, C06, C23	Diverticular Diseases	
+D004347	Drug Interactions	G07	Contraindications, Drug	
+D004546	Elapid Venoms	D20, D23	Bungarus; Coral Snakes; Dendroaspis; Elapidae	
+D004603	Elements, Radioactive	D01		Radioisotopes
+D004768	Enterotoxins	D23	Receptors, Enterotoxin	
+D005421	Flavoring Agents	D26, D27, G07, J02		Pharmaceutic Aids
+D005517	Foodborne Diseases	C25	Dietary Exposure	
+D005571	Formularies, Homeopathic	L01	Pharmacopoeias, Homeopathic	
+D006360	Heat-Shock Proteins	D12	Heat Shock Transcription Factors	
+D006527	Hepatolenticular Degeneration	C06, C10, C16, C18	Copper-transporting ATPases	
+D006716	Homosexuality	F01, G08	Sexual and Gender Minorities	
+D007706	Menkes Kinky Hair Syndrome	C10, C16, C17, C18	Copper-transporting ATPases	
+D007737	Kynurenine	D12	Tryptophan	
+D008385	Marijuana Smoking	F01		Smoking
+D009041	Motion Sickness	C23	Travel-Related Illness	
+D010603	Pharmacopoeias, Homeopathic	L01	Formularies, Homeopathic	
+D011065	Poly(ADP-ribose) Polymerases	D08	Poly ADP Ribosylation	
+D011171	Portoenterostomy, Hepatic	E04	Biliary Atresia	
+D011958	Receptor, Epidermal Growth Factor	D08, D12	Cetuximab	
+D012016	Reference Values	E05	Biological Variation, Population	
+D012736	Sex Education	F04, I02	Sexual Health	Reproductive Health
+D012903	Smell	F02, G11		Odorants
+D014029	Tobacco Use Disorder	C25, F03	Tobacco Use Cessation	
+D014359	Trypsin Inhibitor, Kazal Pancreatic	D12	Kazal Motifs	
+D014409	Tumor Necrosis Factor-alpha	D12, D23	Adalimumab; Certolizumab Pegol; Infliximab	
+D015416	Maillard Reaction	G02	Glycation End Products, Advanced	
+D015704	CD4 Antigens	D12, D23	Immunoglobulin Domains	
+D015718	Fibrin Tissue Adhesive	D12	Platelet-Rich Fibrin	
+D016827	CD8 Antigens	D23	Immunoglobulin Domains	
+D016902	Air Pollution, Indoor	N06		Environmental Illness
+D017127	Glycation End Products, Advanced	D12	Maillard Reaction; Receptor for Advanced Glycation End Products	
+D017510	Protein Folding	G01, G02	Proteostasis	
+D017741	Survivors	M01	Survivorship	
+D017752	Greenhouse Effect	G16, N06	Greenhouse Gases	
+D018440	beta-Lactam Resistance	G06, G07	Carbapenem-Resistant Enterobacteriaceae	
+D018451	Homosexuality, Male	F01, G08	Sexual and Gender Minorities	
+D018452	Homosexuality, Female	F01, G08	Sexual and Gender Minorities	
+D018664	Interleukin-12	D12, D23	Ustekinumab	
+D018719	Receptor, ErbB-2	D08, D12, D23	Trastuzumab	
+D018801	CD2 Antigens	D23	Immunoglobulin Domains	
+D018951	Antigens, CD20	D23	Rituximab	
+D018992	Myelin-Associated Glycoprotein	D12	Immunoglobulin Domains	
+D019408	Platelet Endothelial Cell Adhesion Molecule-1	D12, D23	Immunoglobulin Domains	
+D020178	Sleep Disorders, Circadian Rhythm	C10, C24, F03	Shift Work Schedule	
+D020179	Jet Lag Syndrome	C10, C23, F03, I03		Air Travel
+D020407	Internet	L01	Cloud Computing	
+D021821	Communicable Diseases, Emerging	C01	Communicable Diseases, Imported	
+D032541	Mass Vaccination	E02, E05, N02, N06	Mass Drug Administration	
+D034121	Reproductive Health Services	N02	Reproductive Health	
+D034802	RNA-Binding Protein EWS	D12	Zinc Fingers	
+D036002	ADP Ribose Transferases	D08	ADP-Ribosylation	
+D040262	Receptors, Vascular Endothelial Growth Factor	D08, D12	Bevacizumab	
+D049168	Pregnancy, Unplanned	G08	Contraceptive Effectiveness	
+D051738	Origin Recognition Complex	D12	AAA Domain	
+D051929	CD146 Antigen	D12, D23	Immunoglobulin Domains	
+D053245	RANK Ligand	D12, D23	Denosumab	
+D053759	Interleukin-23	D12, D23	Ustekinumab	
+D054019	Immune Reconstitution Inflammatory Syndrome	C20	Immune Reconstitution	
+D054341	Receptors, KIR3DL1	D12	Immunoglobulin Domains	
+D054342	Receptors, KIR2DL1	D12	Immunoglobulin Domains	
+D054343	Receptors, KIR2DL2	D12	Immunoglobulin Domains	
+D054344	Receptors, KIR2DL3	D12	Immunoglobulin Domains	
+D054345	Receptors, KIR2DL4	D12	Immunoglobulin Domains	
+D054347	Receptors, KIR3DL2	D12	Immunoglobulin Domains	
+D056587	Cryopyrin-Associated Periodic Syndromes	C16, C17	NLR Family, Pyrin Domain-Containing 3 Protein	
+D056770	Netherton Syndrome	C16, C17	Serine Peptidase Inhibitor Kazal-Type 5	
+D057165	Proteostasis Deficiencies	C18	Proteostasis	
+D057232	Global Warming	G16	Greenhouse Gases	
+D058731	Blood Safety	E02, E05, N06	Transfusion Reaction	
+D058847	Inflammasomes	D05	NLR Family, Pyrin Domain-Containing 3 Protein	
+D059022	Food Safety	J01, N06	Dietary Exposure	
+D060728	Reproductive Health	N01	Reproductive Health Services	Sex Education; Sexual Dysfunction, Physiological
+D060907	V-Set Domain-Containing T-Cell Activation Inhibitor 1	D12, D23	Immunoglobulin Domains	
+D060908	CTLA-4 Antigen	D12, D23	Abatacept; Ipilimumab	
+D061845	Smoke-Free Policy	I01	Smoking Cessation	
+D062066	Water Resources	G16, J01, N06	Conservation of Water Resources	
+D062707	Return to Work	I03, N01	Work Engagement	
+D062789	Tobacco Products	J01	Cigar Smoking; Cigarette Smoking	
+D063265	Sialic Acid Binding Immunoglobulin-like Lectins	D12	Immunoglobulin Domains	
+D063267	Sialic Acid Binding Ig-like Lectin 1	D12	Immunoglobulin Domains	
+D063268	Sialic Acid Binding Ig-like Lectin 3	D12, D23	Immunoglobulin Domains	
+D064348	Torpor	G07, G16	Diapause	
+D064420	Drug-Related Side Effects and Adverse Reactions	C25	Contraindications, Drug	
+D065227	Transfusion Reaction	C15, C20	Blood Safety	
+D066300	Electronic Nicotine Delivery Systems	J01		Tobacco Products

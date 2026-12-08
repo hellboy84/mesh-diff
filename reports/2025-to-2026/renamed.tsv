@@ -1,0 +1,42 @@
+DescriptorUI	OldName	NewName	Categories	TreeNumbers
+D000068016	Clostridiales	Eubacteriales	B03	B03.353.625
+D000068536	Firmicutes	Bacillota	B03	B03.353
+D000070018	Lactobacillus pentosus	Lactiplantibacillus pentosus	B03	B03.353.750.450.574, B03.510.460.400.410.475.672, B03.510.550.450.574
+D000073818	Pain, Procedural	Procedural Pain	C23, F02, G11	C23.888.592.612.860, F02.830.816.444.813, G11.561.790.444.813
+D000085943	Supermarkets	Food Markets	J01	J01.576.423.750.876
+D000096142	Melanoma, Cutaneous Malignant	Cutaneous Malignant Melanoma	C04, C17	C04.557.465.625.650.510.520, C04.557.580.625.650.510.520, C04.557.665.510.520, C04.588.805.444, C17.800.882.534
+D000097664	Flighted Spongy Moth Complex	Lymantria dispar	B01	B01.050.500.131.617.720.500.500.937.650.050
+D000098584	Scoping Review as Topic	Scoping Reviews as Topic	L01	L01.462.500.682.759.363
+D000099090	Surgical Procedures, Colorectal	Colorectal Surgical Procedures	E04	E04.210.896
+D000099092	Nightclubs	Drinking Establishments	J03	J03.635
+D002280	Carcinoma, Basal Cell	Basal Cell Carcinoma	C04, C17	C04.557.470.200.649.002, C04.557.470.565.165, C04.588.805.511.002, C17.800.882.623.002
+D003245	Consensus Development Conferences as Topic	Consensus Statements as Topic	L01, N03	L01.462.500.682.759.150, N03.540.199.205
+D003865	Depressive Disorder, Major	Major Depressive Disorder	F03	F03.600.300.375
+D005322	Fetal Membranes, Premature Rupture	Premature Rupture of Fetal Membranes	C12	C12.050.703.420.339
+D006178	Roma	Romani People	M01	M01.270.984
+D006497	Heparitin Sulfate	Heparan Sulfate	D09	D09.698.373.425
+D010148	Pain, Intractable	Intractable Pain	C23, F02, G11	C23.888.592.612.776, F02.830.816.444.738, G11.561.790.444.738
+D010149	Pain, Postoperative	Postoperative Pain	C23, F02, G11	C23.550.767.700, C23.888.592.612.832, F02.830.816.444.775, G11.561.790.444.775
+D016292	Conscious Sedation	Procedural Sedation	E03	E03.250
+D016419	Classical Article	Seminal Article	V02	V02.255, V02.530.250
+D016423	Congress	Conference Proceedings	V02	V02.270
+D016446	Consensus Development Conference	Consensus Statement	V02, V03	V02.270.250, V02.600.500.500, V02.912.625.501, V03.500.002
+D018092	Receptors, Kainic Acid	Kainic Acid Receptors	D12	D12.776.157.530.400.400.500.200, D12.776.543.550.450.500.200.200, D12.776.543.585.400.500.200.200, D12.776.543.750.720.200.450.400.200
+D018719	Receptor, ErbB-2	Erb-b2 Receptor Tyrosine Kinases	D08, D12, D23	D08.811.913.696.620.682.725.400.009.400, D12.776.476.568.400.009.400, D12.776.543.750.630.009.400, D12.776.543.750.750.400.074.400, D12.776.624.664.700.642, D23.050.301.500.600.700, D23.050.705.552.600.550, D23.101.140.642
+D027425	Multidrug Resistance-Associated Proteins	ATP-Binding Cassette, Sub-Family C Proteins	D12	D12.776.157.530.100.304, D12.776.157.530.450.074.500.500.500, D12.776.543.585.100.304, D12.776.543.585.450.074.500.500.500
+D031310	Fumariaceae	Fumarioideae	B01	B01.875.800.575.912.250.836.500.469
+D046971	Clostridium bifermentans	Paraclostridium bifermentans	B03	B03.300.390.400.718, B03.353.906, B03.510.415.400.718, B03.510.460.410.682
+D046973	Clostridium cellulolyticum	Ruminiclostridium cellulolyticum	B03	B03.300.390.400.772, B03.353.625.704, B03.510.415.400.781, B03.510.460.410.772
+D047009	Clostridium histolyticum	Hathewaya histolytica	B03	B03.300.390.400.350, B03.353.625.375.625, B03.510.415.400.365, B03.510.460.410.333
+D047989	Clostridium sordellii	Paraclostridium sordellii	B03	B03.300.390.400.754, B03.353.922, B03.510.415.400.754, B03.510.460.410.718
+D047991	Clostridium sticklandii	Acetoanaerobium sticklandii	B03	B03.300.390.400.001, B03.353.001, B03.510.415.400.001, B03.510.460.410.001
+D048013	Clostridium thermocellum	Acetivibrio thermocellus	B03	B03.300.390.400.001, B03.353.625.001, B03.510.415.400.001, B03.510.460.410.001
+D048191	Lactobacillus plantarum	Lactiplantibacillus plantarum	B03	B03.353.750.450.541, B03.510.460.400.410.475.606, B03.510.550.450.541
+D051792	Basic Helix-Loop-Helix Transcription Factors	Basic Helix-Loop-Helix Proteins	D12	D12.776.260.103, D12.776.930.125
+D051860	Fragile X Mental Retardation Protein	Fragile X Messenger Ribonucleoprotein 1	D12	D12.776.157.725.061, D12.776.631.299, D12.776.664.962.124
+D053566	Feminine Hygiene Products	Hygiene Products	D27, E07	D27.720.693.003, E07.357
+D053591	Pain, Referred	Referred Pain	C23, F02, G11	C23.888.592.612.888, F02.830.816.444.832, G11.561.790.444.832
+D060851	Gulf of Mexico	Gulf of America	Z01	Z01.756.092.325
+D063026	Dual MEDICAID MEDICARE Eligibility	Dual Medicare Medicaid Eligibility	N03	N03.109
+D063127	Secondary Care	Secondary Health Care	N04, N05	N04.452.758.849.775, N05.300.745
+D063128	Tertiary Healthcare	Tertiary Health Care	N04, N05	N04.452.758.849.887, N05.300.787

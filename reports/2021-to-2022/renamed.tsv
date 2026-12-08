@@ -1,0 +1,25 @@
+DescriptorUI	OldName	NewName	Categories	TreeNumbers
+D000074421	Fermented Foods and Beverages	Fermented Foods	G07, J02	G07.203.200, J02.350
+D000075803	Angiopoietin-like 4 Protein	Angiopoietin-Like Protein 4	D12, D23	D12.644.276.100.050.400, D12.776.467.100.050.400, D23.529.100.050.400
+D000080309	Environmental DNA	DNA, Environmental	D13	D13.444.308.577
+D000086562	American Natives	American Indians or Alaska Natives	M01	M01.686.508.150.600.500
+D003765	Dental Models	Models, Dental	E06, J01, L01	E06.570, J01.897.280.500.545.129.450, L01.178.820.090.545.129.450
+D004442	Echidna	Tachyglossidae	B01	B01.050.150.900.649.627.300
+D004490	Cingulata	Xenarthra	B01	B01.050.150.900.649.313.999
+D005006	Ethnic Groups	Ethnicity	M01, N01	M01.686.754, N01.224.317
+D006630	Hispanic Americans	Hispanic or Latino	M01	M01.686.754.441
+D006796	Housekeeping	Household Work	N02	N02.508
+D007165	Immunosuppression	Immunosuppression Therapy	E02, E05	E02.095.465.425.450, E05.478.610
+D007312	Insectivora	Eulipotyphla	B01	B01.050.150.900.649.313.961
+D011695	Purpura, Schoenlein-Henoch	IgA Vasculitis	C14, C15, C20, C23	C14.907.940.777, C15.378.100.802.375, C15.378.463.515.580, C20.543.520.600, C23.550.414.950.375, C23.888.885.687.375
+D016547	Kinesin	Kinesins	D08, D12	D08.811.277.040.025.193.500, D12.776.220.600.450.450, D12.776.631.560.450
+D017346	Protein-Serine-Threonine Kinases	Protein Serine-Threonine Kinases	D08, D12	D08.811.913.696.620.682.700, D12.776.476.563
+D027841	Genus Pimenta	Pimenta	B01	B01.875.800.575.912.250.773.777
+D044383	African Continental Ancestry Group	Blacks	M01	M01.686.508.100
+D044465	European Continental Ancestry Group	Whites	M01	M01.686.508.400
+D044466	Asian Continental Ancestry Group	Asians	M01	M01.686.508.200
+D044468	Oceanic Ancestry Group	Native Hawaiian or Other Pacific Islander	M01	M01.686.508.600
+D044469	Continental Population Groups	Racial Groups	M01	M01.686.508
+D046869	Anabaena flos-aquae	Dolichospermum flos-aquae	B03	B03.280.283, B03.440.475.100.283
+D048149	Casein Kinase Iepsilon	Casein Kinase 1 epsilon	D05, D08, D12	D05.500.117.750.300, D08.811.913.696.620.682.700.140.300.300, D12.776.476.563.140.300.300
+D057170	Translational Medical Research	Translational Research, Biomedical	H01	H01.770.644.145.675

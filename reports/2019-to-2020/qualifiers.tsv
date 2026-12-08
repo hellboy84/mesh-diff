@@ -1,0 +1,91 @@
+DescriptorUI	Name	Categories	Added	Removed
+D000040	Abscisic Acid	D02		BI,GE,PH
+D000066448	Driving Under the Influence	F01, I01, I03	ES,HI,PH	
+D000067030	Fruit and Vegetable Juices	G07, J02	LJ	
+D000067796	Whey	A12, G07, J02	LJ	
+D000068838	Amlodipine, Valsartan Drug Combination	D03, D12, D26	AN	AA
+D000068858	Kombucha Tea	D20, G07, J02	LJ	
+D000068937	Cosmeceuticals	D26, D27	LJ	
+D000069459	Teas, Herbal	D20, G07, J02	LJ	
+D000069460	Teas, Medicinal	G07, J02	LJ	
+D000070316	Pediatric Emergency Medicine	H02	ED,IS	SD
+D000070436	Tannerella forsythia	B03	PH	
+D000070696	Buttermilk	A12, G07, J02	LJ	
+D000070716	Kefir	A12, G07, J02	LJ	
+D000070736	Koumiss	A12, G07, J02	LJ	
+D000073868	Pipe Smoking	F01	EH,HI,PX	TM
+D000074421	Fermented Foods and Beverages	G07, J02	LJ	
+D000077314	Aggressive Driving	I01, I03	DE,PC	
+D000077315	Road Rage	F01, I01, I03	EH,HI,LJ,PC,PX,SN,TD	RE
+D000434	Alcoholic Beverages	G07, J02	LJ	
+D001288	Attention	F02		ES
+D001515	Beer	G07, J02	LJ	
+D001628	Beverages	G07, J02	LJ	
+D002253	Carbonated Beverages	G07, J02	LJ	
+D002338	Carotenoids	D02, D23		BI,DF,GE,PH
+D002358	Cartilage, Articular	A02	TR	
+D002609	Chediak-Higashi Syndrome	C11, C15, C16, C20		CN
+D003069	Coffee	D20, G07, J02	LJ	
+D003358	Cosmetics	D27, J01	LJ	
+D003802	Dentifrices	D25, D27, J01	LJ	
+D003836	Deodorants	D27	LJ	
+D003902	Detergents	D27, J01	LJ	
+D004616	Emblems and Insignia	K01	LJ	
+D005772	Gastrointestinal Transit	E01, G10		ES
+D005875	Gibberellins	D02		BI,GE,PH
+D006202	Hair Dyes	D27	LJ	
+D006246	Harmaline	D03	BI,GE	
+D006247	Harmine	D03		DF,PH
+D006806	Human Rights	I01, N03	ES	
+D007430	Intraoperative Care	E02, E04, N02		RH
+D007589	Job Syndrome	C15, C16, C20		CN
+D008207	Lymphatic Metastasis	C04, C23	DT,TH	
+D008248	Lysostaphin	D08	GE	
+D008892	Milk	A12, G07, J02	LJ	
+D008895	Milk, Human	A12, G07, J02	LJ	
+D009067	Mouthwashes	D25, D27, J01	LJ	
+D010476	Perfume	D27	LJ	
+D010704	Phorbols	D02	AG,AI,BL,CF,IM,UR	
+D011846	Radio Waves	G01		TU
+D013473	Sunscreening Agents	D27	LJ	
+D013662	Tea	D20, G07, J02	LJ	
+D014255	Trichothecenes	D02, D04, D23		BI,GE,PH
+D014920	Wine	G07, J02	LJ	
+D016256	Lewis X Antigen	D23		AG,AI,CS,DF,PK,RE,SD,ST
+D017054	Insurance, Medigap	N03	OG	
+D018370	Leukocyte-Adhesion Deficiency Syndrome	C16, C20		CN
+D018646	Absinthe	G07, J02	LJ	
+D019869	Phosphatidylinositol 3-Kinases	D08		AI
+D019990	Perioperative Care	E02, E04, N02		RH
+D024341	Xanthophylls	D02, D23		BI,DF,GE,PH
+D036381	Diarylheptanoids	D02		AN
+D045785	Diterpenes, Clerodane	D02		BI,DF,GE,PH
+D045786	Diterpenes, Kaurane	D02		BI,DF,GE,PH
+D045787	Sesquiterpenes, Eudesmane	D02, D04		BI,DF,GE,PH
+D045789	Sesquiterpenes, Guaiane	D02, D04		BI,DF,GE,PH
+D045792	Norisoprenoids	D02		BI,DF,GE,PH
+D048069	Tumor Necrosis Factors	D12, D23		AI
+D050438	Genes, Immunoglobulin Heavy Chain	G05		ES
+D050439	Genes, Immunoglobulin Light Chain	G05		ES
+D051520	Antiperspirants	D27	LJ	
+D053078	Membrane Potential, Mitochondrial	G03, G04, G07		ES
+D053307	Hyper-IgM Immunodeficiency Syndrome, Type 1	C15, C16, C20		CN
+D053580	Muscle Strength	E01, G11		ES
+D053978	Pentacyclic Triterpenes	D02		BI,GE,PH
+D054378	Acetogenins	D02, D03, D04, D10	BI,GE	
+D054830	Sesterterpenes	D02		BI,DF,GE,PH
+D058206	Hair Bleaching Agents	D27	LJ	
+D058539	Phosphatidylinositol 3-Kinase	D08		AI
+D058541	Class II Phosphatidylinositol 3-Kinases	D08, D12		AI
+D058543	Class Ia Phosphatidylinositol 3-Kinase	D08, D12		AI
+D058544	Class Ib Phosphatidylinositol 3-Kinase	D08, D12		AI
+D058571	Vacuolar Sorting Protein VPS15	D08, D12		AI
+D060051	Occupational Injuries	C26	SN	
+D060766	Drinking Water	D01, G07, J02	LJ	
+D061215	Energy Drinks	G07, J02	LJ	
+D061545	Carbonated Water	D01, G07, J02	LJ	
+D062327	Skin Lightening Preparations	D27, J01	LJ	
+D062611	Solid Waste	D20, N06		AE
+D063465	Skin Cream	E02, J01	LJ	
+D064887	Observational Studies as Topic	E05, N05, N06		VE
+D066300	Electronic Nicotine Delivery Systems	J01	MI,PS,RE,SD,VI	ES,IS,MT

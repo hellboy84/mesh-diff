@@ -1,0 +1,33 @@
+DescriptorUI	OldName	NewName	Categories	TreeNumbers
+D000069980	Lactobacillus paracasei	Lacticaseibacillus paracasei	B03	B03.353.750.450.606.750, B03.510.460.400.410.475.737.750, B03.510.550.450.606.750
+D000069996	Lactobacillus salivarius	Ligilactobacillus salivarius	B03	B03.353.750.450.656, B03.510.460.400.410.475.836, B03.510.550.450.689
+D000070256	Lactobacillus sakei	Latilactobacillus sakei	B03	B03.353.750.450.623, B03.510.460.400.410.475.770, B03.510.550.450.639
+D000070380	Xanthorrhoeaceae	Asphodelaceae	B01	B01.875.800.575.912.250.618.100.970
+D000072957	Alaskan Natives	Alaska Natives	M01	M01.270.968.500.600.094, M01.686.477.250.600.094
+D000073359	Whole Exome Sequencing	Exome Sequencing	E05	E05.393.760.700.825.500
+D000091202	Health Disparity, Minority and Vulnerable Populations	Health Disparate, Minority and Vulnerable Populations	M01	M01.270
+D000671	Amputation	Amputation, Surgical	E04	E04.555.080
+D000784	Aneurysm, Dissecting	Aortic Dissection	C14	C14.907.055.448.250, C14.907.109.070.500
+D001213	Asian Americans	Asian	M01	M01.270.906.375, M01.686.330.250, M01.686.477.625.594.563
+D001741	African Americans	Black or African American	M01	M01.270.500, M01.686.372.500, M01.686.477.625.594.594
+D004930	Inuits	Inuit	M01	M01.270.968.500.600.375.500, M01.686.477.250.600.375.500
+D005202	Far East	Asia, Eastern	Z01	Z01.252.474
+D006442	Glycated Hemoglobin A	Glycated Hemoglobin	D09, D12, D23	D09.400.205.625.500.250, D09.400.430.914.500.250, D12.776.124.400.354, D12.776.395.351.500.250, D12.776.422.316.762.350, D23.946.381.625.500.250
+D006476	Hantavirus	Orthohantavirus	B04	B04.820.480.750.440
+D006703	Homeless Persons	Ill-Housed Persons	M01	M01.325
+D007780	Lactobacillus casei	Lacticaseibacillus casei	B03	B03.353.750.450.606.500, B03.510.460.400.410.475.737.500, B03.510.550.450.606.500
+D017367	Serotonin Uptake Inhibitors	Selective Serotonin Reuptake Inhibitors	D27	D27.505.519.562.437.850, D27.505.519.625.600.850, D27.505.519.625.850.900, D27.505.696.577.600.850, D27.505.696.577.850.900
+D017394	RNA, Guide	RNA, Guide, Kinetoplastida	D13	D13.444.735.790.552.625
+D018551	Lycopersicon esculentum	Solanum lycopersicum	B01	B01.875.800.575.912.250.908.500.322
+D019651	Reconstructive Surgical Procedures	Plastic Surgery Procedures	E04	E04.617
+D044383	Blacks	Black People	M01	M01.686.372
+D044465	Whites	White People	M01	M01.686.877
+D044466	Asians	Asian People	M01	M01.686.330
+D044467	American Native Continental Ancestry Group	American Indian or Alaska Native	M01	M01.270.968.500, M01.686.477.250, M01.686.477.625.594.500
+D045473	SARS Virus	Severe acute respiratory syndrome-related coronavirus	B04	B04.820.578.500.540.150.113.937
+D052196	Lactobacillus brevis	Levilactobacillus brevis	B03	B03.353.750.450.639, B03.510.460.400.410.475.803, B03.510.550.450.672
+D052197	Lactobacillus fermentum	Limosilactobacillus fermentum	B03	B03.353.750.450.672, B03.510.460.400.410.475.868, B03.510.550.450.705
+D052200	Lactobacillus reuteri	Limosilactobacillus reuteri	B03	B03.353.750.450.705, B03.510.460.400.410.475.934, B03.510.550.450.721
+D052201	Lactobacillus rhamnosus	Lacticaseibacillus rhamnosus	B03	B03.353.750.450.606.875, B03.510.460.400.410.475.737.875, B03.510.550.450.606.875
+D055964	Alien Hand Syndrome	Alien Limb Phenomenon	C10, C23, F01	C10.597.606.881.350.099, C23.888.592.604.882.350.099, F01.700.875.350.099
+D062065	Waste Water	Wastewater	D20, N06	D20.944.932, N06.850.460.710.865

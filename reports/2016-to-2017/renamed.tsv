@@ -1,0 +1,36 @@
+DescriptorUI	OldName	NewName	Categories	TreeNumbers
+D000067029	Body, Physical Appearance	Physical Appearance, Body	E01, G07	E01.370.600.115.450, G07.100.175
+D000067776	RNA Recognition Motif (RRM) Proteins	RNA Recognition Motif Proteins	D12	D12.776.157.725.813, D12.776.664.962.813
+D000860	Anoxia	Hypoxia	C23	C23.888.852.079
+D001643	Bicyclo Compounds	Bridged Bicyclo Compounds	D02, D04	D02.455.426.100.080, D04.075.080
+D001952	Bridged Compounds	Bridged-Ring Compounds	D02, D04	D02.455.426.100, D04.075
+D002162	Camels	Camelus	B01	B01.050.150.900.649.077.190.180
+D002688	Chitinase	Chitinases	D08	D08.811.277.450.207
+D003256	Consumer Participation	Community Participation	N02, N03	N02.421.143.262, N03.540.245.360
+D004204	Dislocations	Joint Dislocations	C05, C26	C05.116.359, C26.289
+D005895	Gizzard	Gizzard, Avian	A13	A13.853.355
+D006113	Great Britain	United Kingdom	Z01	Z01.542.363
+D006576	Heterocyclic Compounds with 4 or More Rings	Heterocyclic Compounds, 4 or More Rings	D03	D03.633.400
+D007863	Lecithin Acyltransferase Deficiency	Lecithin Cholesterol Acyltransferase Deficiency	C16, C18	C16.320.565.398.500.330.500, C18.452.584.500.875.330.500, C18.452.648.398.500.330.500
+D008842	Microfilaria	Microfilariae	B01, B05	B01.050.500.500.294.700.750.700.300.470, B05.525
+D009812	Odors	Odorants	G16, N06	G16.500.275.640, N06.230.480
+D010596	Pharmacists' Aides	Pharmacy Technicians	M01, N02	M01.526.485.067.735, N02.360.067.730
+D011084	Polycyclic Hydrocarbons, Aromatic	Polycyclic Aromatic Hydrocarbons	D02, D04	D02.455.426.559.847, D04.615
+D011477	Prostitution	Sex Work	F01, I01	F01.145.802.790, I01.880.735.679
+D011562	Psilocybine	Psilocybin	D03	D03.132.436.613, D03.633.100.473.402.613, D03.633.100.473.914.700
+D012080	Renal Osteodystrophy	Chronic Kidney Disease-Mineral and Bone Disorder	C05, C12, C13, C18, C19	C05.116.198.816.750, C12.777.419.795, C13.351.968.419.795, C18.452.104.816.750, C18.452.174.845.750, C18.654.521.500.133.770.734.750, C19.642.355.480.500
+D014087	Tooth Movement	Tooth Movement Techniques	E06	E06.658.578.836
+D015969	Institute of Medicine (U.S.)	National Academies of Science, Engineering, and Medicine (U.S.) Health and Medicine Division	N03	N03.540.052.500.500
+D016192	G0 Phase	Resting Phase, Cell Cycle	G04	G04.144.500.300
+D019086	Bicyclo Compounds, Heterocyclic	Bridged Bicyclo Compounds, Heterocyclic	D03	D03.605.084
+D027381	Organic Anion Transport Polypeptide C	Solute Carrier Organic Anion Transporter Family Member 1b1	D12	D12.776.157.530.450.074.500.781.500, D12.776.157.530.937.602, D12.776.543.585.450.074.500.875.500, D12.776.543.585.937.704
+D029798	Blueberry Plant	Blueberry Plants	B01	B01.650.940.800.575.100.343.774.249
+D031401	Smilacina	Maianthemum	B01	B01.650.940.800.575.100.099.060.560
+D031448	Urginea	Drimia	B01	B01.650.940.800.575.100.099.060.313
+D051528	Guanylate Kinase	Guanylate Kinases	D08	D08.811.913.696.650.450
+D051757	B-Cell-Specific Activator Protein	PAX5 Transcription Factor	D12	D12.776.260.645.500, D12.776.930.700.500
+D051879	Twist Transcription Factor	Twist-Related Protein 1	D12	D12.776.260.103.906.250, D12.776.930.125.906.250
+D056486	Drug-Induced Liver Injury	Chemical and Drug Induced Liver Injury	C06, C25	C06.552.195, C25.100.562, C25.723.260
+D056809	Pneumocytes	Alveolar Epithelial Cells	A04, A11	A04.411.715.512, A11.436.081
+D060825	Mild Cognitive Impairment	Cognitive Dysfunction	F03	F03.615.250.700
+D060845	Obsessive Hoarding	Hoarding	F01	F01.145.655
