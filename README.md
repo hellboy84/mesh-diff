@@ -7,25 +7,29 @@ MeSH（Medical Subject Headings）の主標目ファイル（`descYYYY.xml`）�
   MeSH の正式な情報源は <https://www.nlm.nih.gov/mesh/> です。
 - `data/` と `reports/` は NLM の MeSH（XML 版）を TSV に変換・集計したもので、元のデータから形式を変えています。
 
-## 現状
+- ページ: <https://hellboy84.github.io/mesh-diff/>
+- リポジトリ: <https://github.com/hellboy84/mesh-diff>
 
-| 年版 | タグ | 元ファイル（サーバーの最終更新） |
+## 年版ごとの差分
+
+| 差分のまとめ | 旧版（サーバーの最終更新） | 新版（サーバーの最終更新） |
 |---|---|---|
-| 2026年版 | `mesh-2026` | `desc2026.xml`（2026-08-12） |
-| 2027年版 | `mesh-2027` | `desc2027.xml`（2026-12-01） |
+| [2026年版 → 2027年版](reports/2026-to-2027/README.md) | `desc2026.xml`（2026-08-12） | `desc2027.xml`（2026-12-01） |
 
-差分のまとめ: [reports/2026-to-2027](reports/2026-to-2027/README.md)
+取り込んだ年版には git のタグ（`mesh-2026`, `mesh-2027`）を付けています。
 
-## フォルダ
+## ファイル
 
-```
-scripts/fetch.py      NLM から descYYYY.xml を raw/ に取得する（サーバーの更新日を見て、変わっていなければ取らない）
-scripts/normalize.py  XML → data/*.tsv
-scripts/report.py     2つの版の TSV を比べて reports/ に差分のまとめを作る
-raw/                  元の XML（git には入れない）
-data/                 最新の年版の TSV（年版ごとに上書きしてコミットし、タグを付ける）
-reports/              年版間の差分のまとめ（README.md と詳細の TSV）
-```
+| パス | 中身 |
+|---|---|
+| [scripts/fetch.py](scripts/fetch.py) | NLM から `descYYYY.xml` を `raw/` に取得する（サーバーの更新日を見て、変わっていなければ取らない） |
+| [scripts/normalize.py](scripts/normalize.py) | XML → `data/*.tsv` |
+| [scripts/report.py](scripts/report.py) | 2つの版の TSV を比べて `reports/` に差分のまとめを作る |
+| `data/` | 最新の年版の TSV（年版ごとに上書きしてコミットし、タグを付ける） |
+| `reports/` | 年版間の差分のまとめ（README.md と詳細の TSV） |
+| `raw/` | 元の XML（git には入れない） |
+
+スクリプトは Python 3 の標準ライブラリだけで動きます。
 
 `data/` は年版ごとにフォルダを分けず、同じファイルを上書きしています。
 git の履歴そのものが年版ごとの変更記録になるので、たとえば次のように比べられます。
@@ -72,11 +76,17 @@ python3 scripts/normalize.py raw/desc2028.xml data
 python3 scripts/report.py mesh-2027 data --out reports/2027-to-2028
 ```
 
+この README の「年版ごとの差分」の表に1行足してから、コミットしてタグを付けます。
+
 ```bash
-git add data reports && git commit -m "MeSH 2028年版" && git tag mesh-2028
+git add README.md data reports && git commit -m "MeSH 2028年版" && git tag mesh-2028
 ```
 
-そのあと、この README の「現状」の表に1行足します。
+```bash
+git push --follow-tags
+```
+
+push すると GitHub Pages も自動で更新されます。
 
 年の途中で同じ年版のファイルが作り直されることがあります（2026年版は 2026-08-12 に作り直されていました）。
 `fetch.py` を同じ年で実行すると、サーバー上の更新日が変わっていたときだけ取り直します。
