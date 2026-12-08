@@ -271,7 +271,7 @@ def compare(old, new, out):
         f"# MeSH 主標目の変更：{old.year}年版 → {new.year}年版",
         "",
         "出典: U.S. National Library of Medicine（NLM）, Medical Subject Headings（MeSH）。"
-        "NLM とは無関係の非公式の自動集計です。正式な情報は NLM の MeSH（<https://www.nlm.nih.gov/mesh/>）を参照してください。",
+        "NLM とは無関係に個人が作成した集計レポートです。正式な情報は NLM の MeSH（<https://www.nlm.nih.gov/mesh/>）を参照してください。",
         "",
         "| | 旧版 | 新版 |",
         "|---|---|---|",
@@ -283,11 +283,9 @@ def compare(old, new, out):
         "",
         "## 概要",
         "",
-        "項目名をクリックすると、その一覧に移動します。",
-        "",
-        "各一覧の「カテゴリー」は、ツリー番号の中分類（`C10` など）です。記号の意味は"
-        "[カテゴリー一覧](../../categories.md)を見てください。ツリー番号そのものは、各項目の TSV にあります。"
-        "公開ページでは、表の見出しをクリックすると並べ替えられます。",
+        "各一覧の「カテゴリー」は、ツリー番号の中分類（`C10` など）です。詳細は，"
+        "[カテゴリー一覧](../../categories.md)を参照して下さい。フルのツリー番号は、各項目の TSV に含めています。"
+        "表の見出しをクリックすると並べ替えられます。",
         "",
         md_table(["項目", "件数"], [[f"[{label}](#{anchor})", n] for label, n, anchor in summary]),
         "",
