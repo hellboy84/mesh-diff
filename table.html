@@ -29,7 +29,7 @@ title: 差分の一覧
   </span>
 </div>
 <p>見出しをクリックすると全件を並べ替えます（昇順 → 降順 → 元の順）。</p>
-<div style="overflow-x: auto"><table id="tv-table"><thead></thead><tbody></tbody></table></div>
+<div style="overflow-x: auto"><table id="tv-table" data-own-sort><thead></thead><tbody></tbody></table></div>
 <p id="tv-pager2">
   <button type="button" id="tv-prev2">← 前の100件</button>
   <span id="tv-page2"></span>
@@ -56,6 +56,8 @@ title: 差分の一覧
     OldParents: "旧の上位", NewParents: "新の上位", Change: "変更", Term: "用語",
     Added: "追加", Removed: "削除", Table: "表", "Columns...": "内容"
   };
+  // レポートのページと同じく、位置はカテゴリー（中分類）で示し、ツリー番号の列は出さない（TSV にはある）
+  var HIDE = { TreeNumbers: 1, OldTreeNumbers: 1, NewTreeNumbers: 1, MovedToTreeNumbers: 1 };
   var $ = function (id) { return document.getElementById(id); };
   var src = new URLSearchParams(location.search).get("src") || "";
   var m = src.match(/^reports\/((\d{4})-to-(\d{4}))\/([a-z_]+)\.tsv$/);
@@ -141,6 +143,10 @@ title: 差分の一覧
       var n = header.length - 1;
       rows = rows.map(function (r) { return r.slice(0, n).concat([r.slice(n).join(" | ")]); });
     }
+    var keep = [];
+    header.forEach(function (h, i) { if (!HIDE[h]) keep.push(i); });
+    header = keep.map(function (i) { return header[i]; });
+    rows = rows.map(function (r) { return keep.map(function (i) { return r[i] || ""; }); });
     all = rows;
     var tr = document.createElement("tr");
     header.forEach(function (h, i) {

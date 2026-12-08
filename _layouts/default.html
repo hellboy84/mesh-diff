@@ -35,7 +35,8 @@
         var collator = new Intl.Collator("ja", { numeric: true, sensitivity: "base" });
         document.querySelectorAll(".markdown-body table").forEach(function (table) {
           var tbody = table.tBodies[0];
-          if (!tbody || tbody.rows.length < 2) return;
+          // 並べ替えを自分で持つ表（table.html の一覧）は除く
+          if (!tbody || tbody.rows.length < 2 || table.hasAttribute("data-own-sort")) return;
           var original = Array.prototype.slice.call(tbody.rows);
           var heads = table.querySelectorAll("thead th");
           heads.forEach(function (th, col) {
