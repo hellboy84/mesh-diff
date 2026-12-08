@@ -1,14 +1,14 @@
 # MeSH Diff
 
-MeSH（Medical Subject Headings）の主標目ファイル（`descYYYY.xml`）を年ごとに TSV に変換して git で管理し、
-年版のあいだで何が変わったか（追加・削除・名称変更・ツリーの移動・同義語・定義など）を確かめるための個人的な試行です。
+MeSH（Medical Subject Headings）の主標目が、年版のあいだでどう変わったか
+（追加・削除・名称変更・ツリー上の位置・同義語・定義など）を、NLM が配布している XML から集計した一覧です。
 
-- 非公式のプロジェクトです。米国国立医学図書館（NLM）とは無関係で、NLM の承認も受けていません。
-  MeSH の正式な情報源は <https://www.nlm.nih.gov/mesh/> です。
-- `data/` と `reports/` は NLM の MeSH（XML 版）を TSV に変換・集計したもので、元のデータから形式を変えています。
+## 注意
 
-- ページ: <https://hellboy84.github.io/mesh-diff/>
-- リポジトリ: <https://github.com/hellboy84/mesh-diff>
+- 非公式の集計です。米国国立医学図書館（NLM）とは無関係で、NLM の承認も受けていません。
+- プログラムによる自動集計です。正式な変更内容は、下の「公式の情報」で確認してください。
+- 対象は主標目（Descriptor）だけです。副標目（Qualifier）と補助概念（Supplementary Concept）は含みません。
+- NLM の MeSH（XML 版）を TSV に変換・集計したもので、元のデータから形式を変えています。
 
 ## 年版ごとの差分
 
@@ -16,29 +16,61 @@ MeSH（Medical Subject Headings）の主標目ファイル（`descYYYY.xml`）�
 |---|---|---|
 | [2026年版 → 2027年版](reports/2026-to-2027/README.md) | `desc2026.xml`（2026-08-12） | `desc2027.xml`（2026-12-01） |
 
-取り込んだ年版には git のタグ（`mesh-2026`, `mesh-2027`）を付けています。
+## 差分の見方
 
-## ファイル
+各ページの「概要」に件数をまとめ、その下に項目ごとの一覧を載せています。
+一覧の全件と元の値は、各項目の「詳細」の TSV（タブ区切りのテキスト。Excel などで開けます）にあります。
+
+| 項目 | 内容 |
+|---|---|
+| 追加・削除された主標目 | 主標目の ID（DescriptorUI）が新版にだけある・旧版にだけあるもの |
+| 削除された主標目の「行き先」 | 旧版でその主標目に属していた用語が、新版でどの主標目にあるかからの推定 |
+| 名称が変わった主標目 | ID は同じで、名称が変わったもの |
+| ツリー上の位置が変わった主標目 | その主標目自体が新しい位置に置かれた、またはある位置から外れたもの |
+| ツリー番号だけ変わった主標目 | 上位の語の移動や、名称変更による並び替えに連動して、番号や位置の数だけ変わったもの |
+| 同義語が変わった主標目 | 用語（エントリー語）が増えた・減ったもの。名称変更で旧名称が同義語に回ったものも含む |
+| 定義が変わった主標目 | 優先概念のスコープノートが変わったもの |
+| 使える副標目が変わった主標目 | 組み合わせられる副標目（略号：TH = therapy など）が増えた・減ったもの |
+| 関連語が変わった主標目 | See Related が増えた・減ったもの |
+
+## 公式の情報
+
+- MeSH（NLM）: <https://www.nlm.nih.gov/mesh/>
+- MeSH Browser（主標目の検索）: <https://meshb.nlm.nih.gov/>
+- 公式の変更リスト: <https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/newterms/>
+  - `meshnewYYYY.txt`（新しい主標目）、`replaceYYYY.txt`（名称が変わった主標目）
+  - 年版が出たあと、しばらくしてから公開されます（2026年版の分は 2026年1月に公開）。
+- MeSH のダウンロード: <https://www.nlm.nih.gov/databases/download/mesh.html>
+
+---
+
+## 集計の方法（プログラムとデータ）
+
+ここから下は、集計のしかたや手元で再現したい人向けの説明です。
+リポジトリ: <https://github.com/hellboy84/mesh-diff>
+
+NLM の `descYYYY.xml`（1ファイル約300MB）を項目ごとの TSV に分け、年版ごとに git で管理しています。
+`data/` は年版ごとにフォルダを分けず、同じファイルを上書きしてコミットし、タグ（`mesh-2026`, `mesh-2027` …）を付けています。
+git の履歴そのものが年版ごとの変更記録になるので、たとえば次のようにも比べられます。
+
+```bash
+git diff mesh-2026 mesh-2027 -- data/descriptors.tsv
+```
+
+### ファイル
 
 | パス | 中身 |
 |---|---|
 | [scripts/fetch.py](scripts/fetch.py) | NLM から `descYYYY.xml` を `raw/` に取得する（サーバーの更新日を見て、変わっていなければ取らない） |
 | [scripts/normalize.py](scripts/normalize.py) | XML → `data/*.tsv` |
 | [scripts/report.py](scripts/report.py) | 2つの版の TSV を比べて `reports/` に差分のまとめを作る |
-| `data/` | 最新の年版の TSV（年版ごとに上書きしてコミットし、タグを付ける） |
+| `data/` | 最新の年版の TSV |
 | `reports/` | 年版間の差分のまとめ（README.md と詳細の TSV） |
 | `raw/` | 元の XML（git には入れない） |
 
 スクリプトは Python 3 の標準ライブラリだけで動きます。
 
-`data/` は年版ごとにフォルダを分けず、同じファイルを上書きしています。
-git の履歴そのものが年版ごとの変更記録になるので、たとえば次のように比べられます。
-
-```bash
-git diff mesh-2026 mesh-2027 -- data/descriptors.tsv
-```
-
-## data/ の中身
+### data/ の中身
 
 どの TSV も1行目が見出しで、2行目以降を全列の辞書順に並べています（同じ内容なら必ず同じファイルになる）。
 改行・タブ・連続した空白は1つの空白にまとめています。
@@ -60,9 +92,9 @@ git diff mesh-2026 mesh-2027 -- data/descriptors.tsv
 | `notes.tsv` | 注記（Annotation、HistoryNote、PublicMeSHNote、ConsiderAlso、PreviousIndexing など） |
 | `source.json` | 元ファイルの URL・サーバーの最終更新日時と、各表の行数 |
 
-## 新しい年版を取り込む手順
+### 新しい年版を取り込む手順
 
-主標目ファイルの更新は基本的に年1回（12月ごろ）です。例：2028年版を取り込む場合。
+主標目ファイルの更新は基本的に年1回です。例：2028年版を取り込む場合。
 
 ```bash
 python3 scripts/fetch.py 2028
@@ -82,27 +114,5 @@ python3 scripts/report.py mesh-2027 data --out reports/2027-to-2028
 git add README.md data reports && git commit -m "MeSH 2028年版" && git tag mesh-2028
 ```
 
-```bash
-git push --follow-tags
-```
-
-push すると GitHub Pages も自動で更新されます。
-
-年の途中で同じ年版のファイルが作り直されることがあります（2026年版は 2026-08-12 に作り直されていました）。
+年の途中で同じ年版のファイルが作り直されることがあります。
 `fetch.py` を同じ年で実行すると、サーバー上の更新日が変わっていたときだけ取り直します。
-
-## 確かめたこと
-
-2026年版 → 2027年版のレポートについて、次の点を確かめています。
-
-- 追加された主標目 120 件は、2027年版の `DateIntroduced` が 2027 の主標目の数と一致する。
-- MARC 版（`20261201_marc_full2027.bin`）の主標目 ID 31,218 件は、XML 版の ID と完全に一致する。
-
-## 注意
-
-- ツリーの「位置が変わった」は、その主標目自体が新しい位置に置かれた・ある位置から外れたものです。
-  上位の語の移動や名称変更による並び替えに連動して番号だけ変わったものは、`tree_renumbered.tsv` に分けています。
-- 削除された主標目の「行き先」は、旧版でその主標目に属していた用語（TermUI）が新版でどこにあるかからの推定です。
-- 公式の変更リスト（`MESH_FILES/newterms/` の `meshnewYYYY.txt`、`replaceYYYY.txt`）は1月ごろに公開されます。
-  公開されたら答え合わせに使えます。
-- 対象は主標目（desc）だけです。副標目（qual）と補助概念（supp）は扱っていません。

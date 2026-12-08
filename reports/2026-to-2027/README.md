@@ -8,19 +8,26 @@
 | サーバーの最終更新 | Wed, 12 Aug 2026 18:05:02 GMT | Tue, 01 Dec 2026 14:23:22 GMT |
 | 主標目の数 | 31110 | 31218 |
 
+<a id="summary"></a>
+
 ## 概要
+
+項目名をクリックすると、その一覧に移動します。
 
 | 項目 | 件数 |
 |---|---|
-| 追加された主標目 | 120 |
-| 削除された主標目 | 12 |
-| 名称が変わった主標目 | 35 |
-| ツリー上の位置が変わった主標目 | 223 |
-| ツリー番号だけ変わった主標目 | 296 |
-| 同義語が変わった主標目 | 208 |
-| 定義が変わった主標目 | 233 |
-| 使える副標目が変わった主標目 | 15 |
-| 関連語が変わった主標目 | 16 |
+| [追加された主標目](#added) | 120 |
+| [削除された主標目](#deleted) | 12 |
+| [名称が変わった主標目](#renamed) | 35 |
+| [ツリー上の位置が変わった主標目](#tree_moved) | 223 |
+| [ツリー番号だけ変わった主標目](#tree_moved) | 296 |
+| [同義語が変わった主標目](#terms) | 208 |
+| [定義が変わった主標目](#scopenotes) | 233 |
+| [使える副標目が変わった主標目](#qualifiers) | 15 |
+| [関連語が変わった主標目](#related) | 16 |
+| [その他の項目の変更（追加・削除された行の数）](#other_changes) | 2371 |
+
+<a id="added"></a>
 
 ## 追加された主標目
 
@@ -149,6 +156,10 @@
 | D000099527 | Evidence Synthesis as Topic | E05.318.370.346, E05.581.500.451, N05.715.360.325.410, N06.850.520.445.346 | Works about methods that combine data and insights from multiple sources to summarize existing literature and support in… |
 | D000099529 | Traditional Birth Attendants | M01.526.485.876, N02.360.834 | Persons who assists MOTHERS during CHILDBIRTH and initially acquired skills by delivering babies themselves, or through … |
 
+[↑ 概要に戻る](#summary)
+
+<a id="deleted"></a>
+
 ## 削除された主標目
 
 詳細: [deleted.tsv](deleted.tsv)
@@ -169,6 +180,10 @@
 | D031045 | Rollinia | B01.875.800.575.912.250.065.968 | Annona (D031041) |
 | D031181 | Cnicus | B01.875.800.575.912.250.100.241 | Cirsium (D031180) |
 | D049917 | Dipsacaceae | B01.875.800.575.912.250.328.875 | Caprifoliaceae (D027922) |
+
+[↑ 概要に戻る](#summary)
+
+<a id="renamed"></a>
 
 ## 名称が変わった主標目
 
@@ -211,6 +226,10 @@
 | D056486 | Chemical and Drug Induced Liver Injury | Hepatotoxicity |
 | D056487 | Chemical and Drug Induced Liver Injury, Chronic | Chronic Hepatotoxicity |
 | D065626 | Non-alcoholic Fatty Liver Disease | Metabolic Dysfunction-Associated Steatotic Liver Disease |
+
+[↑ 概要に戻る](#summary)
+
+<a id="tree_moved"></a>
 
 ## ツリー上の位置が変わった主標目
 
@@ -444,6 +463,10 @@
 | D065886 | Neurodevelopmental Disorders | Mental Disorders | Nervous System Diseases |
 | D066126 | Cardiotoxicity | Drug-Related Side Effects and Adverse Reactions; Heart Diseases; Pathologic Processes; Radiation Injuries | Drug-Related Side Effects and Adverse Reactions; Heart Diseases; Pathologic Processes; Poisoning; Radiation Injuries |
 
+[↑ 概要に戻る](#summary)
+
+<a id="terms"></a>
+
 ## 同義語（エントリー語）が変わった主標目
 
 詳細: [terms.tsv](terms.tsv)
@@ -660,6 +683,10 @@
 | D066126 | Cardiotoxicity | Cardiotoxic Effects; Toxic Cardiomyopathy |  |
 | D066289 | Data Curation | Biocuration; Biocurations |  |
 | D066330 | Printing, Three-Dimensional | Additive Manufacturing |  |
+
+[↑ 概要に戻る](#summary)
+
+<a id="scopenotes"></a>
 
 ## 定義（優先概念のスコープノート）が変わった主標目
 
@@ -901,6 +928,10 @@
 | D065626 | Metabolic Dysfunction-Associated Steatotic Liver Disease | 変更 | Hepatic steatosis that meets at least one cardiometabolic criterium, but no other causes of steatosis are present, inclu… |
 | D065886 | Neurodevelopmental Disorders | 変更 | Neurological conditions with onset in infancy, childhood, or adolescence, characterized by developmental deficits that i… |
 
+[↑ 概要に戻る](#summary)
+
+<a id="qualifiers"></a>
+
 ## 使える副標目が変わった主標目
 
 詳細: [qualifiers.tsv](qualifiers.tsv)
@@ -925,6 +956,10 @@
 | D055354 | Exosomes | TU |  |
 | D066291 | Psychiatry in Literature | HI |  |
 
+[↑ 概要に戻る](#summary)
+
+<a id="related"></a>
+
 ## 関連語（See Related）が変わった主標目
 
 詳細: [related.tsv](related.tsv)
@@ -948,6 +983,10 @@
 | D057567 | Memory, Long-Term |  | Long Short Term Memory |
 | D059037 | Doulas | Traditional Birth Attendants |  |
 
+[↑ 概要に戻る](#summary)
+
+<a id="other_changes"></a>
+
 ## その他の項目の変更（行数）
 
 詳細: [other_changes.tsv](other_changes.tsv)
@@ -960,3 +999,5 @@
 | notes | 799 | 383 |
 | pharm_actions | 2 | 0 |
 | registry_numbers | 207 | 128 |
+
+[↑ 概要に戻る](#summary)
