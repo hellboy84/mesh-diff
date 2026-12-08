@@ -2,15 +2,14 @@
 
 [← トップに戻る](README.md)
 
-MeSH の主標目は、ツリー番号（例: `C10.228.662`）で分野の階層に置かれています。
-番号の先頭のアルファベット1文字が**大分類**（16個）、アルファベットと数字2桁（例: `C10`）が**中分類**です。
-差分のページの「カテゴリー」列は、この中分類の記号です。
-1つの主標目が複数の位置に置かれることがあり、そのときは複数のカテゴリーを持ちます。どれが主ということはありません。
+MeSH の主標目のツリー番号（例: `C10.228.662`）をカテゴリーレベルで一覧にしたものです。
+先頭のアルファベット1文字が**大分類**（16個）、アルファベットと数字2桁（例: `C10`）が**中分類**です。
+1つの主標目に複数のカテゴリがつくことがあります。
 
 - 英語名は 2027年版の MeSH のものです。日本語は、このサイトの作成者が付けた参考訳（非公式）です。特定の辞書や対訳表にはもとづいていません。
-- 中分類の記号には欠番があります（例: C02、C03、C13 は使われていません）。
 - 中分類の名前が変わることもあります。2027年版では A12 が Fluids and Secretions から Body Substances に変わりました。
-- 公式の説明: [MeSH Tree Structures](https://www.nlm.nih.gov/mesh/intro_trees.html)、ツリーをたどって見る: [MeSH Browser の Tree View](https://meshb.nlm.nih.gov/treeView)
+- 公式の説明: [MeSH Tree Structures](https://www.nlm.nih.gov/mesh/intro_trees.html)
+- ツリーをたどって見る: [MeSH Browser の Tree View](https://meshb.nlm.nih.gov/treeView)
 
 <a id="top-level"></a>
 
