@@ -1,4 +1,4 @@
-{% comment %}GitHub Pages の Primer テーマ（pages-themes/primer）の _layouts/default.html をもとに、フッターだけ変更{% endcomment %}<!DOCTYPE html>
+{% comment %}GitHub Pages の Primer テーマ（pages-themes/primer）の _layouts/default.html をもとに、フッターを変え、表の並べ替えを追加{% endcomment %}<!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang | default: "en-US" }}">
   <head>
     <meta charset="UTF-8">
@@ -23,5 +23,43 @@
     </div>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
     <script>anchors.add();</script>
+    <style>
+      .markdown-body th.sortable { cursor: pointer; user-select: none; white-space: nowrap; }
+      .markdown-body th.sortable::after { content: " ↕"; color: #bbb; }
+      .markdown-body th.sortable[aria-sort="ascending"]::after { content: " ▲"; color: inherit; }
+      .markdown-body th.sortable[aria-sort="descending"]::after { content: " ▼"; color: inherit; }
+    </style>
+    <script>
+      // 表の見出しをクリックすると並べ替える（昇順 → 降順 → 元の順）
+      (function () {
+        var collator = new Intl.Collator("ja", { numeric: true, sensitivity: "base" });
+        document.querySelectorAll(".markdown-body table").forEach(function (table) {
+          var tbody = table.tBodies[0];
+          if (!tbody || tbody.rows.length < 2) return;
+          var original = Array.prototype.slice.call(tbody.rows);
+          var heads = table.querySelectorAll("thead th");
+          heads.forEach(function (th, col) {
+            th.classList.add("sortable");
+            th.title = "クリックで並べ替え";
+            th.addEventListener("click", function () {
+              var next = { none: "ascending", ascending: "descending", descending: "none" }[th.getAttribute("aria-sort") || "none"];
+              heads.forEach(function (h) { h.removeAttribute("aria-sort"); });
+              var rows = original.slice();
+              if (next !== "none") {
+                th.setAttribute("aria-sort", next);
+                var dir = next === "ascending" ? 1 : -1;
+                rows.sort(function (a, b) {
+                  var x = a.cells[col] ? a.cells[col].textContent.trim() : "";
+                  var y = b.cells[col] ? b.cells[col].textContent.trim() : "";
+                  if (!x || !y) return (!x) - (!y);  // 空欄はいつも最後
+                  return dir * collator.compare(x, y);
+                });
+              }
+              rows.forEach(function (r) { tbody.appendChild(r); });
+            });
+          });
+        });
+      })();
+    </script>
   </body>
 </html>

@@ -1,36 +1,36 @@
-DescriptorUI	OldName	NewName
-D000074099	Equivalence Trials as Topic	Equivalence Trials
-D000075522	Adaptive Clinical Trials as Topic	Adaptive Clinical Trials
-D000087302	Bias, Implicit	Implicit Bias
-D000095485	Bulk Drugs	Active Pharmaceutical Ingredients
-D000099110	Immunoediting, Cancer	Cancer Immunoediting
-D000099142	Radioembolization, Therapeutic	Therapeutic Radioembolization
-D002043	Bunyaviridae	Peribunyaviridae
-D003226	Congresses as Topic	Conference Proceedings as Topic
-D005234	Fatty Liver	Steatotic Liver Disease
-D005235	Fatty Liver, Alcoholic	Alcohol-Associated Hepatic Steatosis
-D005441	Fluids and Secretions	Body Substances
-D005553	Forensic Dentistry	Forensic Odontology
-D006248	Harringtonines	Cephalotaxine Alkaloids
-D006519	Hepatitis, Alcoholic	Alcohol-Associated Hepatitis
-D006623	von Hippel-Lindau Disease	von Hippel-Lindau Syndrome
-D006818	Hyalin	Hyalinization
-D006979	Hyperthermia, Induced	Hyperthermia Therapy
-D007910	Lenses, Intraocular	Intraocular Lenses
-D008104	Liver Cirrhosis, Alcoholic	Alcohol-Associated Liver Cirrhosis
-D008108	Liver Diseases, Alcoholic	Alcohol-Associated Liver Diseases
-D009378	Neoplasms, Multiple Primary	Multiple Primary Neoplasms
-D011085	Polycystic Ovary Syndrome	Polyendocrine Metabolic Ovarian Syndrome
-D013192	Staff Development	Personnel Development
-D014189	Transsexualism	Transgender Identity
-D015615	Cystic Adenomatoid Malformation of Lung, Congenital	Congenital Pulmonary Airway Malformation
-D017630	Connexins	Gap Junction Proteins
-D018193	Neoplasms, Complex and Mixed	Complex and Mixed Neoplasms
-D019654	Lens Implantation, Intraocular	Intraocular Lens Implantation
-D019957	Motor Skills Disorders	Developmental Motor Disorders
-D027542	Rosmarinus	Salvia rosmarinus
-D050130	Oncolytic Virotherapy	Oncolytic Therapy
-D055826	Afghan Campaign 2001-	Afghan Campaign, 2001-2021
-D056486	Chemical and Drug Induced Liver Injury	Hepatotoxicity
-D056487	Chemical and Drug Induced Liver Injury, Chronic	Chronic Hepatotoxicity
-D065626	Non-alcoholic Fatty Liver Disease	Metabolic Dysfunction-Associated Steatotic Liver Disease
+DescriptorUI	OldName	NewName	Categories	TreeNumbers
+D000074099	Equivalence Trials as Topic	Equivalence Trials	E05, N05, N06	E05.318.372.250.250.365.500.250, N05.715.360.330.250.250.365.500.250, N06.850.520.450.250.250.365.500.250
+D000075522	Adaptive Clinical Trials as Topic	Adaptive Clinical Trials	E05, N05, N06	E05.318.372.250.250.100, N05.715.360.330.250.250.100, N06.850.520.450.250.250.100
+D000087302	Bias, Implicit	Implicit Bias	F01	F01.145.813.550.281
+D000095485	Bulk Drugs	Active Pharmaceutical Ingredients	D26	D26.025
+D000099110	Immunoediting, Cancer	Cancer Immunoediting	G12	G12.485
+D000099142	Radioembolization, Therapeutic	Therapeutic Radioembolization	E02	E02.520.360.363, E02.926.500.363
+D002043	Bunyaviridae	Peribunyaviridae	B04	B04.820.480.750
+D003226	Congresses as Topic	Conference Proceedings as Topic	L01, N03	L01.462.500.682.366, N03.540.204
+D005234	Fatty Liver	Steatotic Liver Disease	C06	C06.552.241
+D005235	Fatty Liver, Alcoholic	Alcohol-Associated Hepatic Steatosis	C06, C25	C06.552.241.390, C06.552.645.390, C25.775.100.087.645.390
+D005441	Fluids and Secretions	Body Substances	A12	A12
+D005553	Forensic Dentistry	Forensic Odontology	H02, I01	H02.163.285, I01.198.780.875
+D006248	Harringtonines	Cephalotaxine Alkaloids	D03	D03.132.420, D03.633.100.079.533, D03.633.400.624
+D006519	Hepatitis, Alcoholic	Alcohol-Associated Hepatitis	C06, C25	C06.552.380.290, C06.552.645.490, C25.775.100.087.645.470
+D006623	von Hippel-Lindau Disease	von Hippel-Lindau Syndrome	C10, C14, C16	C10.562.925, C14.907.077.925, C16.131.077.245.750, C16.320.184.750
+D006818	Hyalin	Hyalinization	C23	C23.550.418
+D006979	Hyperthermia, Induced	Hyperthermia Therapy	E02	E02.565
+D007910	Lenses, Intraocular	Intraocular Lenses	E07	E07.632.500.460, E07.695.460
+D008104	Liver Cirrhosis, Alcoholic	Alcohol-Associated Liver Cirrhosis	C06, C23, C25	C06.552.610.380, C06.552.645.590, C23.550.355.412.380, C25.775.100.087.645.550
+D008108	Liver Diseases, Alcoholic	Alcohol-Associated Liver Diseases	C06, C25	C06.552.645, C25.775.100.087.645
+D009378	Neoplasms, Multiple Primary	Multiple Primary Neoplasms	C04	C04.651
+D011085	Polycystic Ovary Syndrome	Polyendocrine Metabolic Ovarian Syndrome	C12, C18, C19	C12.050.351.500.056.630.739, C12.100.250.056.630.739, C18.452.781, C19.391.630.739
+D013192	Staff Development	Personnel Development	I02, N04	I02.574.700, N04.452.677.822
+D014189	Transsexualism	Transgender Identity	F01, F02	F01.145.802.975.750, F02.739.794.793.200.500
+D015615	Cystic Adenomatoid Malformation of Lung, Congenital	Congenital Pulmonary Airway Malformation	C08, C16	C08.381.150, C08.695.290, C16.131.740.290
+D017630	Connexins	Gap Junction Proteins	D12	D12.776.157.530.350, D12.776.543.585.250
+D018193	Neoplasms, Complex and Mixed	Complex and Mixed Neoplasms	C04	C04.557.435
+D019654	Lens Implantation, Intraocular	Intraocular Lens Implantation	E04	E04.540.825.600
+D019957	Motor Skills Disorders	Developmental Motor Disorders	C10	C10.580.098
+D027542	Rosmarinus	Salvia rosmarinus	B01	B01.875.800.575.912.250.583.520.922.771
+D050130	Oncolytic Virotherapy	Oncolytic Therapy	E02	E02.095.601
+D055826	Afghan Campaign 2001-	Afghan Campaign, 2001-2021	I01, K01	I01.880.735.950.250.094, K01.400.504.984.124
+D056486	Chemical and Drug Induced Liver Injury	Hepatotoxicity	C06, C25, C26, G01, N06	C06.552.100, C25.100.562, C25.723.260, C26.733.599, G01.750.748.500.599, N06.850.460.350.850.500.254, N06.850.810.300.360.254
+D056487	Chemical and Drug Induced Liver Injury, Chronic	Chronic Hepatotoxicity	C06, C23, C25	C06.552.100.200, C23.550.291.500.266, C25.100.562.200, C25.723.260.200
+D065626	Non-alcoholic Fatty Liver Disease	Metabolic Dysfunction-Associated Steatotic Liver Disease	C06	C06.552.241.519

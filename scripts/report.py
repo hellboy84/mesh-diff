@@ -91,6 +91,13 @@ class Edition:
     def main_scope(self, ui):
         return self.scope.get((ui, self.pref_concept.get(ui)), "")
 
+    def tree_str(self, ui):
+        return ", ".join(sorted(self.trees.get(ui, [])))
+
+    def cats(self, *uis):
+        """ツリー番号の中分類（A01 など）を重複なしで並べたもの。"""
+        return ", ".join(sorted({tn[:3] for u in uis for tn in self.trees.get(u, [])}))
+
 
 # ---------- 出力 ----------
 
@@ -128,10 +135,10 @@ def compare(old, new, out):
     sections, summary = [], []
 
     # 追加
-    rows = [[u, new.name[u], ", ".join(sorted(new.trees[u])), new.main_scope(u)] for u in added]
-    write_tsv(out / "added.tsv", ["DescriptorUI", "Name", "TreeNumbers", "ScopeNote"], rows)
+    rows = [[u, new.name[u], new.cats(u), new.tree_str(u), new.main_scope(u)] for u in added]
+    write_tsv(out / "added.tsv", ["DescriptorUI", "Name", "Categories", "TreeNumbers", "ScopeNote"], rows)
     sections.append(("追加された主標目", "added.tsv",
-                     md_table(["UI", "名称", "ツリー番号", "定義"], [r[:3] + [short(r[3])] for r in rows])))
+                     md_table(["UI", "名称", "カテゴリー", "定義"], [r[:3] + [short(r[4])] for r in rows])))
     summary.append(("追加された主標目", len(rows), "added"))
 
     # 削除（旧版の用語が新版のどの主標目に移ったかで行き先を推定）
@@ -139,17 +146,22 @@ def compare(old, new, out):
     for u in deleted:
         dest = sorted({new.term_owner[t] for t in old.term_ids[u] if t in new.term_owner})
         where = "; ".join(f"{new.name[d]} ({d})" for d in dest) or "不明（補助概念に移った可能性）"
-        rows.append([u, old.name[u], ", ".join(sorted(old.trees[u])), where])
-    write_tsv(out / "deleted.tsv", ["DescriptorUI", "OldName", "OldTreeNumbers", "MovedTo"], rows)
+        rows.append([u, old.name[u], old.cats(u), where, new.cats(*dest),
+                     old.tree_str(u), "; ".join(new.tree_str(d) for d in dest)])
+    write_tsv(out / "deleted.tsv", ["DescriptorUI", "OldName", "OldCategories", "MovedTo", "MovedToCategories",
+                                    "OldTreeNumbers", "MovedToTreeNumbers"], rows)
     sections.append(("削除された主標目", "deleted.tsv",
                      "行き先は、旧版でその主標目に属していた用語（TermUI）が新版でどの主標目にあるかから推定しています。\n\n"
-                     + md_table(["UI", "旧名称", "旧ツリー番号", "行き先（推定）"], rows)))
+                     + md_table(["UI", "旧名称", "旧カテゴリー", "行き先（推定）", "行き先のカテゴリー"],
+                                [r[:5] for r in rows])))
     summary.append(("削除された主標目", len(rows), "deleted"))
 
     # 名称変更
-    rows = [[u, old.name[u], new.name[u]] for u in common if old.name[u] != new.name[u]]
-    write_tsv(out / "renamed.tsv", ["DescriptorUI", "OldName", "NewName"], rows)
-    sections.append(("名称が変わった主標目", "renamed.tsv", md_table(["UI", "旧名称", "新名称"], rows)))
+    rows = [[u, old.name[u], new.name[u], new.cats(u), new.tree_str(u)]
+            for u in common if old.name[u] != new.name[u]]
+    write_tsv(out / "renamed.tsv", ["DescriptorUI", "OldName", "NewName", "Categories", "TreeNumbers"], rows)
+    sections.append(("名称が変わった主標目", "renamed.tsv",
+                     md_table(["UI", "旧名称", "新名称", "カテゴリー"], [r[:4] for r in rows])))
     summary.append(("名称が変わった主標目", len(rows), "renamed"))
 
     # ツリー：上位の主標目が変わったもの（移動）と、番号だけ変わったもの
@@ -165,20 +177,23 @@ def compare(old, new, out):
         direct = op != np_ or any(
             oc[q] != nc[q] and old.n_locations(q) == new.n_locations(q) for q in op & np_)
         if direct:
-            moved.append([u, new.name[u],
+            moved.append([u, new.name[u], old.cats(u), new.cats(u),
                           "; ".join(sorted(old.label(p) for p in op)),
                           "; ".join(sorted(new.label(p) for p in np_)),
                           ", ".join(ot), ", ".join(nt)])
         else:
-            renum.append([u, new.name[u], ", ".join(ot), ", ".join(nt)])
+            renum.append([u, new.name[u], old.cats(u), new.cats(u), ", ".join(ot), ", ".join(nt)])
     write_tsv(out / "tree_moved.tsv",
-              ["DescriptorUI", "Name", "OldParents", "NewParents", "OldTreeNumbers", "NewTreeNumbers"], moved)
-    write_tsv(out / "tree_renumbered.tsv", ["DescriptorUI", "Name", "OldTreeNumbers", "NewTreeNumbers"], renum)
+              ["DescriptorUI", "Name", "OldCategories", "NewCategories", "OldParents", "NewParents",
+               "OldTreeNumbers", "NewTreeNumbers"], moved)
+    write_tsv(out / "tree_renumbered.tsv",
+              ["DescriptorUI", "Name", "OldCategories", "NewCategories", "OldTreeNumbers", "NewTreeNumbers"], renum)
     sections.append(("ツリー上の位置が変わった主標目", "tree_moved.tsv",
                      "その主標目自体が新しい位置に置かれた、またはある位置から外れたものです。"
                      f"上位の語の移動や名称変更による並び替えに連動して、番号や位置の数だけ変わったもの {len(renum)} 件は "
                      "[tree_renumbered.tsv](tree_renumbered.tsv) にあります。\n\n"
-                     + md_table(["UI", "名称", "旧の上位", "新の上位"], [r[:4] for r in moved])))
+                     + md_table(["UI", "名称", "旧カテゴリー", "新カテゴリー", "旧の上位", "新の上位"],
+                                [r[:6] for r in moved])))
     summary.append(("ツリー上の位置が変わった主標目", len(moved), "tree_moved"))
     summary.append(("ツリー番号だけ変わった主標目", len(renum), "tree_moved"))
 
@@ -189,13 +204,14 @@ def compare(old, new, out):
         d = sorted(old.terms[u] - new.terms[u])
         if not (a or d):
             continue
-        rows += [[u, new.name[u], "+", t] for t in a] + [[u, new.name[u], "-", t] for t in d]
-        md_rows.append([u, new.name[u], "; ".join(a), "; ".join(d)])
+        c = new.cats(u)
+        rows += [[u, new.name[u], c, "+", t] for t in a] + [[u, new.name[u], c, "-", t] for t in d]
+        md_rows.append([u, new.name[u], c, "; ".join(a), "; ".join(d)])
         n_add, n_del = n_add + len(a), n_del + len(d)
-    write_tsv(out / "terms.tsv", ["DescriptorUI", "Name", "Change", "Term"], rows)
+    write_tsv(out / "terms.tsv", ["DescriptorUI", "Name", "Categories", "Change", "Term"], rows)
     sections.append(("同義語（エントリー語）が変わった主標目", "terms.tsv",
                      f"追加 {n_add} 語、削除 {n_del} 語。名称変更で旧名称が同義語に回ったものも含みます。\n\n"
-                     + md_table(["UI", "名称", "追加", "削除"], md_rows)))
+                     + md_table(["UI", "名称", "カテゴリー", "追加", "削除"], md_rows)))
     summary.append(("同義語が変わった主標目", len(md_rows), "terms"))
 
     # 定義（スコープノート）
@@ -204,10 +220,12 @@ def compare(old, new, out):
         o, n = old.main_scope(u), new.main_scope(u)
         if o != n:
             kind = "追加" if not o else "削除" if not n else "変更"
-            rows.append([u, new.name[u], kind, o, n])
-    write_tsv(out / "scopenotes.tsv", ["DescriptorUI", "Name", "Change", "OldScopeNote", "NewScopeNote"], rows)
+            rows.append([u, new.name[u], new.cats(u), kind, o, n])
+    write_tsv(out / "scopenotes.tsv",
+              ["DescriptorUI", "Name", "Categories", "Change", "OldScopeNote", "NewScopeNote"], rows)
     sections.append(("定義（優先概念のスコープノート）が変わった主標目", "scopenotes.tsv",
-                     md_table(["UI", "名称", "種類", "新しい定義"], [[r[0], r[1], r[2], short(r[4])] for r in rows])))
+                     md_table(["UI", "名称", "カテゴリー", "種類", "新しい定義"],
+                              [r[:4] + [short(r[5])] for r in rows])))
     summary.append(("定義が変わった主標目", len(rows), "scopenotes"))
 
     # 使える副標目
@@ -215,11 +233,11 @@ def compare(old, new, out):
     for u in common:
         a, d = new.quals.get(u, set()) - old.quals.get(u, set()), old.quals.get(u, set()) - new.quals.get(u, set())
         if a or d:
-            rows.append([u, new.name[u], ",".join(sorted(a)), ",".join(sorted(d))])
-    write_tsv(out / "qualifiers.tsv", ["DescriptorUI", "Name", "Added", "Removed"], rows)
+            rows.append([u, new.name[u], new.cats(u), ",".join(sorted(a)), ",".join(sorted(d))])
+    write_tsv(out / "qualifiers.tsv", ["DescriptorUI", "Name", "Categories", "Added", "Removed"], rows)
     sections.append(("使える副標目が変わった主標目", "qualifiers.tsv",
                      "副標目は2文字の略号（TH = therapy など）です。\n\n"
-                     + md_table(["UI", "名称", "追加", "削除"], rows)))
+                     + md_table(["UI", "名称", "カテゴリー", "追加", "削除"], rows)))
     summary.append(("使える副標目が変わった主標目", len(rows), "qualifiers"))
 
     # 関連語
@@ -227,11 +245,11 @@ def compare(old, new, out):
     for u in common:
         a, d = new.related[u] - old.related[u], old.related[u] - new.related[u]
         if a or d:
-            rows.append([u, new.name[u], "; ".join(sorted(new.label(x) for x in a)),
+            rows.append([u, new.name[u], new.cats(u), "; ".join(sorted(new.label(x) for x in a)),
                          "; ".join(sorted(old.label(x) for x in d))])
-    write_tsv(out / "related.tsv", ["DescriptorUI", "Name", "Added", "Removed"], rows)
+    write_tsv(out / "related.tsv", ["DescriptorUI", "Name", "Categories", "Added", "Removed"], rows)
     sections.append(("関連語（See Related）が変わった主標目", "related.tsv",
-                     md_table(["UI", "名称", "追加", "削除"], rows)))
+                     md_table(["UI", "名称", "カテゴリー", "追加", "削除"], rows)))
     summary.append(("関連語が変わった主標目", len(rows), "related"))
 
     # その他の表は行単位の差分だけ出す
@@ -266,6 +284,10 @@ def compare(old, new, out):
         "## 概要",
         "",
         "項目名をクリックすると、その一覧に移動します。",
+        "",
+        "各一覧の「カテゴリー」は、ツリー番号の中分類（`C10` など）です。記号の意味は"
+        "[カテゴリー一覧](../../categories.md)を見てください。ツリー番号そのものは、各項目の TSV にあります。"
+        "公開ページでは、表の見出しをクリックすると並べ替えられます。",
         "",
         md_table(["項目", "件数"], [[f"[{label}](#{anchor})", n] for label, n, anchor in summary]),
         "",

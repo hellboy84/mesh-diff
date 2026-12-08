@@ -1,17 +1,17 @@
-DescriptorUI	Name	Added	Removed
-D000095583	Continuous Glucose Monitoring	Continuous Glucose Monitoring Device	
-D004856	Postural Balance	Stabilometry	
-D006319	Hearing Loss, Sensorineural	Hearing Loss, Sudden	
-D007486	Ipecac	Psychotria	Cephaelis
-D008570	Memory, Short-Term		Long Short Term Memory
-D008575	Meniere Disease		Endolymphatic Hydrops
-D008880	Midwifery	Traditional Birth Attendants	
-D009462	Neurology	Neurosciences	
-D010038	Otorhinolaryngologic Diseases	Otolaryngologists; Otorhinolaryngologic Surgical Procedures	Ear Diseases; Laryngeal Diseases; Nose Diseases; Pharyngeal Diseases
-D011187	Posture	Stabilometry	
-D012890	Sleep	Sleep-Wake Cycle	
-D014851	Wakefulness	Sleep-Wake Cycle	
-D018159	Endolymphatic Hydrops		Meniere Disease
-D032069	Psychotria	Ipecac	
-D057567	Memory, Long-Term		Long Short Term Memory
-D059037	Doulas	Traditional Birth Attendants	
+DescriptorUI	Name	Categories	Added	Removed
+D000095583	Continuous Glucose Monitoring	E01, E05	Continuous Glucose Monitoring Device	
+D004856	Postural Balance	F02, G07, G11	Stabilometry	
+D006319	Hearing Loss, Sensorineural	C09, C10, C23	Hearing Loss, Sudden	
+D007486	Ipecac	D20	Psychotria	Cephaelis
+D008570	Memory, Short-Term	F02		Long Short Term Memory
+D008575	Meniere Disease	C09		Endolymphatic Hydrops
+D008880	Midwifery	H02	Traditional Birth Attendants	
+D009462	Neurology	H02	Neurosciences	
+D010038	Otorhinolaryngologic Diseases	C09	Otolaryngologists; Otorhinolaryngologic Surgical Procedures	Ear Diseases; Laryngeal Diseases; Nose Diseases; Pharyngeal Diseases
+D011187	Posture	G11	Stabilometry	
+D012890	Sleep	F02, G11	Sleep-Wake Cycle	
+D014851	Wakefulness	F02, G11	Sleep-Wake Cycle	
+D018159	Endolymphatic Hydrops	C09		Meniere Disease
+D032069	Psychotria	B01	Ipecac	
+D057567	Memory, Long-Term	F02		Long Short Term Memory
+D059037	Doulas	M01, N02	Traditional Birth Attendants	

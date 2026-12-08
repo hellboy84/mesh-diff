@@ -1,16 +1,16 @@
-DescriptorUI	Name	Added	Removed
-D000092965	Food, Processed	AE,AN,MI,PO,PS,RE,SD,TO,VI	ES,MT
-D000099125	Lip Augmentation	MT	
-D003241	Consanguinity	EP,ES,GE,HI,LJ,PX,SN,VE	
-D004617	Embolism		PC
-D011839	Radiation, Ionizing	AE,HI,TU	
-D013923	Thromboembolism		PC
-D013927	Thrombosis		PC
-D014965	X-Rays	CL,HI	
-D016604	Aflatoxin B1		PO
-D016607	Aflatoxin M1		PH,PO
-D047495	PPAR gamma		AG
-D050796	STAT3 Transcription Factor		AI
-D053657	Platelet-Rich Plasma	TU	
-D055354	Exosomes	TU	
-D066291	Psychiatry in Literature	HI	
+DescriptorUI	Name	Categories	Added	Removed
+D000092965	Food, Processed	G07, J02	AE,AN,MI,PO,PS,RE,SD,TO,VI	ES,MT
+D000099125	Lip Augmentation	E02	MT	
+D003241	Consanguinity	G05	EP,ES,GE,HI,LJ,PX,SN,VE	
+D004617	Embolism	C14		PC
+D011839	Radiation, Ionizing	G01	AE,HI,TU	
+D013923	Thromboembolism	C14		PC
+D013927	Thrombosis	C14		PC
+D014965	X-Rays	G01	CL,HI	
+D016604	Aflatoxin B1	D03, D23		PO
+D016607	Aflatoxin M1	D03, D23		PH,PO
+D047495	PPAR gamma	D12		AG
+D050796	STAT3 Transcription Factor	D12		AI
+D053657	Platelet-Rich Plasma	A12, A15	TU	
+D055354	Exosomes	A11	TU	
+D066291	Psychiatry in Literature	K01	HI	
