@@ -42,6 +42,23 @@ MeSH（Medical Subject Headings）の主標目が、年版のあいだでどう�
   - 年版が出たあと、しばらくしてから公開されます（2026年版の分は 2026年1月に公開）。
 - MeSH のダウンロード: <https://www.nlm.nih.gov/databases/download/mesh.html>
 
+## データの出典と利用条件
+
+- 出典: U.S. National Library of Medicine（NLM）, Medical Subject Headings（MeSH）
+- MeSH は NLM が無償で提供しているデータで、NLM の利用条件
+  （[National Library of Medicine Terms and Conditions MeSH](https://www.nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)）
+  のもとで、利用・再配布できます。条件は次のとおりです。
+  - NLM がデータの出典であることを、はっきり分かるように示すこと
+  - NLM が推奨・承認しているように見せないこと
+  - 再配布する場合は、最新版を保つか、最新のデータではない可能性があることや使っている MeSH の版を、はっきり分かるように示すこと
+- このサイトはこの条件に沿って、出典と、非公式であること、使った年版（ファイル名とサーバー上の最終更新日）を示しています。
+  ここにある差分のまとめや TSV を再利用する場合も、この NLM の利用条件に従ってください。
+
+## ライセンス
+
+- プログラム（`scripts/`）は [CC0 1.0](LICENSE)（パブリックドメイン）です。自由に使い、改変・再配布できます。
+- `data/` と `reports/` は MeSH を変換・集計したもので、CC0 の対象外です。上の NLM の利用条件に従います。
+
 ---
 
 ## 集計の方法（プログラムとデータ）
@@ -67,6 +84,7 @@ git diff mesh-2026 mesh-2027 -- data/descriptors.tsv
 | `data/` | 最新の年版の TSV |
 | `reports/` | 年版間の差分のまとめ（README.md と詳細の TSV） |
 | `raw/` | 元の XML（git には入れない） |
+| [LICENSE](LICENSE) | プログラムのライセンス（CC0 1.0） |
 
 スクリプトは Python 3 の標準ライブラリだけで動きます。
 

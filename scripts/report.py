@@ -252,7 +252,8 @@ def compare(old, new, out):
     head = [
         f"# MeSH 主標目の変更：{old.year}年版 → {new.year}年版",
         "",
-        "非公式の自動集計です。正式な情報は NLM の MeSH（<https://www.nlm.nih.gov/mesh/>）を参照してください。",
+        "出典: U.S. National Library of Medicine（NLM）, Medical Subject Headings（MeSH）。"
+        "NLM とは無関係の非公式の自動集計です。正式な情報は NLM の MeSH（<https://www.nlm.nih.gov/mesh/>）を参照してください。",
         "",
         "| | 旧版 | 新版 |",
         "|---|---|---|",
