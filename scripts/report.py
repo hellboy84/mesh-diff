@@ -69,7 +69,7 @@ class Edition:
         self.src = src
 
     def parent_counts(self, ui):
-        """すぐ上の主標目ごとに、その下に置かれている位置の数（トップレベルはカテゴリ記号 [C] など）。"""
+        """すぐ上の主標目ごとに、その下に置かれている位置の数（トップレベルはカテゴリー記号 [C] など）。"""
         out = defaultdict(int)
         for tn in self.trees.get(ui, []):
             if "." in tn:
