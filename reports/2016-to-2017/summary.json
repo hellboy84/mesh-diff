@@ -1,0 +1,26 @@
+{
+  "old": {
+    "year": 2016,
+    "file": "desc2016.xml",
+    "last_modified": "Mon, 18 Jul 2016 05:36:20 GMT",
+    "descriptors": 27885
+  },
+  "new": {
+    "year": 2017,
+    "file": "desc2017.xml",
+    "last_modified": "Mon, 17 Jul 2017 05:33:05 GMT",
+    "descriptors": 28472
+  },
+  "counts": {
+    "added": 629,
+    "deleted": 42,
+    "renamed": 35,
+    "tree_moved": 733,
+    "tree_renumbered": 2653,
+    "terms": 1817,
+    "scopenotes": 753,
+    "qualifiers": 6497,
+    "related": 148,
+    "other_changes": 7214
+  }
+}

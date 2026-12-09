@@ -230,6 +230,12 @@ def compare(old, new, out):
     write_tsv(out / "other_changes.tsv", ["Table", "Change", "Columns..."], rows)
     summary.append(("その他の項目の変更（追加・削除された行の数）", len(rows), "other_changes.tsv"))
 
+    # 件数のまとめ（変遷のグラフ scripts/trend.py が読む）
+    def ed(e):
+        return {"year": int(e.year), "file": e.info.get("file"), "last_modified": e.info.get("last_modified"),
+                "descriptors": len(e.name)}
+    info = {"old": ed(old), "new": ed(new), "counts": {tsv.removesuffix(".tsv"): n for _, n, tsv in summary}}
+    (out / "summary.json").write_text(json.dumps(info, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return summary
 
 

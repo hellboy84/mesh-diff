@@ -1,0 +1,26 @@
+{
+  "old": {
+    "year": 2024,
+    "file": "desc2024.xml",
+    "last_modified": "Mon, 12 Aug 2024 13:47:32 GMT",
+    "descriptors": 30764
+  },
+  "new": {
+    "year": 2025,
+    "file": "desc2025.xml",
+    "last_modified": "Thu, 08 Jan 2026 18:29:03 GMT",
+    "descriptors": 30956
+  },
+  "counts": {
+    "added": 192,
+    "deleted": 0,
+    "renamed": 32,
+    "tree_moved": 35,
+    "tree_renumbered": 15,
+    "terms": 164,
+    "scopenotes": 80,
+    "qualifiers": 14,
+    "related": 10,
+    "other_changes": 3029
+  }
+}

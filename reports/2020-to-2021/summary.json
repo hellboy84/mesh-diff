@@ -1,0 +1,26 @@
+{
+  "old": {
+    "year": 2020,
+    "file": "desc2020.xml",
+    "last_modified": "Mon, 07 Dec 2020 15:11:28 GMT",
+    "descriptors": 29640
+  },
+  "new": {
+    "year": 2021,
+    "file": "desc2021.xml",
+    "last_modified": "Tue, 13 Jul 2021 05:34:31 GMT",
+    "descriptors": 29917
+  },
+  "counts": {
+    "added": 277,
+    "deleted": 0,
+    "renamed": 14,
+    "tree_moved": 185,
+    "tree_renumbered": 468,
+    "terms": 2068,
+    "scopenotes": 130,
+    "qualifiers": 40,
+    "related": 50,
+    "other_changes": 12989
+  }
+}

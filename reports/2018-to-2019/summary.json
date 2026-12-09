@@ -1,0 +1,26 @@
+{
+  "old": {
+    "year": 2018,
+    "file": "desc2018.xml",
+    "last_modified": "Mon, 16 Jul 2018 05:37:21 GMT",
+    "descriptors": 28939
+  },
+  "new": {
+    "year": 2019,
+    "file": "desc2019.xml",
+    "last_modified": "Thu, 11 Jul 2019 05:36:36 GMT",
+    "descriptors": 29351
+  },
+  "counts": {
+    "added": 421,
+    "deleted": 9,
+    "renamed": 126,
+    "tree_moved": 158,
+    "tree_renumbered": 779,
+    "terms": 610,
+    "scopenotes": 336,
+    "qualifiers": 11156,
+    "related": 49,
+    "other_changes": 9789
+  }
+}

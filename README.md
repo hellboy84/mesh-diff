@@ -10,6 +10,14 @@ MeSH（Medical Subject Headings）の主標目が、各年版のあいだでど�
 - 対象は主標目（Descriptor）だけです。副標目（Qualifier）と補助概念（Supplementary Concept）は含みません。
 - NLM の MeSH（XML 版）を TSV に変換・集計したもので、元のデータから形式を変えています。（XMLのままだと見づらいので）
 
+## 変化の概要
+
+![MeSH 主標目の総数・追加・削除の変遷（2016年版〜2027年版）](images/trend.svg)
+
+2016年版から2027年版までの、主標目の総数と、前の年版からの追加・削除の件数です。
+追加・削除は、差分の後の年版の年に置いています（2017 は 2016年版 → 2017年版の差分）。
+数値は [trend.tsv](reports/trend.tsv) にあります。
+
 ## 年版ごとの差分のレポート(メインコンテンツ)
 
 | 差分のまとめ | 旧版（サーバーの最終更新） | 新版（サーバーの最終更新） |
@@ -89,6 +97,7 @@ git diff mesh-2026 mesh-2027 -- data/descriptors.tsv
 | [scripts/fetch.py](scripts/fetch.py) | NLM から `descYYYY.xml` を `raw/` に取得する（サーバーの更新日を見て、変わっていなければ取らない） |
 | [scripts/normalize.py](scripts/normalize.py) | XML → `data/*.tsv` |
 | [scripts/report.py](scripts/report.py) | 2つの版の TSV を比べて `reports/` に差分のまとめを作る |
+| [scripts/trend.py](scripts/trend.py) | 各差分の件数（`reports/*/summary.json`）から、変遷のグラフ（`images/trend.svg`）と数値（`reports/trend.tsv`）を作る |
 | [table.html](table.html) | 詳細の TSV を全件、並べ替え・絞り込みできる表で見る一覧ページ（GitHub Pages 用） |
 | `data/` | 最新の年版の TSV |
 | `reports/` | 年版間の差分のまとめ（README.md：項目ごとの件数とリンク）と、項目ごとの TSV |
@@ -136,10 +145,14 @@ python3 scripts/normalize.py raw/desc2028.xml data
 python3 scripts/report.py mesh-2027 data --out reports/2027-to-2028
 ```
 
+```bash
+python3 scripts/trend.py
+```
+
 この README の「年版ごとの差分」の表に1行足してから、コミットしてタグを付けます。
 
 ```bash
-git add README.md data reports && git commit -m "MeSH 2028年版" && git tag mesh-2028
+git add README.md data reports images && git commit -m "MeSH 2028年版" && git tag mesh-2028
 ```
 
 ### 過去の年版
