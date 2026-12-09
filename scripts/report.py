@@ -245,15 +245,9 @@ SOURCE_NOTE = ("出典: U.S. National Library of Medicine（NLM）, Medical Subj
                "NLM とは無関係に個人が作成した集計レポートです。正式な情報は NLM の MeSH（<https://www.nlm.nih.gov/mesh/>）を参照してください。")
 
 
-# 行数が多く一覧で見ても読み切れないので，件数と TSV だけにする項目
-COUNT_ONLY = {"other_changes.tsv"}
-
-
 def write_page(old, new, out, summary):
     """2つの版のレポート（README.md）：項目ごとの件数と，一覧ページ・TSV へのリンクだけ。"""
     def item(label, tsv):
-        if tsv in COUNT_ONLY:
-            return label
         return f"[{label}](../../table.html?src=reports/{out.name}/{tsv})"
 
     def data(tsv):
@@ -274,7 +268,7 @@ def write_page(old, new, out, summary):
         "",
         "項目名をクリックすると，その項目の全件の一覧（並べ替えができます）を開きます。"
         "「データ」は同じ内容の TSV（タブ区切りのテキスト。Excel などで開けます）で，フルのツリー番号も含みます。"
-        "「その他の項目の変更」は件数だけを示し，内容は「データ」の TSV で見られます。"
+        "「その他の項目の変更」の一覧は表ごとの行数だけで，行の中身は「データ」の TSV で見られます。"
         "一覧の「カテゴリー」は，ツリー番号の中分類（`C10` など）です。記号の意味は[カテゴリー一覧](../../categories.md)を参照してください。",
         "",
         md_table(["項目", "件数", "データ"], [[item(label, tsv), n, data(tsv)] for label, n, tsv in summary]),

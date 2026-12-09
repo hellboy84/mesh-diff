@@ -10,7 +10,7 @@
 
 ## 概要
 
-項目名をクリックすると，その項目の全件の一覧（並べ替えができます）を開きます。「データ」は同じ内容の TSV（タブ区切りのテキスト。Excel などで開けます）で，フルのツリー番号も含みます。「その他の項目の変更」は件数だけを示し，内容は「データ」の TSV で見られます。一覧の「カテゴリー」は，ツリー番号の中分類（`C10` など）です。記号の意味は[カテゴリー一覧](../../categories.md)を参照してください。
+項目名をクリックすると，その項目の全件の一覧（並べ替えができます）を開きます。「データ」は同じ内容の TSV（タブ区切りのテキスト。Excel などで開けます）で，フルのツリー番号も含みます。「その他の項目の変更」の一覧は表ごとの行数だけで，行の中身は「データ」の TSV で見られます。一覧の「カテゴリー」は，ツリー番号の中分類（`C10` など）です。記号の意味は[カテゴリー一覧](../../categories.md)を参照してください。
 
 | 項目 | 件数 | データ |
 |---|---|---|
@@ -23,4 +23,4 @@
 | [説明が変わった主標目](../../table.html?src=reports/2025-to-2026/scopenotes.tsv) | 90 | <a href="scopenotes.tsv" download>scopenotes.tsv</a> |
 | [使える副標目が変わった主標目](../../table.html?src=reports/2025-to-2026/qualifiers.tsv) | 9 | <a href="qualifiers.tsv" download>qualifiers.tsv</a> |
 | [関連語が変わった主標目](../../table.html?src=reports/2025-to-2026/related.tsv) | 8 | <a href="related.tsv" download>related.tsv</a> |
-| その他の項目の変更（追加・削除された行の数） | 1944 | <a href="other_changes.tsv" download>other_changes.tsv</a> |
+| [その他の項目の変更（追加・削除された行の数）](../../table.html?src=reports/2025-to-2026/other_changes.tsv) | 1944 | <a href="other_changes.tsv" download>other_changes.tsv</a> |

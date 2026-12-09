@@ -56,7 +56,7 @@ title: 差分の一覧
     scopenotes: "主標目の説明（スコープノート）が追加・削除・変更されたものです。MeSH Browser で主標目を開いたときに出る Scope Note にあたります。",
     qualifiers: "組み合わせられる副標目が増えた・減ったものです。副標目は2文字の略号です（TH = therapy など）。",
     related: "関連語（See Related）が増えた・減ったものです。",
-    other_changes: "ここまでの項目に含まれない表（概念，概念どうしの関係，注記，薬理作用，登録番号など）で，追加（+）・削除（-）された行です。「表」の見出しで並べ替えると，表ごとにまとまります。"
+    other_changes: "ここまでの項目に含まれない表で，追加・削除された行の数を表ごとに示します。行の中身は「データ」の TSV で見られます。"
   };
   var LABELS = {
     DescriptorUI: "UI", Name: "名称", OldName: "旧名称", NewName: "新名称",
@@ -65,9 +65,18 @@ title: 差分の一覧
     ScopeNote: "説明", OldScopeNote: "旧の説明", NewScopeNote: "新しい説明",
     MovedTo: "行き先（推定）", MovedToCategories: "行き先のカテゴリー", MovedToTreeNumbers: "行き先のツリー番号",
     OldParents: "旧の上位", NewParents: "新の上位", Change: "変更", Term: "用語",
-    Added: "追加", Removed: "削除", Table: "表", "Columns...": "内容"
+    Added: "追加", Removed: "削除", Table: "表", TableName: "内容", "Columns...": "内容"
   };
   // レポートのページと同じく，位置はカテゴリー（中分類）で示し，ツリー番号の列は出さない（TSV にはある）
+  // その他の項目の変更（other_changes.tsv）で，表ごとに行数を数えるときの表の名前
+  var TABLE_NAMES = {
+    concepts: "概念（ID・名称）",
+    concept_relations: "概念どうしの関係",
+    notes: "注記（注釈・履歴・検索の手引きなど）",
+    registry_numbers: "登録番号（CAS 番号など）",
+    pharm_actions: "薬理作用",
+    entry_combinations: "組み合わせの指定（Entry Combination）"
+  };
   var HIDE = { TreeNumbers: 1, OldTreeNumbers: 1, NewTreeNumbers: 1, MovedToTreeNumbers: 1 };
   var $ = function (id) { return document.getElementById(id); };
   var src = new URLSearchParams(location.search).get("src") || "";
@@ -145,10 +154,17 @@ title: 差分の一覧
   }).then(function (text) {
     var rows = parseTSV(text);
     header = rows.shift();
-    // other_changes.tsv は表ごとに列の数が違うので，残りの列を「内容」にまとめる
+    // other_changes.tsv は行が多く中身を並べても読み切れないので，表ごとに追加・削除の行数を数える
     if (header[header.length - 1] === "Columns...") {
-      var n = header.length - 1;
-      rows = rows.map(function (r) { return r.slice(0, n).concat([r.slice(n).join(" | ")]); });
+      var count = {}, order = [];
+      rows.forEach(function (r) {
+        if (!count[r[0]]) { count[r[0]] = { "+": 0, "-": 0 }; order.push(r[0]); }
+        count[r[0]][r[1]]++;
+      });
+      header = ["Table", "TableName", "Added", "Removed"];
+      rows = order.map(function (t) {
+        return [t, TABLE_NAMES[t] || "", String(count[t]["+"]), String(count[t]["-"])];
+      });
     }
     var keep = [];
     header.forEach(function (h, i) { if (!HIDE[h]) keep.push(i); });
