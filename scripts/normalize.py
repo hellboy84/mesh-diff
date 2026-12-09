@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""MeSH 主標目 XML（descYYYY.xml）を、1行1項目の TSV に変換する。
+"""MeSH 主標目 XML（descYYYY.xml）を，1行1項目の TSV に変換する。
 
     python3 scripts/normalize.py raw/desc2027.xml data/
 
-各 TSV は1行目が見出し、2行目以降を決まった順に並べてある。
-同じ内容なら必ず同じファイルになるので、git diff でそのまま差分が見える。
+各 TSV は1行目が見出し，2行目以降を決まった順に並べてある。
+同じ内容なら必ず同じファイルになるので，git diff でそのまま差分が見える。
 """
 import argparse
 import json
@@ -52,7 +52,7 @@ def records(xml_path):
 
 
 def normalize(xml_path):
-    """XML を読み、{表の名前: 行のリスト} を返す。"""
+    """XML を読み，{表の名前: 行のリスト} を返す。"""
     rows = {k: [] for k in TABLES}
     for el in records(xml_path):
         ui = el.findtext("DescriptorUI")
@@ -90,7 +90,7 @@ def normalize(xml_path):
         for c in el.findall("ConceptList/Concept"):
             cu = c.findtext("ConceptUI")
             rows["concepts"].append([ui, cu, c.get("PreferredConceptYN", ""), clean(c.findtext("ConceptName/String"))])
-            # RegistryNumber は 2023年版まで Concept の直下、2024年版から RegistryNumberList の中にある
+            # RegistryNumber は 2023年版まで Concept の直下，2024年版から RegistryNumberList の中にある
             for f, path in (("CASN1Name", "CASN1Name"), ("RegistryNumber", "RegistryNumber"),
                             ("RegistryNumber", "RegistryNumberList/RegistryNumber"),
                             ("RelatedRegistryNumber", "RelatedRegistryNumberList/RelatedRegistryNumber")):

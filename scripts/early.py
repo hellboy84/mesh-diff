@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""古い年版（2002年版〜）の主標目の総数と、追加・削除の件数だけを数える。
+"""古い年版（2002年版〜）の主標目の総数と，追加・削除の件数だけを数える。
 
     python3 scripts/early.py 2002 2016
 
-NLM のアーカイブから descYYYY.gz（圧縮した XML。1年あたり十数MB）を読み、
-主標目の ID（DescriptorUI）の集合だけを取り出して、隣り合う年版どうしで比べる。
-追加は新版にだけある ID、削除は旧版にだけある ID（scripts/report.py と同じ判定）。
-結果は reports/early/YYYY-to-YYYY.json に、scripts/report.py の summary.json と
-同じ形（counts は added と deleted だけ）で書き、scripts/trend.py がグラフに使う。
-ファイルはディスクに保存せず、読みながら数える。
+NLM のアーカイブから descYYYY.gz（圧縮した XML。1年あたり十数MB）を読み，
+主標目の ID（DescriptorUI）の集合だけを取り出して，隣り合う年版どうしで比べる。
+追加は新版にだけある ID，削除は旧版にだけある ID（scripts/report.py と同じ判定）。
+結果は reports/early/YYYY-to-YYYY.json に，scripts/report.py の summary.json と
+同じ形（counts は added と deleted だけ）で書き，scripts/trend.py がグラフに使う。
+ファイルはディスクに保存せず，読みながら数える。
 """
 import argparse
 import gzip

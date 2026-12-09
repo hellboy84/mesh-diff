@@ -3,7 +3,7 @@
 
     python3 scripts/fetch.py 2027 2026
 
-サーバー上の Last-Modified とサイズを raw/descYYYY.meta.json に記録し、
+サーバー上の Last-Modified とサイズを raw/descYYYY.meta.json に記録し，
 前回と同じなら取得しない（--force で取り直す）。
 """
 import argparse
@@ -20,7 +20,7 @@ UA = {"User-Agent": "mesh-diff/1.0 (python urllib)"}
 def head(url):
     req = urllib.request.Request(url, method="HEAD", headers=UA)
     with urllib.request.urlopen(req) as r:
-        # 存在しないファイルはエラーページへリダイレクトされるので、最終URLで確認する
+        # 存在しないファイルはエラーページへリダイレクトされるので，最終URLで確認する
         if r.url != url:
             raise SystemExit(f"見つかりません（{r.url} へリダイレクト）: {url}")
         return {
@@ -55,7 +55,7 @@ def fetch(year, url=None, force=False):
     have = dest.exists() and dest.stat().st_size == info["content_length"]
 
     if have and not force and (old is None or old.get("last_modified") == info["last_modified"]):
-        # meta がなくてもサイズが一致すれば、手元のファイルをそのまま使う
+        # meta がなくてもサイズが一致すれば，手元のファイルをそのまま使う
         print(f"{year}: 変更なし（Last-Modified: {info['last_modified']}）")
     else:
         print(f"{year}: 取得します（Last-Modified: {info['last_modified']}）")

@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""2つの版の TSV を比べて、人が読むための差分レポートを作る。
+"""2つの版の TSV を比べて，人が読むための差分レポートを作る。
 
     python3 scripts/report.py mesh-2026 data --out reports/2026-to-2027
     python3 scripts/report.py --combined --out reports/2016-to-2024 build/2016 build/2017 … build/2024
 
-OLD と NEW には、TSV のあるフォルダ（例: data, build/2026）か、
+OLD と NEW には，TSV のあるフォルダ（例: data, build/2026）か，
 git のタグやコミット（例: mesh-2026。その時点の data/ を読む）を指定できる。
-出力先には README.md（項目ごとの件数と、一覧ページ・TSV へのリンク）と、詳細の TSV を書き出す。
---combined では、隣り合う2つずつの TSV を --out と同じ階層の YYYY-to-YYYY/ に書き、
+出力先には README.md（項目ごとの件数と，一覧ページ・TSV へのリンク）と，詳細の TSV を書き出す。
+--combined では，隣り合う2つずつの TSV を --out と同じ階層の YYYY-to-YYYY/ に書き，
 年ごとの件数をまとめた1ページ（README.md）を --out に書く。
 """
 import argparse
@@ -72,7 +72,7 @@ class Edition:
         self.src = src
 
     def parent_counts(self, ui):
-        """すぐ上の主標目ごとに、その下に置かれている位置の数（トップレベルはカテゴリー記号 [C] など）。"""
+        """すぐ上の主標目ごとに，その下に置かれている位置の数（トップレベルはカテゴリー記号 [C] など）。"""
         out = defaultdict(int)
         for tn in self.trees.get(ui, []):
             if "." in tn:
@@ -120,8 +120,8 @@ def write_tsv(path, header, rows):
 
 
 # ---------- 比較 ----------
-# 各項目の TSV を書き出し、(項目名, 件数, TSV のファイル名) を返す。
-# 一覧は TSV を table.html で開いて見るので、ここでは表の中身を README.md に載せない。
+# 各項目の TSV を書き出し，(項目名, 件数, TSV のファイル名) を返す。
+# 一覧は TSV を table.html で開いて見るので，ここでは表の中身を README.md に載せない。
 
 def compare(old, new, out):
     out.mkdir(parents=True, exist_ok=True)
@@ -151,7 +151,7 @@ def compare(old, new, out):
     write_tsv(out / "renamed.tsv", ["DescriptorUI", "OldName", "NewName", "Categories", "TreeNumbers"], rows)
     summary.append(("名称が変わった主標目", len(rows), "renamed.tsv"))
 
-    # ツリー：上位の主標目が変わったもの（移動）と、番号だけ変わったもの
+    # ツリー：上位の主標目が変わったもの（移動）と，番号だけ変わったもの
     moved, renum = [], []
     for u in common:
         ot, nt = sorted(old.trees[u]), sorted(new.trees[u])
@@ -159,7 +159,7 @@ def compare(old, new, out):
             continue
         op, np_ = old.parents(u), new.parents(u)
         oc, nc = old.parent_counts(u), new.parent_counts(u)
-        # すぐ上の主標目が変わった、または、ある上位の下での位置の数が
+        # すぐ上の主標目が変わった，または，ある上位の下での位置の数が
         # その上位自身の位置の数は変わらないのに増減した → この主標目自体が動いた
         direct = op != np_ or any(
             oc[q] != nc[q] and old.n_locations(q) == new.n_locations(q) for q in op & np_)
@@ -178,7 +178,7 @@ def compare(old, new, out):
     summary.append(("ツリー上の位置が変わった主標目", len(moved), "tree_moved.tsv"))
     summary.append(("ツリー番号だけ変わった主標目", len(renum), "tree_renumbered.tsv"))
 
-    # 同義語（エントリー語）。TSV は1行1語、件数は変わった主標目の数
+    # 同義語（エントリー語）。TSV は1行1語，件数は変わった主標目の数
     rows, n_desc = [], 0
     for u in common:
         a = sorted(new.terms[u] - old.terms[u])
@@ -191,7 +191,7 @@ def compare(old, new, out):
     write_tsv(out / "terms.tsv", ["DescriptorUI", "Name", "Categories", "Change", "Term"], rows)
     summary.append(("同義語が変わった主標目", n_desc, "terms.tsv"))
 
-    # 定義（スコープノート）
+    # 主標目の説明（優先概念のスコープノート）
     rows = []
     for u in common:
         o, n = old.main_scope(u), new.main_scope(u)
@@ -200,7 +200,7 @@ def compare(old, new, out):
             rows.append([u, new.name[u], new.cats(u), kind, o, n])
     write_tsv(out / "scopenotes.tsv",
               ["DescriptorUI", "Name", "Categories", "Change", "OldScopeNote", "NewScopeNote"], rows)
-    summary.append(("定義が変わった主標目", len(rows), "scopenotes.tsv"))
+    summary.append(("説明が変わった主標目", len(rows), "scopenotes.tsv"))
 
     # 使える副標目
     rows = []
@@ -246,7 +246,7 @@ SOURCE_NOTE = ("出典: U.S. National Library of Medicine（NLM）, Medical Subj
 
 
 def write_page(old, new, out, summary):
-    """2つの版のレポート（README.md）：項目ごとの件数と、一覧ページ・TSV へのリンクだけ。"""
+    """2つの版のレポート（README.md）：項目ごとの件数と，一覧ページ・TSV へのリンクだけ。"""
     def item(label, tsv):
         return f"[{label}](../../table.html?src=reports/{out.name}/{tsv})"
 
@@ -266,9 +266,9 @@ def write_page(old, new, out, summary):
         "",
         "## 概要",
         "",
-        "項目名をクリックすると、その項目の全件の一覧（並べ替えができます）を開きます。"
-        "「データ」は同じ内容の TSV（タブ区切りのテキスト。Excel などで開けます）で、フルのツリー番号も含みます。"
-        "一覧の「カテゴリー」は、ツリー番号の中分類（`C10` など）です。記号の意味は[カテゴリー一覧](../../categories.md)を参照してください。",
+        "項目名をクリックすると，その項目の全件の一覧（並べ替えができます）を開きます。"
+        "「データ」は同じ内容の TSV（タブ区切りのテキスト。Excel などで開けます）で，フルのツリー番号も含みます。"
+        "一覧の「カテゴリー」は，ツリー番号の中分類（`C10` など）です。記号の意味は[カテゴリー一覧](../../categories.md)を参照してください。",
         "",
         md_table(["項目", "件数", "データ"], [[item(label, tsv), n, data(tsv)] for label, n, tsv in summary]),
         "",
@@ -279,9 +279,9 @@ def write_page(old, new, out, summary):
 
 
 def write_combined(editions, results, out):
-    """いくつもの年版の差分を1ページにまとめる。列は差分後の年版、件数のリンクで TSV をダウンロードする。
+    """いくつもの年版の差分を1ページにまとめる。列は差分後の年版，件数のリンクで TSV をダウンロードする。
 
-    editions: 古い順の Edition、results: 隣り合う2つずつの (TSV のフォルダー, summary)
+    editions: 古い順の Edition，results: 隣り合う2つずつの (TSV のフォルダー, summary)
     """
     out.mkdir(parents=True, exist_ok=True)
     first, last = editions[0].year, editions[-1].year
@@ -299,10 +299,10 @@ def write_combined(editions, results, out):
         "",
         "## 概要",
         "",
-        f"{first}年版から{last}年版までの、1年ごとの差分の件数です。"
+        f"{first}年版から{last}年版までの，1年ごとの差分の件数です。"
         f"**列の年は差分の後の年版です**（たとえば {int(first) + 1} は {first}年版 → {int(first) + 1}年版の差分）。"
-        "件数をクリックすると、その一覧の TSV（タブ区切りのテキスト。Excel などで開けます）をダウンロードできます。"
-        "項目の意味はトップページの「差分の見方」を、カテゴリーの記号は[カテゴリー一覧](../../categories.md)を参照してください。",
+        "件数をクリックすると，その一覧の TSV（タブ区切りのテキスト。Excel などで開けます）をダウンロードできます。"
+        "項目の意味はトップページの「差分の見方」を，カテゴリーの記号は[カテゴリー一覧](../../categories.md)を参照してください。",
         "",
         md_table(["項目"] + [new_year for new_year in (e.year for e in reversed(editions[1:]))], rows),
         "",
@@ -321,8 +321,8 @@ def main():
                     help="比べる版（古い順）。2つなら OLD NEW。3つ以上は --combined と一緒に使う")
     ap.add_argument("--out", required=True, help="出力先のフォルダー")
     ap.add_argument("--combined", action="store_true",
-                    help="3つ以上の版を古い順に並べ、隣り合う2つずつの TSV を --out と同じ階層の "
-                         "YYYY-to-YYYY/ に書き、年ごとの件数をまとめた1ページを --out に書く")
+                    help="3つ以上の版を古い順に並べ，隣り合う2つずつの TSV を --out と同じ階層の "
+                         "YYYY-to-YYYY/ に書き，年ごとの件数をまとめた1ページを --out に書く")
     a = ap.parse_args()
     out = Path(a.out)
     out = out if out.is_absolute() else ROOT / out

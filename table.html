@@ -3,7 +3,7 @@ layout: default
 title: 差分の一覧
 ---
 {% comment %}
-レポートの詳細 TSV を読み込んで、全件を並べ替えられる表にする。
+レポートの詳細 TSV を読み込んで，全件を並べ替えられる表にする。
   table.html?src=reports/2018-to-2019/qualifiers.tsv
 {% endcomment %}
 <style>
@@ -41,33 +41,33 @@ title: 差分の一覧
   var TITLES = {
     added: "追加された主標目", deleted: "削除された主標目", renamed: "名称が変わった主標目",
     tree_moved: "ツリー上の位置が変わった主標目", tree_renumbered: "ツリー番号だけ変わった主標目",
-    terms: "同義語（エントリー語）が変わった主標目", scopenotes: "定義（優先概念のスコープノート）が変わった主標目",
+    terms: "同義語（エントリー語）が変わった主標目", scopenotes: "説明（スコープノート）が変わった主標目",
     qualifiers: "使える副標目が変わった主標目", related: "関連語（See Related）が変わった主標目",
     other_changes: "その他の項目の変更"
   };
-  // 各項目の説明（レポートのページには載せず、ここに出す）
+  // 各項目の説明（レポートのページには載せず，ここに出す）
   var NOTES = {
-    added: "主標目の ID（DescriptorUI）が新版にだけあるものです。「定義」は優先概念のスコープノートです。",
-    deleted: "主標目の ID が旧版にだけあるものです。行き先は、旧版でその主標目に属していた用語（TermUI）が、新版でどの主標目にあるかから推定しています。",
-    renamed: "ID は同じで、名称が変わったものです。",
-    tree_moved: "その主標目自体が新しい位置に置かれた、またはある位置から外れたものです。「旧の上位」「新の上位」は、すぐ上の主標目です（トップレベルはカテゴリーの記号 [C] など）。上位の語の移動などに連動して番号だけ変わったものは「ツリー番号だけ変わった主標目」にあります。",
-    tree_renumbered: "上位の語の移動や、名称変更による並び替えに連動して、ツリー番号や位置の数だけ変わったものです。番号そのものは TSV にあります。",
-    terms: "1行が1語です（+ は追加、- は削除）。件数は語の数で、レポートの件数（変わった主標目の数）とは違います。名称変更で旧名称が同義語に回ったものも含みます。",
-    scopenotes: "優先概念のスコープノートが追加・削除・変更されたものです。",
+    added: "主標目の ID（DescriptorUI）が新版にだけあるものです。「説明」は主標目の説明（スコープノート）です。",
+    deleted: "主標目の ID が旧版にだけあるものです。行き先は，旧版でその主標目に属していた用語（TermUI）が，新版でどの主標目にあるかから推定しています。",
+    renamed: "ID は同じで，名称が変わったものです。",
+    tree_moved: "その主標目自体が新しい位置に置かれた，またはある位置から外れたものです。「旧の上位」「新の上位」は，すぐ上の主標目です（トップレベルはカテゴリーの記号 [C] など）。上位の語の移動などに連動して番号だけ変わったものは「ツリー番号だけ変わった主標目」にあります。",
+    tree_renumbered: "上位の語の移動や，名称変更による並び替えに連動して，ツリー番号や位置の数だけ変わったものです。番号そのものは TSV にあります。",
+    terms: "1行が1語です（+ は追加，- は削除）。件数は語の数で，レポートの件数（変わった主標目の数）とは違います。名称変更で旧名称が同義語に回ったものも含みます。",
+    scopenotes: "主標目の説明（スコープノート）が追加・削除・変更されたものです。MeSH Browser で主標目を開いたときに出る Scope Note にあたります。",
     qualifiers: "組み合わせられる副標目が増えた・減ったものです。副標目は2文字の略号です（TH = therapy など）。",
     related: "関連語（See Related）が増えた・減ったものです。",
-    other_changes: "ここまでの項目に含まれない表（概念、概念どうしの関係、注記、薬理作用、登録番号など）で、追加（+）・削除（-）された行です。「表」の見出しで並べ替えると、表ごとにまとまります。"
+    other_changes: "ここまでの項目に含まれない表（概念，概念どうしの関係，注記，薬理作用，登録番号など）で，追加（+）・削除（-）された行です。「表」の見出しで並べ替えると，表ごとにまとまります。"
   };
   var LABELS = {
     DescriptorUI: "UI", Name: "名称", OldName: "旧名称", NewName: "新名称",
     Categories: "カテゴリー", OldCategories: "旧カテゴリー", NewCategories: "新カテゴリー",
     TreeNumbers: "ツリー番号", OldTreeNumbers: "旧ツリー番号", NewTreeNumbers: "新ツリー番号",
-    ScopeNote: "定義", OldScopeNote: "旧の定義", NewScopeNote: "新しい定義",
+    ScopeNote: "説明", OldScopeNote: "旧の説明", NewScopeNote: "新しい説明",
     MovedTo: "行き先（推定）", MovedToCategories: "行き先のカテゴリー", MovedToTreeNumbers: "行き先のツリー番号",
     OldParents: "旧の上位", NewParents: "新の上位", Change: "変更", Term: "用語",
     Added: "追加", Removed: "削除", Table: "表", "Columns...": "内容"
   };
-  // レポートのページと同じく、位置はカテゴリー（中分類）で示し、ツリー番号の列は出さない（TSV にはある）
+  // レポートのページと同じく，位置はカテゴリー（中分類）で示し，ツリー番号の列は出さない（TSV にはある）
   var HIDE = { TreeNumbers: 1, OldTreeNumbers: 1, NewTreeNumbers: 1, MovedToTreeNumbers: 1 };
   var $ = function (id) { return document.getElementById(id); };
   var src = new URLSearchParams(location.search).get("src") || "";
@@ -145,7 +145,7 @@ title: 差分の一覧
   }).then(function (text) {
     var rows = parseTSV(text);
     header = rows.shift();
-    // other_changes.tsv は表ごとに列の数が違うので、残りの列を「内容」にまとめる
+    // other_changes.tsv は表ごとに列の数が違うので，残りの列を「内容」にまとめる
     if (header[header.length - 1] === "Columns...") {
       var n = header.length - 1;
       rows = rows.map(function (r) { return r.slice(0, n).concat([r.slice(n).join(" | ")]); });

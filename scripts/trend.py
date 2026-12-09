@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""年版ごとの変遷（主標目の総数・追加・削除）を、グラフ（SVG）と TSV にする。
+"""年版ごとの変遷（主標目の総数・追加・削除）を，グラフ（SVG）と TSV にする。
 
-    python3 scripts/trend.py                  # 1枚に二軸（左：総数、右：追加・削除。どちらも0から）
-    python3 scripts/trend.py --layout split   # 2枚並べ（左：総数、右：追加・削除）
+    python3 scripts/trend.py                  # 1枚に二軸（左：総数，右：追加・削除。どちらも0から）
+    python3 scripts/trend.py --layout split   # 2枚並べ（左：総数，右：追加・削除）
 
-reports/*/summary.json（scripts/report.py が書く）と reports/early/*.json（scripts/early.py が書く）を集めて、
+reports/*/summary.json（scripts/report.py が書く）と reports/early/*.json（scripts/early.py が書く）を集めて，
 images/trend.svg（トップページのグラフ）と reports/trend.tsv（その数値）を書く。
-追加・削除は、差分の後の年版の年に置く（2017 は 2016年版 → 2017年版の差分）。
+追加・削除は，差分の後の年版の年に置く（2017 は 2016年版 → 2017年版の差分）。
 """
 import argparse
 import json
@@ -15,7 +15,7 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# 系列ごとの色（明るい画面・暗い画面）と線の形。色は系列に付き、どの配置でも変えない
+# 系列ごとの色（明るい画面・暗い画面）と線の形。色は系列に付き，どの配置でも変えない
 SERIES = {
     "total": {"name": "総数", "light": "#257de0", "dark": "#338ced", "dash": None},
     "added": {"name": "追加", "light": "#f47230", "dark": "#e76624", "dash": None},
@@ -39,7 +39,7 @@ def load():
 
 
 def nice_ticks(lo, hi, n=4):
-    """lo..hi を覆う、1・2・5 刻みのきりのよい目盛り。"""
+    """lo..hi を覆う，1・2・5 刻みのきりのよい目盛り。"""
     raw = max(hi - lo, 1) / n
     mag = 10 ** (len(str(int(raw))) - 1)
     step = next(m * mag for m in (1, 2, 5, 10) if m * mag >= raw)
@@ -89,9 +89,9 @@ class Plot:
         pts = sorted(data.items())
         d = " ".join(f"{'M' if k == 0 else 'L'}{self.X(yr):.1f},{Y(v):.1f}" for k, (yr, v) in enumerate(pts))
         dash = f' stroke-dasharray="{s["dash"]}"' if s["dash"] else ""
-        # 点は打たない（年が多く、点が詰まると線が点線のように見えるため）。数値は reports/trend.tsv にある
+        # 点は打たない（年が多く，点が詰まると線が点線のように見えるため）。数値は reports/trend.tsv にある
         self.out.append(f'<path class="line s-{key}" d="{d}"{dash}/>')
-        if label:  # 線の右端に、系列の名前と最後の値を書く
+        if label:  # 線の右端に，系列の名前と最後の値を書く
             yr, v = pts[-1]
             self.out.append(f'<line class="key s-{key}" x1="{self.x1 + 8:.1f}" x2="{self.x1 + 22:.1f}" '
                             f'y1="{Y(v):.1f}" y2="{Y(v):.1f}"{dash}/>')
@@ -119,7 +119,7 @@ def head(W, H, desc):
 
 
 def svg_split(d, years, desc):
-    """2枚並べ：左に総数、右に追加・削除（同じ軸）。"""
+    """2枚並べ：左に総数，右に追加・削除（同じ軸）。"""
     W, H = 960, 320
     parts = head(W, H, desc)
     left = Plot(62, 380, H - 36, 74, years)
@@ -140,20 +140,20 @@ def svg_split(d, years, desc):
 
 
 def svg_dual(d, years, desc):
-    """1枚に二軸：左軸に総数、右軸に追加・削除（追加・削除は2年目からなので右に）。"""
+    """1枚に二軸：左軸に総数，右軸に追加・削除（追加・削除は2年目からなので右に）。"""
     W, H = 960, 360
     parts = head(W, H, desc)
     p = Plot(70, W - 52, H - 36, 74, years)  # 右端は右の目盛りの数字の分だけ空ける
-    p.out += ['<text class="title" x="10" y="26">主標目の総数と、前の年版からの追加・削除</text>',
+    p.out += ['<text class="title" x="10" y="26">主標目の総数と，前の年版からの追加・削除</text>',
               '<text class="sub" x="10" y="48">左の目盛り：総数（件）　右の目盛り：追加・削除（件）</text>']
-    # どちらの軸も0から。目盛り線を左右で共有するため、追加・削除の目盛りの数を総数にそろえる
+    # どちらの軸も0から。目盛り線を左右で共有するため，追加・削除の目盛りの数を総数にそろえる
     left = nice_ticks(0, max(d["total"].values()))
     n = len(left) - 1
     top = max(d["added"].values())
     step = next(s for s in (10, 20, 25, 50, 100, 200, 250, 300, 400, 500, 1000, 2000) if s * n >= top)
     right = [i * step for i in range(n + 1)]
-    # 一番上の目盛りは描かず、軸の上端をデータの最大値の少し上まで下げて、上の空きを詰める。
-    # 左右で同じ割合にして、目盛り線の位置をそろえる
+    # 一番上の目盛りは描かず，軸の上端をデータの最大値の少し上まで下げて，上の空きを詰める。
+    # 左右で同じ割合にして，目盛り線の位置をそろえる
     f = max(max(d["total"].values()) / left[-2], top / right[-2]) * 1.04
     YL = p.axis(left[:-1], "left", hi=left[-2] * f)
     YR = p.axis(right[:-1], "right", grid=False, hi=right[-2] * f)
@@ -161,7 +161,7 @@ def svg_dual(d, years, desc):
     p.line("total", d["total"], YL, label=False)
     p.line("added", d["added"], YR, label=False)
     p.line("deleted", d["deleted"], YR, label=False)
-    # 凡例（右軸の目盛りと重ならないよう、タイトルの右に置く）
+    # 凡例（右軸の目盛りと重ならないよう，タイトルの右に置く）
     x = 560
     for k in ("total", "added", "deleted"):
         s = SERIES[k]
