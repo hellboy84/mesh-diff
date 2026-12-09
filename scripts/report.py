@@ -2,15 +2,19 @@
 """2つの版の TSV を比べて、人が読むための差分レポートを作る。
 
     python3 scripts/report.py mesh-2026 data --out reports/2026-to-2027
+    python3 scripts/report.py --combined --out reports/2016-to-2024 build/2016 build/2017 … build/2024
 
 OLD と NEW には、TSV のあるフォルダ（例: data, build/2026）か、
 git のタグやコミット（例: mesh-2026。その時点の data/ を読む）を指定できる。
 出力先には README.md（項目ごとの件数と、一覧ページ・TSV へのリンク）と、詳細の TSV を書き出す。
+--combined では、隣り合う2つずつの TSV を --out と同じ階層の YYYY-to-YYYY/ に書き、
+年ごとの件数をまとめた1ページ（README.md）を --out に書く。
 """
 import argparse
 import csv
 import io
 import json
+import os
 import re
 import subprocess
 from collections import defaultdict
@@ -226,7 +230,17 @@ def compare(old, new, out):
     write_tsv(out / "other_changes.tsv", ["Table", "Change", "Columns..."], rows)
     summary.append(("その他の項目の変更（追加・削除された行の数）", len(rows), "other_changes.tsv"))
 
-    # まとめ（README.md）：項目ごとの件数と、一覧ページ・TSV へのリンクだけ
+    return summary
+
+
+# ---------- まとめのページ ----------
+
+SOURCE_NOTE = ("出典: U.S. National Library of Medicine（NLM）, Medical Subject Headings（MeSH）。"
+               "NLM とは無関係に個人が作成した集計レポートです。正式な情報は NLM の MeSH（<https://www.nlm.nih.gov/mesh/>）を参照してください。")
+
+
+def write_page(old, new, out, summary):
+    """2つの版のレポート（README.md）：項目ごとの件数と、一覧ページ・TSV へのリンクだけ。"""
     def item(label, tsv):
         return f"[{label}](../../table.html?src=reports/{out.name}/{tsv})"
 
@@ -236,14 +250,13 @@ def compare(old, new, out):
     lines = [
         f"# MeSH 主標目の変更：{old.year}年版 → {new.year}年版",
         "",
-        "出典: U.S. National Library of Medicine（NLM）, Medical Subject Headings（MeSH）。"
-        "NLM とは無関係に個人が作成した集計レポートです。正式な情報は NLM の MeSH（<https://www.nlm.nih.gov/mesh/>）を参照してください。",
+        SOURCE_NOTE,
         "",
         "| | 旧版 | 新版 |",
         "|---|---|---|",
         f"| ファイル | {old.info.get('file')} | {new.info.get('file')} |",
         f"| サーバーの最終更新 | {old.info.get('last_modified')} | {new.info.get('last_modified')} |",
-        f"| 主標目の数 | {len(O)} | {len(N)} |",
+        f"| 主標目の数 | {len(old.name)} | {len(new.name)} |",
         "",
         "## 概要",
         "",
@@ -255,19 +268,77 @@ def compare(old, new, out):
         "",
     ]
     (out / "README.md").write_text("\n".join(lines), encoding="utf-8")
-    return summary
+
+
+
+
+def write_combined(editions, results, out):
+    """いくつもの年版の差分を1ページにまとめる。列は差分後の年版、件数のリンクで TSV をダウンロードする。
+
+    editions: 古い順の Edition、results: 隣り合う2つずつの (TSV のフォルダー, summary)
+    """
+    out.mkdir(parents=True, exist_ok=True)
+    first, last = editions[0].year, editions[-1].year
+    cols = list(reversed(results))  # 新しい年版を左に
+
+    def cell(d, n, tsv):
+        return str(n) if n == 0 else f'<a href="{os.path.relpath(d / tsv, out)}" download>{n}</a>'
+
+    labels = [label for label, _, _ in results[0][1]]
+    rows = [[label] + [cell(d, s[i][1], s[i][2]) for d, s in cols] for i, label in enumerate(labels)]
+    lines = [
+        f"# MeSH 主標目の変更：{first}年版 → {last}年版（年ごとの件数）",
+        "",
+        SOURCE_NOTE,
+        "",
+        "## 概要",
+        "",
+        f"{first}年版から{last}年版までの、1年ごとの差分の件数です。"
+        f"**列の年は差分の後の年版です**（たとえば {int(first) + 1} は {first}年版 → {int(first) + 1}年版の差分）。"
+        "件数をクリックすると、その一覧の TSV（タブ区切りのテキスト。Excel などで開けます）をダウンロードできます。"
+        "項目の意味はトップページの「差分の見方」を、カテゴリーの記号は[カテゴリー一覧](../../categories.md)を参照してください。",
+        "",
+        md_table(["項目"] + [new_year for new_year in (e.year for e in reversed(editions[1:]))], rows),
+        "",
+        "## 使った年版",
+        "",
+        md_table(["年版", "ファイル", "サーバーの最終更新", "主標目の数"],
+                 [[e.year, e.info.get("file"), e.info.get("last_modified"), len(e.name)] for e in reversed(editions)]),
+        "",
+    ]
+    (out / "README.md").write_text("\n".join(lines), encoding="utf-8")
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("old")
-    ap.add_argument("new")
-    ap.add_argument("--out", required=True)
+    ap.add_argument("sources", nargs="+", metavar="SRC",
+                    help="比べる版（古い順）。2つなら OLD NEW。3つ以上は --combined と一緒に使う")
+    ap.add_argument("--out", required=True, help="出力先のフォルダー")
+    ap.add_argument("--combined", action="store_true",
+                    help="3つ以上の版を古い順に並べ、隣り合う2つずつの TSV を --out と同じ階層の "
+                         "YYYY-to-YYYY/ に書き、年ごとの件数をまとめた1ページを --out に書く")
     a = ap.parse_args()
-    old, new = Edition(a.old), Edition(a.new)
     out = Path(a.out)
-    for k, v, _ in compare(old, new, out if out.is_absolute() else ROOT / out):
-        print(f"{k}: {v}")
+    out = out if out.is_absolute() else ROOT / out
+    if not a.combined:
+        if len(a.sources) != 2:
+            ap.error("2つの版（OLD NEW）を指定してください。3つ以上は --combined を付けます")
+        old, new = Edition(a.sources[0]), Edition(a.sources[1])
+        summary = compare(old, new, out)
+        write_page(old, new, out, summary)
+        for k, v, _ in summary:
+            print(f"{k}: {v}")
+        return
+    if len(a.sources) < 3:
+        ap.error("--combined には3つ以上の版を指定してください")
+    editions, results = [Edition(a.sources[0])], []
+    for src in a.sources[1:]:
+        old, new = editions[-1], Edition(src)
+        d = out.parent / f"{old.year}-to-{new.year}"
+        results.append((d, compare(old, new, d)))
+        editions.append(new)
+        print(f"{old.year} → {new.year}: " + ", ".join(f"{k} {v}" for k, v, _ in results[-1][1]))
+    write_combined(editions, results, out)
 
 
 if __name__ == "__main__":

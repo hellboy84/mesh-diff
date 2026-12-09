@@ -17,14 +17,7 @@ MeSH（Medical Subject Headings）の主標目が、各年版のあいだでど�
 | [2026年版 → 2027年版](reports/2026-to-2027/README.md) | `desc2026.xml`（2026-08-12） | `desc2027.xml`（2026-12-01） |
 | [2025年版 → 2026年版](reports/2025-to-2026/README.md) | `desc2025.xml`（2026-01-08） | `desc2026.xml`（2026-08-12） |
 | [2024年版 → 2025年版](reports/2024-to-2025/README.md) | `desc2024.xml`（2024-08-12） | `desc2025.xml`（2026-01-08） |
-| [2023年版 → 2024年版](reports/2023-to-2024/README.md) | `desc2023.xml`（2023-07-31） | `desc2024.xml`（2024-08-12） |
-| [2022年版 → 2023年版](reports/2022-to-2023/README.md) | `desc2022.xml`（2022-08-29） | `desc2023.xml`（2023-07-31） |
-| [2021年版 → 2022年版](reports/2021-to-2022/README.md) | `desc2021.xml`（2021-07-13） | `desc2022.xml`（2022-08-29） |
-| [2020年版 → 2021年版](reports/2020-to-2021/README.md) | `desc2020.xml`（2020-12-07） | `desc2021.xml`（2021-07-13） |
-| [2019年版 → 2020年版](reports/2019-to-2020/README.md) | `desc2019.xml`（2019-07-11） | `desc2020.xml`（2020-12-07） |
-| [2018年版 → 2019年版](reports/2018-to-2019/README.md) | `desc2018.xml`（2018-07-16） | `desc2019.xml`（2019-07-11） |
-| [2017年版 → 2018年版](reports/2017-to-2018/README.md) | `desc2017.xml`（2017-07-17） | `desc2018.xml`（2018-07-16） |
-| [2016年版 → 2017年版](reports/2016-to-2017/README.md) | `desc2016.xml`（2016-07-18） | `desc2017.xml`（2017-07-17） |
+| [2016年版 → 2024年版（年ごとの件数のまとめ）](reports/2016-to-2024/README.md) | `desc2016.xml`（2016-07-18） | `desc2024.xml`（2024-08-12） |
 
 ## 差分の見方
 
@@ -32,6 +25,7 @@ MeSH（Medical Subject Headings）の主標目が、各年版のあいだでど�
 
 - 項目名をクリックすると、その項目の全件の一覧を開きます。一覧では見出しをクリックして並べ替え（昇順 → 降順 → 元の順）、絞り込み（空白区切りで AND）ができ、100件ずつ表示します。
 - 「データ」の列から、同じ内容の TSV（タブ区切りのテキスト。Excel などで開けます）をダウンロードできます。
+- 2016年版〜2024年版は、年ごとの件数を1ページにまとめています。件数をクリックすると、その TSV をダウンロードできます（一覧のページはありません）。
 - 一覧の「カテゴリー」は、ツリー番号の中分類（`C10` など）です。**記号の意味は [カテゴリー一覧（日本語の参考訳つき）](categories.md) を見てください**。このカテゴリー一覧はこれはこれでこの分野の人には役立つツールかと思います！ツリー番号そのものは TSV にあります。
 - 一覧のページは公開ページ（GitHub Pages）で動きます。GitHub のリポジトリの画面で見ているときは、TSV を開いてください。
 
@@ -157,6 +151,13 @@ git add README.md data reports && git commit -m "MeSH 2028年版" && git tag mes
 python3 scripts/fetch.py 2024 --url https://nlmpubs.nlm.nih.gov/projects/mesh/2024/xmlmesh/desc2024.xml
 python3 scripts/normalize.py raw/desc2024.xml build/2024
 python3 scripts/report.py build/2024 build/2025 --out reports/2024-to-2025
+```
+
+2016年版〜2024年版は、年ごとのレポートのページは作らず、件数を1ページにまとめています。
+`--combined` を付けて版を古い順に並べると、隣り合う2つずつの TSV を `reports/YYYY-to-YYYY/` に書き、まとめのページを `--out` に書きます。
+
+```bash
+python3 scripts/report.py --combined --out reports/2016-to-2024 build/2016 build/2017 build/2018 build/2019 build/2020 build/2021 build/2022 build/2023 build/2024
 ```
 
 2023年版以前の XML は登録番号（RegistryNumber）の書き方が違います（`RegistryNumberList` で囲まれていない）。`normalize.py` はどちらの形も読めます。
