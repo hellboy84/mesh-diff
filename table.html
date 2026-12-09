@@ -19,6 +19,7 @@ title: 差分の一覧
 
 <h2 id="tv-title">差分の一覧</h2>
 <p id="tv-meta"></p>
+<p id="tv-note"></p>
 <div id="tv-controls">
   <input id="tv-filter" type="search" placeholder="絞り込み（例：C10、名称や UI の一部。空白区切りで AND）" aria-label="絞り込み">
   <span id="tv-count" aria-live="polite"></span>
@@ -46,7 +47,19 @@ title: 差分の一覧
     qualifiers: "使える副標目が変わった主標目", related: "関連語（See Related）が変わった主標目",
     other_changes: "その他の項目の変更"
   };
-  var ANCHOR = { tree_renumbered: "tree_moved" };
+  // 各項目の説明（レポートのページには載せず、ここに出す）
+  var NOTES = {
+    added: "主標目の ID（DescriptorUI）が新版にだけあるものです。「定義」は優先概念のスコープノートです。",
+    deleted: "主標目の ID が旧版にだけあるものです。行き先は、旧版でその主標目に属していた用語（TermUI）が、新版でどの主標目にあるかから推定しています。",
+    renamed: "ID は同じで、名称が変わったものです。",
+    tree_moved: "その主標目自体が新しい位置に置かれた、またはある位置から外れたものです。「旧の上位」「新の上位」は、すぐ上の主標目です（トップレベルはカテゴリーの記号 [C] など）。上位の語の移動などに連動して番号だけ変わったものは「ツリー番号だけ変わった主標目」にあります。",
+    tree_renumbered: "上位の語の移動や、名称変更による並び替えに連動して、ツリー番号や位置の数だけ変わったものです。番号そのものは TSV にあります。",
+    terms: "1行が1語です（+ は追加、- は削除）。件数は語の数で、レポートの件数（変わった主標目の数）とは違います。名称変更で旧名称が同義語に回ったものも含みます。",
+    scopenotes: "優先概念のスコープノートが追加・削除・変更されたものです。",
+    qualifiers: "組み合わせられる副標目が増えた・減ったものです。副標目は2文字の略号です（TH = therapy など）。",
+    related: "関連語（See Related）が増えた・減ったものです。",
+    other_changes: "ここまでの項目に含まれない表（概念、概念どうしの関係、注記、薬理作用、登録番号など）で、追加（+）・削除（-）された行です。「表」の名前（例：notes）で絞り込めます。"
+  };
   var LABELS = {
     DescriptorUI: "UI", Name: "名称", OldName: "旧名称", NewName: "新名称",
     Categories: "カテゴリー", OldCategories: "旧カテゴリー", NewCategories: "新カテゴリー",
@@ -66,8 +79,8 @@ title: 差分の一覧
   var title = (TITLES[key] || key) + "（" + m[2] + "年版 → " + m[3] + "年版）";
   $("tv-title").textContent = title;
   document.title = title;
-  var back = "reports/" + dir + "/#" + (ANCHOR[key] || key);
-  $("tv-meta").innerHTML = '<a href="' + back + '">← レポートに戻る</a> · 元の TSV: <a href="' + src + '">' + key + '.tsv</a>';
+  $("tv-meta").innerHTML = '<a href="reports/' + dir + '/">← レポートに戻る</a> · データ: <a href="' + src + '" download>' + key + '.tsv</a>';
+  $("tv-note").textContent = NOTES[key] || "";
 
   // csv.writer（タブ区切り・必要なときだけ "…" で囲む）の出力を読む
   function parseTSV(text) {
