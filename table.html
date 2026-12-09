@@ -3,12 +3,11 @@ layout: default
 title: 差分の一覧
 ---
 {% comment %}
-レポートの詳細 TSV を読み込んで、全件を並べ替え・絞り込みできる表にする。
+レポートの詳細 TSV を読み込んで、全件を並べ替えられる表にする。
   table.html?src=reports/2018-to-2019/qualifiers.tsv
 {% endcomment %}
 <style>
   #tv-controls { display: flex; flex-wrap: wrap; gap: .5em 1em; align-items: center; margin: 1em 0; }
-  #tv-filter { flex: 1 1 18em; padding: .3em .5em; font-size: 1em; }
   #tv-pager button { padding: .2em .7em; font-size: .95em; }
   #tv-table td { vertical-align: top; }
   #tv-table th.tv-sort { cursor: pointer; user-select: none; white-space: nowrap; }
@@ -21,7 +20,6 @@ title: 差分の一覧
 <p id="tv-meta"></p>
 <p id="tv-note"></p>
 <div id="tv-controls">
-  <input id="tv-filter" type="search" placeholder="絞り込み（例：C10、名称や UI の一部。空白区切りで AND）" aria-label="絞り込み">
   <span id="tv-count" aria-live="polite"></span>
   <span id="tv-pager">
     <button type="button" id="tv-prev">← 前の200件</button>
@@ -58,7 +56,7 @@ title: 差分の一覧
     scopenotes: "優先概念のスコープノートが追加・削除・変更されたものです。",
     qualifiers: "組み合わせられる副標目が増えた・減ったものです。副標目は2文字の略号です（TH = therapy など）。",
     related: "関連語（See Related）が増えた・減ったものです。",
-    other_changes: "ここまでの項目に含まれない表（概念、概念どうしの関係、注記、薬理作用、登録番号など）で、追加（+）・削除（-）された行です。「表」の名前（例：notes）で絞り込めます。"
+    other_changes: "ここまでの項目に含まれない表（概念、概念どうしの関係、注記、薬理作用、登録番号など）で、追加（+）・削除（-）された行です。「表」の見出しで並べ替えると、表ごとにまとまります。"
   };
   var LABELS = {
     DescriptorUI: "UI", Name: "名称", OldName: "旧名称", NewName: "新名称",
@@ -120,7 +118,7 @@ title: 差分の一覧
       frag.appendChild(tr);
     });
     tbody.replaceChildren(frag);
-    $("tv-count").textContent = (shown.length === all.length ? "" : all.length + " 件中 ") + shown.length + " 件";
+    $("tv-count").textContent = shown.length + " 件";
     ["", "2"].forEach(function (s) {
       $("tv-page" + s).textContent = (page + 1) + " / " + pages + " ページ";
       $("tv-prev" + s).disabled = page === 0;
@@ -130,11 +128,7 @@ title: 差分の一覧
   }
 
   function apply() {
-    var words = $("tv-filter").value.toLowerCase().split(/\s+/).filter(Boolean);
-    shown = all.filter(function (r) {
-      var s = r.lower || (r.lower = r.join("\t").toLowerCase());
-      return words.every(function (w) { return s.indexOf(w) >= 0; });
-    });
+    shown = all.slice();
     if (sortDir) {
       shown.sort(function (a, b) {
         var x = a[sortCol] || "", y = b[sortCol] || "";
@@ -177,8 +171,6 @@ title: 差分の一覧
       tr.appendChild(th);
     });
     $("tv-table").tHead.appendChild(tr);
-    var timer;
-    $("tv-filter").addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(function () { page = 0; apply(); }, 150); });
     ["", "2"].forEach(function (s) {
       $("tv-prev" + s).addEventListener("click", function () { page--; render(); if (s) $("tv-title").scrollIntoView(); });
       $("tv-next" + s).addEventListener("click", function () { page++; render(); if (s) $("tv-title").scrollIntoView(); });
