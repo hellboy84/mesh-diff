@@ -63,13 +63,13 @@ class Plot:
     def X(self, yr):
         return self.x0 + (yr - self.years[0]) / (self.years[-1] - self.years[0]) * (self.x1 - self.x0)
 
-    def scale(self, ticks):
-        lo, hi = ticks[0], ticks[-1]
+    def scale(self, ticks, hi=None):
+        lo, hi = ticks[0], (ticks[-1] if hi is None else hi)
         return lambda v: self.y0 - (v - lo) / (hi - lo) * (self.y0 - self.y1)
 
-    def axis(self, ticks, side="left", grid=True, top=True):
-        """目盛り。top=False なら、一番上の目盛り（数字と線）は描かない（軸の高さは変えない）。"""
-        Y = self.scale(ticks)
+    def axis(self, ticks, side="left", grid=True, top=True, hi=None):
+        """目盛り。top=False なら一番上の目盛り（数字と線）は描かない。hi で軸の上端を目盛りと別に決められる。"""
+        Y = self.scale(ticks, hi)
         for t in (ticks if top else ticks[:-1]):
             if grid:
                 self.out.append(f'<line class="grid" x1="{self.x0:.1f}" x2="{self.x1:.1f}" y1="{Y(t):.1f}" y2="{Y(t):.1f}"/>')
@@ -151,8 +151,12 @@ def svg_dual(d, years, desc):
     n = len(left) - 1
     top = max(d["added"].values())
     step = next(s for s in (10, 20, 25, 50, 100, 200, 250, 300, 400, 500, 1000, 2000) if s * n >= top)
-    YL = p.axis(left, "left", top=False)
-    YR = p.axis([i * step for i in range(n + 1)], "right", grid=False, top=False)
+    right = [i * step for i in range(n + 1)]
+    # 一番上の目盛りは描かず、軸の上端をデータの最大値の少し上まで下げて、上の空きを詰める。
+    # 左右で同じ割合にして、目盛り線の位置をそろえる
+    f = max(max(d["total"].values()) / left[-2], top / right[-2]) * 1.04
+    YL = p.axis(left[:-1], "left", hi=left[-2] * f)
+    YR = p.axis(right[:-1], "right", grid=False, hi=right[-2] * f)
     p.years_axis()
     p.line("total", d["total"], YL, label=False)
     p.line("added", d["added"], YR, label=False)
