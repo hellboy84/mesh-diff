@@ -68,29 +68,23 @@ MeSH（Medical Subject Headings）の主標目が，各年版のあいだでど�
 - このサイトはこの条件に沿って，出典と，非公式であること，使った年版（ファイル名とサーバー上の最終更新日）を示しています。
   ここにある差分のまとめや TSV を再利用する場合も，この NLM の利用条件に従ってください。
 
-### 再利用するときのお願い
-
-ここにある TSV や件数は，NLM の XML をそのまま配っているのではなく，比べやすいように変換・集計したものです。
-変換や集計の過程で，元の XML とは違う形になったり，誤りが入ったりしている可能性があります。
-どのデータをもとにしたかをたどれるように，再利用するときは，NLM の MeSH をもとにこのサイト（mesh-diff）が加工したものであることも，あわせて示していただけると助かります（義務ではありません）。
-
-書き方の例：
-
-> 出典：U.S. National Library of Medicine, Medical Subject Headings（MeSH）2025年版・2026年版。
-> mesh-diff（https://github.com/hellboy84/mesh-diff）が変換・集計したデータを使用。
-
-英語の場合：
-
-> Source: U.S. National Library of Medicine, Medical Subject Headings (MeSH), 2025 and 2026 editions.
-> Converted and compared by mesh-diff (https://github.com/hellboy84/mesh-diff).
-
-年版は，使ったレポートの年版に合わせて書き換えてください。
-NLM が出典であることと，使った MeSH の年版を示すことは，上の NLM の利用条件でも求められています。
-
 ## ライセンス
 
 - プログラム（`scripts/`）は [CC0 1.0](LICENSE)（パブリックドメイン）です。自由に使い，改変・再配布できます。
 - `data/` と `reports/` は MeSH を変換・集計したもので，CC0 の対象外です。上の NLM の利用条件に従います。
+
+### 再利用する際の注意事項
+
+せっかく（XMLよりは）使いやすい tsv にして公開しているので，再利用して MeSH の分析に使ってもらえたらとても嬉しいですが，
+ここにある TSV や件数は，変換や集計の過程で大元のデータとズレが生じてしまっている可能性もなくはないです。
+
+再利用するときは，NLM の MeSH をもとにこのサイト（mesh-diff）が加工したものであることも，あわせて示していただく方が安全だと思います。
+あと，私に一報いただければそれはそれでとてもうれしいです。
+
+出典の書き方の１例（こればベストってわけでもない）：
+
+> 出典：U.S. National Library of Medicine, Medical Subject Headings（MeSH）2025年版・2026年版。
+> mesh-diff（https://github.com/hellboy84/mesh-diff） が変換・集計したデータを使用。
 
 ## 集計の方法
 
