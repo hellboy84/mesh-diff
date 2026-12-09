@@ -25,7 +25,7 @@ MeSH（Medical Subject Headings）の主標目が，各年版のあいだでど�
 | [2026年版 → 2027年版](reports/2026-to-2027/README.md) | `desc2026.xml`（2026-08-12） | `desc2027.xml`（2026-12-01） |
 | [2025年版 → 2026年版](reports/2025-to-2026/README.md) | `desc2025.xml`（2026-01-08） | `desc2026.xml`（2026-08-12） |
 | [2024年版 → 2025年版](reports/2024-to-2025/README.md) | `desc2024.xml`（2024-08-12） | `desc2025.xml`（2026-01-08） |
-| [2016年版 ～ 2024年版（過去分の一覧）](reports/2016-to-2024/README.md) | `desc2016.xml`（2016-07-18） | `desc2024.xml`（2024-08-12） |
+| [2016年版 ～ 2024年版（過去分の一覧）](reports/2016-to-2024/README.md) | - | - |
 
 ## 差分の見方(GitHub Pages用)
 
