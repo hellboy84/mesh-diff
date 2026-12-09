@@ -1,0 +1,20 @@
+{
+  "old": {
+    "year": 2011,
+    "file": "desc2011.gz",
+    "url": "https://nlmpubs.nlm.nih.gov/projects/mesh/2011/xmlmesh/desc2011.gz",
+    "last_modified": "Mon, 04 Jul 2011 06:13:04 GMT",
+    "descriptors": 26142
+  },
+  "new": {
+    "year": 2012,
+    "file": "desc2012.gz",
+    "url": "https://nlmpubs.nlm.nih.gov/projects/mesh/2012/xmlmesh/desc2012.gz",
+    "last_modified": "Wed, 27 Apr 2016 18:53:51 GMT",
+    "descriptors": 26581
+  },
+  "counts": {
+    "added": 454,
+    "deleted": 15
+  }
+}

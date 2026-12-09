@@ -1,27 +1,32 @@
 #!/usr/bin/env python3
 """年版ごとの変遷（主標目の総数・追加・削除）を、グラフ（SVG）と TSV にする。
 
-    python3 scripts/trend.py
+    python3 scripts/trend.py              # 2枚並べ（左：総数、右：追加・削除）
+    python3 scripts/trend.py --layout dual   # 1枚に二軸（左：追加・削除、右：総数）
 
-reports/*/summary.json（scripts/report.py が書く）を集めて、
+reports/*/summary.json（scripts/report.py が書く）と reports/early/*.json（scripts/early.py が書く）を集めて、
 images/trend.svg（トップページのグラフ）と reports/trend.tsv（その数値）を書く。
 追加・削除は、差分の後の年版の年に置く（2017 は 2016年版 → 2017年版の差分）。
 """
+import argparse
 import json
 from pathlib import Path
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# 3つの量は桁が違うので、1つのグラフに重ねず、同じ年の軸で横に並べる
-W, H = 960, 300
-PANEL_W = W / 3
-PAD_L, PAD_R, PAD_T, PAD_B = 58, 30, 62, 34  # 各グラフの内側の余白（目盛り・タイトル・値の分）
+# 系列ごとの色（明るい画面・暗い画面）と線の形。色は系列に付き、どの配置でも変えない
+SERIES = {
+    "total": {"name": "総数", "light": "#257de0", "dark": "#338ced", "dash": None},
+    "added": {"name": "追加", "light": "#f47230", "dark": "#e76624", "dash": None},
+    "deleted": {"name": "削除", "light": "#00b894", "dark": "#00a888", "dash": "6 4"},
+}
 
 
 def load():
     total, added, deleted = {}, {}, {}
-    for p in sorted(ROOT.glob("reports/*/summary.json")):
+    paths = sorted(ROOT.glob("reports/*/summary.json")) + sorted(ROOT.glob("reports/early/*.json"))
+    for p in paths:
         s = json.loads(p.read_text(encoding="utf-8"))
         o, n = s["old"], s["new"]
         if n["year"] != o["year"] + 1:  # 隣り合う年版の差分だけを使う
@@ -30,17 +35,15 @@ def load():
         total[n["year"]] = n["descriptors"]
         added[n["year"]] = s["counts"]["added"]
         deleted[n["year"]] = s["counts"]["deleted"]
-    return total, added, deleted
+    return {"total": total, "added": added, "deleted": deleted}
 
 
 def nice_ticks(lo, hi, n=4):
     """lo..hi を覆う、1・2・5 刻みのきりのよい目盛り。"""
-    span = max(hi - lo, 1)
-    raw = span / n
+    raw = max(hi - lo, 1) / n
     mag = 10 ** (len(str(int(raw))) - 1)
     step = next(m * mag for m in (1, 2, 5, 10) if m * mag >= raw)
-    start = int(lo // step) * step
-    ticks = [start]
+    ticks = [int(lo // step) * step]
     while ticks[-1] < hi:
         ticks.append(ticks[-1] + step)
     return ticks
@@ -50,83 +53,132 @@ def fmt(v):
     return f"{v:,}"
 
 
-def panel(i, title, note, data, years, zero):
-    x0 = i * PANEL_W + PAD_L
-    x1 = (i + 1) * PANEL_W - PAD_R
-    y0, y1 = H - PAD_B, PAD_T  # 下端・上端
-    vals = list(data.values())
-    ticks = nice_ticks(0 if zero else min(vals), max(vals))
-    lo, hi = ticks[0], ticks[-1]
+class Plot:
+    """1枚のグラフ（枠・年の軸・左軸・必要なら右軸）。"""
 
-    def X(year):
-        return x0 + (year - years[0]) / (years[-1] - years[0]) * (x1 - x0)
+    def __init__(self, x0, x1, y0, y1, years):
+        self.x0, self.x1, self.y0, self.y1, self.years = x0, x1, y0, y1, years
+        self.out = []
 
-    def Y(v):
-        return y0 - (v - lo) / (hi - lo) * (y0 - y1)
+    def X(self, yr):
+        return self.x0 + (yr - self.years[0]) / (self.years[-1] - self.years[0]) * (self.x1 - self.x0)
 
-    out = [f'<g aria-label="{escape(title)}">',
-           f'<text class="title" x="{x0 - PAD_L + 10:.1f}" y="24">{escape(title)}</text>',
-           f'<text class="sub" x="{x0 - PAD_L + 10:.1f}" y="44">{escape(note)}</text>']
-    for t in ticks:
-        out.append(f'<line class="grid" x1="{x0:.1f}" x2="{x1:.1f}" y1="{Y(t):.1f}" y2="{Y(t):.1f}"/>')
-        out.append(f'<text class="axis" x="{x0 - 8:.1f}" y="{Y(t) + 4:.1f}" text-anchor="end">{fmt(t)}</text>')
-    for yr in years:
-        if yr % 2 == 0:
-            out.append(f'<text class="axis" x="{X(yr):.1f}" y="{y0 + 22:.1f}" text-anchor="middle">{yr}</text>')
-    pts = sorted(data.items())
-    path = " ".join(f"{'M' if k == 0 else 'L'}{X(yr):.1f},{Y(v):.1f}" for k, (yr, v) in enumerate(pts))
-    out.append(f'<path class="line" d="{path}"/>')
-    for yr, v in pts:
-        out.append(f'<circle class="dot" cx="{X(yr):.1f}" cy="{Y(v):.1f}" r="4"><title>{yr}: {fmt(v)}</title></circle>')
-    # 値は最初と最後の点だけに付ける。線が来る側・出ていく側と重ならないよう、上か下に置く
-    (fy, fv), (ly, lv) = pts[0], pts[-1]
-    first_below = pts[1][1] > fv   # 次の点へ線が上がる → 値は下
-    last_below = pts[-2][1] > lv   # 前の点から線が下りてくる → 値は下
-    out.append(f'<text class="value" x="{X(fy) - 4:.1f}" y="{Y(fv) + (24 if first_below else -12):.1f}" '
-               f'text-anchor="start">{fmt(fv)}</text>')
-    out.append(f'<text class="value" x="{X(ly) + 4:.1f}" y="{Y(lv) + (24 if last_below else -12):.1f}" '
-               f'text-anchor="end">{fmt(lv)}</text>')
-    out.append("</g>")
-    return out
+    def scale(self, ticks):
+        lo, hi = ticks[0], ticks[-1]
+        return lambda v: self.y0 - (v - lo) / (hi - lo) * (self.y0 - self.y1)
+
+    def axis(self, ticks, side="left", grid=True):
+        Y = self.scale(ticks)
+        for t in ticks:
+            if grid:
+                self.out.append(f'<line class="grid" x1="{self.x0:.1f}" x2="{self.x1:.1f}" y1="{Y(t):.1f}" y2="{Y(t):.1f}"/>')
+            if side == "left":
+                self.out.append(f'<text class="axis" x="{self.x0 - 8:.1f}" y="{Y(t) + 4:.1f}" text-anchor="end">{fmt(t)}</text>')
+            else:
+                self.out.append(f'<text class="axis" x="{self.x1 + 8:.1f}" y="{Y(t) + 4:.1f}" text-anchor="start">{fmt(t)}</text>')
+        return Y
+
+    def years_axis(self, every=4):
+        for yr in self.years:
+            if yr % every == 2:
+                self.out.append(f'<text class="axis" x="{self.X(yr):.1f}" y="{self.y0 + 22:.1f}" text-anchor="middle">{yr}</text>')
+
+    def line(self, key, data, Y, label=True):
+        s = SERIES[key]
+        pts = sorted(data.items())
+        d = " ".join(f"{'M' if k == 0 else 'L'}{self.X(yr):.1f},{Y(v):.1f}" for k, (yr, v) in enumerate(pts))
+        dash = f' stroke-dasharray="{s["dash"]}"' if s["dash"] else ""
+        # 点は打たない（年が多く、点が詰まると線が点線のように見えるため）。数値は reports/trend.tsv にある
+        self.out.append(f'<path class="line s-{key}" d="{d}"{dash}/>')
+        if label:  # 線の右端に、系列の名前と最後の値を書く
+            yr, v = pts[-1]
+            self.out.append(f'<line class="key s-{key}" x1="{self.x1 + 8:.1f}" x2="{self.x1 + 22:.1f}" '
+                            f'y1="{Y(v):.1f}" y2="{Y(v):.1f}"{dash}/>')
+            self.out.append(f'<text class="value" x="{self.x1 + 27:.1f}" y="{Y(v) + 5:.1f}">{s["name"]} {fmt(v)}</text>')
 
 
-def svg(total, added, deleted):
-    years = list(range(min(total), max(total) + 1))
-    first, last = years[0], years[-1]
-    desc = (f"MeSH 主標目の総数・追加・削除の変遷（{first}年版〜{last}年版）。"
-            f"総数は {fmt(total[first])} から {fmt(total[last])}。")
-    parts = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
-        'aria-labelledby="t d">',
-        f'<title id="t">MeSH 主標目の変化の概要</title><desc id="d">{escape(desc)}</desc>',
-        "<style>",
+def head(W, H, desc):
+    css = [
         "svg{font-family:system-ui,-apple-system,'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif}",
         ".bg{fill:#ffffff}.title{font-size:17px;font-weight:600;fill:#191919}.sub{font-size:13px;fill:#666666}",
         ".axis{font-size:13px;fill:#666666}.value{font-size:14px;font-weight:600;fill:#191919}",
         ".grid{stroke:#e6e6e6;stroke-width:1}",
-        ".line{fill:none;stroke:#257de0;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}",
-        ".dot{fill:#257de0;stroke:#ffffff;stroke-width:2}",
-        "@media (prefers-color-scheme:dark){.bg{fill:#191919}.title,.value{fill:#efefef}.sub,.axis{fill:#9c9c9c}"
-        ".grid{stroke:#333333}.line{stroke:#338ced}.dot{fill:#338ced;stroke:#191919}}",
-        "</style>",
+        ".line,.key{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}",
+            ]
+    dark = [".bg{fill:#191919}.title,.value{fill:#efefef}.sub,.axis{fill:#9c9c9c}.grid{stroke:#333333}"]
+    for k, s in SERIES.items():
+        css.append(f".line.s-{k},.key.s-{k}{{stroke:{s['light']}}}")
+        dark.append(f".line.s-{k},.key.s-{k}{{stroke:{s['dark']}}}")
+    return [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">',
+        f'<title id="t">MeSH 主標目の変化の概要</title><desc id="d">{escape(desc)}</desc>',
+        "<style>", *css, "@media (prefers-color-scheme:dark){" + "".join(dark) + "}", "</style>",
         f'<rect class="bg" width="{W}" height="{H}"/>',
     ]
-    parts += panel(0, "主標目の総数", "各年版の主標目の数", total, years, zero=False)
-    parts += panel(1, "追加された主標目", "前の年版からの追加（件）", added, years, zero=True)
-    parts += panel(2, "削除された主標目", "前の年版からの削除（件）", deleted, years, zero=True)
-    parts.append("</svg>")
-    return "\n".join(parts) + "\n"
+
+
+def svg_split(d, years, desc):
+    """2枚並べ：左に総数、右に追加・削除（同じ軸）。"""
+    W, H = 960, 320
+    parts = head(W, H, desc)
+    left = Plot(62, 380, H - 36, 74, years)
+    t = d["total"]
+    left.out += ['<text class="title" x="10" y="26">主標目の総数</text>',
+                 f'<text class="sub" x="10" y="48">{years[0]}年版 {fmt(t[years[0]])} → {years[-1]}年版 {fmt(t[years[-1]])}</text>']
+    Y = left.axis(nice_ticks(min(t.values()), max(t.values())))
+    left.years_axis()
+    left.line("total", t, Y, label=False)
+    right = Plot(540, 840, H - 36, 74, years)
+    right.out += ['<text class="title" x="490" y="26">追加・削除された主標目</text>',
+                  '<text class="sub" x="490" y="48">前の年版からの件数</text>']
+    Y = right.axis(nice_ticks(0, max(d["added"].values())))
+    right.years_axis()
+    right.line("added", d["added"], Y)
+    right.line("deleted", d["deleted"], Y)
+    return "\n".join(parts + left.out + right.out + ["</svg>"]) + "\n"
+
+
+def svg_dual(d, years, desc):
+    """1枚に二軸：左軸に追加・削除、右軸に総数。"""
+    W, H = 960, 360
+    parts = head(W, H, desc)
+    p = Plot(70, 790, H - 36, 74, years)
+    p.out += ['<text class="title" x="10" y="26">主標目の総数と、前の年版からの追加・削除</text>',
+              '<text class="sub" x="10" y="48">左の目盛り：追加・削除（件）　右の目盛り：総数（件）</text>']
+    YL = p.axis(nice_ticks(0, max(d["added"].values())), "left")
+    YR = p.axis(nice_ticks(min(d["total"].values()), max(d["total"].values())), "right", grid=False)
+    p.years_axis()
+    p.line("total", d["total"], YR, label=False)
+    p.line("added", d["added"], YL, label=False)
+    p.line("deleted", d["deleted"], YL, label=False)
+    # 凡例（右軸の目盛りと重ならないよう、タイトルの右に置く）
+    x = 560
+    for k in ("total", "added", "deleted"):
+        s = SERIES[k]
+        dash = f' stroke-dasharray="{s["dash"]}"' if s["dash"] else ""
+        p.out.append(f'<line class="key s-{k}" x1="{x}" x2="{x + 22}" y1="44" y2="44"{dash}/>')
+        p.out.append(f'<text class="value" x="{x + 28}" y="49">{s["name"]}{"（右）" if k == "total" else "（左）"}</text>')
+        x += 120
+    return "\n".join(parts + p.out + ["</svg>"]) + "\n"
 
 
 def main():
-    total, added, deleted = load()
-    (ROOT / "images").mkdir(exist_ok=True)
-    (ROOT / "images" / "trend.svg").write_text(svg(total, added, deleted), encoding="utf-8")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--layout", choices=["split", "dual"], default="split")
+    ap.add_argument("--svg", default=str(ROOT / "images" / "trend.svg"), help="グラフの出力先")
+    a = ap.parse_args()
+    d = load()
+    years = list(range(min(d["total"]), max(d["total"]) + 1))
+    t = d["total"]
+    desc = (f"MeSH 主標目の総数・追加・削除の変遷（{years[0]}年版〜{years[-1]}年版）。"
+            f"総数は {fmt(t[years[0]])} から {fmt(t[years[-1]])}。")
+    out = Path(a.svg)
+    out.parent.mkdir(exist_ok=True)
+    out.write_text((svg_dual if a.layout == "dual" else svg_split)(d, years, desc), encoding="utf-8")
     lines = ["Year\tDescriptors\tAdded\tDeleted"]
-    for yr in sorted(total):
-        lines.append(f"{yr}\t{total[yr]}\t{added.get(yr, '')}\t{deleted.get(yr, '')}")
+    for yr in years:
+        lines.append(f"{yr}\t{t[yr]}\t{d['added'].get(yr, '')}\t{d['deleted'].get(yr, '')}")
     (ROOT / "reports" / "trend.tsv").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print("\n".join(lines))
 
 
 if __name__ == "__main__":
