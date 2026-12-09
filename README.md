@@ -81,7 +81,7 @@ MeSH（Medical Subject Headings）の主標目が，各年版のあいだでど�
 再利用するときは，NLM の MeSH をもとにこのサイト（mesh-diff）が加工したものであることも，あわせて示していただく方が安全だと思います。
 あと，私に一報いただければそれはそれでとてもうれしいです。（私の連絡先が分からないという方は，GitHub の Issues でお知らせください。）
 
-出典の書き方の１例（これはがストってわけでもない）：
+出典の書き方の１例（これがベストってわけでもない）：
 
 > 出典：U.S. National Library of Medicine, Medical Subject Headings（MeSH）2025年版・2026年版。
 > mesh-diff (https://github.com/hellboy84/mesh-diff) が変換・集計したデータを使用。
