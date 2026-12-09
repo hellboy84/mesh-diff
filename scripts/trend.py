@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """年版ごとの変遷（主標目の総数・追加・削除）を、グラフ（SVG）と TSV にする。
 
-    python3 scripts/trend.py                  # 1枚に二軸（左：追加・削除、右：総数。どちらも0から）
+    python3 scripts/trend.py                  # 1枚に二軸（左：総数、右：追加・削除。どちらも0から）
     python3 scripts/trend.py --layout split   # 2枚並べ（左：総数、右：追加・削除）
 
 reports/*/summary.json（scripts/report.py が書く）と reports/early/*.json（scripts/early.py が書く）を集めて、
@@ -67,9 +67,10 @@ class Plot:
         lo, hi = ticks[0], ticks[-1]
         return lambda v: self.y0 - (v - lo) / (hi - lo) * (self.y0 - self.y1)
 
-    def axis(self, ticks, side="left", grid=True):
+    def axis(self, ticks, side="left", grid=True, top=True):
+        """目盛り。top=False なら、一番上の目盛り（数字と線）は描かない（軸の高さは変えない）。"""
         Y = self.scale(ticks)
-        for t in ticks:
+        for t in (ticks if top else ticks[:-1]):
             if grid:
                 self.out.append(f'<line class="grid" x1="{self.x0:.1f}" x2="{self.x1:.1f}" y1="{Y(t):.1f}" y2="{Y(t):.1f}"/>')
             if side == "left":
@@ -103,7 +104,7 @@ def head(W, H, desc):
         ".bg{fill:#ffffff}.title{font-size:17px;font-weight:600;fill:#191919}.sub{font-size:13px;fill:#666666}",
         ".axis{font-size:13px;fill:#666666}.value{font-size:14px;font-weight:600;fill:#191919}",
         ".grid{stroke:#e6e6e6;stroke-width:1}",
-        ".line,.key{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}",
+        ".line,.key{fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}",
             ]
     dark = [".bg{fill:#191919}.title,.value{fill:#efefef}.sub,.axis{fill:#9c9c9c}.grid{stroke:#333333}"]
     for k, s in SERIES.items():
@@ -139,30 +140,30 @@ def svg_split(d, years, desc):
 
 
 def svg_dual(d, years, desc):
-    """1枚に二軸：左軸に追加・削除、右軸に総数。"""
+    """1枚に二軸：左軸に総数、右軸に追加・削除（追加・削除は2年目からなので右に）。"""
     W, H = 960, 360
     parts = head(W, H, desc)
     p = Plot(70, 790, H - 36, 74, years)
     p.out += ['<text class="title" x="10" y="26">主標目の総数と、前の年版からの追加・削除</text>',
-              '<text class="sub" x="10" y="48">左の目盛り：追加・削除（件）　右の目盛り：総数（件）</text>']
-    # 右軸（総数）も0から。目盛り線を左右で共有するため、左の目盛りの数を右にそろえる
-    right = nice_ticks(0, max(d["total"].values()))
-    n = len(right) - 1
+              '<text class="sub" x="10" y="48">左の目盛り：総数（件）　右の目盛り：追加・削除（件）</text>']
+    # どちらの軸も0から。目盛り線を左右で共有するため、追加・削除の目盛りの数を総数にそろえる
+    left = nice_ticks(0, max(d["total"].values()))
+    n = len(left) - 1
     top = max(d["added"].values())
     step = next(s for s in (10, 20, 25, 50, 100, 200, 250, 300, 400, 500, 1000, 2000) if s * n >= top)
-    YL = p.axis([i * step for i in range(n + 1)], "left")
-    YR = p.axis(right, "right", grid=False)
+    YL = p.axis(left, "left", top=False)
+    YR = p.axis([i * step for i in range(n + 1)], "right", grid=False, top=False)
     p.years_axis()
-    p.line("total", d["total"], YR, label=False)
-    p.line("added", d["added"], YL, label=False)
-    p.line("deleted", d["deleted"], YL, label=False)
+    p.line("total", d["total"], YL, label=False)
+    p.line("added", d["added"], YR, label=False)
+    p.line("deleted", d["deleted"], YR, label=False)
     # 凡例（右軸の目盛りと重ならないよう、タイトルの右に置く）
     x = 560
     for k in ("total", "added", "deleted"):
         s = SERIES[k]
         dash = f' stroke-dasharray="{s["dash"]}"' if s["dash"] else ""
         p.out.append(f'<line class="key s-{k}" x1="{x}" x2="{x + 22}" y1="44" y2="44"{dash}/>')
-        p.out.append(f'<text class="value" x="{x + 28}" y="49">{s["name"]}{"（右）" if k == "total" else "（左）"}</text>')
+        p.out.append(f'<text class="value" x="{x + 28}" y="49">{s["name"]}{"（左）" if k == "total" else "（右）"}</text>')
         x += 120
     return "\n".join(parts + p.out + ["</svg>"]) + "\n"
 
