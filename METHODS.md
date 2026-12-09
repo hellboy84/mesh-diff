@@ -3,13 +3,8 @@
 集計のしかたや，手元で再現したい人向けの説明です。レポートと利用条件は [README.md](README.md)（トップページ）を見てください。  
 リポジトリ: <https://github.com/hellboy84/mesh-diff>
 
-NLM の `descYYYY.xml`（1ファイル約300MB）を項目ごとの TSV に分け，年版ごとに git で管理しています。
-`data/` は年版ごとにフォルダを分けず，同じファイルを上書きしてコミットし，タグ（`mesh-2026`, `mesh-2027` …）を付けています。
-git の履歴そのものが年版ごとの変更記録になるので，たとえば次のようにも比べられます。
-
-```bash
-git diff mesh-2026 mesh-2027 -- data/descriptors.tsv
-```
+NLM の `descYYYY.xml`（1ファイル約300MB）を項目ごとの TSV に分け，隣り合う年版どうしを比べて差分のレポートを作っています。
+リポジトリには，最新の年版の TSV（`data/`）と，差分の結果（`reports/`）を置いています。古い年版は手元で変換して比べるだけで，変換した TSV は置いていません。
 
 ## ファイル
 
@@ -66,6 +61,8 @@ python3 scripts/normalize.py raw/desc2028.xml data
 ```bash
 python3 scripts/report.py mesh-2027 data --out reports/2027-to-2028
 ```
+
+`mesh-2027` は，前の年版を取り込んだときに付けた git のタグで，その時点の `data/`（2027年版）を読みます。
 
 ```bash
 python3 scripts/trend.py
