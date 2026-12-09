@@ -14,28 +14,28 @@ svg{font-family:system-ui,-apple-system,'Hiragino Sans','Noto Sans JP','Yu Gothi
 <rect class="bg" width="960" height="360"/>
 <text class="title" x="10" y="26">主標目の総数と、前の年版からの追加・削除</text>
 <text class="sub" x="10" y="48">左の目盛り：総数（件）　右の目盛り：追加・削除（件）</text>
-<line class="grid" x1="70.0" x2="790.0" y1="324.0" y2="324.0"/>
+<line class="grid" x1="70.0" x2="908.0" y1="324.0" y2="324.0"/>
 <text class="axis" x="62.0" y="328.0" text-anchor="end">0</text>
-<line class="grid" x1="70.0" x2="790.0" y1="247.2" y2="247.2"/>
+<line class="grid" x1="70.0" x2="908.0" y1="247.2" y2="247.2"/>
 <text class="axis" x="62.0" y="251.2" text-anchor="end">10,000</text>
-<line class="grid" x1="70.0" x2="790.0" y1="170.4" y2="170.4"/>
+<line class="grid" x1="70.0" x2="908.0" y1="170.4" y2="170.4"/>
 <text class="axis" x="62.0" y="174.4" text-anchor="end">20,000</text>
-<line class="grid" x1="70.0" x2="790.0" y1="93.6" y2="93.6"/>
+<line class="grid" x1="70.0" x2="908.0" y1="93.6" y2="93.6"/>
 <text class="axis" x="62.0" y="97.6" text-anchor="end">30,000</text>
-<text class="axis" x="798.0" y="328.0" text-anchor="start">0</text>
-<text class="axis" x="798.0" y="251.2" text-anchor="start">400</text>
-<text class="axis" x="798.0" y="174.4" text-anchor="start">800</text>
-<text class="axis" x="798.0" y="97.6" text-anchor="start">1,200</text>
+<text class="axis" x="916.0" y="328.0" text-anchor="start">0</text>
+<text class="axis" x="916.0" y="251.2" text-anchor="start">400</text>
+<text class="axis" x="916.0" y="174.4" text-anchor="start">800</text>
+<text class="axis" x="916.0" y="97.6" text-anchor="start">1,200</text>
 <text class="axis" x="70.0" y="346.0" text-anchor="middle">2002</text>
-<text class="axis" x="185.2" y="346.0" text-anchor="middle">2006</text>
-<text class="axis" x="300.4" y="346.0" text-anchor="middle">2010</text>
-<text class="axis" x="415.6" y="346.0" text-anchor="middle">2014</text>
-<text class="axis" x="530.8" y="346.0" text-anchor="middle">2018</text>
-<text class="axis" x="646.0" y="346.0" text-anchor="middle">2022</text>
-<text class="axis" x="761.2" y="346.0" text-anchor="middle">2026</text>
-<path class="line s-total" d="M70.0,164.7 L98.8,155.2 L127.6,150.7 L156.4,147.4 L185.2,140.6 L214.0,136.9 L242.8,133.8 L271.6,130.6 L300.4,127.5 L329.2,123.2 L358.0,119.9 L386.8,117.8 L415.6,115.5 L444.4,113.1 L473.2,109.8 L502.0,105.3 L530.8,101.7 L559.6,98.6 L588.4,96.4 L617.2,94.2 L646.0,92.1 L674.8,90.1 L703.6,87.7 L732.4,86.3 L761.2,85.1 L790.0,84.2"/>
-<path class="line s-added" d="M98.8,83.6 L127.6,196.5 L156.4,230.1 L185.2,143.3 L214.0,229.2 L242.8,236.4 L271.6,238.4 L300.4,243.0 L329.2,214.0 L358.0,236.8 L386.8,266.0 L415.6,265.6 L444.4,264.5 L473.2,239.5 L502.0,203.2 L530.8,233.0 L559.6,243.2 L588.4,267.6 L617.2,270.8 L646.0,270.8 L674.8,273.7 L703.6,264.3 L732.4,287.1 L761.2,293.3 L790.0,301.0"/>
-<path class="line s-deleted" d="M98.8,320.2 L127.6,310.4 L156.4,312.5 L185.2,313.8 L214.0,319.8 L242.8,315.2 L271.6,318.8 L300.4,320.2 L329.2,320.4 L358.0,321.1 L386.8,318.2 L415.6,322.5 L444.4,323.2 L473.2,322.1 L502.0,315.9 L530.8,322.7 L559.6,322.3 L588.4,323.0 L617.2,324.0 L646.0,324.0 L674.8,323.6 L703.6,323.8 L732.4,324.0 L761.2,322.8 L790.0,321.7" stroke-dasharray="6 4"/>
+<text class="axis" x="204.1" y="346.0" text-anchor="middle">2006</text>
+<text class="axis" x="338.2" y="346.0" text-anchor="middle">2010</text>
+<text class="axis" x="472.2" y="346.0" text-anchor="middle">2014</text>
+<text class="axis" x="606.3" y="346.0" text-anchor="middle">2018</text>
+<text class="axis" x="740.4" y="346.0" text-anchor="middle">2022</text>
+<text class="axis" x="874.5" y="346.0" text-anchor="middle">2026</text>
+<path class="line s-total" d="M70.0,164.7 L103.5,155.2 L137.0,150.7 L170.6,147.4 L204.1,140.6 L237.6,136.9 L271.1,133.8 L304.6,130.6 L338.2,127.5 L371.7,123.2 L405.2,119.9 L438.7,117.8 L472.2,115.5 L505.8,113.1 L539.3,109.8 L572.8,105.3 L606.3,101.7 L639.8,98.6 L673.4,96.4 L706.9,94.2 L740.4,92.1 L773.9,90.1 L807.4,87.7 L841.0,86.3 L874.5,85.1 L908.0,84.2"/>
+<path class="line s-added" d="M103.5,83.6 L137.0,196.5 L170.6,230.1 L204.1,143.3 L237.6,229.2 L271.1,236.4 L304.6,238.4 L338.2,243.0 L371.7,214.0 L405.2,236.8 L438.7,266.0 L472.2,265.6 L505.8,264.5 L539.3,239.5 L572.8,203.2 L606.3,233.0 L639.8,243.2 L673.4,267.6 L706.9,270.8 L740.4,270.8 L773.9,273.7 L807.4,264.3 L841.0,287.1 L874.5,293.3 L908.0,301.0"/>
+<path class="line s-deleted" d="M103.5,320.2 L137.0,310.4 L170.6,312.5 L204.1,313.8 L237.6,319.8 L271.1,315.2 L304.6,318.8 L338.2,320.2 L371.7,320.4 L405.2,321.1 L438.7,318.2 L472.2,322.5 L505.8,323.2 L539.3,322.1 L572.8,315.9 L606.3,322.7 L639.8,322.3 L673.4,323.0 L706.9,324.0 L740.4,324.0 L773.9,323.6 L807.4,323.8 L841.0,324.0 L874.5,322.8 L908.0,321.7" stroke-dasharray="6 4"/>
 <line class="key s-total" x1="560" x2="582" y1="44" y2="44"/>
 <text class="value" x="588" y="49">総数（左）</text>
 <line class="key s-added" x1="680" x2="702" y1="44" y2="44"/>

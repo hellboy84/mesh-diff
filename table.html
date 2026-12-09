@@ -24,22 +24,22 @@ title: 差分の一覧
   <input id="tv-filter" type="search" placeholder="絞り込み（例：C10、名称や UI の一部。空白区切りで AND）" aria-label="絞り込み">
   <span id="tv-count" aria-live="polite"></span>
   <span id="tv-pager">
-    <button type="button" id="tv-prev">← 前の100件</button>
+    <button type="button" id="tv-prev">← 前の200件</button>
     <span id="tv-page"></span>
-    <button type="button" id="tv-next">次の100件 →</button>
+    <button type="button" id="tv-next">次の200件 →</button>
   </span>
 </div>
 <p>見出しをクリックすると全件を並べ替えます（昇順 → 降順 → 元の順）。</p>
 <div style="overflow-x: auto"><table id="tv-table" data-own-sort><thead></thead><tbody></tbody></table></div>
 <p id="tv-pager2">
-  <button type="button" id="tv-prev2">← 前の100件</button>
+  <button type="button" id="tv-prev2">← 前の200件</button>
   <span id="tv-page2"></span>
-  <button type="button" id="tv-next2">次の100件 →</button>
+  <button type="button" id="tv-next2">次の200件 →</button>
 </p>
 
 <script>
 (function () {
-  var PAGE = 100;
+  var PAGE = 200;
   var TITLES = {
     added: "追加された主標目", deleted: "削除された主標目", renamed: "名称が変わった主標目",
     tree_moved: "ツリー上の位置が変わった主標目", tree_renumbered: "ツリー番号だけ変わった主標目",
