@@ -12,10 +12,11 @@ MeSH（Medical Subject Headings）の主標目が、各年版のあいだでど�
 
 ## 変化の概要
 
-![MeSH 主標目の総数・追加・削除の変遷（2016年版〜2027年版）](images/trend.svg)
+![MeSH 主標目の総数・追加・削除の変遷（2002年版〜2027年版）](images/trend.svg)
 
-2016年版から2027年版までの、主標目の総数と、前の年版からの追加・削除の件数です。
-追加・削除は、差分の後の年版の年に置いています（2017 は 2016年版 → 2017年版の差分）。
+2002年版から2027年版までの、主標目の総数（右の目盛り）と、前の年版からの追加・削除の件数（左の目盛り）です。
+追加は新しい年版にだけある主標目の ID、削除は前の年版にだけある ID の数で、差分の後の年版の年に置いています（2017 は 2016年版 → 2017年版の差分）。
+2015年版以前は、総数と追加・削除の件数だけを数えています（差分のレポートはありません）。
 数値は [trend.tsv](reports/trend.tsv) にあります。
 
 ## 年版ごとの差分のレポート(メインコンテンツ)
@@ -97,7 +98,8 @@ git diff mesh-2026 mesh-2027 -- data/descriptors.tsv
 | [scripts/fetch.py](scripts/fetch.py) | NLM から `descYYYY.xml` を `raw/` に取得する（サーバーの更新日を見て、変わっていなければ取らない） |
 | [scripts/normalize.py](scripts/normalize.py) | XML → `data/*.tsv` |
 | [scripts/report.py](scripts/report.py) | 2つの版の TSV を比べて `reports/` に差分のまとめを作る |
-| [scripts/trend.py](scripts/trend.py) | 各差分の件数（`reports/*/summary.json`）から、変遷のグラフ（`images/trend.svg`）と数値（`reports/trend.tsv`）を作る |
+| [scripts/early.py](scripts/early.py) | 2015年版以前の主標目の総数と追加・削除の件数だけを数え、`reports/early/` に書く |
+| [scripts/trend.py](scripts/trend.py) | 各差分の件数（`reports/*/summary.json` と `reports/early/`）から、変遷のグラフ（`images/trend.svg`）と数値（`reports/trend.tsv`）を作る |
 | [table.html](table.html) | 詳細の TSV を全件、並べ替え・絞り込みできる表で見る一覧ページ（GitHub Pages 用） |
 | `data/` | 最新の年版の TSV |
 | `reports/` | 年版間の差分のまとめ（README.md：項目ごとの件数とリンク）と、項目ごとの TSV |
@@ -171,6 +173,13 @@ python3 scripts/report.py build/2024 build/2025 --out reports/2024-to-2025
 
 ```bash
 python3 scripts/report.py --combined --out reports/2016-to-2024 build/2016 build/2017 build/2018 build/2019 build/2020 build/2021 build/2022 build/2023 build/2024
+```
+
+2015年版以前は、変遷のグラフのために総数と追加・削除の件数だけを数えています。
+NLM のアーカイブの圧縮版（`descYYYY.gz`）を読みながら主標目の ID だけを取り出すので、XML は保存しません。
+
+```bash
+python3 scripts/early.py 2002 2016
 ```
 
 2023年版以前の XML は登録番号（RegistryNumber）の書き方が違います（`RegistryNumberList` で囲まれていない）。`normalize.py` はどちらの形も読めます。

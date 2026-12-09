@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """年版ごとの変遷（主標目の総数・追加・削除）を、グラフ（SVG）と TSV にする。
 
-    python3 scripts/trend.py              # 2枚並べ（左：総数、右：追加・削除）
-    python3 scripts/trend.py --layout dual   # 1枚に二軸（左：追加・削除、右：総数）
+    python3 scripts/trend.py                  # 1枚に二軸（左：追加・削除、右：総数。どちらも0から）
+    python3 scripts/trend.py --layout split   # 2枚並べ（左：総数、右：追加・削除）
 
 reports/*/summary.json（scripts/report.py が書く）と reports/early/*.json（scripts/early.py が書く）を集めて、
 images/trend.svg（トップページのグラフ）と reports/trend.tsv（その数値）を書く。
@@ -145,8 +145,13 @@ def svg_dual(d, years, desc):
     p = Plot(70, 790, H - 36, 74, years)
     p.out += ['<text class="title" x="10" y="26">主標目の総数と、前の年版からの追加・削除</text>',
               '<text class="sub" x="10" y="48">左の目盛り：追加・削除（件）　右の目盛り：総数（件）</text>']
-    YL = p.axis(nice_ticks(0, max(d["added"].values())), "left")
-    YR = p.axis(nice_ticks(min(d["total"].values()), max(d["total"].values())), "right", grid=False)
+    # 右軸（総数）も0から。目盛り線を左右で共有するため、左の目盛りの数を右にそろえる
+    right = nice_ticks(0, max(d["total"].values()))
+    n = len(right) - 1
+    top = max(d["added"].values())
+    step = next(s for s in (10, 20, 25, 50, 100, 200, 250, 300, 400, 500, 1000, 2000) if s * n >= top)
+    YL = p.axis([i * step for i in range(n + 1)], "left")
+    YR = p.axis(right, "right", grid=False)
     p.years_axis()
     p.line("total", d["total"], YR, label=False)
     p.line("added", d["added"], YL, label=False)
@@ -164,7 +169,7 @@ def svg_dual(d, years, desc):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--layout", choices=["split", "dual"], default="split")
+    ap.add_argument("--layout", choices=["dual", "split"], default="dual")
     ap.add_argument("--svg", default=str(ROOT / "images" / "trend.svg"), help="グラフの出力先")
     a = ap.parse_args()
     d = load()
