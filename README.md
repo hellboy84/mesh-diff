@@ -84,7 +84,7 @@ MeSH（Medical Subject Headings）の主標目が，各年版のあいだでど�
 出典の書き方の１例（こればベストってわけでもない）：
 
 > 出典：U.S. National Library of Medicine, Medical Subject Headings（MeSH）2025年版・2026年版。
-> mesh-diff（https://github.com/hellboy84/mesh-diff） が変換・集計したデータを使用。
+> mesh-diff (https://github.com/hellboy84/mesh-diff) が変換・集計したデータを使用。
 
 ## 集計の方法
 
